@@ -1,0 +1,1220 @@
+[
+  {
+    "locator": "1",
+    "title": "General EHSRs",
+    "kind": "container_heading",
+    "mapping_id": null,
+    "scope_screen_ref": "RC-EHSR-013"
+  },
+  {
+    "locator": "1.1",
+    "title": "General design",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.2",
+    "title": "Controls",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.2.4",
+    "title": "Stopping family",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.3",
+    "title": "Mechanical risks",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.4",
+    "title": "Guarding and protection",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.4.2",
+    "title": "Guard types",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.5",
+    "title": "Other hazards",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.6",
+    "title": "Maintenance",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "1.7",
+    "title": "Information",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "2",
+    "title": "Specific machinery categories",
+    "kind": "container_heading",
+    "mapping_id": null,
+    "scope_screen_ref": "RC-EHSR-013"
+  },
+  {
+    "locator": "2.1",
+    "title": "Hygienic machinery",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "2.2",
+    "title": "Portable or hand-guided machinery",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "2.2.2",
+    "title": "Portable impact machinery",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "2.4",
+    "title": "Plant protection",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "2.4.5",
+    "title": "Application",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "2.4.6",
+    "title": "Maintenance",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "3",
+    "title": "Mobility risks",
+    "kind": "container_heading",
+    "mapping_id": null,
+    "scope_screen_ref": "RC-EHSR-013"
+  },
+  {
+    "locator": "3.1",
+    "title": "Definitions",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "3.2",
+    "title": "Working positions",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "3.4",
+    "title": "Mechanical mobility risks",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "3.5",
+    "title": "Other mobility risks",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "3.6",
+    "title": "Mobility information",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "3.6.3",
+    "title": "Mobility instructions",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "4",
+    "title": "Lifting",
+    "kind": "container_heading",
+    "mapping_id": null,
+    "scope_screen_ref": "RC-EHSR-013"
+  },
+  {
+    "locator": "4.1",
+    "title": "General lifting",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "4.1.2",
+    "title": "Mechanical lifting risks",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "4.1.2.8",
+    "title": "Fixed landings",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "4.2",
+    "title": "Powered lifting",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "4.3",
+    "title": "Lifting markings",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "4.4",
+    "title": "Lifting instructions",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "5",
+    "title": "Underground machinery",
+    "kind": "container_heading",
+    "mapping_id": null,
+    "scope_screen_ref": "RC-EHSR-013"
+  },
+  {
+    "locator": "6",
+    "title": "People lifting",
+    "kind": "container_heading",
+    "mapping_id": null,
+    "scope_screen_ref": "RC-EHSR-013"
+  },
+  {
+    "locator": "6.1",
+    "title": "General",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "6.3",
+    "title": "Carrier occupants",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "6.4",
+    "title": "Fixed landings",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "A",
+    "title": "Definitions",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "B",
+    "title": "General principles",
+    "kind": "container_heading",
+    "mapping_id": null
+  },
+  {
+    "locator": "A(a)",
+    "title": "Hazard vocabulary",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-001"
+  },
+  {
+    "locator": "A(b)",
+    "title": "Danger zone",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-002"
+  },
+  {
+    "locator": "A(c)",
+    "title": "Exposed person",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-003"
+  },
+  {
+    "locator": "A(d)",
+    "title": "Operator",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-004"
+  },
+  {
+    "locator": "A(e)",
+    "title": "Risk vocabulary",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-005"
+  },
+  {
+    "locator": "A(f)",
+    "title": "Guard vocabulary",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-006"
+  },
+  {
+    "locator": "A(g)",
+    "title": "Protective device vocabulary",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-007"
+  },
+  {
+    "locator": "A(h)",
+    "title": "Intended use",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-008"
+  },
+  {
+    "locator": "A(i)",
+    "title": "Foreseeable misuse",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-009"
+  },
+  {
+    "locator": "B.1",
+    "title": "Risk assessment cycle",
+    "kind": "general_principle",
+    "mapping_id": "RC-EHSR-010"
+  },
+  {
+    "locator": "B.2",
+    "title": "Relevance and mandatory exceptions",
+    "kind": "general_principle",
+    "mapping_id": "RC-EHSR-011"
+  },
+  {
+    "locator": "B.3",
+    "title": "State of the art",
+    "kind": "general_principle",
+    "mapping_id": "RC-EHSR-012"
+  },
+  {
+    "locator": "B.4",
+    "title": "Whole-annex screening",
+    "kind": "general_principle",
+    "mapping_id": "RC-EHSR-013"
+  },
+  {
+    "locator": "B.5",
+    "title": "Partly completed machinery risk assessment",
+    "kind": "general_principle",
+    "mapping_id": "RC-EHSR-014"
+  },
+  {
+    "locator": "1.1.1",
+    "title": "Incorporation boundary",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-015"
+  },
+  {
+    "locator": "1.1.2",
+    "title": "Safety hierarchy",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-016"
+  },
+  {
+    "locator": "1.1.3",
+    "title": "Materials and fluids",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-017"
+  },
+  {
+    "locator": "1.1.4",
+    "title": "Lighting",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-018"
+  },
+  {
+    "locator": "1.1.5",
+    "title": "Handling and transport",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-019"
+  },
+  {
+    "locator": "1.1.6",
+    "title": "Ergonomics and interaction",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-020"
+  },
+  {
+    "locator": "1.1.7",
+    "title": "Operating positions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-021"
+  },
+  {
+    "locator": "1.1.8",
+    "title": "Seating",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-022"
+  },
+  {
+    "locator": "1.1.9",
+    "title": "Corruption protection",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-023"
+  },
+  {
+    "locator": "1.2.1",
+    "title": "Control system reliability",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-024"
+  },
+  {
+    "locator": "1.2.2",
+    "title": "Control interfaces",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-025"
+  },
+  {
+    "locator": "1.2.3",
+    "title": "Start and restart",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-026"
+  },
+  {
+    "locator": "1.2.4.1",
+    "title": "Normal stop",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-027"
+  },
+  {
+    "locator": "1.2.4.2",
+    "title": "Operational stop",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-028"
+  },
+  {
+    "locator": "1.2.4.3",
+    "title": "Emergency stop",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-029"
+  },
+  {
+    "locator": "1.2.4.4",
+    "title": "Assembly stop coordination",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-030"
+  },
+  {
+    "locator": "1.2.5",
+    "title": "Operating modes",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-031"
+  },
+  {
+    "locator": "1.2.6",
+    "title": "Power and communication failures",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-032"
+  },
+  {
+    "locator": "1.3.1",
+    "title": "Stability",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-033"
+  },
+  {
+    "locator": "1.3.2",
+    "title": "Structural durability",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-034"
+  },
+  {
+    "locator": "1.3.3",
+    "title": "Falling or projected objects",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-035"
+  },
+  {
+    "locator": "1.3.4",
+    "title": "Contact geometry",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-036"
+  },
+  {
+    "locator": "1.3.5",
+    "title": "Combined operations",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-037"
+  },
+  {
+    "locator": "1.3.6",
+    "title": "Changing operating conditions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-038"
+  },
+  {
+    "locator": "1.3.7",
+    "title": "Moving parts and human interaction",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-039"
+  },
+  {
+    "locator": "1.3.8",
+    "title": "Selection of movement protection",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-040"
+  },
+  {
+    "locator": "1.3.8.1",
+    "title": "Transmission protection",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-041"
+  },
+  {
+    "locator": "1.3.8.2",
+    "title": "Process movement protection",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-042"
+  },
+  {
+    "locator": "1.3.9",
+    "title": "Post-stop drift",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-043"
+  },
+  {
+    "locator": "1.4.1",
+    "title": "Guard and device design",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-044"
+  },
+  {
+    "locator": "1.4.2.1",
+    "title": "Fixed guards",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-045"
+  },
+  {
+    "locator": "1.4.2.2",
+    "title": "Interlocking guards",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-046"
+  },
+  {
+    "locator": "1.4.2.3",
+    "title": "Adjustable guards",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-047"
+  },
+  {
+    "locator": "1.4.3",
+    "title": "Protective devices",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-048"
+  },
+  {
+    "locator": "1.5.1",
+    "title": "Electrical hazards",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-049"
+  },
+  {
+    "locator": "1.5.2",
+    "title": "Electrostatic hazards",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-050"
+  },
+  {
+    "locator": "1.5.3",
+    "title": "Non-electric energy",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-051"
+  },
+  {
+    "locator": "1.5.4",
+    "title": "Fitting errors",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-052"
+  },
+  {
+    "locator": "1.5.5",
+    "title": "Temperature",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-053"
+  },
+  {
+    "locator": "1.5.6",
+    "title": "Fire and overheating",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-054"
+  },
+  {
+    "locator": "1.5.7",
+    "title": "Explosion",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-055"
+  },
+  {
+    "locator": "1.5.8",
+    "title": "Noise",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-056"
+  },
+  {
+    "locator": "1.5.9",
+    "title": "Vibration",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-057"
+  },
+  {
+    "locator": "1.5.10",
+    "title": "Emitted radiation",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-058"
+  },
+  {
+    "locator": "1.5.11",
+    "title": "External radiation",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-059"
+  },
+  {
+    "locator": "1.5.12",
+    "title": "Laser systems",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-060"
+  },
+  {
+    "locator": "1.5.13",
+    "title": "Hazardous emissions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-061"
+  },
+  {
+    "locator": "1.5.14",
+    "title": "Entrapment",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-062"
+  },
+  {
+    "locator": "1.5.15",
+    "title": "Slip trip fall",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-063"
+  },
+  {
+    "locator": "1.5.16",
+    "title": "Lightning",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-064"
+  },
+  {
+    "locator": "1.6.1",
+    "title": "Maintenance design",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-065"
+  },
+  {
+    "locator": "1.6.2",
+    "title": "Safe access and rescue",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-066"
+  },
+  {
+    "locator": "1.6.3",
+    "title": "Energy isolation",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-067"
+  },
+  {
+    "locator": "1.6.4",
+    "title": "Operator intervention",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-068"
+  },
+  {
+    "locator": "1.6.5",
+    "title": "Internal cleaning",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-069"
+  },
+  {
+    "locator": "1.7.1",
+    "title": "Information and language",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-070"
+  },
+  {
+    "locator": "1.7.1.1",
+    "title": "Information devices",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-071"
+  },
+  {
+    "locator": "1.7.1.2",
+    "title": "Warning devices",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-072"
+  },
+  {
+    "locator": "1.7.2",
+    "title": "Residual-risk warnings",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-073"
+  },
+  {
+    "locator": "1.7.3",
+    "title": "Marking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-074"
+  },
+  {
+    "locator": "1.7.4",
+    "title": "Instructions and language exception",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-075"
+  },
+  {
+    "locator": "1.7.4.1",
+    "title": "Instruction principles",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-076"
+  },
+  {
+    "locator": "1.7.4.2",
+    "title": "Instruction content",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-077"
+  },
+  {
+    "locator": "1.7.5",
+    "title": "Sales material consistency",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-078"
+  },
+  {
+    "locator": "2.1.1",
+    "title": "Hygienic design",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-079"
+  },
+  {
+    "locator": "2.1.2",
+    "title": "Hygiene instructions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-080"
+  },
+  {
+    "locator": "2.2.1",
+    "title": "Hand-held or hand-guided operation",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-081"
+  },
+  {
+    "locator": "2.2.1.1",
+    "title": "Hand-arm vibration information",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-082"
+  },
+  {
+    "locator": "2.2.2.1",
+    "title": "Portable impact/fixing equipment",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-083"
+  },
+  {
+    "locator": "2.2.2.2",
+    "title": "Portable impact instructions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-084"
+  },
+  {
+    "locator": "2.3",
+    "title": "Woodworking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-085"
+  },
+  {
+    "locator": "2.4.1",
+    "title": "Plant protection scope definition",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-086"
+  },
+  {
+    "locator": "2.4.2",
+    "title": "Environmental exposure",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-087"
+  },
+  {
+    "locator": "2.4.3",
+    "title": "Application controls",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-088"
+  },
+  {
+    "locator": "2.4.4",
+    "title": "Filling and emptying",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-089"
+  },
+  {
+    "locator": "2.4.5.1",
+    "title": "Application rate",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-090"
+  },
+  {
+    "locator": "2.4.5.2",
+    "title": "Distribution and drift",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-091"
+  },
+  {
+    "locator": "2.4.5.3",
+    "title": "Application tests",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-092"
+  },
+  {
+    "locator": "2.4.5.4",
+    "title": "Loss during stoppage",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-093"
+  },
+  {
+    "locator": "2.4.6.1",
+    "title": "Cleaning environment",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-094"
+  },
+  {
+    "locator": "2.4.6.2",
+    "title": "Servicing environment",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-095"
+  },
+  {
+    "locator": "2.4.7",
+    "title": "Inspection connection",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-096"
+  },
+  {
+    "locator": "2.4.8",
+    "title": "Component marking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-097"
+  },
+  {
+    "locator": "2.4.9",
+    "title": "Product identification",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-098"
+  },
+  {
+    "locator": "2.4.10",
+    "title": "Plant protection manual",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-099"
+  },
+  {
+    "locator": "3.1.1",
+    "title": "Mobility and supervisory definitions",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-100"
+  },
+  {
+    "locator": "3.2.1",
+    "title": "Driving position",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-101"
+  },
+  {
+    "locator": "3.2.2",
+    "title": "Seat/restraint",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-102"
+  },
+  {
+    "locator": "3.2.3",
+    "title": "Other persons on machinery",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-103"
+  },
+  {
+    "locator": "3.2.4",
+    "title": "Supervisory function",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-104"
+  },
+  {
+    "locator": "3.3",
+    "title": "Mobile control system",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-105"
+  },
+  {
+    "locator": "3.3.1",
+    "title": "Mobile control devices",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-106"
+  },
+  {
+    "locator": "3.3.2",
+    "title": "Starting and moving",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-107"
+  },
+  {
+    "locator": "3.3.3",
+    "title": "Travel safety",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-108"
+  },
+  {
+    "locator": "3.3.4",
+    "title": "Pedestrian-controlled movement",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-109"
+  },
+  {
+    "locator": "3.3.5",
+    "title": "Steering failure",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-110"
+  },
+  {
+    "locator": "3.4.1",
+    "title": "Mobile stability",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-111"
+  },
+  {
+    "locator": "3.4.2",
+    "title": "Engine transmission guard exception",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-112"
+  },
+  {
+    "locator": "3.4.3",
+    "title": "Rollover protective structures",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-113"
+  },
+  {
+    "locator": "3.4.4",
+    "title": "Falling-object protection for riders",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-114"
+  },
+  {
+    "locator": "3.4.5",
+    "title": "Access aids",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-115"
+  },
+  {
+    "locator": "3.4.6",
+    "title": "Towing connections",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-116"
+  },
+  {
+    "locator": "3.4.7",
+    "title": "Mechanical power transmission between machines",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-117"
+  },
+  {
+    "locator": "3.5.1",
+    "title": "Batteries and automatic charging",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-118"
+  },
+  {
+    "locator": "3.5.2",
+    "title": "Mobile fire protection",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-119"
+  },
+  {
+    "locator": "3.5.3",
+    "title": "Mobile hazardous emissions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-120"
+  },
+  {
+    "locator": "3.5.4",
+    "title": "Overhead electric lines",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-121"
+  },
+  {
+    "locator": "3.6.1",
+    "title": "Mobile signs and signals",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-122"
+  },
+  {
+    "locator": "3.6.2",
+    "title": "Mobile marking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-123"
+  },
+  {
+    "locator": "3.6.3.1",
+    "title": "Mobile vibration instructions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-124"
+  },
+  {
+    "locator": "3.6.3.2",
+    "title": "Interchangeable equipment instructions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-125"
+  },
+  {
+    "locator": "3.6.3.3",
+    "title": "Autonomous mobile instructions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-126"
+  },
+  {
+    "locator": "4.1.1",
+    "title": "Lifting definitions",
+    "kind": "definition",
+    "mapping_id": "RC-EHSR-127"
+  },
+  {
+    "locator": "4.1.2.1",
+    "title": "Lifting stability",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-128"
+  },
+  {
+    "locator": "4.1.2.2",
+    "title": "Rails and tracks",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-129"
+  },
+  {
+    "locator": "4.1.2.3",
+    "title": "Lifting mechanical strength",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-130"
+  },
+  {
+    "locator": "4.1.2.4",
+    "title": "Ropes chains drums",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-131"
+  },
+  {
+    "locator": "4.1.2.5",
+    "title": "Lifting accessories",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-132"
+  },
+  {
+    "locator": "4.1.2.6",
+    "title": "Lifting movement control",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-133"
+  },
+  {
+    "locator": "4.1.2.7",
+    "title": "Load handling visibility",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-134"
+  },
+  {
+    "locator": "4.1.2.8.1",
+    "title": "Fixed-landing carrier guidance",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-135"
+  },
+  {
+    "locator": "4.1.2.8.2",
+    "title": "Fixed-landing access",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-136"
+  },
+  {
+    "locator": "4.1.2.8.3",
+    "title": "Moving carrier contact",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-137"
+  },
+  {
+    "locator": "4.1.2.8.4",
+    "title": "Load fall from carrier",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-138"
+  },
+  {
+    "locator": "4.1.2.8.5",
+    "title": "Landings and guard locking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-139"
+  },
+  {
+    "locator": "4.1.3",
+    "title": "Fitness for lifting purpose",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-140"
+  },
+  {
+    "locator": "4.2.1",
+    "title": "Powered lifting control",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-141"
+  },
+  {
+    "locator": "4.2.2",
+    "title": "Loading control",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-142"
+  },
+  {
+    "locator": "4.2.3",
+    "title": "Rope-guided installation",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-143"
+  },
+  {
+    "locator": "4.3.1",
+    "title": "Lifting chain rope webbing marking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-144"
+  },
+  {
+    "locator": "4.3.2",
+    "title": "Accessory marking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-145"
+  },
+  {
+    "locator": "4.3.3",
+    "title": "Lifting machinery marking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-146"
+  },
+  {
+    "locator": "4.4.1",
+    "title": "Accessory instructions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-147"
+  },
+  {
+    "locator": "4.4.2",
+    "title": "Lifting machinery instructions",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-148"
+  },
+  {
+    "locator": "5.1",
+    "title": "Underground roof-support stability",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-149"
+  },
+  {
+    "locator": "5.2",
+    "title": "Underground movement",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-150"
+  },
+  {
+    "locator": "5.3",
+    "title": "Underground controls",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-151"
+  },
+  {
+    "locator": "5.4",
+    "title": "Underground stopping",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-152"
+  },
+  {
+    "locator": "5.5",
+    "title": "Underground fire",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-153"
+  },
+  {
+    "locator": "5.6",
+    "title": "Underground exhaust",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-154"
+  },
+  {
+    "locator": "6.1.1",
+    "title": "People-lifting strength",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-155"
+  },
+  {
+    "locator": "6.1.2",
+    "title": "People-lifting loading control",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-156"
+  },
+  {
+    "locator": "6.2",
+    "title": "People-lifting controls",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-157"
+  },
+  {
+    "locator": "6.3.1",
+    "title": "Carrier movement",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-158"
+  },
+  {
+    "locator": "6.3.2",
+    "title": "Occupant falling",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-159"
+  },
+  {
+    "locator": "6.3.3",
+    "title": "Falling objects onto carrier",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-160"
+  },
+  {
+    "locator": "6.4.1",
+    "title": "People carrier at fixed landings",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-161"
+  },
+  {
+    "locator": "6.4.2",
+    "title": "Landing controls for people",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-162"
+  },
+  {
+    "locator": "6.4.3",
+    "title": "Carrier transfer",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-163"
+  },
+  {
+    "locator": "6.5",
+    "title": "People carrier marking",
+    "kind": "requirement_section",
+    "mapping_id": "RC-EHSR-164"
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "scenario_id": "F01",
+    "prior_title": "Industrial arm for guarded cell",
+    "focus": "Industrial arm / final cell integration",
+    "linked_requirement_ids": [
+      "RC-EHSR-015",
+      "RC-EHSR-016",
+      "RC-EHSR-024",
+      "RC-EHSR-030",
+      "RC-EHSR-039",
+      "RC-EHSR-040",
+      "RC-EHSR-046",
+      "RC-EHSR-067",
+      "RC-EHSR-127"
+    ],
+    "review_question": "Complete or partly completed? Which supplier can meet each requirement before incorporation? Is lifting scope relevant to final application?",
+    "applicability": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED",
+    "fictional": true
+  },
+  {
+    "scenario_id": "F02",
+    "prior_title": "Autonomous mobile warehouse robot",
+    "focus": "Autonomous mobile warehouse unit",
+    "linked_requirement_ids": [
+      "RC-EHSR-100",
+      "RC-EHSR-104",
+      "RC-EHSR-105",
+      "RC-EHSR-107",
+      "RC-EHSR-108",
+      "RC-EHSR-110",
+      "RC-EHSR-118",
+      "RC-EHSR-126",
+      "RC-EHSR-127"
+    ],
+    "review_question": "Travel area, actual supervisory role, obstacle exposure, docking and goods lifting: determine function boundaries and relevant exceptions.",
+    "applicability": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED",
+    "fictional": true
+  },
+  {
+    "scenario_id": "F03",
+    "prior_title": "Public-facing hospitality humanoid",
+    "focus": "Hospitality humanoid",
+    "linked_requirement_ids": [
+      "RC-EHSR-020",
+      "RC-EHSR-025",
+      "RC-EHSR-033",
+      "RC-EHSR-039",
+      "RC-EHSR-076",
+      "RC-EHSR-079",
+      "RC-EHSR-100",
+      "RC-EHSR-108",
+      "RC-EHSR-127",
+      "RC-EHSR-155"
+    ],
+    "review_question": "Identify guest/bystander exposure, intended food contact, mobility, manipulation and any intended people lifting; none inferred from venue alone.",
+    "applicability": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED",
+    "fictional": true
+  },
+  {
+    "scenario_id": "F04",
+    "prior_title": "Industrial humanoid",
+    "focus": "Industrial humanoid",
+    "linked_requirement_ids": [
+      "RC-EHSR-024",
+      "RC-EHSR-031",
+      "RC-EHSR-034",
+      "RC-EHSR-039",
+      "RC-EHSR-067",
+      "RC-EHSR-108",
+      "RC-EHSR-118",
+      "RC-EHSR-128",
+      "RC-EHSR-133"
+    ],
+    "review_question": "Establish load, tools, industrial cell interactions, protected access, safe maintenance and actual lifting functions.",
+    "applicability": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED",
+    "fictional": true
+  },
+  {
+    "scenario_id": "F05",
+    "prior_title": "Temporary laboratory research prototype",
+    "focus": "Laboratory prototype",
+    "linked_requirement_ids": [
+      "RC-EHSR-010",
+      "RC-EHSR-015",
+      "RC-EHSR-024",
+      "RC-EHSR-032",
+      "RC-EHSR-033",
+      "RC-EHSR-067"
+    ],
+    "review_question": "Establish exclusion conditions under Article 2(2)(m) separately; no assumption that research prototype equals exemption. Engineering safety remains a research concern.",
+    "applicability": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED",
+    "fictional": true
+  },
+  {
+    "scenario_id": "F06",
+    "prior_title": "Post-market OTA change",
+    "focus": "Post-market software change",
+    "linked_requirement_ids": [
+      "RC-EHSR-010",
+      "RC-EHSR-023",
+      "RC-EHSR-024",
+      "RC-EHSR-032",
+      "RC-EHSR-038",
+      "RC-EHSR-077",
+      "RC-EHSR-108"
+    ],
+    "review_question": "Resolve actual installed version, safety-role changes, scope changes, post-market/service chronology and substantial-modification review under Articles 3(16), 18.",
+    "applicability": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED",
+    "fictional": true
+  }
+]

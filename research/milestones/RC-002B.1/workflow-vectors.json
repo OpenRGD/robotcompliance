@@ -1,0 +1,117 @@
+[
+  {
+    "name": "missing facts",
+    "inputs": {
+      "classification": "unknown",
+      "relevance": null,
+      "reason": null
+    },
+    "expected": "UNDETERMINED"
+  },
+  {
+    "name": "unreasoned exclusion",
+    "inputs": {
+      "classification": "complete",
+      "relevance": false,
+      "reason": null
+    },
+    "expected": "UNDETERMINED"
+  },
+  {
+    "name": "documented proposed exclusion",
+    "inputs": {
+      "classification": "complete",
+      "relevance": false,
+      "reason": "Qualified reviewer documents absent laser equipment and relevant scope facts"
+    },
+    "expected": "NOT_APPLICABLE"
+  },
+  {
+    "name": "relevance established",
+    "inputs": {
+      "classification": "complete",
+      "relevance": true,
+      "reason": "Safety function is within documented product scope"
+    },
+    "expected": "APPLICABLE"
+  },
+  {
+    "name": "affirmative without rationale",
+    "inputs": {
+      "classification": "complete",
+      "relevance": true,
+      "reason": null
+    },
+    "expected": "UNDETERMINED"
+  },
+  {
+    "name": "integration dependence",
+    "inputs": {
+      "classification": "partly_completed",
+      "relevance": true,
+      "reason": "Documented incorporation-dependent condition",
+      "integration_dependent": true
+    },
+    "expected": "INTEGRATION_DEPENDENT"
+  },
+  {
+    "name": "no false integration dependence",
+    "inputs": {
+      "classification": "complete",
+      "relevance": true,
+      "reason": "Complete product",
+      "integration_dependent": true
+    },
+    "expected": "UNDETERMINED"
+  },
+  {
+    "name": "mandatory safety integration cannot be excluded",
+    "inputs": {
+      "classification": "partly_completed",
+      "relevance": false,
+      "reason": "No known hazard",
+      "mandatory": true
+    },
+    "expected": "UNDETERMINED"
+  },
+  {
+    "name": "mandatory complete product retained",
+    "inputs": {
+      "classification": "complete",
+      "relevance": true,
+      "reason": "Mandatory duty",
+      "mandatory": true
+    },
+    "expected": "APPLICABLE"
+  },
+  {
+    "name": "unknown scope despite affirmative",
+    "inputs": {
+      "classification": "unknown",
+      "relevance": true,
+      "reason": "Possible relevant hazard"
+    },
+    "expected": "UNDETERMINED"
+  },
+  {
+    "name": "unresolved partial supply boundary",
+    "inputs": {
+      "classification": "partly_completed",
+      "relevance": true,
+      "reason": "Possible relevant hazard",
+      "integration_dependent": null
+    },
+    "expected": "UNDETERMINED"
+  },
+  {
+    "name": "mandatory cannot be deferred",
+    "inputs": {
+      "classification": "partly_completed",
+      "relevance": true,
+      "reason": "Safety integration",
+      "mandatory": true,
+      "integration_dependent": true
+    },
+    "expected": "UNDETERMINED"
+  }
+]

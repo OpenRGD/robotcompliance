@@ -1,0 +1,165 @@
+locator|topic|scope_question|candidate_evidence|negative_or_gap
+A(a)|Hazard vocabulary|Which potential sources of harm are identified?|Hazard taxonomy and hazard IDs|Injury event substituted for hazard
+A(b)|Danger zone|Where could a person be exposed around or inside the product?|Spatial hazard map by operating mode|Only nominal motion envelope recorded
+A(c)|Exposed person|Who may enter or partly enter a danger zone?|Exposure profiles for operators and bystanders|Only trained operator considered
+A(d)|Operator|Which people perform setup, use, service or transport?|Role/task matrix across lifecycle|Service personnel omitted
+A(e)|Risk vocabulary|How are likelihood and consequence represented?|Risk assessment method and rationale|A severity score alone treated as risk
+A(f)|Guard vocabulary|Which physical barriers are actually guards?|Guard inventory and drawings|Software alert labeled a physical guard
+A(g)|Protective device vocabulary|Which non-guard devices contribute to risk reduction?|Safety function allocation and device inventory|Ordinary perception component assumed protective
+A(h)|Intended use|What use does the manufacturer specify?|Versioned intended-use statement and manual|Marketing claims inconsistent with manual
+A(i)|Foreseeable misuse|What unintended human behavior is reasonably predictable?|Misuse scenarios and observation rationale|Only ideal user behavior modeled
+B.1|Risk assessment cycle|Is an in-scope design being assessed, including foreseeable evolution and assembly interactions?|Limits, hazard register, risk evaluation, protective measures and iterative closure records|Assessment frozen at first prototype
+B.2|Relevance and mandatory exceptions|Which hazards exist in intended or foreseeable abnormal use? Which always-applicable duties are retained?|Requirement-specific rationale plus 1.1.2, 1.7.3 and 1.7.4 review|Blank record treated as not applicable
+B.3|State of the art|Are mandatory objectives addressed as far as possible?|Design alternatives, state-of-art evidence, residual risk and justification|Cost alone offered as exemption
+B.4|Whole-annex screening|Have all six chapters been considered against product scope and risk?|Full chapter inventory and documented decisions|Only Chapter 1 reviewed for a mobile robot
+B.5|Partly completed machinery risk assessment|Is the supply classified as partly completed machinery?|Supply boundary, intended incorporation and relevant risk assessment|All risk assessment deferred to integrator
+1.1.1|Incorporation boundary|Can the relevant requirement be met before incorporation?|Interface allocation, residual integration obligations|Supplier omits a requirement achievable before incorporation
+1.1.2|Safety hierarchy|For each in-scope product, how is safety integrated over the lifecycle?|Risk reduction design rationale, safeguards, residual risk communication|Warning or training substitutes for feasible inherent safety
+1.1.3|Materials and fluids|Can materials, substances or fluids expose persons to harm?|Material register, exposure assessment and fluid handling design|Lubricant or coolant contact path omitted
+1.1.4|Lighting|Could insufficient, glaring or misleading lighting introduce risk?|Lighting assessment including service locations and moving parts|Nominal room illumination assumed sufficient
+1.1.5|Handling and transport|How is each assembly moved, stored and handled safely?|Handling plan, mass/centre-of-mass data, attachment verification|Transport pose unstable despite normal-use stability
+1.1.6|Ergonomics and interaction|What operator capabilities, workload and communication needs are foreseeable?|Human factors study, interface comprehension and workload observations|Only experienced developer operates test unit
+1.1.7|Operating positions|Does a work position expose an operator to hazardous surroundings or atmosphere?|Workstation hazard review, escape and protection design|Cabin or escape requirements dismissed without scope check
+1.1.8|Seating|Is an integral seated operating position intended or appropriate?|Seat geometry, mounting and vibration evidence|Ride-on operation introduced without seat review
+1.1.9|Corruption protection|Which connections, hardware, software and data affect relevant safety requirements?|Criticality inventory, configuration identity, intervention records and defensive validation|Signed application but unknown installed safety version
+1.2.1|Control system reliability|Which control functions and failures affect safety, including evolving logic?|Safety function spec, fault analysis, boundaries and relevant records|A functional demo mistaken for validated safety behavior
+1.2.2|Control interfaces|Can commands be identified, used safely and allocated across control positions?|Human-machine interface design, command priority and visibility assessment|Two conflicting command sources accepted
+1.2.3|Start and restart|Could activation, restart or changed operating conditions cause hazards?|Mode-dependent start/restart state model and isolated test results|Reconnection triggers motion without safety assessment
+1.2.4.1|Normal stop|Which functions need a normal stop, subject to special mobility rules?|Stop function specification, priority and energy-state evidence|A start request overrides stop
+1.2.4.2|Operational stop|Is retaining actuator energy necessary during an operational stop?|Monitored stop state and failure response evidence|Powered hold drifts unnoticed
+1.2.4.3|Emergency stop|Is an emergency stop required, considering explicit exceptions and relevant function?|Accessibility, stop behavior, reset/restart and risk evidence|Reset initiates movement or e-stop replaces all safeguards
+1.2.4.4|Assembly stop coordination|Can connected equipment continue creating hazards after local stop?|System boundary and coordinated stop verification|Robot stops but hazardous conveyor continues
+1.2.5|Operating modes|Are different controls, protection modes or service interventions needed?|Mode/role matrix, safety override controls and isolated validation|Maintenance mode unintentionally enables automatic motion
+1.2.6|Power and communication failures|Could supply/network interruption, restoration or fluctuation cause harm?|Fault-response specification and controlled simulation/rig tests|Restored network releases a stale motion command
+1.3.1|Stability|Is stability assured over transport, use and intervention phases?|Configuration-dependent stability analysis and qualified validation|Only upright nominal unloaded pose checked
+1.3.2|Structural durability|Can mechanical parts, connections or fluid systems fail under expected stresses?|Load cases, fatigue and maintenance rationale; material verification|No wear/aging assumptions or replacement criteria
+1.3.3|Falling or projected objects|Could tools, parts, debris or held items fall or be projected?|Retention, containment and hazard analysis|Grip confidence only, no loss-of-power case
+1.3.4|Contact geometry|Can reachable edges or surfaces injure someone?|Reachable surface inspection and design rationale|Housing protects electronics but has sharp seam
+1.3.5|Combined operations|Does a combined machine require manual transfer between operations?|Separate function control and inter-operation analysis|Inactive-looking operation can move during another task
+1.3.6|Changing operating conditions|Does changing process conditions alter the risk profile?|Permitted settings and transition validation|Payload-dependent setting changed without review
+1.3.7|Moving parts and human interaction|Could contact, blockage, coexistence or interaction harm or stress people?|Swept-volume, contact hazard, recovery and human-factors analysis|Only planned contact modeled; passive shared space ignored
+1.3.8|Selection of movement protection|Which protection type is justified by the moving-part risk?|Risk-specific guard/device selection rationale with linked 1.4 evidence|Single generic guard prescribed for every movement hazard
+1.3.8.1|Transmission protection|Are moving transmission elements accessible or serviced frequently?|Guard choice, access frequency and design verification|Drive belt exposed during routine access
+1.3.8.2|Process movement protection|Can process-related moving parts be reached or require access?|Risk-based protective system selection and access analysis|Guard removed without equivalent risk control review
+1.3.9|Post-stop drift|Can a stopped part move without a new command?|Holding and drift behavior across load and energy states|Stationary command logged while joint drops
+1.4.1|Guard and device design|Are guards or protective devices present and suitable for identified risks?|Design robustness, reach geometry, unintended bypass and maintenance access review|Guard fitted but creates a pinch point
+1.4.2.1|Fixed guards|Is a fixed barrier used?|Fastener and installation verification|Removable by hand where tools are required
+1.4.2.2|Interlocking guards|Are movable guards and guard locking required by access/stop timing?|Interlock timing, locking rationale and fault validation|Guard opens before hazard ceases
+1.4.2.3|Adjustable guards|Is adjustable access restriction used for necessary work?|Adjustment usability and access envelope review|Adjustment requires removing the entire barrier
+1.4.3|Protective devices|Are protective devices allocated to stop/prevent hazardous movements?|Function allocation, reachability analysis and component fault testing|Detection exists without effective protective response
+1.5.1|Electrical hazards|Does the product use electrical power?|Electrical design, insulation, protection and assessment records|Component CE mark treated as whole-product proof
+1.5.2|Electrostatic hazards|Could accumulated static charge become dangerous?|Charge assessment and dissipation design|Conductive enclosure has no verified discharge path
+1.5.3|Non-electric energy|Are pneumatic, hydraulic or other non-electrical energy sources used?|Energy inventory, protection and stored-energy analysis|Pressure remains after electrical isolation
+1.5.4|Fitting errors|Could incorrect assembly, connection or motion direction create risk?|Keying/identification, assembly controls and error analysis|Identical connector permits hazardous misconnection
+1.5.5|Temperature|Can hot/cold parts or released material injure persons?|Accessible thermal surface and process temperature review|Motor housing exposure only tested at idle
+1.5.6|Fire and overheating|Can the product, its energy storage or process substances generate fire risk?|Thermal hazard assessment, component data and protective measures|Charging heat excluded from risk model
+1.5.7|Explosion|Can process substances or intended atmosphere introduce explosion risk?|Atmosphere and substance classification, applicable-law review|Assumes battery-powered means no explosion risk
+1.5.8|Noise|Can airborne noise exposure result from operation?|Noise emission measurement and reduction rationale|Only room background noise measured
+1.5.9|Vibration|Can emitted vibration expose persons to risk?|Vibration characterization across relevant configurations|Only unloaded static test performed
+1.5.10|Emitted radiation|Can functional or unintended radiation affect persons?|Emission inventory, exposure evaluation and safeguards|Sensor emission dismissed because invisible
+1.5.11|External radiation|Could external radiation disrupt operation in a hazardous manner?|Immunity analysis and qualified robustness evidence|Safety behavior inferred from normal indoor tests
+1.5.12|Laser systems|Does the product incorporate laser equipment?|Laser classification, exposure and reflection assessment|Component report ignores system-level exposure
+1.5.13|Hazardous emissions|Can materials or substances emitted during use expose persons?|Emission assessment, capture design and effectiveness evidence|Filter present but effectiveness not evidenced
+1.5.14|Entrapment|Can a person become trapped inside machinery?|Escape and help-summoning design review|A service enclosure locks occupants inside
+1.5.15|Slip trip fall|Do people move or stand on parts of the product?|Access and standing surface geometry, stability and grip assessment|Human access not included in CAD review
+1.5.16|Lightning|Does intended use require lightning protection?|Exposure assessment and grounding/protection design review|Outdoor intended use omitted from risk assessment
+1.6.1|Maintenance design|Which servicing tasks require access, movement or diagnosis?|Maintenance task analysis, standstill and safe alternatives, diagnostics|Replacement requires reaching active hazardous zone
+1.6.2|Safe access and rescue|Where do people need access for use or service, including entry?|Access drawings, reach and rescue feasibility review|Rescue access narrower than assumed equipment
+1.6.3|Energy isolation|Which energy sources must be isolated or safely retained?|Isolation and stored-energy inventory, lockability and validation|Power off interpreted as zero mechanical energy
+1.6.4|Operator intervention|Can manual intervention be reduced and safely performed?|Intervention frequency and method review|Frequent jam clearing assumed safe because familiar
+1.6.5|Internal cleaning|Do internal spaces contain hazardous substances or need clearing?|Cleaning design, external access and safe intervention assessment|Cleaning procedure requires unassessed entry
+1.7.1|Information and language|What warning/information language and symbols are needed?|Localization, warning inventory and user comprehension review|Safety warnings not understood by intended users
+1.7.1.1|Information devices|Which information is needed for safe operation?|Interface comprehension, priority and cognitive workload evidence|Warning flood obscures essential state
+1.7.1.2|Warning devices|Could unattended fault endanger people or are warning devices needed?|Alarm design and observable function check|Alarm failure invisible to operator
+1.7.2|Residual-risk warnings|What risks remain after design and protective measures?|Residual risk to warning traceability|Warning not tied to any assessed residual risk
+1.7.3|Marking|What physical and product-specific markings are required?|Legibility and permanence check, product ID reconciliation|Marking references another configuration
+1.7.4|Instructions and language exception|Are instructions appropriate to product and user, including specialist exception?|Manual revision, language/access review and role rationale|Specialist language exception applied to public manual
+1.7.4.1|Instruction principles|Do instructions address foreseeable misuse and non-professional users where relevant?|User-specific manual review and misuse coverage|Manual assumes robotics expertise for guests
+1.7.4.2|Instruction content|Which prescribed information items apply to this product?|Item-level manual crosswalk with evidence sources and omissions justified|Generic manual copied from another robot
+1.7.5|Sales material consistency|Do product claims and emissions information match instructions?|Marketing/manual comparison and approval record|Brochure promises operation beyond documented limits
+2.1.1|Hygienic design|Is the machine intended to handle food, cosmetics or pharmaceuticals?|Contact materials, cleanability, drainage and contamination review|Hotel location alone used to decide hygiene scope
+2.1.2|Hygiene instructions|Is hygienic processing within intended use?|Cleaning/disinfection instructions covering inaccessible regions|Only visible surfaces described
+2.2.1|Hand-held or hand-guided operation|Is the machine within the portable hand-held/hand-guided category?|Grips, control access, release behavior, emissions and viewing assessment|Handheld tool category inferred from handheld controller
+2.2.1.1|Hand-arm vibration information|Does the category require vibration disclosure?|Measurement records, uncertainty and manual crosswalk|Only average vibration cited where shock data relevant
+2.2.2.1|Portable impact/fixing equipment|Is the equipment classified within this category?|Specialist category review and qualified device safety evidence|Ordinary robotic gripping mislabeled as impact machinery
+2.2.2.2|Portable impact instructions|Is portable impact/fixing equipment supplied?|Specialist compatible accessory and instruction review|Accessories undocumented
+2.3|Woodworking|Is processing wood or similar material an intended application?|Workpiece restraint, guarding, ejection and stopping assessment|Robot tool integration treated as irrelevant because platform generic
+2.4.1|Plant protection scope definition|Is application of plant protection products specifically intended?|Product function and classification record|Outdoor robot automatically classified as sprayer
+2.4.2|Environmental exposure|Is plant protection application within scope?|Environmental hazard and leakage assessment|Only worker exposure considered
+2.4.3|Application controls|Does equipment apply plant protection products?|Monitoring/control and stopping behavior evidence|Application continues after loss of required control
+2.4.4|Filling and emptying|Does the equipment handle filling or emptying of these products?|Spill prevention, drainage and contamination evaluation|Filling phase omitted
+2.4.5.1|Application rate|Can the application rate be adjusted?|Rate control calibration and repeatability evidence|Setpoint accepted without output verification
+2.4.5.2|Distribution and drift|Can application reach non-target areas?|Distribution and environmental drift assessment|Only nominal trajectory assessed
+2.4.5.3|Application tests|Is the application equipment subject to rate/distribution verification?|Type-specific qualified test reports|Tests from different equipment reused without justification
+2.4.5.4|Loss during stoppage|Can product escape after application stops?|Leak/stop behavior evidence|Command off but fluid continues escaping
+2.4.6.1|Cleaning environment|Is cleaning of application equipment relevant?|Cleaning process environmental exposure assessment|Waste discharge omitted
+2.4.6.2|Servicing environment|Can servicing worn parts contaminate surroundings?|Replacement procedure and containment review|Filter replacement spills unassessed
+2.4.7|Inspection connection|Does equipment require connection of measuring instruments?|Instrument compatibility and access review|Calibration impossible in intended configuration
+2.4.8|Component marking|Are nozzles, filters or strainers used?|Identification and size/type traceability|Interchangeable parts indistinguishable
+2.4.9|Product identification|Is indication of current plant protection product relevant?|Identification holder/interface review|Operator cannot establish current substance
+2.4.10|Plant protection manual|Does the equipment fall in 2.4 scope?|Manual item-level review including calibration and inspection|Operating environment and maintenance omissions
+3.1.1|Mobility and supervisory definitions|Does intended mobility meet the definition; is autonomous mode present?|Motion/use classification, driver and supervisor roles|Only wheels treated as mobility; bipedal case unexamined
+3.2.1|Driving position|Is there a driving position, including ride-on cases?|Visibility, reachable controls and cabin/vision assessment|Assumes camera feed always replaces visibility
+3.2.2|Seat/restraint|Are people transported with relevant rollover/crush hazards?|Restraint, warning and movement inhibit review|Ride-on seat added without rollover analysis
+3.2.3|Other persons on machinery|Are other people transported or expected to work on the machine?|Person position and safe accommodation assessment|Passenger exposure omitted
+3.2.4|Supervisory function|Is a supervisory function relevant for autonomous mobile mode?|Supervisor view, alerts, permitted commands and active-state behavior|Remote console treated as unrestricted teleoperation
+3.3|Mobile control system|Are remote or autonomous mobile controls within scope?|Target identity, permitted command scope and local safety function evidence|Control signals reach a different robot; safety depends on remote link
+3.3.1|Mobile control devices|Are driver controls, pedals or steering features present?|Control layout, release and operator reach verification|Pedestrian and ride-on controls conflated
+3.3.2|Starting and moving|Can travel begin while equipment or surroundings are unsafe?|Travel prerequisites, safe configuration and area risk evidence|Robot travels with arm protruding into unsafe area
+3.3.3|Travel safety|What travel hazards apply to self-propelled, remote or autonomous mobility?|Stopping/braking, terrain, sensing/perimeter and trailer analysis|General stop rule applied without mobility-specific exception review
+3.3.4|Pedestrian-controlled movement|Does a driver accompany and guide the self-propelled machine on foot?|Control behavior, pace and reversing risk review|Classification confused with robot walking on legs
+3.3.5|Steering failure|Can power-assisted steering or autonomous steering fail?|Steering failure assessment and isolated tests|Steering command response taken as safety evidence
+3.4.1|Mobile stability|Can movement shift the centre of gravity or load structure excessively?|Dynamic stability/load configurations and qualified validation|Static standing test only
+3.4.2|Engine transmission guard exception|Is a relevant engine-compartment guard arrangement used?|Guard/access rationale and exception condition review|Exception extended to exposed robot joints
+3.4.3|Rollover protective structures|Are persons riding on self-propelled equipment exposed to rollover risk?|Protective structure scope and qualified test evidence|Rollover risk for bystanders ignored because no driver
+3.4.4|Falling-object protection for riders|Are transported people exposed to falling material?|Protection design and qualified structure tests|Protective cover assumed to protect all persons
+3.4.5|Access aids|Are steps/handholds provided for operator access?|Access geometry and usability inspection|Operator uses controls as handhold
+3.4.6|Towing connections|Does equipment tow or get towed?|Coupling and secure connection/disconnection evidence|Trailer addition not in configuration record
+3.4.7|Mechanical power transmission between machines|Does the product transmit mechanical power through removable driveline?|Transmission guarding and connection review|Unprotected coupling assumed unrelated to robot
+3.5.1|Batteries and automatic charging|Does mobile equipment use batteries or automatic charging?|Battery housing/disconnection and docking hazard assessment|Autonomous docking collision omitted
+3.5.2|Mobile fire protection|Do anticipated hazards and size make provisions relevant?|Fire hazard, extinguishing provision and accessibility review|Portable extinguisher specified without access rationale
+3.5.3|Mobile hazardous emissions|Is applying hazardous substances a main function or is operator exposed?|Exposure and filtration/cab or equivalent measure review|Exception interpreted as no operator protection
+3.5.4|Overhead electric lines|Could product height or intended operation expose people to energized overhead lines?|Height envelope and electrical hazard assessment|Only base height considered, not raised tooling
+3.6.1|Mobile signs and signals|What movement warnings and indicators are required?|Visibility, signaling, fault indication and user comprehension review|Signal disabled unknowingly
+3.6.2|Mobile marking|Does the mobile machinery chapter apply, with coupling values where appropriate?|Power/mass marking and relevant coupling-data crosswalk|Label reflects unladen prototype only
+3.6.3.1|Mobile vibration instructions|What vibration information applies to intended exposure?|Measurement method, uncertainty and manual review|Whole-body exposure omitted for transported operator
+3.6.3.2|Interchangeable equipment instructions|Does mobile product support multiple uses with equipment?|Compatible equipment and safe assembly/use instructions|New tool fitted without compatibility review
+3.6.3.3|Autonomous mobile instructions|Is autonomous mobile machinery within scope?|Travel/work area and danger-zone specification in manual|Operational envelope exists only in internal config
+4.1.1|Lifting definitions|Does unit load movement require a change of level and create relevant risk?|Function and load classification, carrier/guide evidence|All grasping ruled out of lifting without analysis
+4.1.2.1|Lifting stability|Are lifting risks present, including failure and lifecycle states?|Load-dependent stability verification by qualified team|Only no-load stability documented
+4.1.2.2|Rails and tracks|Is lifting equipment guided by rails/tracks?|Derailment and failure mitigation evidence|Track failure considered impossible without rationale
+4.1.2.3|Lifting mechanical strength|Are lifting machinery or accessories within scope?|Strength/fatigue calculation, applicable test-coefficient rationale and qualified reports|Coefficient copied to unrelated robot joint without scope check
+4.1.2.4|Ropes chains drums|Are these parts used for lifting/supporting a load?|Component suitability, working coefficient and qualified test reports|Generic rated component without system application review
+4.1.2.5|Lifting accessories|Are lifting accessories/components in scope?|Material, fatigue, load configuration and qualified component tests|Weakest load-bearing component omitted
+4.1.2.6|Lifting movement control|Can load movement, collision, creep or drop create risk?|Movement envelope, holding, power-loss and protective device review|Grip releases on power loss without hazard assessment
+4.1.2.7|Load handling visibility|Can a moving or guided load endanger persons?|Load trajectory visibility and exclusion/protection analysis|Operator cannot observe relevant path
+4.1.2.8.1|Fixed-landing carrier guidance|Does lifting machinery serve fixed landings?|Rigid guide design and qualified verification|Free motion assumed equivalent to required guidance
+4.1.2.8.2|Fixed-landing access|Do persons access a carrier while loading/unloading?|Stationary state and level-access risk review|Carrier moves during access
+4.1.2.8.3|Moving carrier contact|Can persons contact carrier or be crushed in travel/maintenance zone?|Travel-zone access and refuge/blocking design evidence|Only normal use considered
+4.1.2.8.4|Load fall from carrier|Can goods fall off carrier?|Load containment and hazard review|Carrier open with unassessed drop hazard
+4.1.2.8.5|Landings and guard locking|Can persons contact moving carrier or fall into travel zone?|Landing guard/lock and sequencing assessment|Door unlocks with carrier absent
+4.1.3|Fitness for lifting purpose|Is lifting equipment ready for service?|Qualified static/dynamic reports and commissioning configuration|Tests on unrelated setup reused
+4.2.1|Powered lifting control|Is lifting powered other than by manual effort?|Hold-to-run or permitted alternative rationale and control review|Automatic stop used without collision-risk justification
+4.2.2|Loading control|Are statutory load/moment thresholds met or special Chapter 6 rule relevant?|Rated load and moment data, warning/prevention function evidence|Chapter 6 lifting persons ignored because below threshold
+4.2.3|Rope-guided installation|Is the lifting installation rope-guided?|Tension maintenance design and assessment|No tension evidence under relevant conditions
+4.3.1|Lifting chain rope webbing marking|Are these items supplied outside an assembly?|Identification and associated certificate review|Certificate cannot be tied to marked item
+4.3.2|Accessory marking|Is lifting accessory supplied?|Working load and material information where relevant|Label lost through normal wear
+4.3.3|Lifting machinery marking|Is lifting machinery/related product in scope?|Load markings and load-table/person restriction review|Maximum load advertised without configuration limits
+4.4.1|Accessory instructions|Is a lifting accessory supplied?|Limits, maintenance and test-coefficient instruction review|Manual omits special holding limitation
+4.4.2|Lifting machinery instructions|Is lifting machinery in scope?|Load, support, installation, test and logbook information review|Site commissioning conditions missing
+5.1|Underground roof-support stability|Is powered roof-support equipment intended underground?|Specialist direction/stability and anchorage evidence|Ordinary indoor robot mistaken for roof support
+5.2|Underground movement|Is powered roof-support equipment intended underground?|Access/clearance and person movement assessment|Work sequence obstructs safe passage
+5.3|Underground controls|Are rail controls or powered roof-support controls relevant?|Specialist control placement and protection review|Operator exposed during displacement
+5.4|Underground stopping|Is self-propelled rail equipment intended underground?|Enabling function and stopping assessment|Loss of driver control not assessed
+5.5|Underground fire|Is equipment intended for underground work with relevant flammability, braking or engine risks?|Specialist ignition/fire hazard and protective design review|Surface operating assumptions transferred underground
+5.6|Underground exhaust|Does underground machinery use a combustion engine?|Exhaust outlet and exposure design review|Battery-only case confused with combustion exhaust
+6.1.1|People-lifting strength|Is equipment intended to lift persons or persons and goods?|Carrier strength, supporting system and specialist coefficient rationale|Goods-only tests claimed sufficient for people
+6.1.2|People-lifting loading control|Is powered equipment used for lifting persons?|Overload/overturn risk and 4.2.2 applicability review|Normal load threshold automatically excludes requirement
+6.2|People-lifting controls|Are persons lifted on/in carrier?|Control priority and permitted control alternatives assessment|External commands override carrier improperly
+6.3.1|Carrier movement|Does acceleration/deceleration affect occupants?|Qualified ride/motion safety assessment|Unloaded movement test only
+6.3.2|Occupant falling|Could occupant fall or carrier tilt dangerously?|Carrier stability, openings and anchorage assessment|Door opens in hazardous direction
+6.3.3|Falling objects onto carrier|Can objects fall onto occupants?|Overhead hazard and protective roof review|Only fall-from-carrier hazard considered
+6.4.1|People carrier at fixed landings|Does people-lifting machinery serve fixed landings?|Enclosure/interlocking and uncontrolled movement protection evidence|Stop behavior creates unassessed occupant risk
+6.4.2|Landing controls for people|Are landing controls present?|Control-priority and landing-position verification|Landing command overrides occupied carrier control
+6.4.3|Carrier transfer|Are people/goods transferred at fixed landings?|Transfer/access geometry and guard assessment|Accessibility studied only at one landing
+6.5|People carrier marking|Is equipment used for lifting persons?|Occupancy and maximum working load marking review|Load label lacks permitted person count

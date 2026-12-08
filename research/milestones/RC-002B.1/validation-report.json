@@ -1,0 +1,193 @@
+{
+  "as_of": "2026-12-07",
+  "checks": [
+    {
+      "check": "RC-002A exact archive hash",
+      "passed": true
+    },
+    {
+      "check": "RC-002B exact archive hash",
+      "passed": true
+    },
+    {
+      "check": "RC-002B internal manifest integrity",
+      "passed": true
+    },
+    {
+      "check": "Prior schema preserved byte-for-byte",
+      "passed": true
+    },
+    {
+      "check": "Source registry unchanged",
+      "passed": true
+    },
+    {
+      "check": "Old and new claims validate against unchanged schema",
+      "passed": true
+    },
+    {
+      "check": "Prior claim ID inventory preserved",
+      "passed": true
+    },
+    {
+      "check": "New claim IDs append only",
+      "passed": true
+    },
+    {
+      "check": "Source identifiers unique",
+      "passed": true
+    },
+    {
+      "check": "All claim source references resolve",
+      "passed": true
+    },
+    {
+      "check": "Mapped source, prior requirement and claim references resolve",
+      "passed": true
+    },
+    {
+      "check": "All mapped record IDs unique",
+      "passed": true
+    },
+    {
+      "check": "Base and selected deeper counts",
+      "passed": true
+    },
+    {
+      "check": "Unique base locators",
+      "passed": true
+    },
+    {
+      "check": "Deep rows have valid same-locator parents",
+      "passed": true
+    },
+    {
+      "check": "Unique selected subclause keys",
+      "passed": true
+    },
+    {
+      "check": "Every mapping has a specific question, evidence, negative case and source locator",
+      "passed": true
+    },
+    {
+      "check": "All six chapters and both preliminary parts represented",
+      "passed": true
+    },
+    {
+      "check": "Inventory locators unique and all base entries linked",
+      "passed": true
+    },
+    {
+      "check": "Every numbered ancestor is represented in inventory",
+      "passed": true
+    },
+    {
+      "check": "All six scenarios preserve identity",
+      "passed": true
+    },
+    {
+      "check": "Scenario focus references resolve",
+      "passed": true
+    },
+    {
+      "check": "No scenario has a product finding",
+      "passed": true
+    },
+    {
+      "check": "All new claims remain candidates",
+      "passed": true
+    },
+    {
+      "check": "No mapping has collected evidence or product verdict",
+      "passed": true
+    },
+    {
+      "check": "Every source records exact working consolidation",
+      "passed": true
+    },
+    {
+      "check": "CSV and JSON match row IDs and order",
+      "passed": true
+    },
+    {
+      "check": "CSV matches scope/evidence/negative fields",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: missing facts",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: unreasoned exclusion",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: documented proposed exclusion",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: relevance established",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: affirmative without rationale",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: integration dependence",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: no false integration dependence",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: mandatory safety integration cannot be excluded",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: mandatory complete product retained",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: unknown scope despite affirmative",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: unresolved partial supply boundary",
+      "passed": true
+    },
+    {
+      "check": "Workflow vector: mandatory cannot be deferred",
+      "passed": true
+    }
+  ],
+  "summary": {
+    "passed": 40,
+    "failed": 0,
+    "inventory_nodes": 202,
+    "base_entries": 164,
+    "selected_subclause_entries": 79,
+    "total_mapping_records": 243,
+    "sources": 21,
+    "new_claims": 15,
+    "combined_claims": 63,
+    "fictional_scenarios": 6,
+    "chapter_counts": {
+      "A": 9,
+      "B": 5,
+      "1": 64,
+      "2": 21,
+      "3": 27,
+      "4": 22,
+      "5": 6,
+      "6": 10
+    },
+    "workflow_vectors": 12
+  },
+  "limitations": [
+    "Structural checks, archive integrity and illustrative workflow vectors only. No legal determination, automatic authoritative completeness proof, or machinery safety testing.",
+    "Manual navigation inventory and selected subclause decomposition; independent complete clause audit pending.",
+    "No OJ harmonisation evidence admitted; no CMS/DB contract adoption."
+  ]
+}

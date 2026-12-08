@@ -1,0 +1,19 @@
+{
+  "README.md": "3f1fa3a63e58dd62f3bb8c89df39abbae68192c6a0c446e8d403497285479f37",
+  "annex-iii-inventory.json": "bacacb943377985acaf986221d8e1ce4dbbf8ccdd753fee0e18897be2f243c05",
+  "baseline-lock.json": "e67066d8235fb99fb5ff21ccad4a378ac2c673cca8a1e28cf42a9cc58137882a",
+  "build.py": "e4dc1515ae49397803172985107484173ffc24618b3874dd0cb2455bd5148f64",
+  "critical-workbook.psv": "b868c45fe3eeed987987175cd82a190d933bae9d3756fd400196b322bdbcc0e5",
+  "ehsr-register.csv": "39f185030be15ff2db6df77440d26402c4f869297ebb24f37c851b11e9fa061c",
+  "ehsr-register.json": "4e0f1715c8ce5513b3dcc7c22fe2717ca44de3a84add789391511e66d246bacf",
+  "new-claims.json": "5935180c0fd77cf615cfadb71baadb7ba3528c37ed0e5b7d83b8c03f5c433e17",
+  "research-claim.schema.json": "ab3fbc5bcc28dc4104e4dfe0d2fae065de3a89fe12fdab950f25bea5dffc6e37",
+  "research-notes.md": "59675d783e4b68f1104fc580ce0fea5c73938b0c4c61ed2072f1afc4f2a01eb6",
+  "scenario-review-queue.json": "70fe4a81166f24fc1387ea1bc57abb43455d6cf0b57badfb9dd3a38faaedc498",
+  "section-workbook.psv": "5993d285711726397fd4c2267069982f1f5f2e679d20735fa95ebcea1aa56b91",
+  "source-audit.md": "486bcb815d5177d9d1e6cb9a5d5eaf77bb72dc623fd42a1cc25f29edecc4ae31",
+  "sources.json": "133b16ec724514f78707a58e4f9be0248f4017970e804c2cadfb6e56048956b1",
+  "validate.py": "77da04d860e63a5b1e7188708a562cfcbf2ebb25608705dd6edbc18711b0818e",
+  "validation-report.json": "007396f9fdf63d662fc508da7d7bbbe93c11ad24f0b71813df393c2ee5755f99",
+  "workflow-vectors.json": "ec6c5bfea742505f0229f651ac1ecd28731deb6651b5b7c8aef0defa246f8bda"
+}

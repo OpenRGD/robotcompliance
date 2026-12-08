@@ -1,0 +1,242 @@
+[
+  {
+    "id": "RC-C-049",
+    "kind": "legal_fact",
+    "statement": "Annex III requires screening all six chapters; general safety integration and the specified marking/instruction duties are exceptions to the hazard-relevance rule.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III Part B points 2–5; 1.1.1"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not automatically assign complete-product marking or instruction obligations to partly completed machinery.",
+    "applicability_condition": "For complete machinery/related products; partly completed products require separate relevance and incorporation treatment.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-050",
+    "kind": "legal_fact",
+    "statement": "The user must be able to test safety functions where applicable; necessary equipment and, where appropriate, functional-test descriptions accompany the product.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 1.1.2(e)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "A test function or equipment list does not prove that the underlying safety function meets requirements.",
+    "applicability_condition": "Where relevant to safe testing, adjustment, maintenance and use.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-051",
+    "kind": "legal_fact",
+    "statement": "Adaptive interfaces and, where relevant, understandable planned-action communication are addressed under the ergonomics requirements.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 1.1.6(f)–(g)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No universal requirement for speech or generative explanations.",
+    "applicability_condition": "Intended fully or partly self-evolving behavior or logic with varying autonomy; relevance for (g).",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-052",
+    "kind": "legal_fact",
+    "statement": "Supply and communication loss, fluctuation and restoration are covered by control safety requirements.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 1.2.6"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Cutting all power is not necessarily a safe response; consider falling parts and retained energy.",
+    "applicability_condition": "Relevant risks and failure conditions.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-053",
+    "kind": "legal_fact",
+    "statement": "Emergency stop disengagement must not itself restart the product where the emergency-stop requirement applies.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 1.2.4.3"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Emergency stop supplements other safeguarding; the exception for travel is not a blanket exception for every robot function.",
+    "applicability_condition": "Check explicit exceptions and mobility-specific travelling rule.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-054",
+    "kind": "legal_fact",
+    "statement": "Moving-part risk reduction also addresses human-machine coexistence and interaction, including associated psychological stress.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 1.3.7"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No automatic numerical safe force, speed or distance follows from this clause alone.",
+    "applicability_condition": "Relevant foreseeable exposure and interaction.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-055",
+    "kind": "legal_fact",
+    "statement": "Energy isolation must address stored energy, with a specific allowance for certain retained circuits under special protective steps.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 1.6.3"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Electrical isolation alone does not establish a safe mechanical state.",
+    "applicability_condition": "Relevant energy sources, lockability conditions, and exception rationale.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-056",
+    "kind": "legal_fact",
+    "statement": "Supervisory orders for relevant autonomous mobile equipment are limited and gated by visibility and operational protection.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 3.2.4 paragraphs 1–2"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not equate unrestricted teleoperation with the supervisory function.",
+    "applicability_condition": "Autonomous mobile machinery/related product where supervisory function relevant.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-057",
+    "kind": "legal_fact",
+    "statement": "A relevant autonomous-mobile supervisory function requires accurate information, alerts and prevention of operation when inactive.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 3.2.4 paragraphs 3–5"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Dashboard session or heartbeat alone is not proof of active compliant supervision.",
+    "applicability_condition": "Applicability of the supervisory function is established.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-058",
+    "kind": "legal_fact",
+    "statement": "Autonomous mobile control must itself perform relevant safety functions even when it receives remote supervisory orders.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 3.3 final paragraph"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "A remote safety authority cannot be assumed to replace local required functions.",
+    "applicability_condition": "Autonomous mobile machinery/related products within relevant scope.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-059",
+    "kind": "legal_fact",
+    "statement": "The travelling-function provision disapplies section 1.2.4 for that function and provides autonomous mobility alternatives according to assessed risk.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 3.3.3"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not generalize this exception to every function or assume one protective option is sufficient.",
+    "applicability_condition": "Relevant travelling function and autonomous mobility risk assessment.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-060",
+    "kind": "legal_fact",
+    "statement": "Mobile battery charging hazards include autonomous movement to a charging station.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 3.5.1 final paragraph"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "The charging station electrical assessment alone omits travel/contact/collision hazards.",
+    "applicability_condition": "Automatic charging for mobile machinery or related products.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-061",
+    "kind": "legal_fact",
+    "statement": "The lifting chapter must be screened by unit-load movement involving level change and associated risk, rather than a marketing product category.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 4.1.1(a); Chapter 4 opening paragraph"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Not every grasp automatically requires all of Chapter 4; neither can robotic lifting be categorically excluded.",
+    "applicability_condition": "Relevant lifting risks and actual product function.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-062",
+    "kind": "legal_fact",
+    "statement": "The special powered people-lifting requirement can extend loading-control duties irrespective of the ordinary load and overturning moment thresholds.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 4.2.2; 6.1.2"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not use the ordinary threshold as a blanket exclusion.",
+    "applicability_condition": "Persons-lifting scope and whether no overload/overturn risk can be demonstrated.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-063",
+    "kind": "research_hypothesis",
+    "statement": "A preregistered comparison of planned-action communication and actual action may reveal safety-relevant intent mismatch more reliably than an interface-presence checklist.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III 1.1.6(g); 1.3.7"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Unvalidated hypothesis, not a normative interpretation or demonstrated safety improvement.",
+    "applicability_condition": "Fictional/simulated scenarios; no exposed human participants without ethical and safety review.",
+    "applicability_date": null
+  }
+]
