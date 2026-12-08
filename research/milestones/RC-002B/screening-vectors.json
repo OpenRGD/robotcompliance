@@ -1,0 +1,159 @@
+[
+  {
+    "name": "route A",
+    "function": "route",
+    "inputs": [
+      "A",
+      true
+    ],
+    "expected": [
+      "B+C",
+      "H",
+      "G"
+    ]
+  },
+  {
+    "name": "route B complete",
+    "function": "route",
+    "inputs": [
+      "B",
+      true
+    ],
+    "expected": [
+      "A",
+      "B+C",
+      "H",
+      "G"
+    ]
+  },
+  {
+    "name": "route B partial",
+    "function": "route",
+    "inputs": [
+      "B",
+      false
+    ],
+    "expected": [
+      "B+C",
+      "H",
+      "G"
+    ]
+  },
+  {
+    "name": "route B unknown",
+    "function": "route",
+    "inputs": [
+      "B",
+      null
+    ],
+    "expected": [
+      "REVIEW"
+    ]
+  },
+  {
+    "name": "route outside",
+    "function": "route",
+    "inputs": [
+      "outside",
+      null
+    ],
+    "expected": [
+      "A"
+    ]
+  },
+  {
+    "name": "route unknown",
+    "function": "route",
+    "inputs": [
+      null,
+      null
+    ],
+    "expected": [
+      "REVIEW"
+    ]
+  },
+  {
+    "name": "planned update",
+    "function": "substantial",
+    "inputs": [
+      true,
+      false,
+      true,
+      true,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "name": "unknown risk",
+    "function": "substantial",
+    "inputs": [
+      true,
+      true,
+      null,
+      true,
+      false
+    ],
+    "expected": null
+  },
+  {
+    "name": "qualifying guard/control",
+    "function": "substantial",
+    "inputs": [
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "expected": true
+  },
+  {
+    "name": "qualifying stability",
+    "function": "substantial",
+    "inputs": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "expected": true
+  },
+  {
+    "name": "no qualifying measure",
+    "function": "substantial",
+    "inputs": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "expected": false
+  },
+  {
+    "name": "unknown measure",
+    "function": "substantial",
+    "inputs": [
+      true,
+      true,
+      true,
+      null,
+      false
+    ],
+    "expected": null
+  },
+  {
+    "name": "not post-market",
+    "function": "substantial",
+    "inputs": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "expected": false
+  }
+]

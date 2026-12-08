@@ -1,0 +1,612 @@
+[
+  {
+    "provision": "Article 1",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 2",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-009",
+      "RC-C-010"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 3",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-009",
+      "RC-C-011",
+      "RC-C-012",
+      "RC-C-027"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 4",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 5",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 6",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 7",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 8",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-013",
+      "RC-C-031"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 9",
+    "cluster": "Scope, general rules, categorisation, safety components and EHSRs",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-013"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 10",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-014",
+      "RC-C-015",
+      "RC-C-016",
+      "RC-C-017",
+      "RC-C-018",
+      "RC-C-019",
+      "RC-C-020",
+      "RC-C-021"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 11",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-022"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 12",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-023"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 13",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-024"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 14",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-024"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 15",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-025"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 16",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-025"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 17",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-026"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 18",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-028"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 19",
+    "cluster": "Economic operators and traceability",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-029"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 20",
+    "cluster": "Presumption, declarations and marking",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-030",
+      "RC-C-031"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 21",
+    "cluster": "Presumption, declarations and marking",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-020"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 22",
+    "cluster": "Presumption, declarations and marking",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-022"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 23",
+    "cluster": "Presumption, declarations and marking",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-032"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 24",
+    "cluster": "Presumption, declarations and marking",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-032"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 25",
+    "cluster": "Assessment routes",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-033",
+      "RC-C-034",
+      "RC-C-035"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 26",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 27",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 28",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 29",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 30",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 31",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 32",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 33",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 34",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 35",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 36",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 37",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 38",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 39",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 40",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 41",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 42",
+    "cluster": "Notification and notified bodies",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 43",
+    "cluster": "Market surveillance and safeguards",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 44",
+    "cluster": "Market surveillance and safeguards",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 45",
+    "cluster": "Market surveillance and safeguards",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 46",
+    "cluster": "Market surveillance and safeguards",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 47",
+    "cluster": "Delegation and committee",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-031"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 48",
+    "cluster": "Delegation and committee",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 49",
+    "cluster": "Confidentiality and penalties",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 50",
+    "cluster": "Confidentiality and penalties",
+    "coverage": "inventory_only",
+    "claim_ids": [],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 51",
+    "cluster": "Transitional and final provisions",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-047"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 52",
+    "cluster": "Transitional and final provisions",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-047"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 53",
+    "cluster": "Transitional and final provisions",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-047"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 54",
+    "cluster": "Transitional and final provisions",
+    "coverage": "priority_candidate_references",
+    "claim_ids": [
+      "RC-C-047"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 25a",
+    "cluster": "Emergency procedures (M1)",
+    "coverage": "group_candidate_only",
+    "claim_ids": [
+      "RC-C-048"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 25b",
+    "cluster": "Emergency procedures (M1)",
+    "coverage": "group_candidate_only",
+    "claim_ids": [
+      "RC-C-048"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 25c",
+    "cluster": "Emergency procedures (M1)",
+    "coverage": "group_candidate_only",
+    "claim_ids": [
+      "RC-C-048"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 25d",
+    "cluster": "Emergency procedures (M1)",
+    "coverage": "group_candidate_only",
+    "claim_ids": [
+      "RC-C-048"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Article 25e",
+    "cluster": "Emergency procedures (M1)",
+    "coverage": "group_candidate_only",
+    "claim_ids": [
+      "RC-C-048"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex I",
+    "cluster": "Categories for assessment routes",
+    "coverage": "priority_candidates",
+    "claim_ids": [
+      "RC-C-033",
+      "RC-C-034",
+      "RC-C-035"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex II",
+    "cluster": "Indicative safety components",
+    "coverage": "priority_candidates",
+    "claim_ids": [
+      "RC-C-012"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex III",
+    "cluster": "Essential health and safety requirements",
+    "coverage": "priority_candidates",
+    "claim_ids": [
+      "RC-C-036",
+      "RC-C-037",
+      "RC-C-038",
+      "RC-C-039",
+      "RC-C-040",
+      "RC-C-041",
+      "RC-C-042",
+      "RC-C-043",
+      "RC-C-044",
+      "RC-C-045"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex IV",
+    "cluster": "Technical documentation",
+    "coverage": "priority_candidates",
+    "claim_ids": [
+      "RC-C-014",
+      "RC-C-022",
+      "RC-C-046"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex V",
+    "cluster": "EU declarations",
+    "coverage": "priority_candidates",
+    "claim_ids": [
+      "RC-C-020",
+      "RC-C-022"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex VI",
+    "cluster": "Module A",
+    "coverage": "route_reference_only",
+    "claim_ids": [
+      "RC-C-035"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex VII",
+    "cluster": "Module B",
+    "coverage": "route_reference_only",
+    "claim_ids": [
+      "RC-C-033"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex VIII",
+    "cluster": "Module C",
+    "coverage": "route_reference_only",
+    "claim_ids": [
+      "RC-C-033"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex IX",
+    "cluster": "Module H",
+    "coverage": "route_reference_only",
+    "claim_ids": [
+      "RC-C-033"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex X",
+    "cluster": "Module G",
+    "coverage": "route_reference_only",
+    "claim_ids": [
+      "RC-C-033"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex XI",
+    "cluster": "Assembly instructions for partly completed machinery",
+    "coverage": "route_reference_only",
+    "claim_ids": [
+      "RC-C-022"
+    ],
+    "source_id": "S02"
+  },
+  {
+    "provision": "Annex XII",
+    "cluster": "Correlation table",
+    "coverage": "route_reference_only",
+    "claim_ids": [
+      "RC-C-047"
+    ],
+    "source_id": "S02"
+  }
+]

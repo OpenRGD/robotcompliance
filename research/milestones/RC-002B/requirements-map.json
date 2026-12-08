@@ -1,0 +1,637 @@
+[
+  {
+    "id": "RC-MR-001",
+    "claim_id": "RC-C-009",
+    "topic": "Product classification",
+    "evidence_types": "BOM, interfaces, intended-use specification, supply boundary",
+    "proposed_verification": "Classify complete versus partly completed with integration responsibilities",
+    "negative_or_gap": "Ambiguous use or boundary",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-002",
+    "claim_id": "RC-C-010",
+    "topic": "Lab exemption",
+    "evidence_types": "Research design rationale, laboratory access and temporary-use record",
+    "proposed_verification": "Review both exclusion conditions; record contrary evidence of field deployment",
+    "negative_or_gap": "A prototype label alone",
+    "scenario_ids": [
+      "F05"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-003",
+    "claim_id": "RC-C-011",
+    "topic": "Own use",
+    "evidence_types": "Commissioning record and operator role",
+    "proposed_verification": "Compare own-use production with purchased product",
+    "negative_or_gap": "No documented first use",
+    "scenario_ids": [
+      "F05"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-004",
+    "claim_id": "RC-C-012",
+    "topic": "Safety component",
+    "evidence_types": "Safety-function allocation and independent supply record",
+    "proposed_verification": "Compare planner output to actual safety function ownership",
+    "negative_or_gap": "Unverified independent supply or safety claim",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-005",
+    "claim_id": "RC-C-013",
+    "topic": "Sector scope",
+    "evidence_types": "Risk-by-law matrix",
+    "proposed_verification": "Review overlap with medical, radio or other specific rules",
+    "negative_or_gap": "Only morphology known",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-006",
+    "claim_id": "RC-C-014",
+    "topic": "Technical file",
+    "evidence_types": "Versioned design record and assessment route decision",
+    "proposed_verification": "Trace complete-product documentation to applicable requirements",
+    "negative_or_gap": "Missing applicable requirements",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-007",
+    "claim_id": "RC-C-015",
+    "topic": "Technical dossier retention",
+    "evidence_types": "Retention schedule and authorised retrieval drill",
+    "proposed_verification": "Retrieve declared version and supporting evidence",
+    "negative_or_gap": "Broken archive or access path",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-008",
+    "claim_id": "RC-C-016",
+    "topic": "Series consistency",
+    "evidence_types": "Manufacturing change history and batch verification",
+    "proposed_verification": "Compare units to approved design and configuration",
+    "negative_or_gap": "Unassessed change in batch",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-009",
+    "claim_id": "RC-C-017",
+    "topic": "Product identity",
+    "evidence_types": "Label photo, serial/version mapping, manufacturer contact",
+    "proposed_verification": "Compare installed unit with dossier",
+    "negative_or_gap": "Serial or role mismatch",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-010",
+    "claim_id": "RC-C-018",
+    "topic": "Instructions",
+    "evidence_types": "Versioned manual, offline copy and access record",
+    "proposed_verification": "Offline retrieval and readability test",
+    "negative_or_gap": "Broken access link or outdated manual",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-011",
+    "claim_id": "RC-C-019",
+    "topic": "Non-professional use",
+    "evidence_types": "User role analysis and paper safety information if required",
+    "proposed_verification": "Contrast public exposure with actual use and access",
+    "negative_or_gap": "Unassessed foreseeable non-professional user",
+    "scenario_ids": [
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-012",
+    "claim_id": "RC-C-020",
+    "topic": "Declaration",
+    "evidence_types": "Signed model-specific declaration and versioned access",
+    "proposed_verification": "Check signatory, identity, scope and applicable route",
+    "negative_or_gap": "Unsigned or unrelated declaration",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-013",
+    "claim_id": "RC-C-021",
+    "topic": "Corrective action",
+    "evidence_types": "Incident/complaint triage and corrective action log",
+    "proposed_verification": "Trace escalation decision and relevant notifications",
+    "negative_or_gap": "Unresolved critical defect",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-014",
+    "claim_id": "RC-C-022",
+    "topic": "Partly completed machinery",
+    "evidence_types": "Integration limits, assembly instructions and incorporation declaration",
+    "proposed_verification": "Verify final integrator receives limitations and interfaces",
+    "negative_or_gap": "Treating partial product as complete",
+    "scenario_ids": [
+      "F01"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-015",
+    "claim_id": "RC-C-023",
+    "topic": "Mandate",
+    "evidence_types": "Signed mandate and scope of representative",
+    "proposed_verification": "Review delegated tasks against actual role",
+    "negative_or_gap": "No written mandate",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-016",
+    "claim_id": "RC-C-024",
+    "topic": "Importer checks",
+    "evidence_types": "Supplier assessment documents, declaration, identity and contact",
+    "proposed_verification": "Gate intake on required documents",
+    "negative_or_gap": "Unresolved documentation gap",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-017",
+    "claim_id": "RC-C-025",
+    "topic": "Distributor checks",
+    "evidence_types": "Intake and outgoing checklist",
+    "proposed_verification": "Sample document, marking and traceability checks",
+    "negative_or_gap": "Knowingly supplied unresolved product",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-018",
+    "claim_id": "RC-C-026",
+    "topic": "Role change",
+    "evidence_types": "Branding contract and modification record",
+    "proposed_verification": "Test own-brand and modified-supply counterexamples",
+    "negative_or_gap": "Role fixed by original invoice only",
+    "scenario_ids": [
+      "F01",
+      "F03",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-019",
+    "claim_id": "RC-C-027",
+    "topic": "Modification classification",
+    "evidence_types": "Before/after hazard analysis and protective-measure delta",
+    "proposed_verification": "Test planned change, unforeseen risk, measures (a)/(b)",
+    "negative_or_gap": "Unknown whether manufacturer anticipated change",
+    "scenario_ids": [
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-020",
+    "claim_id": "RC-C-028",
+    "topic": "Modifier responsibility",
+    "evidence_types": "Actor and affected assembly scope record",
+    "proposed_verification": "Review risk assessment, exception and assessment route",
+    "negative_or_gap": "Unresolved impact outside changed subsystem",
+    "scenario_ids": [
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-021",
+    "claim_id": "RC-C-029",
+    "topic": "Supply traceability",
+    "evidence_types": "Supplier and customer operator identifiers",
+    "proposed_verification": "Authorised retrieval at retention boundary",
+    "negative_or_gap": "Missing supply event",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-022",
+    "claim_id": "RC-C-030",
+    "topic": "Harmonisation coverage",
+    "evidence_types": "Edition, OJ act, limitations, dates and EHSR crosswalk",
+    "proposed_verification": "Reject ISO-only or partial coverage claims",
+    "negative_or_gap": "Unverified OJ citation",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-023",
+    "claim_id": "RC-C-031",
+    "topic": "AI bridge",
+    "evidence_types": "AI role, risk classification and delegated-act register",
+    "proposed_verification": "Compare fixed planner and ML safety-function cases",
+    "negative_or_gap": "Treating future delegated act as current law",
+    "scenario_ids": [
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-024",
+    "claim_id": "RC-C-032",
+    "topic": "CE route",
+    "evidence_types": "Marking checklist and assessment-route record",
+    "proposed_verification": "Compare applicable assessment module and marking",
+    "negative_or_gap": "Unverified module or signatory",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-025",
+    "claim_id": "RC-C-033",
+    "topic": "Annex I A",
+    "evidence_types": "Safety function and self-evolution evidence, placement history",
+    "proposed_verification": "Review A5/A6 scope and other categories before route",
+    "negative_or_gap": "Only marketing description AI available",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-026",
+    "claim_id": "RC-C-034",
+    "topic": "Annex I B",
+    "evidence_types": "Category-specific coverage crosswalk",
+    "proposed_verification": "Reject module A with missing required coverage",
+    "negative_or_gap": "Missing or restricted standards coverage",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-027",
+    "claim_id": "RC-C-035",
+    "topic": "Outside Annex I",
+    "evidence_types": "Documented full category screening and module A dossier",
+    "proposed_verification": "Challenge category exclusion and other legislation",
+    "negative_or_gap": "No documented category screen",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-028",
+    "claim_id": "RC-C-036",
+    "topic": "Risk lifecycle",
+    "evidence_types": "Hazard log, limits, misuse and evolution scenarios",
+    "proposed_verification": "Trace protective hierarchy and residual risk review",
+    "negative_or_gap": "Unmodelled foreseeable behaviour change",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-029",
+    "claim_id": "RC-C-037",
+    "topic": "Software integrity",
+    "evidence_types": "Safety-critical inventory, access boundaries, authenticity checks",
+    "proposed_verification": "Controlled corruption/recovery tests in simulation or isolated rig",
+    "negative_or_gap": "Only signed code without behavioural test",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-030",
+    "claim_id": "RC-C-038",
+    "topic": "Intervention evidence",
+    "evidence_types": "Installed versions, authorised/unauthorised intervention receipts",
+    "proposed_verification": "Compare intervention to configuration history",
+    "negative_or_gap": "Undetected intervention or missing provenance",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-031",
+    "claim_id": "RC-C-039",
+    "topic": "Control system reliability",
+    "evidence_types": "Safety function boundaries and fault analyses",
+    "proposed_verification": "Controlled fault injection and rule-change refusal tests",
+    "negative_or_gap": "Unsafe behaviour or unvalidated failure mode",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-032",
+    "claim_id": "RC-C-040",
+    "topic": "Five-year tracing",
+    "evidence_types": "Upload event, relevant interventions and retention/access policy",
+    "proposed_verification": "Simulated retention boundaries and restore/retrieval tests",
+    "negative_or_gap": "Retention clock starts at wrong event",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-033",
+    "claim_id": "RC-C-041",
+    "topic": "Bounded autonomy",
+    "evidence_types": "Task/movement-space definition and safety override",
+    "proposed_verification": "Controlled out-of-envelope attempt and correction",
+    "negative_or_gap": "Safety boundary depends only on learned planner",
+    "scenario_ids": [
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-034",
+    "claim_id": "RC-C-042",
+    "topic": "One-year safety decisions",
+    "evidence_types": "Purpose-limited safety decision records",
+    "proposed_verification": "Test collection clock, retrieval and deletion policy",
+    "negative_or_gap": "Generic telemetry substituted for relevant decision evidence",
+    "scenario_ids": [
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-035",
+    "claim_id": "RC-C-043",
+    "topic": "Start/stop",
+    "evidence_types": "Mode-specific stop/restart rationale and tests",
+    "proposed_verification": "Controlled start, stop, loss of power and recovery scenarios",
+    "negative_or_gap": "Unintended motion after reset",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-036",
+    "claim_id": "RC-C-044",
+    "topic": "Mechanical hazards",
+    "evidence_types": "Stability/strength analysis, test report and protective measures",
+    "proposed_verification": "Controlled loading, stability, access and moving-part validation by qualified team",
+    "negative_or_gap": "No test for relevant load or configuration",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-037",
+    "claim_id": "RC-C-045",
+    "topic": "Autonomous mobile supervision",
+    "evidence_types": "Supervisor function scope and operational conditions",
+    "proposed_verification": "Controlled loss of supervision, alert and permitted-action tests",
+    "negative_or_gap": "Operation continues despite applicable inactive supervision",
+    "scenario_ids": [
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-038",
+    "claim_id": "RC-C-046",
+    "topic": "Technical file completeness",
+    "evidence_types": "Requirements matrix, safety functions, design/test records and authorised code access",
+    "proposed_verification": "Trace sample evidence to relevant requirement and configuration",
+    "negative_or_gap": "Evidence exists only for different version",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-039",
+    "claim_id": "RC-C-047",
+    "topic": "Transition",
+    "evidence_types": "Market-event record, previous declaration/certificate and dates",
+    "proposed_verification": "Compare 19/20 January and existing product cases",
+    "negative_or_gap": "Using manufacture date alone",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F06"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MR-040",
+    "claim_id": "RC-C-048",
+    "topic": "Emergency provisions",
+    "evidence_types": "Official activation and designation records",
+    "proposed_verification": "Fail closed when crisis facts missing",
+    "negative_or_gap": "Assuming automatic crisis derogation",
+    "scenario_ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F04"
+    ],
+    "state": "research_candidate",
+    "product_result": "not_assessed"
+  }
+]

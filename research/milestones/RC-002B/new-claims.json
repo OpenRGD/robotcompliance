@@ -1,0 +1,654 @@
+[
+  {
+    "id": "RC-C-009",
+    "kind": "legal_fact",
+    "statement": "Scope is determined by the product definition, not the label robot.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 2(1); Article 3"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not conflate complete machinery, related products and partly completed machinery.",
+    "applicability_condition": "Classify the specific product and supply configuration.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-010",
+    "kind": "legal_fact",
+    "statement": "The laboratory research exclusion is narrow.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 2(2)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "A commercial prototype or field trial is not automatically excluded.",
+    "applicability_condition": "Specifically designed and constructed for research and temporary laboratory use.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-011",
+    "kind": "legal_fact",
+    "statement": "Own-use manufacture can create manufacturer duties.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 3(1); Article 3(18)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Determine actual putting into service; exclusions still apply.",
+    "applicability_condition": "A person manufactures in-scope machinery and puts it into service for own use.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-012",
+    "kind": "legal_fact",
+    "statement": "Digital safety components may themselves fall within the product regime.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 3; Annex II points 18–19"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "An ordinary planning model is not automatically a safety component.",
+    "applicability_condition": "Independent placing on market and statutory safety-component definition satisfied.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-013",
+    "kind": "legal_fact",
+    "statement": "Screen more specific Union harmonisation law by risk.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Articles 8–9"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not infer blanket exclusion of all other machinery risks.",
+    "applicability_condition": "A risk is covered by more specific Union legislation.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-014",
+    "kind": "legal_fact",
+    "statement": "Prepare technical documentation and the applicable conformity route before market/service.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(1)–(2); Annex IV A"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Route is determined under Article 25, not chosen freely.",
+    "applicability_condition": "Manufacturer of complete machinery or related product.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-015",
+    "kind": "legal_fact",
+    "statement": "Keep technical documentation and EU declaration available for at least ten years.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(3)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Authority access and justified source-code request are distinct from public disclosure.",
+    "applicability_condition": "Following placing on market or putting into service.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-016",
+    "kind": "legal_fact",
+    "statement": "Maintain conformity of series production as changes occur.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(4)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Review changes to design, production and relevant technical references.",
+    "applicability_condition": "Series production.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-017",
+    "kind": "legal_fact",
+    "statement": "Identify the product and responsible manufacturer.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(5)–(6)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Check exact permitted location and contact particulars.",
+    "applicability_condition": "Machinery or related product supplied or put into service.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-018",
+    "kind": "legal_fact",
+    "statement": "Digital instructions are permitted subject to access and durability conditions.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(7)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Print/download/offline access; online for expected lifetime and at least ten years after placing on market; paper on purchase request within one month.",
+    "applicability_condition": "Manufacturer supplies instructions digitally.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-019",
+    "kind": "legal_fact",
+    "statement": "Essential safety information must be provided on paper for the specified non-professional-use cases.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(7), non-professional users paragraph"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Presence of members of public is not by itself proof they are users.",
+    "applicability_condition": "Intended or reasonably foreseeable non-professional use.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-020",
+    "kind": "legal_fact",
+    "statement": "Provide the EU declaration of conformity or permitted digital access.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(8); Article 21; Annex V A"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Digital declaration lifetime/minimum ten-year conditions apply; no claim of conformity merely from a link.",
+    "applicability_condition": "Complete machinery or related product.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-021",
+    "kind": "legal_fact",
+    "statement": "Investigate non-conformity and cooperate with competent authorities.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(9)–(10)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Distinguish correction, withdrawal, recall and authority notification as appropriate.",
+    "applicability_condition": "Manufacturer becomes aware of non-conformity or receives reasoned request.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-022",
+    "kind": "legal_fact",
+    "statement": "Partly completed machinery follows the incorporation documentation path.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 11(1)–(3), (7); Article 22; Annex IV B; Annex XI"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No machinery CE marking solely under this regulation for that status; other legislation may require marking.",
+    "applicability_condition": "Product legally classified as partly completed machinery.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-023",
+    "kind": "legal_fact",
+    "statement": "Authorised representative tasks are governed by a written mandate.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 12"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Not a transfer of design/manufacturing responsibility or all duties.",
+    "applicability_condition": "Manufacturer appoints an EU-established representative.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-024",
+    "kind": "legal_fact",
+    "statement": "Importers must verify the appropriate conformity or incorporation pathway.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Articles 13–14"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Differentiate complete and partly completed machinery; verify docs before supply.",
+    "applicability_condition": "EU importer introduces in-scope product from third country.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-025",
+    "kind": "legal_fact",
+    "statement": "Distributors have their own due-care and document checks.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Articles 15–16"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Distribution is not identical to manufacture; Article 17 may change role.",
+    "applicability_condition": "Distributor makes in-scope product available.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-026",
+    "kind": "legal_fact",
+    "statement": "Own branding or a compliance-affecting modification can make importer/distributor a manufacturer.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 17"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Article 17 is separate from the Article 3(16) substantial-modification test.",
+    "applicability_condition": "Actor is an importer or distributor and statutory trigger is met.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-027",
+    "kind": "legal_fact",
+    "statement": "Physical and digital post-market modifications can be substantial.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 3(16)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Apply both alternatives (a) and (b); not every firmware update qualifies.",
+    "applicability_condition": "Unplanned modification creates new hazard or increases risk and requires specified protective measures.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-028",
+    "kind": "legal_fact",
+    "statement": "Substantial modifier assumes manufacturer duties subject to the statutory own-use non-professional exception.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 18"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Exception does not establish safety or override other law; affected subsystem scope needs risk assessment.",
+    "applicability_condition": "Article 3(16) test satisfied; role and affected assembly scope determined.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-029",
+    "kind": "legal_fact",
+    "statement": "Retain economic-operator supply-chain identification for at least ten years.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 19"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Specific traceability information; not a blanket retention period.",
+    "applicability_condition": "Relevant supply or receipt by economic operator.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-030",
+    "kind": "legal_fact",
+    "statement": "Presumption of conformity is bounded by the OJ-cited standard and covered requirements.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 20(1)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "ISO edition alone is insufficient; restrictions and withdrawal dates matter.",
+    "applicability_condition": "Applicable harmonised standard or part, published reference and actual conformity.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-031",
+    "kind": "legal_fact",
+    "statement": "AI-sector bridging provision must be tracked separately from machinery harmonisation.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 20(10); Article 8 paragraphs 3–4"
+      },
+      {
+        "source_id": "S03",
+        "locator": "Article 3; Article 1 amendment to Annex I"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Not a universal AI exemption; future delegated acts must be tracked, not assumed enacted.",
+    "applicability_condition": "High-risk AI within the stated scope; applicable AI standards/specifications and transitional conditions.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-032",
+    "kind": "legal_fact",
+    "statement": "CE marking is part of the applicable conformity process.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Articles 23–24"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No notified-body number for every CE-marked product; check the chosen procedure.",
+    "applicability_condition": "Machinery or related product after required assessment.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-033",
+    "kind": "legal_fact",
+    "statement": "Self-evolving ML safety-function categories can require notified-body involvement.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 25(2); Annex I A5–A6"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not classify every AI robot as Part A; also screen other Annex I categories.",
+    "applicability_condition": "Category A5 or A6 meets its actual wording; A6 limited to embedded systems not independently marketed.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-034",
+    "kind": "legal_fact",
+    "statement": "Module A for Part B is conditional on complete relevant requirements coverage.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 25(3); Annex I B"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Otherwise use B+C, H or G.",
+    "applicability_condition": "Category-specific harmonised standards or common specifications followed and covering all relevant EHSRs.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-035",
+    "kind": "legal_fact",
+    "statement": "Outside Annex I, internal production control is the machinery route.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 25(4); Annex VI"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No exemption from safety, technical file or other applicable legislation.",
+    "applicability_condition": "Complete machinery/related product outside Annex I.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-036",
+    "kind": "legal_fact",
+    "statement": "Risk assessment covers foreseeable misuse, lifecycle and relevant evolution.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III Part B point 1; section 1.1.2"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Prioritise inherently safe design, then protective measures, then residual-risk information.",
+    "applicability_condition": "In-scope product with relevant hazards.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-037",
+    "kind": "legal_fact",
+    "statement": "Identify and protect safety-critical software/data and relevant access hardware.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III section 1.1.9"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "A hash or signature alone cannot establish functional safety.",
+    "applicability_condition": "Safety-criticality and connection/access relevance determined.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-038",
+    "kind": "legal_fact",
+    "statement": "Identify installed safety software and collect intervention evidence.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III section 1.1.9"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Evidence scope and purpose are not a mandate for general employee surveillance.",
+    "applicability_condition": "Applicable software and configuration changes.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-039",
+    "kind": "legal_fact",
+    "statement": "Control-system faults and unsafe rule changes must be addressed.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III section 1.2.1 first group (a)–(e)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Proposed independent safety channel requires validation; not a prescribed architecture.",
+    "applicability_condition": "Relevant control functions and risks.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-040",
+    "kind": "legal_fact",
+    "statement": "Enable the specified intervention/version tracing log for five years after safety-software upload.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III section 1.2.1 first group (f)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Exclusive stated conformity-demonstration purpose on reasoned authority request.",
+    "applicability_condition": "Post-market or post-service upload in the stated provision.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-041",
+    "kind": "legal_fact",
+    "statement": "Self-evolving autonomous control must respect task/movement boundaries and remain correctable.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III section 1.2.1 second group (a),(c)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not infer these clauses apply identically to every fixed automated system.",
+    "applicability_condition": "Fully/partly self-evolving behaviour or logic with varying autonomy.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-042",
+    "kind": "legal_fact",
+    "statement": "Retain specified safety decision data for one year after collection.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III section 1.2.1 second group (b)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Purpose-limited; not all model outputs, conversation logs or video.",
+    "applicability_condition": "Software-based safety systems in the specified self-evolving autonomous context after placing on market or service.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-043",
+    "kind": "legal_fact",
+    "statement": "Starting and stopping require risk-appropriate safe behaviour.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III sections 1.2.3–1.2.4"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Automatic restart is not always prohibited; emergency-stop exceptions must be assessed.",
+    "applicability_condition": "Relevant control and start/stop functions.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-044",
+    "kind": "legal_fact",
+    "statement": "Mechanical stability, strength and moving-part exposure require risk controls.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III sections 1.3.1–1.3.2, 1.3.7–1.4"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No generic numerical force, torque or stability limit asserted.",
+    "applicability_condition": "Identified mechanical hazards.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-045",
+    "kind": "legal_fact",
+    "statement": "Screen the supervisory function for autonomous mobile machinery where relevant.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex III section 3.2.4"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Limited actions and operational prerequisites; do not infer every humanoid has identical supervisory requirements.",
+    "applicability_condition": "Autonomous mobile machinery/related product and relevance established.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-046",
+    "kind": "legal_fact",
+    "statement": "Technical file includes risk/control evidence and relevant safety-software or sensor-system documentation.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex IV A–B"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Authority-request access to necessary code/logic is not an open-source obligation.",
+    "applicability_condition": "Correct complete/partly completed product path and statutory conditions.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-047",
+    "kind": "legal_fact",
+    "statement": "Transition depends on market/service events and applicable provisions.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Articles 51–54; Annex XII"
+      },
+      {
+        "source_id": "S18",
+        "locator": "Articles 5, 12, 13; Annexes I, IV, VII"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Existing certificates remain valid until expiry under Article 52(2); not an automatic new-regime assessment.",
+    "applicability_condition": "Dates and lawful prior placing on market established.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-048",
+    "kind": "legal_fact",
+    "statement": "Emergency procedures require specific crisis activation conditions.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 25a–25e"
+      },
+      {
+        "source_id": "S19",
+        "locator": "Amendment introducing Chapter IVa"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not assume derogation or emergency procedure available under ordinary conditions.",
+    "applicability_condition": "Applicable implementing act, crisis-relevant designation and activated emergency mode.",
+    "applicability_date": null
+  }
+]

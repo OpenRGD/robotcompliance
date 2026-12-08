@@ -1,0 +1,106 @@
+{
+  "as_of": "2026-12-07",
+  "checks": [
+    {
+      "check": "baseline and delta claims validate against unchanged RC-002A schema",
+      "pass_": true
+    },
+    {
+      "check": "claim IDs additive and unique",
+      "pass_": true
+    },
+    {
+      "check": "source IDs unique",
+      "pass_": true
+    },
+    {
+      "check": "all claim source references resolve",
+      "pass_": true
+    },
+    {
+      "check": "all mapping claim references resolve",
+      "pass_": true
+    },
+    {
+      "check": "all fixture references resolve",
+      "pass_": true
+    },
+    {
+      "check": "inventory count 54 + 5 + 12",
+      "pass_": true
+    },
+    {
+      "check": "all claims remain candidates",
+      "pass_": true
+    },
+    {
+      "check": "no product verdicts",
+      "pass_": true
+    },
+    {
+      "check": "route A",
+      "pass_": true
+    },
+    {
+      "check": "route B complete",
+      "pass_": true
+    },
+    {
+      "check": "route B partial",
+      "pass_": true
+    },
+    {
+      "check": "route B unknown",
+      "pass_": true
+    },
+    {
+      "check": "route outside",
+      "pass_": true
+    },
+    {
+      "check": "route unknown",
+      "pass_": true
+    },
+    {
+      "check": "planned update",
+      "pass_": true
+    },
+    {
+      "check": "unknown risk",
+      "pass_": true
+    },
+    {
+      "check": "qualifying guard/control",
+      "pass_": true
+    },
+    {
+      "check": "qualifying stability",
+      "pass_": true
+    },
+    {
+      "check": "no qualifying measure",
+      "pass_": true
+    },
+    {
+      "check": "unknown measure",
+      "pass_": true
+    },
+    {
+      "check": "not post-market",
+      "pass_": true
+    }
+  ],
+  "summary": {
+    "passed": 22,
+    "failed": 0,
+    "source_count": 21,
+    "new_claims": 40,
+    "mapped_requirements": 40,
+    "provision_inventory": 71,
+    "fixtures": 6
+  },
+  "limitations": [
+    "Structural checks and illustrative screening vectors only. No robot, legal opinion, or standard compliance tested.",
+    "Independent review and exhaustive extraction pending."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "README.md": "5ea360f239fdcf6be3d111d873f0c298216c83498088d8d309b2503896f125d1",
+  "new-claims.json": "a33db08890bce797cda41acdaee58ba698ca80952532db4e2d27bddec9736b20",
+  "provision-inventory.json": "4196700317c665df6cafa0a3e355bc56e9b524ae51c020e8ece2db7ff5180393",
+  "requirements-map.json": "34d5ebe1835dcfc1c16665a84ecbf7831b15323803dac1f98c23aac0dd610955",
+  "requirements-map.md": "224915bc4852fd57a154c636696a1e0dddcbca26a74d751a65991f10e3fac8b9",
+  "research-claim.schema.json": "ab3fbc5bcc28dc4104e4dfe0d2fae065de3a89fe12fdab950f25bea5dffc6e37",
+  "scenario-fixtures.json": "a83705f30d334dc14929fba571536e88f0355526076e5bd1acc33f84c8e6027e",
+  "screening-vectors.json": "d7a1cae31fcb3c7ba29ad30790e4d042f4442524e953c5b129ef268fb4588585",
+  "sources.json": "133b16ec724514f78707a58e4f9be0248f4017970e804c2cadfb6e56048956b1",
+  "transition-and-research.md": "fff7bcc5c39aee16512beec11ae8ff8c12a69de59609de095a6510b85aca575f",
+  "validate.py": "91e2ccaa1842f3633078ff18f94801b68ee55c65e9a96883e5e133007841b574",
+  "validation-report.json": "44a0aefb127cba11511f42109a025828861053e1b4b101956a773a6d81920523"
+}
