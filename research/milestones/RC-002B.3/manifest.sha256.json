@@ -1,0 +1,19 @@
+{
+  "README.md": "b4a5ed10d8f5ea68131a7fbbc69e9ead47f8210e15dae6c99ccf3c3364b39c38",
+  "baseline-lock.json": "bda09cbd13089afc7e2f1ad78bd21b39ab1284b5d902331b4f703dd59ca4e8de",
+  "build.py": "9053efddf787b5b32bd87c44eb8376c6f39870fa82bd76d124840aabe41ffff6",
+  "change-scenarios.json": "db09140330fb6a4c6022a1f3cfc33d23474dd1afefdf8bfdb8cbfd34d0f79808",
+  "change_screen.py": "b9e3c89a8f5125e43e0ccfb82d6fe3ec75c3db9b6df554e1743aa1fa81305203",
+  "experiment-results.json": "d3edb547d745c271feddacf7e1e8e4451c93edae627e2d6c84f6889fc70296ab",
+  "graph-fixture.json": "9fd745a58d5943c26284dc92d13f14eab183701435c5e133a572b8c56606b2b0",
+  "graph-vectors.json": "2611d1a09a2602b1743132b139eebd6b3b7cc162f6ede1a81c831bd7b0e389db",
+  "legal-register.psv": "127a576294907bad49a5b84c61ada36ae333d49ce14ddcea7f1358f161a01cf5",
+  "new-claims.json": "53862627ed73e0295eeeba71e03c122b4e7942ac3deab44d2a07eee3ac9afcf2",
+  "research-claim.schema.json": "ab3fbc5bcc28dc4104e4dfe0d2fae065de3a89fe12fdab950f25bea5dffc6e37",
+  "research-notes.md": "4aaa34bbf2ee4c978ed256747683df32622910379cc9fa00a2167bccc22c3183",
+  "scenarios.psv": "b0ec4d82bef745775eca93f2a0286f5880f5cda1ee6d643ad7c2bba670be8ee2",
+  "source-audit.md": "b7d631e89a6a8564a93c1f55bd0b4e12d30c0bab0bd0767dda9b23653e760f80",
+  "sources.json": "133b16ec724514f78707a58e4f9be0248f4017970e804c2cadfb6e56048956b1",
+  "validate.py": "4633fa8a5f2670e09f424d445b17f1f75ef7130ee09628dd75b7100d03f9724e",
+  "validation-report.json": "5f2e3960e6d31263e22d5ca1a84ee0fe4dd491a1666e5cbc1a30436a5a58a819"
+}

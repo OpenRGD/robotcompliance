@@ -1,0 +1,5 @@
+{
+ "nodes":{"model":"configuration","drive":"configuration","network":"configuration","voice":"configuration","calibration":"configuration","limits":"configuration","perception":"function","stop":"function","stability":"function","communication":"function","integrity":"function","E-stop":"evidence","E-stability":"evidence","E-envelope":"evidence","E-ui":"evidence","E-integrity":"evidence","E-calibration":"evidence"},
+ "edges":[["model","perception"],["perception","stop"],["perception","E-envelope"],["drive","stop"],["drive","stability"],["network","stop"],["network","integrity"],["voice","communication"],["calibration","perception"],["calibration","stability"],["calibration","E-calibration"],["limits","stop"],["limits","E-envelope"],["stop","E-stop"],["stability","E-stability"],["communication","E-ui"],["integrity","E-integrity"]],
+ "disclaimer":"Invented dependency graph; completeness flag is an experimental input, not a finding of engineering completeness. Edges signify possible review impact, not causal proof."
+}

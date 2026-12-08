@@ -1,0 +1,12 @@
+[
+ {"id":"G01","changed":["model"],"expected":["E-envelope","E-stop"]},
+ {"id":"G02","changed":["drive"],"expected":["E-stability","E-stop"]},
+ {"id":"G03","changed":["network"],"expected":["E-integrity","E-stop"]},
+ {"id":"G04","changed":["voice"],"expected":["E-ui"]},
+ {"id":"G05","changed":["calibration"],"expected":["E-calibration","E-envelope","E-stability","E-stop"]},
+ {"id":"G06","changed":["limits"],"expected":["E-envelope","E-stop"]},
+ {"id":"G07","changed":["model","drive"],"expected":["E-envelope","E-stability","E-stop"]},
+ {"id":"G08","changed":["network","voice"],"expected":["E-integrity","E-stop","E-ui"]},
+ {"id":"G09","changed":[],"expected":[]},
+ {"id":"G10","changed":["calibration","network","voice"],"expected":["E-calibration","E-envelope","E-integrity","E-stability","E-stop","E-ui"]}
+]

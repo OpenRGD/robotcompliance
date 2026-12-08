@@ -1,0 +1,309 @@
+{
+  "method": "Synthetic pilot; labels authored from same fixture, not independent",
+  "cases": 10,
+  "evidence_per_case": 6,
+  "methods": {
+    "direct_edge_only": {
+      "missed": 22,
+      "unnecessary": 0,
+      "flags": 3
+    },
+    "full_review": {
+      "missed": 0,
+      "unnecessary": 35,
+      "flags": 60
+    },
+    "transitive": {
+      "missed": 0,
+      "unnecessary": 0,
+      "flags": 25
+    }
+  },
+  "per_case": [
+    {
+      "id": "G01",
+      "expected": [
+        "E-envelope",
+        "E-stop"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 2,
+          "unnecessary": 0,
+          "flags": 0
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 4,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 2
+        }
+      }
+    },
+    {
+      "id": "G02",
+      "expected": [
+        "E-stability",
+        "E-stop"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 2,
+          "unnecessary": 0,
+          "flags": 0
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 4,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 2
+        }
+      }
+    },
+    {
+      "id": "G03",
+      "expected": [
+        "E-integrity",
+        "E-stop"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 2,
+          "unnecessary": 0,
+          "flags": 0
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 4,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 2
+        }
+      }
+    },
+    {
+      "id": "G04",
+      "expected": [
+        "E-ui"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 1,
+          "unnecessary": 0,
+          "flags": 0
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 5,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 1
+        }
+      }
+    },
+    {
+      "id": "G05",
+      "expected": [
+        "E-calibration",
+        "E-envelope",
+        "E-stability",
+        "E-stop"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 3,
+          "unnecessary": 0,
+          "flags": 1
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 2,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 4
+        }
+      }
+    },
+    {
+      "id": "G06",
+      "expected": [
+        "E-envelope",
+        "E-stop"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 1,
+          "unnecessary": 0,
+          "flags": 1
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 4,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 2
+        }
+      }
+    },
+    {
+      "id": "G07",
+      "expected": [
+        "E-envelope",
+        "E-stability",
+        "E-stop"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 3,
+          "unnecessary": 0,
+          "flags": 0
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 3,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 3
+        }
+      }
+    },
+    {
+      "id": "G08",
+      "expected": [
+        "E-integrity",
+        "E-stop",
+        "E-ui"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 3,
+          "unnecessary": 0,
+          "flags": 0
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 3,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 3
+        }
+      }
+    },
+    {
+      "id": "G09",
+      "expected": [],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 0
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 6,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 0
+        }
+      }
+    },
+    {
+      "id": "G10",
+      "expected": [
+        "E-calibration",
+        "E-envelope",
+        "E-integrity",
+        "E-stability",
+        "E-stop",
+        "E-ui"
+      ],
+      "methods": {
+        "direct_edge_only": {
+          "missed": 5,
+          "unnecessary": 0,
+          "flags": 1
+        },
+        "full_review": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 6
+        },
+        "transitive": {
+          "missed": 0,
+          "unnecessary": 0,
+          "flags": 6
+        }
+      }
+    }
+  ],
+  "hidden_edge": {
+    "removed": [
+      "perception",
+      "stop"
+    ],
+    "expected": [
+      "E-envelope",
+      "E-stop"
+    ],
+    "false_complete": {
+      "status": "REVIEW_REQUIRED",
+      "affected": [
+        "E-envelope"
+      ],
+      "unresolved": [],
+      "unaffected_candidate": [
+        "E-calibration",
+        "E-integrity",
+        "E-stability",
+        "E-stop",
+        "E-ui"
+      ],
+      "release": "NOT_AUTHORIZED"
+    },
+    "honest_incomplete": {
+      "status": "HOLD_INCOMPLETE_GRAPH",
+      "affected": [
+        "E-envelope"
+      ],
+      "unresolved": [
+        "E-calibration",
+        "E-integrity",
+        "E-stability",
+        "E-stop",
+        "E-ui"
+      ],
+      "unaffected_candidate": [],
+      "release": "NOT_AUTHORIZED"
+    }
+  },
+  "conformity": "NOT_ASSESSED"
+}

@@ -1,0 +1,13 @@
+id|parent|change|review_question|ehsr_ids|document_ids|operator_ids|module_ids
+CH-01|F01|Equivalent drive repair|Is equivalence supported by version and interface evidence rather than a part label?|RC-EHSR-024,RC-EHSR-034|RC-DOC-002,RC-DOC-010|RC-EO-001|RC-MOD-012
+CH-02|F01|Higher torque actuator|Do changed loads require extra stability or strength protection and reassessment of the type?|RC-EHSR-033,RC-EHSR-034|RC-DOC-002,RC-DOC-004|RC-EO-060,RC-EO-061|RC-MOD-008
+CH-03|F02|Navigation model replacement|Is safety-relevant perception or braking affected by dependencies outside the planner?|RC-EHSR-D021,RC-EHSR-D026,RC-EHSR-D031|RC-DOC-016,RC-DOC-002|RC-EO-001|RC-MOD-008
+CH-04|F02|Remote supervision protocol update|Do connection loss, latency and supervision failure change safety assumptions?|RC-EHSR-032,RC-EHSR-D035,RC-EHSR-D046|RC-DOC-015,RC-DOC-016|RC-EO-001|RC-MOD-008
+CH-05|F03|Voice interface language pack|Is communication independent of safety decisions, including misleading planned-action cues?|RC-EHSR-D024,RC-EHSR-D026|RC-DOC-002,RC-DOC-016|RC-EO-001|RC-MOD-008
+CH-06|F03|Camera and worker identification feature|Is there an independent AI Act use case, privacy or biometric issue beyond machinery safety?|RC-EHSR-D017,RC-EHSR-D026|RC-DOC-016|RC-EO-001|RC-MOD-008
+CH-07|F04|Online learning inside documented task limits|Are learning changes bounded and validated? Which legal regime and assessment applies?|RC-EHSR-D023,RC-EHSR-D026,RC-EHSR-D028|RC-DOC-015,RC-DOC-016|RC-EO-001|RC-MOD-008
+CH-08|F04|Unplanned expansion of work envelope|Does a new risk require guards integrated into an altered safety control system?|RC-EHSR-D023,RC-EHSR-D026,RC-EHSR-D033|RC-DOC-002,RC-DOC-004|RC-EO-060,RC-EO-061|RC-MOD-008
+CH-09|F05|Research prototype moved to public demonstration|Review intended use, first service/market event and narrow research exclusion; not simply a software change.|RC-EHSR-024,RC-EHSR-033|RC-DOC-001,RC-DOC-002|RC-EO-001|RC-MOD-001
+CH-10|F06|Security OTA patch|Does the patch alter timing, safety logic or certificate conditions despite a security-only label?|RC-EHSR-023,RC-EHSR-D019,RC-EHSR-D025|RC-DOC-015,RC-DOC-010|RC-EO-059|RC-MOD-008
+CH-11|F06|Rollback after failed update|Did the restored binaries also restore calibration, configuration and compatible data? Preserve history.|RC-EHSR-D018,RC-EHSR-D019,RC-EHSR-D025|RC-DOC-010,RC-DOC-015|RC-EO-011|RC-MOD-012
+CH-12|F06|Update to type-certified machine without new guards|Does changed type/file require notified body review even if Art. 3(16) is not met?|RC-EHSR-D023,RC-EHSR-D030|RC-DOC-002,RC-DOC-015|RC-EO-059|RC-MOD-008

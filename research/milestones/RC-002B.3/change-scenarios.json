@@ -1,0 +1,285 @@
+[
+  {
+    "id": "CH-01",
+    "parent": "F01",
+    "change": "Equivalent drive repair",
+    "review_question": "Is equivalence supported by version and interface evidence rather than a part label?",
+    "ehsr_ids": [
+      "RC-EHSR-024",
+      "RC-EHSR-034"
+    ],
+    "document_ids": [
+      "RC-DOC-002",
+      "RC-DOC-010"
+    ],
+    "operator_ids": [
+      "RC-EO-001"
+    ],
+    "module_ids": [
+      "RC-MOD-012"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-02",
+    "parent": "F01",
+    "change": "Higher torque actuator",
+    "review_question": "Do changed loads require extra stability or strength protection and reassessment of the type?",
+    "ehsr_ids": [
+      "RC-EHSR-033",
+      "RC-EHSR-034"
+    ],
+    "document_ids": [
+      "RC-DOC-002",
+      "RC-DOC-004"
+    ],
+    "operator_ids": [
+      "RC-EO-060",
+      "RC-EO-061"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-03",
+    "parent": "F02",
+    "change": "Navigation model replacement",
+    "review_question": "Is safety-relevant perception or braking affected by dependencies outside the planner?",
+    "ehsr_ids": [
+      "RC-EHSR-D021",
+      "RC-EHSR-D026",
+      "RC-EHSR-D031"
+    ],
+    "document_ids": [
+      "RC-DOC-016",
+      "RC-DOC-002"
+    ],
+    "operator_ids": [
+      "RC-EO-001"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-04",
+    "parent": "F02",
+    "change": "Remote supervision protocol update",
+    "review_question": "Do connection loss, latency and supervision failure change safety assumptions?",
+    "ehsr_ids": [
+      "RC-EHSR-032",
+      "RC-EHSR-D035",
+      "RC-EHSR-D046"
+    ],
+    "document_ids": [
+      "RC-DOC-015",
+      "RC-DOC-016"
+    ],
+    "operator_ids": [
+      "RC-EO-001"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-05",
+    "parent": "F03",
+    "change": "Voice interface language pack",
+    "review_question": "Is communication independent of safety decisions, including misleading planned-action cues?",
+    "ehsr_ids": [
+      "RC-EHSR-D024",
+      "RC-EHSR-D026"
+    ],
+    "document_ids": [
+      "RC-DOC-002",
+      "RC-DOC-016"
+    ],
+    "operator_ids": [
+      "RC-EO-001"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-06",
+    "parent": "F03",
+    "change": "Camera and worker identification feature",
+    "review_question": "Is there an independent AI Act use case, privacy or biometric issue beyond machinery safety?",
+    "ehsr_ids": [
+      "RC-EHSR-D017",
+      "RC-EHSR-D026"
+    ],
+    "document_ids": [
+      "RC-DOC-016"
+    ],
+    "operator_ids": [
+      "RC-EO-001"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-07",
+    "parent": "F04",
+    "change": "Online learning inside documented task limits",
+    "review_question": "Are learning changes bounded and validated? Which legal regime and assessment applies?",
+    "ehsr_ids": [
+      "RC-EHSR-D023",
+      "RC-EHSR-D026",
+      "RC-EHSR-D028"
+    ],
+    "document_ids": [
+      "RC-DOC-015",
+      "RC-DOC-016"
+    ],
+    "operator_ids": [
+      "RC-EO-001"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-08",
+    "parent": "F04",
+    "change": "Unplanned expansion of work envelope",
+    "review_question": "Does a new risk require guards integrated into an altered safety control system?",
+    "ehsr_ids": [
+      "RC-EHSR-D023",
+      "RC-EHSR-D026",
+      "RC-EHSR-D033"
+    ],
+    "document_ids": [
+      "RC-DOC-002",
+      "RC-DOC-004"
+    ],
+    "operator_ids": [
+      "RC-EO-060",
+      "RC-EO-061"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-09",
+    "parent": "F05",
+    "change": "Research prototype moved to public demonstration",
+    "review_question": "Review intended use, first service/market event and narrow research exclusion; not simply a software change.",
+    "ehsr_ids": [
+      "RC-EHSR-024",
+      "RC-EHSR-033"
+    ],
+    "document_ids": [
+      "RC-DOC-001",
+      "RC-DOC-002"
+    ],
+    "operator_ids": [
+      "RC-EO-001"
+    ],
+    "module_ids": [
+      "RC-MOD-001"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-10",
+    "parent": "F06",
+    "change": "Security OTA patch",
+    "review_question": "Does the patch alter timing, safety logic or certificate conditions despite a security-only label?",
+    "ehsr_ids": [
+      "RC-EHSR-023",
+      "RC-EHSR-D019",
+      "RC-EHSR-D025"
+    ],
+    "document_ids": [
+      "RC-DOC-015",
+      "RC-DOC-010"
+    ],
+    "operator_ids": [
+      "RC-EO-059"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-11",
+    "parent": "F06",
+    "change": "Rollback after failed update",
+    "review_question": "Did the restored binaries also restore calibration, configuration and compatible data? Preserve history.",
+    "ehsr_ids": [
+      "RC-EHSR-D018",
+      "RC-EHSR-D019",
+      "RC-EHSR-D025"
+    ],
+    "document_ids": [
+      "RC-DOC-010",
+      "RC-DOC-015"
+    ],
+    "operator_ids": [
+      "RC-EO-011"
+    ],
+    "module_ids": [
+      "RC-MOD-012"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "id": "CH-12",
+    "parent": "F06",
+    "change": "Update to type-certified machine without new guards",
+    "review_question": "Does changed type/file require notified body review even if Art. 3(16) is not met?",
+    "ehsr_ids": [
+      "RC-EHSR-D023",
+      "RC-EHSR-D030"
+    ],
+    "document_ids": [
+      "RC-DOC-002",
+      "RC-DOC-015"
+    ],
+    "operator_ids": [
+      "RC-EO-059"
+    ],
+    "module_ids": [
+      "RC-MOD-008"
+    ],
+    "review_state": "candidate",
+    "fictional": true,
+    "conformity": "NOT_ASSESSED"
+  }
+]
