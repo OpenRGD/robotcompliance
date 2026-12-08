@@ -1,0 +1,7 @@
+PASS: archive changed
+PASS: snapshot changed
+PASS: untracked source injected
+PASS: claim ID duplicated
+PASS: claim digest substituted
+PASS: unapproved claim published
+PASS: 6/6 negative custody tests

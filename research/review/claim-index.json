@@ -1,0 +1,1366 @@
+{
+  "status": "HOLD_ALL",
+  "approved_count": 0,
+  "records": [
+    {
+      "id": "RC-C-001",
+      "kind": "legal_fact",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "2cdb4300ed1e784d00a96c8cfb1d116e1933eaed563c2a7b3dee93f7f19fa148",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-002",
+      "kind": "legal_fact",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "093319941f5e7a36b1cb17299adf48416a94824cf5705e8bac0ce5fd4d4a0cdf",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-003",
+      "kind": "legal_fact",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "09343260c8ffee79d7a6c2f7144a3131a9581a70c7737bf5206eaf3414f6e271",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-004",
+      "kind": "legal_fact",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "16903c489ace534e7cd8c7ff0149fe47047afd606e8e5cdff65173a172a43c97",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-005",
+      "kind": "legal_fact",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "e22d32b1cd1673cb1fb505f103f0c87a0c0d0821b47faa7559d8c07e1164cd23",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-006",
+      "kind": "official_guidance",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "e1a01633a428de12a95d475b8beef97f467d8b2b3e644a9e09ce8ea171c328f8",
+      "required_review": [
+        "source",
+        "legal",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-007",
+      "kind": "standard_metadata",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "550d3488e515715022a7e991c88eea7c10aed197568ff9b0dafc05870fdc7bd0",
+      "required_review": [
+        "source",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-008",
+      "kind": "standard_metadata",
+      "milestone": "RC-002A",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "claim_sha256": "d4aa4903b59fa89aca7fd4104c7c46ce671ff4b40bf6d4ef8a4efc8928b353de",
+      "required_review": [
+        "source",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-009",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "12ed35e9eced66f859af39d0a8d71330deba9b54dd276f8f7b7e9fb5073fa87b",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-010",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "e92c7786bdc135df033912b0dfce3118cb71cbe218d1730362352008d53abe0e",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-011",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "b04733e536b450396ce92d442c37ad655b07eb0df16e0adc7d240cbf2fd5cc03",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-012",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "22fdaa4516641838ef820fe46b81461d08c9a2654424ca2f16c87b217ccafb6f",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-013",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "adfe55055e2dc7ee8dcf91f2142f6b337ae9e58cf20c71ba56d705229c39343f",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-014",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "e4dfd7d95701d7731448969cdeeb4d9c89730db62e83da4780b959a4d2aa9225",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-015",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "e4fff088cacebcc89e2c3bc1c9685293a7ae00d6173ce27c525d0572f8d462bc",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-016",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "ea2b1c6423042633c3d308bf7f979f44ea15a3ecdf1d86750d27f0d5b78823c7",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-017",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "9daf38196534cdd2d3978defc64b9491062322c64d41b713b14e805ad77f67b8",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-018",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "9ab13da22ddbef75848761b2417b5e48f47e53401babcf923c7fc78c2a3246dd",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-019",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "0ec7234020300b79c4531784d97657a6021679c0a49eb486668ecc342c2d8a22",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-020",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "9f9252541b64e40a82f7aa2ca7620729350e49f9db3aeea997bd3935c6de1271",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-021",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "5121bd858d9e920df2d64ae7599bf8bae106b9b07751502d739090102937d16a",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-022",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "f955cab1222358a1754694f7885620131ecdfdd5d083c713330b834a7587779e",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-023",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "329bbf808d8d68cc84be0f41c1735a6b632da689d3e99447336c92157ad281ca",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-024",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "98c1f106b185c666e9010f88fcf0d2870c33fcf11a7f154c8d50029b709127aa",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-025",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "b670559e5c25a1da0215700371dcd39281f48b79bb38bc02df89296448b8d6a5",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-026",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "9f7903e4f1ecdb4482cc18da76b3d49e9b86959753975f73351c005ce516f272",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-027",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "6fab95401c0dc651eb9ccabf61cd16dfe0329c1ca42f9cc7a96e58f0b85a8314",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-028",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "5df404631af6be0cf109732eb7dd8cfe3f623fe48a8a8de84f60e1e2d8e8770f",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-029",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "e64278e6042990c6b20c3b66cc664624ae42aed83c6813cf23738a2792227ad1",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-030",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "a053ea1914c82d303a65b0d79ff2deb60ab042f558fcaa2a6fa48e972f16886f",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-031",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "4d12882aa7a253483ea9f023b955c615e9ebd48a154cc3377b8cca3d7f333ecb",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-032",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "d88da6c5b809c8c5d9057bef93231b6e5ce589bb8b051bbb6c0685d4dba12c3d",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-033",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "a83ecddfc1369bd9f3eb6b857ec571ef60630224e97b649030b83bbe67c086a2",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-034",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "fdcdfaba1b45c1faa95fa8e0ad4060769091a2df42af4140619230b7a4f4a890",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-035",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "e4e4577df52d38c1ad4480a6cc1bad9b9f0151ec1cf97a837d0d6a3eb247ab0a",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-036",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "95e8cfbeb212172328be423a4e9c4fa52165e48955be21a784cb80ac887c3d1f",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-037",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "1ca7dda5080da0de2ece7693655a6023b61ab6b1ce0d30f9d8d49d54d1811441",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-038",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "f0cae8a19ab97a9f998281cbeebdccb2b13e70ea6ca07cbd2d4407fe34f17c57",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-039",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "287b1a39e1475066242d685d75c7428fa1adbfde5a9c2b364c155c143086b9cf",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-040",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "ddc196f284290a72974aeb689647478722a03e6b6d6356e3718939116e9fa941",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-041",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "909ee22b5c2ce14ba64f31eae262cdcc5144be7d85cbff1c460d0df22e91a1fc",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-042",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "74322091b98ad3f603bbd8b87c850bcfabd5a9377af82fe750b6d9c8d6e5794a",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-043",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "2e33d17e2ad57e918ccc6974c838a20b63d36befaf722754cb8337b28e7c4429",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-044",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "44a3497dc60a2424203bb1049bde390dd5663c9a47a56cabb5fca7e869cbe4a3",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-045",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "646028d96be4db2abeb40653eb0a4da751ea3d114134c446b0ef208bfb449d7b",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-046",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "01d96a4b2c04fc6ffc405628a9569e8f24571820698bbe2c6d68dc71cb3f877e",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-047",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "1841cee82a74c8a346d474a5d959c454264d4d0ad7ae2db9b91c2f511869c602",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-048",
+      "kind": "legal_fact",
+      "milestone": "RC-002B",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "claim_sha256": "ee130f8c01a9c520014b3d9ded5e2ea2668f932e0c6d646f66de711035dd6056",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-049",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "f134bf5c336e72b121abbfb842ff2c341c64341729d75ac5b21a87aa0a6255bf",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-050",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "252095734c0d86ad2c5eec330a8b63ca22dc91a9da35df7ebeb7e2aae6f8ee41",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-051",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "8d47e0a1536755e69e0e554395a21d79adeac947bbba55a58f4b61d00043b4b0",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-052",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "d2067b7625112a0621c394b652502ad04e947edd474a3c20a8384b5784e85447",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-053",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "9aa8a664480113221b562b5fe1a856a7067eb73224b49b2ef7530fe8c1305fbd",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-054",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "323350fa8ff312d04ea755fe03791fc814637f93927cd15e114d5cb6bc856bc4",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-055",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "ae30ef3f3694d6a421e301ab1d46c854dc4f8b7fea725b8c86bb585b47a6f6d3",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-056",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "406a19c4cf80d148c389384f4ede87c5d644ea4911c890814290c8c2de7613a4",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-057",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "64ff89b685b7b2bb80c2d3e420be8b68b27496d6a9926cd209e9a285c003ab90",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-058",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "3808cab00c4c387cbefbc508049bc43ecc09da9a7eea2446280057a98388b0e0",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-059",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "66b6c2d713bb5cbb7f1b826a9db17c3014e87b3b48f085f230aedcd96e82f4a2",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-060",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "70dcec6a8151e122198e8c8b0878863c27986e58c881a5c0487f6be61703d935",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-061",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "b5136e45d17d951975680fb2b84762585b196874efac8e852968ff8baca432f1",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-062",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "1ebafd544f568e7dbe5b112eadb74fe871f10407c084159b7087b794d3428edb",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-063",
+      "kind": "research_hypothesis",
+      "milestone": "RC-002B.1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "claim_sha256": "9532ec1a5363484f8f64150b1607d63e9ca8224f25199c46de0ecc8e2400c064",
+      "required_review": [
+        "research_method",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-064",
+      "kind": "interpretation",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "33b352ad3192618419ce82d0f874e84c65e6468eff2f4ce18c69a67fb41068df",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-065",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "c6f7428079f1d71dd0d3c3390493d91850a99740b58442b37891a8f3ab091d93",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-066",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "7c4948c5d3b2010480fcf3302231f9dbbbfde17bb019a6e90ea39e35a1776668",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-067",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "a153ae9e2f4a304fefdb0a3dcda743ea4acc5144361c02fa752f4d816da5dfc6",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-068",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "9834368fcb41c9ee2e82d8ecddb2e7c9a32bf324cbf851ec55b48cdf32be83c3",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-069",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "671a87f2bc89964e884d9bb6c68c473386353d7229f689ae0da237faf697e3ca",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-070",
+      "kind": "interpretation",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "efeaf97693fccc3493d7d0c05d37736a86dcce5c5fa3f76784b0fd3a6ce5974e",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-071",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "25132dee67b89389570fb82e26a42501a8d3a6aeae37c42652c8cf876292aa41",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-072",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "16149be0926f6267d7b519518d43a317bddee51f716decc953b8fa085a9cce2e",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-073",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "35dd3dc3f6077ae9ddcd48585ff0be10f32fe6688e1705a9a8f6ed21a9888a73",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-074",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "be0ad4dff92a48aa34c64fec5ec4a70a4f2b61926b34c8f8d36c3a41b6efe9e7",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-075",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "f0df3b02650bf08365372466d2e2ca150b4c05f36ae6f9055462b0d7d660417f",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-076",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "5fc8b74fc4ca5a7122b221f32f0824560c834acf8f9bceffdb4136bb72342308",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-077",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "8e7b738d9d45fd900e5cbb9184fa6f2ee5d4c5ed98faefdf2d19421f6cd04a25",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-078",
+      "kind": "interpretation",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "3fdc5f6b0f9da98b6b155f6ad311c898964e1bfe0448a5eadc63d3ddb7431f4e",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-079",
+      "kind": "research_hypothesis",
+      "milestone": "RC-002B.2",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "claim_sha256": "c5abf67a4f04f8f504a047552290bdd06a2f8b799e62d7becca5b996a88d896a",
+      "required_review": [
+        "research_method",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-080",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "f12c23b84fdd587615cd723669b9cd3050698d20a0171b1d7233697265de4a50",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-081",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "ab9d113b8e969e8f3a69df58de8fbf517614d017fa123244c106690caac86b0f",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-082",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "e7522608a4026700c0d312e0f5ab4469ab59025833de9a3cbbf553d535a8a8a8",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-083",
+      "kind": "interpretation",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "ff4ea87048d6340120a0ce9eb92168479113cdf09a72ed79cf4904e75bbbb4d9",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-084",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "0fafa0e233dc025af3558c8d1ea82bdc46f919f2fccfb37e19519afb05e91847",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-085",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "f93d47e8bdcce559076df4ddb0ad1b289b0eb75e95de00a82d1b9dd3341cfc03",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-086",
+      "kind": "interpretation",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "6436aa761fffcf834ffeb4430863ff76272d57421974f5366e85948d38ce804d",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-087",
+      "kind": "interpretation",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "46c4db75766d6bb8cc76092f83707b2f32c32429f10cfe02a23876aa7deb3a72",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-088",
+      "kind": "interpretation",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "b9e6c3e5a86d0e429ce7f8daa8fcd6b887b6ca2403330412a0129aefdff93c3b",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-089",
+      "kind": "legal_fact",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "40b97e34b19698115d01c597b139ee36dd9e665856c167c734cf66976988dd07",
+      "required_review": [
+        "source",
+        "legal",
+        "technical_scope_triage",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-090",
+      "kind": "interpretation",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "7030fe430e907f4a15ab5e0c609b89d2fad82bf961d678d234345a0bc341800f",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-C-091",
+      "kind": "interpretation",
+      "milestone": "RC-002B.3",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "claim_sha256": "738fde340c49647dee9f5a68c0845d612f2df713b737e32d4e0a7c1f33a86444",
+      "required_review": [
+        "source",
+        "legal",
+        "safety_engineering",
+        "editorial"
+      ],
+      "review_state": "candidate",
+      "publication_state": "HOLD"
+    }
+  ]
+}

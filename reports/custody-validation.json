@@ -1,0 +1,418 @@
+{
+  "scope": "Frozen research custody, structure, synthetic logic only. No legal, safety, independent review or publication approval.",
+  "checks": [
+    {
+      "name": "exact milestone order",
+      "passed": true
+    },
+    {
+      "name": "archive set exact",
+      "passed": true
+    },
+    {
+      "name": "snapshot set exact",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/milestones/RC-002B.3/sources.json",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/milestones/RC-002A/research-claim.schema.json",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/archive/RC-002A-research-foundation.zip",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/milestones/RC-002A",
+      "passed": true
+    },
+    {
+      "name": "RC-002A archive SHA-256",
+      "passed": true
+    },
+    {
+      "name": "RC-002A safe unique archive member names",
+      "passed": true
+    },
+    {
+      "name": "RC-002A ZIP CRC",
+      "passed": true
+    },
+    {
+      "name": "RC-002A exact archive/snapshot/catalog inventory",
+      "passed": true
+    },
+    {
+      "name": "RC-002A byte-identical tracked reading view",
+      "passed": true
+    },
+    {
+      "name": "RC-002A unchanged claim schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002A source lineage and count",
+      "passed": true
+    },
+    {
+      "name": "RC-002A source IDs unique",
+      "passed": true
+    },
+    {
+      "name": "RC-002A claim count and schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002A candidate-only claims",
+      "passed": true
+    },
+    {
+      "name": "RC-002A contemporaneous source references",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/archive/RC-002B-machinery-research.zip",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/milestones/RC-002B",
+      "passed": true
+    },
+    {
+      "name": "RC-002B archive SHA-256",
+      "passed": true
+    },
+    {
+      "name": "RC-002B safe unique archive member names",
+      "passed": true
+    },
+    {
+      "name": "RC-002B ZIP CRC",
+      "passed": true
+    },
+    {
+      "name": "RC-002B exact archive/snapshot/catalog inventory",
+      "passed": true
+    },
+    {
+      "name": "RC-002B byte-identical tracked reading view",
+      "passed": true
+    },
+    {
+      "name": "RC-002B exact internal manifest",
+      "passed": true
+    },
+    {
+      "name": "RC-002B unchanged claim schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B source lineage and count",
+      "passed": true
+    },
+    {
+      "name": "RC-002B source IDs unique",
+      "passed": true
+    },
+    {
+      "name": "RC-002B claim count and schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B candidate-only claims",
+      "passed": true
+    },
+    {
+      "name": "RC-002B contemporaneous source references",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/archive/RC-002B.1-ehsr-research.zip",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/milestones/RC-002B.1",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 archive SHA-256",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 safe unique archive member names",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 ZIP CRC",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 exact archive/snapshot/catalog inventory",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 byte-identical tracked reading view",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 exact internal manifest",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 unchanged claim schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 source lineage and count",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 source IDs unique",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 claim count and schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 candidate-only claims",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 contemporaneous source references",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/archive/RC-002B.2-economic-operators-conformity.zip",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/milestones/RC-002B.2",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 archive SHA-256",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 safe unique archive member names",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 ZIP CRC",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 exact archive/snapshot/catalog inventory",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 byte-identical tracked reading view",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 exact internal manifest",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 unchanged claim schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 source lineage and count",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 source IDs unique",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 claim count and schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 candidate-only claims",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 contemporaneous source references",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/archive/RC-002B.3-ai-substantial-modification.zip",
+      "passed": true
+    },
+    {
+      "name": "path inside repository: research/milestones/RC-002B.3",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 archive SHA-256",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 safe unique archive member names",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 ZIP CRC",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 exact archive/snapshot/catalog inventory",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 byte-identical tracked reading view",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 exact internal manifest",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 unchanged claim schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 source lineage and count",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 source IDs unique",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 claim count and schema",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 candidate-only claims",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 contemporaneous source references",
+      "passed": true
+    },
+    {
+      "name": "final source registry exact",
+      "passed": true
+    },
+    {
+      "name": "91 unique, stable sequential claim IDs",
+      "passed": true
+    },
+    {
+      "name": "review index exact IDs",
+      "passed": true
+    },
+    {
+      "name": "review index exact claim content and origin",
+      "passed": true
+    },
+    {
+      "name": "publication hold on every claim",
+      "passed": true
+    },
+    {
+      "name": "no review receipts or publication manifest in baseline",
+      "passed": true
+    },
+    {
+      "name": "RC-002B original validator exit 0",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.1 original validator exit 0",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.2 original validator exit 0",
+      "passed": true
+    },
+    {
+      "name": "RC-002B.3 original validator exit 0",
+      "passed": true
+    }
+  ],
+  "inherited": [
+    {
+      "milestone": "RC-002B",
+      "exit_code": 0,
+      "metrics": {
+        "message": "PASS: structural validation, baseline reconciliation, 13 illustrative screening vectors and manifest integrity. Not legal or robot safety validation."
+      },
+      "stdout_sha256": "007eb63e1ed69c6c8378f8129ebf5da3f4d74f1d3456d75de3a9179738af187e"
+    },
+    {
+      "milestone": "RC-002B.1",
+      "exit_code": 0,
+      "metrics": {
+        "passed": 41,
+        "failed": 0,
+        "inventory_nodes": 202,
+        "base_entries": 164,
+        "selected_subclause_entries": 79,
+        "total_mapping_records": 243,
+        "sources": 21,
+        "new_claims": 15,
+        "combined_claims": 63,
+        "fictional_scenarios": 6,
+        "workflow_vectors": 12
+      },
+      "stdout_sha256": "a0dbae8d39f7358b568b15685ca2ac48218513b6a767b72c4c674abc7d91787f"
+    },
+    {
+      "milestone": "RC-002B.2",
+      "exit_code": 0,
+      "metrics": {
+        "passed": 111,
+        "total": 111,
+        "decision_vectors": 66,
+        "property_cases": 249
+      },
+      "stdout_sha256": "7911ee6c0eeac2b1b3f7785f11fc8f58a4d9dc1455cfbd4bc745fab68964a466"
+    },
+    {
+      "milestone": "RC-002B.3",
+      "exit_code": 0,
+      "metrics": {
+        "checks_total": 914,
+        "passed": 914,
+        "truth_table_cases": 837
+      },
+      "stdout_sha256": "15a80e9f0059c2367e4f931d789ad5c2d52b65411056ba56a6a4ce54503b05c2"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "jsonschema": "4.26.0"
+  },
+  "inventory": {
+    "packages": 5,
+    "snapshot_files": 83,
+    "claims": 91,
+    "sources": 21,
+    "claim_kinds": {
+      "legal_fact": 77,
+      "official_guidance": 1,
+      "standard_metadata": 2,
+      "research_hypothesis": 2,
+      "interpretation": 9
+    },
+    "claims_by_milestone": {
+      "RC-002A": 8,
+      "RC-002B": 40,
+      "RC-002B.1": 15,
+      "RC-002B.2": 16,
+      "RC-002B.3": 12
+    },
+    "approved": 0
+  },
+  "passed": 84,
+  "total": 84,
+  "status": "PASS"
+}
