@@ -1,0 +1,38 @@
+# European Robot Compliance — Research Corpus
+
+**RC-RESEARCH-01A · Custody baseline · 2026-12-08**
+
+Independent research initiative for robotcompliance.eu. Not an EU institution, notified body, certification service, legal opinion or machinery safety authority. This repository is a **private research repository candidate**, not a publishing pipeline. The proposed GitHub home is `OpenRGD/robotcompliance`; the actual remote and its access controls are not yet established. No publication or deployment is authorised by a Git commit or tag.
+
+## Start here
+
+- [Research charter](docs/RESEARCH_CHARTER.md) — scope, research questions, methods and responsibility.
+- [Research governance](docs/RESEARCH_GOVERNANCE.md) — provenance, review, change control and release admission.
+- [Research register](docs/RESEARCH_REGISTER.md) — questions, hypotheses, limitations and milestones.
+- [GitHub commissioning](docs/GITHUB_COMMISSIONING.md) — manual remote and security controls.
+- [Corpus catalog](research/corpus/catalog.json) — immutable archive IDs, file hashes, source and claim counts.
+- [Claim review queue](research/review/claim-index.json) — stable IDs, exact claim digests and HOLD status; 91 candidate records, zero approvals.
+- [Revalidation report](reports/custody-validation.json) — local execution of integrity checks and inherited validators.
+
+## Canonical custody
+
+`research/archive/` preserves the exact five ZIPs already supplied in the research conversation. `research/milestones/` is a byte-identical extracted reading view, tracked in Git so that researchers can inspect and cite individual files. It is not a second editable dataset. The original archives and the historical reading views are append-only by policy. `research/corpus/catalog.json` points to the latest *candidate* source registry and schema; it does not duplicate their content. The claim index contains references, not duplicate legal statements.
+
+New research must be a new versioned milestone/delta with its own sources and review receipts. Do not silently modify an imported archive, change its hash, reassign IDs or use `--record` on original validators. Historical `build.py` scripts are retained for reproducibility; do not run them against the checked-in snapshots. Test in disposable directories.
+
+## Local verification
+
+Python 3.11+ with jsonschema (local execution used Python and jsonschema versions recorded in the report):
+
+```sh
+python -m venv .venv
+# activate .venv using the command for your shell
+python -m pip install -r requirements-research.txt
+python tools/verify_custody.py
+```
+
+This verifies archive and reading-view parity, source/claim lineage, schema validation, review hold and the original validators in temporary directories. It does not verify the legal interpretations, completeness of legal source extraction, current law, safety of any real machine, or independent review. No network access is required once dependencies are installed. Do not rely on this repository for authorising a product release or robot operation.
+
+## Citation proposal
+
+Cite the project name, milestone, record ID or relative path, source locator, repository commit SHA, and access date. For scientific results, additionally identify the exact fixture and code version. Author attribution and licences must be decided before public distribution; no new open-source or content licence is implied by this import.

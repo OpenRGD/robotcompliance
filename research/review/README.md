@@ -1,0 +1,3 @@
+# Claim review queue
+
+`claim-index.json` indexes the 91 frozen candidate claims. Each row points to the original milestone and file and records a SHA-256 over deterministic canonical JSON (sorted keys, compact separators, UTF-8, no ASCII escapes). It does not duplicate the claim text. `publication_state` is HOLD. `required_review` lists proposed review lanes, not evidence that reviewers exist. Independent review is not complete. Later milestones should add separate receipts and versioned corrections; do not mutate historical candidate records. The receipt schema is a proposal and no receipts are present.
