@@ -1,0 +1,146 @@
+[
+  {
+    "id": "S01",
+    "kind": "legal_act",
+    "title": "Machinery Directive 2006/42/EC",
+    "url": "https://eur-lex.europa.eu/eli/dir/2006/42/oj",
+    "review_status": "identified_via_commission",
+    "checked_at": "2026-12-07",
+    "notes": "Current transition baseline; article-level review pending."
+  },
+  {
+    "id": "S02",
+    "kind": "consolidated_text",
+    "title": "Machinery Regulation 2023/1230 (2026-07-27)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Working consolidated version; authentic OJ and amendments control."
+  },
+  {
+    "id": "S03",
+    "kind": "legal_act",
+    "title": "Digital Omnibus on AI 2026/1744",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Amends AI Act and machinery regulation among others."
+  },
+  {
+    "id": "S04",
+    "kind": "consolidated_text",
+    "title": "AI Act 2024/1689 (2026-07-27)",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02024R1689-20260727",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Use amended classification and applicability provisions."
+  },
+  {
+    "id": "S05",
+    "kind": "legal_act",
+    "title": "Cyber Resilience Act 2024/2847",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Article 71 application schedule; product scope separate."
+  },
+  {
+    "id": "S06",
+    "kind": "legal_act",
+    "title": "Product Liability Directive 2024/2853",
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Article 2 temporal scope; national transposition must be tracked."
+  },
+  {
+    "id": "S07",
+    "kind": "legal_act",
+    "title": "General Product Safety Regulation 2023/988",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Consumer product scope and sector-law interaction; review consolidated text."
+  },
+  {
+    "id": "S08",
+    "kind": "legal_act",
+    "title": "Data Act 2023/2854",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Article 50 phased applicability; connected product classification required."
+  },
+  {
+    "id": "S09",
+    "kind": "official_guidance",
+    "title": "Blue Guide 2022/C 247/01",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=OJ%3AC%3A2022%3A247%3AFULL",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Guidance; not binding legislation."
+  },
+  {
+    "id": "S10",
+    "kind": "official_information",
+    "title": "Commission machinery portal",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Transition date and developing guidance."
+  },
+  {
+    "id": "S11",
+    "kind": "official_index",
+    "title": "Commission machinery harmonised standards list",
+    "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-md_en",
+    "review_status": "screened",
+    "checked_at": "2026-12-07",
+    "notes": "Directive list; new regulation list expected, not assumed published. OJ decisions authoritative."
+  },
+  {
+    "id": "S12",
+    "kind": "standard_metadata",
+    "title": "ISO 10218-1:2025",
+    "url": "https://www.iso.org/standard/73933.html",
+    "review_status": "metadata_only",
+    "checked_at": "2026-12-07",
+    "notes": "Industrial robots, edition 3 published; full text and OJ citation not assessed."
+  },
+  {
+    "id": "S13",
+    "kind": "standard_metadata",
+    "title": "ISO 10218-2:2025",
+    "url": "https://www.iso.org/standard/73934.html",
+    "review_status": "metadata_only",
+    "checked_at": "2026-12-07",
+    "notes": "Industrial applications/cells, edition 2 published; no harmonisation claim."
+  },
+  {
+    "id": "S14",
+    "kind": "standard_metadata",
+    "title": "ISO 13482 edition 2",
+    "url": "https://www.iso.org/standard/83498.html",
+    "review_status": "metadata_only",
+    "checked_at": "2026-12-07",
+    "notes": "Under publication at review; replacement for 2014 edition, no assumed effective date."
+  },
+  {
+    "id": "S15",
+    "kind": "standard_metadata",
+    "title": "ISO 12100:2010",
+    "url": "https://www.iso.org/standard/12100",
+    "review_status": "metadata_only",
+    "checked_at": "2026-12-07",
+    "notes": "Current published edition; revision under development."
+  },
+  {
+    "id": "S16",
+    "kind": "standard_metadata",
+    "title": "ISO 3691-4:2023",
+    "url": "https://www.iso.org/standard/83545.html",
+    "review_status": "metadata_only",
+    "checked_at": "2026-12-07",
+    "notes": "Driverless industrial trucks and systems; revision under development."
+  }
+]

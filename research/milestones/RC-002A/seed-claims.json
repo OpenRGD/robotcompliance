@@ -1,0 +1,134 @@
+[
+  {
+    "id": "RC-C-001",
+    "kind": "legal_fact",
+    "statement": "General application of Regulation (EU) 2023/1230 begins on 20 January 2027.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 54; consolidated version"
+      },
+      {
+        "source_id": "S10",
+        "locator": "Machinery Regulation section"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Specific provisions apply earlier; assess transitional rules and market event.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-002",
+    "kind": "legal_fact",
+    "statement": "Regulation (EU) 2026/1744 amends both the AI Act and the Machinery Regulation.",
+    "sources": [
+      {
+        "source_id": "S03",
+        "locator": "Title and amending provisions"
+      },
+      {
+        "source_id": "S02",
+        "locator": "Amendment M2"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Review the amended provisions and upcoming delegated acts before assessing a product.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-003",
+    "kind": "legal_fact",
+    "statement": "The amended AI Act distinguishes the chapter III application dates for Article 6(2)/Annex III systems and Article 6(1)/Annex I systems.",
+    "sources": [
+      {
+        "source_id": "S04",
+        "locator": "Article 113, third paragraph point (c)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "2 December 2027 and 2 August 2028 respectively for specified provisions; not a general postponement of every AI obligation.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-004",
+    "kind": "legal_fact",
+    "statement": "CRA Article 14 reporting obligations apply from 11 September 2026; general application begins 11 December 2027.",
+    "sources": [
+      {
+        "source_id": "S05",
+        "locator": "Article 71(2)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Product scope, transitional rules and actor-specific duties require assessment.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-005",
+    "kind": "legal_fact",
+    "statement": "The revised Product Liability Directive applies to products placed on the market or put into service after 9 December 2026.",
+    "sources": [
+      {
+        "source_id": "S06",
+        "locator": "Article 2(1)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Directive implementation and national law require separate review.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-006",
+    "kind": "official_guidance",
+    "statement": "The Commission reports that a new implementing decision listing standards under the Machinery Regulation is being prepared.",
+    "sources": [
+      {
+        "source_id": "S11",
+        "locator": "Summary list note"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Recheck OJ before every publication; do not infer harmonisation under the new regulation.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-007",
+    "kind": "standard_metadata",
+    "statement": "ISO 10218 parts 1 and 2 have published 2025 editions.",
+    "sources": [
+      {
+        "source_id": "S12",
+        "locator": "Publication status and edition"
+      },
+      {
+        "source_id": "S13",
+        "locator": "Publication status and edition"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Catalogue metadata only; scope and EN/OJ citation must be independently reviewed.",
+    "applicability_date": null
+  },
+  {
+    "id": "RC-C-008",
+    "kind": "standard_metadata",
+    "statement": "The ISO catalogue lists the second edition of ISO 13482 as under publication.",
+    "sources": [
+      {
+        "source_id": "S14",
+        "locator": "Status and lifecycle"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Not treated as published or harmonised; recheck catalogue before publication.",
+    "applicability_date": null
+  }
+]
