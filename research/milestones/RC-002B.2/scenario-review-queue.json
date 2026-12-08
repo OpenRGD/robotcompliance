@@ -1,0 +1,132 @@
+[
+  {
+    "scenario_id": "F01",
+    "title": "Industrial arm for guarded cell",
+    "question": "Which actor supplies which boundary? Is the final cell an integral assembly?",
+    "role_candidates": "Manufacturer or PCM manufacturer; possible final assembly manufacturer",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 3(1)(d),(10),(18); Articles 10-11,25",
+      "working_text": "02023R1230-20260727"
+    },
+    "required_review_evidence": "IV A or IV B; V A or V B+XI; interface risk evidence",
+    "prior_unknowns": [
+      "supply boundary",
+      "safety functions",
+      "Annex I category",
+      "final intended use"
+    ],
+    "role_state": "UNDETERMINED",
+    "route_state": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "scenario_id": "F02",
+    "title": "Autonomous mobile warehouse robot",
+    "question": "Who first places/uses the AMR? Are independently supplied protective devices or safety logic units in scope?",
+    "role_candidates": "Manufacturer/importer; review component suppliers independently",
+    "source": {
+      "source_id": "S02",
+      "locator": "Articles 3,10,13,25; Annex I B15/B17; Annex III chapter 3",
+      "working_text": "02023R1230-20260727"
+    },
+    "required_review_evidence": "IV A; safety-function component declarations as relevant; validated mobility evidence",
+    "prior_unknowns": [
+      "payload",
+      "route",
+      "safety sensing",
+      "industrial truck category",
+      "supervisory function relevance"
+    ],
+    "role_state": "UNDETERMINED",
+    "route_state": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "scenario_id": "F03",
+    "title": "Public-facing hospitality humanoid",
+    "question": "Who imports/markets the hotel humanoid and who uses it? Could non-professional users foreseeably use it? Is learning safety-related?",
+    "role_candidates": "Manufacturer/importer/distributor; hotel may be operator rather than manufacturer",
+    "source": {
+      "source_id": "S02",
+      "locator": "Articles 10(7),13,15,17,25; Annex I A5/A6",
+      "working_text": "02023R1230-20260727"
+    },
+    "required_review_evidence": "IV A, V A; paper safety information if required; system boundary",
+    "prior_unknowns": [
+      "public interaction",
+      "task limits",
+      "learning behaviour",
+      "jurisdiction",
+      "safety function boundary"
+    ],
+    "role_state": "UNDETERMINED",
+    "route_state": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "scenario_id": "F04",
+    "title": "Industrial humanoid",
+    "question": "Does tooling and cell integration create an integral assembly? Who assumes final product role?",
+    "role_candidates": "Manufacturer/integrator; separate upstream product identities",
+    "source": {
+      "source_id": "S02",
+      "locator": "Articles 3(1)(d),10,11,17,25",
+      "working_text": "02023R1230-20260727"
+    },
+    "required_review_evidence": "Final machine risk assessment and component incorporation/declaration links",
+    "prior_unknowns": [
+      "tool",
+      "load",
+      "work-cell interaction",
+      "Annex I category",
+      "safety architecture"
+    ],
+    "role_state": "UNDETERMINED",
+    "route_state": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "scenario_id": "F05",
+    "title": "Temporary laboratory research prototype",
+    "question": "Is it specially designed and constructed for research and temporary laboratory use? What changes if field-tested or built for own operational use?",
+    "role_candidates": "Scope exclusion candidate or own-use manufacturer, never inferred from prototype label",
+    "source": {
+      "source_id": "S02",
+      "locator": "Articles 2(2)(m),3(18),10; 51-54",
+      "working_text": "02023R1230-20260727"
+    },
+    "required_review_evidence": "Purpose, time and location evidence; first service review; separate national law",
+    "prior_unknowns": [
+      "design purpose",
+      "temporary laboratory use",
+      "first use event",
+      "national workplace rules"
+    ],
+    "role_state": "UNDETERMINED",
+    "route_state": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED"
+  },
+  {
+    "scenario_id": "F06",
+    "title": "Post-market OTA change",
+    "question": "Which actor changed the placed product? Article 17 trigger separately from Article 18? Does a type certificate require additional approval?",
+    "role_candidates": "Original manufacturer/importer/distributor/modifier depending on facts",
+    "source": {
+      "source_id": "S02",
+      "locator": "Articles 3(16),17,18,25; Annex VII 7.2,7.4",
+      "working_text": "02023R1230-20260727"
+    },
+    "required_review_evidence": "Before/after configuration, risk assessment, role record, type review; no automatic reuse",
+    "prior_unknowns": [
+      "manufacturer plan",
+      "new/increased risk",
+      "protective measures required",
+      "affected assembly",
+      "actor"
+    ],
+    "role_state": "UNDETERMINED",
+    "route_state": "UNDETERMINED",
+    "conformity": "NOT_ASSESSED"
+  }
+]

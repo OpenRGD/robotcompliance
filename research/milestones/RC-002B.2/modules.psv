@@ -1,0 +1,24 @@
+# module|locator|participant|topic|candidate evidence|negative or gap
+A|VI(1)-(2)|manufacturer|Assessment and file|Annex IV A file and reviewed risk/requirement decisions|Self-declaration without technical assessment
+A|VI(3)|manufacturer|Production continuity|Monitoring against technical file and applicable requirements|Prototype test assumed to represent all units
+A|VI(4)|manufacturer|CE and declaration|Per-unit marking and model declaration with retention|CE before demonstration
+A|VI(5)|authorised_representative|Mandated tasks|Point 4 tasks expressly specified in mandate|Delegate technical file creation
+B|VII(1)-(3)|manufacturer_notified_body|Type and application|One body, representative specimen(s), file and application scope|Same application lodged with multiple bodies
+B|VII(4)-(5)|notified_body|Examination and evaluation|Design assessment, sample trace, test records and evaluation report|Check only existence of component certificates
+B|VII(6)|notified_body|Certificate decision|Type identity, scope, conditions and issue/expiry dates or reasoned refusal|Certificate without type/version match
+B|VII(7.1)-(7.4)|manufacturer_notified_body|Change and certificate review|Change log, state-of-art review, approvals and renewal calendar|Assume approved type survives arbitrary update
+B|VII(7.4)|manufacturer|Renewal application window|Date between twelve and six months before expiry for expiry-based renewal|Wait until expiry
+B|VII(8)-(9)|manufacturer_notified_body|Certificate custody|Retention records with separate authority/body and manufacturer anchors|Apply one retention clock to all parties
+B|VII(10)|authorised_representative|Mandated tasks|Point 3 and 7.2, 7.4, 9 expressly mandated|Assume unlimited delegation
+C|VIII(1)-(2)|manufacturer|Production conforms to approved type|Valid certificate, production and configuration correspondence|Module B alone treated as release route
+C|VIII(3)-(4)|manufacturer|CE and declaration|Per-unit marking and model declaration; mandate if used|Different configuration marketed under type certificate
+H|IX(1)-(3.1)|manufacturer_notified_body|Quality system approval|Assessment application and technical documentation per category|Unrelated ISO quality certificate assumed equivalent
+H|IX(3.2)-(3.4)|manufacturer_notified_body|Design and production quality|Approved QMS, relevant audit competence, policies and records|Paper procedure without operation evidence
+H|IX(3.5)|manufacturer_notified_body|QMS change control|Notice and reasoned body decision or reassessment|Unreviewed change to approved system
+H|IX(4)|notified_body|Surveillance|Access, periodic audits and possible unexpected visits/testing|One approval treated as permanent absence of surveillance
+H|IX(5)-(6)|manufacturer|CE, declaration and custody|Marking, declaration and required records retained|No record of approvals and surveillance
+H|IX(7)-(8)|notified_body_authorised_representative|Decisions and mandate|Notification records and expressly delegated tasks|Unsupported extension of notification scope
+G|X(1)-(2.1)|manufacturer|Unit-specific file|Risk and technical file bound to exact unit and body application|Re-use unrelated unit file
+G|X(3)|manufacturer|Manufacturing control|Production evidence for assessed unit|No manufacturing control
+G|X(4)|notified_body|Unit verification|Appropriate examination/tests and unit certificate|One prototype certificate treated as blanket fleet approval
+G|X(5)-(6)|manufacturer_authorised_representative|CE, declaration and custody|Unit marking, declaration, document retention, mandate as applicable|Unauthorized declaration issuance

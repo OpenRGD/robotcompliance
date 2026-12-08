@@ -1,0 +1,34 @@
+# code|short navigation label|special research screen
+A1|Removable mechanical transmissions and guards|Check exact statutory category
+A2|Guards for removable mechanical transmissions|Check exact statutory category
+A3|Vehicle servicing lifts|Check intended lifting purpose
+A4|Cartridge-operated portable fixing/impact machinery|Check exact statutory category
+A5|Self-evolving ML safety components|Independent product boundary, safety function, self-evolving behaviour and ML evidence
+A6|Embedded self-evolving ML safety systems|Only the systems concerned; not independently placed; separate whole-machine classification
+B1|Specified circular saws|Inspect subtypes B1.1-B1.4 and material/feed/loading characteristics
+B1.1|Fixed-blade saw, fixed support|Manual feed or demountable powered feed
+B1.2|Fixed-blade saw, reciprocating support|Manually operated bed or carriage
+B1.3|Fixed-blade saw, integrated feed|Manual loading or unloading
+B1.4|Movable-blade saw|Mechanical blade motion and manual loading or unloading
+B2|Hand-fed surface planers|Woodworking scope
+B3|One-sided thicknessers|Integrated mechanical feed and manual loading or unloading, woodworking
+B4|Specified band saws|Manual loading/unloading; inspect subtypes and material scope
+B4.1|Fixed-blade band saw|Fixed or reciprocating support
+B4.2|Carriage-mounted band saw|Reciprocating blade carriage
+B5|Combined woodworking machinery|Combination of listed types 1-4 and 7
+B6|Hand-fed tenoning machinery|Multiple tool holders for woodworking
+B7|Hand-fed vertical spindle moulders|Wood/material scope
+B8|Portable woodworking chainsaws|Check intended function
+B9|Cold metalworking presses|Manual loading/unloading; travel over 6 mm AND speed over 30 mm/s
+B10|Plastic moulding machinery|Injection/compression and manual loading/unloading
+B11|Rubber moulding machinery|Injection/compression and manual loading/unloading
+B12|Specified underground machinery|Inspect B12.1-B12.2
+B12.1|Locomotives and brake-vans|Underground use
+B12.2|Hydraulic roof supports|Underground use
+B13|Household refuse collection trucks|Manual loading and compression mechanism
+B14|Lifting persons or persons and goods|Fall hazard from vertical height over 3 m
+B15|Person-presence protective devices|Verify protective purpose and product boundary
+B16|Powered interlocked movable guards|For machinery in B9-B11
+B17|Safety-function logic units|Check safety function and A5/A6 overlap separately
+B18|Roll-over protective structures|Check product boundary
+B19|Falling-object protective structures|Check product boundary

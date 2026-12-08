@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "RC-EO-001",
+    "role": "manufacturer_complete",
+    "phase": "design",
+    "topic": "EHSR responsibility",
+    "condition": "Complete machinery or related product in scope",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Signed risk assessment and design baseline",
+    "negative_or_gap": "Unresolved hazards hidden by CE label",
+    "prior_claim_ids": [
+      "RC-C-014",
+      "RC-C-036",
+      "RC-C-049"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-002",
+    "role": "manufacturer_complete",
+    "phase": "pre_market_service",
+    "topic": "Technical file and assessment",
+    "condition": "Before placing or first intended use",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "File IV A and recorded Article 25 route; declaration and CE only after demonstrated compliance",
+    "negative_or_gap": "Certificate alone substituted for complete file",
+    "prior_claim_ids": [
+      "RC-C-014",
+      "RC-C-020",
+      "RC-C-032"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-003",
+    "role": "manufacturer_complete",
+    "phase": "retention",
+    "topic": "Authority availability",
+    "condition": "After placement or first service",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Retention ledger for technical file and declaration; reasoned authority request workflow for relevant code or logic",
+    "negative_or_gap": "Ten years measured from design freeze",
+    "prior_claim_ids": [
+      "RC-C-015",
+      "RC-C-046"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-004",
+    "role": "manufacturer_complete",
+    "phase": "production_post_market",
+    "topic": "Series continuity and monitoring",
+    "condition": "Series production; risk-based sample tests and complaint registers where appropriate",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Change control, production checks, sample and complaint review",
+    "negative_or_gap": "Approved prototype assumed representative forever",
+    "prior_claim_ids": [
+      "RC-C-016"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-005",
+    "role": "manufacturer_complete",
+    "phase": "pre_market_service",
+    "topic": "Product identity",
+    "condition": "Marking, with statutory fallback if size or nature prevents it",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Product designation, year, model, series/type and available serial/batch identity",
+    "negative_or_gap": "Marketing name alone",
+    "prior_claim_ids": [
+      "RC-C-017"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-006",
+    "role": "manufacturer_complete",
+    "phase": "pre_market_service",
+    "topic": "Manufacturer contact",
+    "condition": "Product or permitted fallback",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Responsible entity and accessible postal/digital contact",
+    "negative_or_gap": "Unreachable supplier",
+    "prior_claim_ids": [
+      "RC-C-017"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-007",
+    "role": "manufacturer_complete",
+    "phase": "pre_market_service",
+    "topic": "Use instructions",
+    "condition": "Applicable Annex III information and destination languages",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(7)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Model-bound instructions and access verification",
+    "negative_or_gap": "Wrong software version or unreadable local language",
+    "prior_claim_ids": [
+      "RC-C-018",
+      "RC-C-019"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-008",
+    "role": "manufacturer_complete",
+    "phase": "retention",
+    "topic": "Digital instruction access",
+    "condition": "If digital instructions are used",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(7)(a)-(c)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Access marking, offline printable/downloadable copy, lifetime and minimum period tracking",
+    "negative_or_gap": "QR code to unavailable page",
+    "prior_claim_ids": [
+      "RC-C-018"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-009",
+    "role": "manufacturer_complete",
+    "phase": "delivery",
+    "topic": "Paper safety information",
+    "condition": "Request at purchase or intended/foreseeable non-professional use as specified",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(7), paper paragraphs",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Request log; paper essential safety information when required",
+    "negative_or_gap": "Digital-only warnings for foreseeable non-professional users",
+    "prior_claim_ids": [
+      "RC-C-018",
+      "RC-C-019"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-010",
+    "role": "manufacturer_complete",
+    "phase": "delivery",
+    "topic": "Declaration access",
+    "condition": "Physical accompanying declaration or permitted digital reference",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(8)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Model/version link and durable declaration availability",
+    "negative_or_gap": "Certificate link instead of declaration",
+    "prior_claim_ids": [
+      "RC-C-020"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-011",
+    "role": "manufacturer_complete",
+    "phase": "post_market",
+    "topic": "Correction and risk notification",
+    "condition": "Reason to believe non-conformity; additional immediate notification where risk",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(9)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Incident classification, correction/withdrawal/recall, authority records",
+    "negative_or_gap": "Waiting for complaint escalation after known risk",
+    "prior_claim_ids": [
+      "RC-C-021"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-012",
+    "role": "manufacturer_complete",
+    "phase": "authority_request",
+    "topic": "Cooperation",
+    "condition": "Reasoned request and requested risk elimination actions",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 10(10)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Scoped document transfer and action records",
+    "negative_or_gap": "Refusal based solely on proprietary status",
+    "prior_claim_ids": [
+      "RC-C-021"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-013",
+    "role": "manufacturer_pcm",
+    "phase": "design",
+    "topic": "Relevant EHSRs",
+    "condition": "Partly completed machinery before placement",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Relevant requirement coverage and unresolved incorporation dependencies",
+    "negative_or_gap": "Every EHSR indiscriminately marked inapplicable",
+    "prior_claim_ids": [
+      "RC-C-022",
+      "RC-C-049"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-014",
+    "role": "manufacturer_pcm",
+    "phase": "pre_market",
+    "topic": "Incorporation technical file",
+    "condition": "Before placement; relevant requirements demonstrated",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Annex IV B and declaration of incorporation",
+    "negative_or_gap": "Article 25 Module A substituted for incorporation",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-015",
+    "role": "manufacturer_pcm",
+    "phase": "retention",
+    "topic": "Authority availability",
+    "condition": "After placement",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Retention ledger for file and incorporation declaration; relevant code request workflow",
+    "negative_or_gap": "Retention anchored to sale contract date without event proof",
+    "prior_claim_ids": [
+      "RC-C-022",
+      "RC-C-046"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-016",
+    "role": "manufacturer_pcm",
+    "phase": "production",
+    "topic": "Series continuity",
+    "condition": "Partly completed machinery made in series",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Change review and production controls",
+    "negative_or_gap": "No revision of integration constraints after redesign",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-017",
+    "role": "manufacturer_pcm",
+    "phase": "pre_market",
+    "topic": "Identity",
+    "condition": "Partly completed machinery marking or statutory fallback",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Identity and construction year",
+    "negative_or_gap": "No linkage to assembly instructions",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-018",
+    "role": "manufacturer_pcm",
+    "phase": "pre_market",
+    "topic": "Contact",
+    "condition": "Manufacturer contact with permitted fallback",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Postal and digital contact, required intelligibility",
+    "negative_or_gap": "Only integrator contact shown",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-019",
+    "role": "manufacturer_pcm",
+    "phase": "delivery",
+    "topic": "Assembly instructions",
+    "condition": "Annex XI instructions in appropriate language",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(7)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Versioned integration manual",
+    "negative_or_gap": "Generic complete-machine user manual instead",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-020",
+    "role": "manufacturer_pcm",
+    "phase": "retention",
+    "topic": "Digital assembly instructions",
+    "condition": "If supplied digitally",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(7)(a)-(c)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Access marking, offline printable/downloadable file and online retention",
+    "negative_or_gap": "Login-only transient download",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-021",
+    "role": "manufacturer_pcm",
+    "phase": "delivery",
+    "topic": "Paper assembly instructions",
+    "condition": "Integrator requests paper at purchase",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(7), paper paragraph",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Request and free fulfillment within one month",
+    "negative_or_gap": "Charge for required copy",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-022",
+    "role": "manufacturer_pcm",
+    "phase": "delivery",
+    "topic": "Incorporation declaration access",
+    "condition": "Accompanying declaration or permitted digital reference",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(8)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Annex V B and reference in assembly instructions if digital",
+    "negative_or_gap": "CE declaration for final machine",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-023",
+    "role": "manufacturer_pcm",
+    "phase": "post_market",
+    "topic": "Corrective response",
+    "condition": "Reason to believe non-conformity; notify authorities where relevant risk",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(9)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Corrective/withdrawal/recall and notification log",
+    "negative_or_gap": "Downstream integration used to excuse known hazard",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-024",
+    "role": "manufacturer_pcm",
+    "phase": "authority_request",
+    "topic": "Authority cooperation",
+    "condition": "Reasoned request and requested risk reduction",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 11(10)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Document response and actions",
+    "negative_or_gap": "No access to integration file",
+    "prior_claim_ids": [
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-025",
+    "role": "authorised_representative",
+    "phase": "appointment",
+    "topic": "Written mandate and exclusions",
+    "condition": "Manufacturer elects to appoint Union representative",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 12(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Signed mandate excluding design/construction and drafting technical documentation",
+    "negative_or_gap": "Representative purports to replace manufacturer obligations",
+    "prior_claim_ids": [
+      "RC-C-023"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-026",
+    "role": "authorised_representative",
+    "phase": "retention",
+    "topic": "Document availability",
+    "condition": "Minimum mandate task",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 12(2)(a)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Document custody and placement date",
+    "negative_or_gap": "Mandate omits custody",
+    "prior_claim_ids": [
+      "RC-C-023"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-027",
+    "role": "authorised_representative",
+    "phase": "authority_request",
+    "topic": "Document response",
+    "condition": "Reasoned authority request",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 12(2)(b)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Request and response ledger",
+    "negative_or_gap": "Representative provides unrelated model file",
+    "prior_claim_ids": [
+      "RC-C-023"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-028",
+    "role": "authorised_representative",
+    "phase": "authority_request",
+    "topic": "Risk cooperation",
+    "condition": "Authority requests action",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 12(2)(c)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Action tracking",
+    "negative_or_gap": "Mandate excludes minimum cooperation",
+    "prior_claim_ids": [
+      "RC-C-023"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-029",
+    "role": "importer_complete",
+    "phase": "pre_market",
+    "topic": "Conforming products only",
+    "condition": "First Union placing from third country",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Supplier and product review",
+    "negative_or_gap": "Border clearance treated as conformity",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-030",
+    "role": "importer_complete",
+    "phase": "pre_market",
+    "topic": "Manufacturer checks and hold",
+    "condition": "Before placement; reason to believe non-conformity triggers hold and risk notification as specified",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Assessment route, IV A existence, CE, documents, identity and contact checks",
+    "negative_or_gap": "CE photo accepted despite missing file assurance",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-031",
+    "role": "importer_complete",
+    "phase": "pre_market",
+    "topic": "Importer identity",
+    "condition": "Product or permitted fallback",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Importer postal and digital contact",
+    "negative_or_gap": "Manufacturer contact only",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-032",
+    "role": "importer_complete",
+    "phase": "delivery",
+    "topic": "Instruction availability",
+    "condition": "Accompanying Article 10(7) information",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Localized delivery checklist",
+    "negative_or_gap": "Missing applicable paper safety information",
+    "prior_claim_ids": [
+      "RC-C-024",
+      "RC-C-019"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-033",
+    "role": "importer_complete",
+    "phase": "custody",
+    "topic": "Transport and storage",
+    "condition": "While responsible for product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Packaging and condition controls",
+    "negative_or_gap": "Transport damages protection devices",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-034",
+    "role": "importer_complete",
+    "phase": "post_market",
+    "topic": "Risk-based monitoring",
+    "condition": "Where appropriate considering product risk",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Sample tests, investigations, registers as needed and distributor communications",
+    "negative_or_gap": "Known complaint trends ignored",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-035",
+    "role": "importer_complete",
+    "phase": "post_market",
+    "topic": "Corrective response",
+    "condition": "Reason to believe non-conformity; immediate risk notification where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(7)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Corrective actions, withdrawal or recall record",
+    "negative_or_gap": "Keep shipping suspected products",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-036",
+    "role": "importer_complete",
+    "phase": "retention",
+    "topic": "Declaration and access to file",
+    "condition": "After placement; relevant code on necessary reasoned request",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(8)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Declaration copy and enforceable access process for file",
+    "negative_or_gap": "No means to obtain file from foreign manufacturer",
+    "prior_claim_ids": [
+      "RC-C-024",
+      "RC-C-046"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-037",
+    "role": "importer_complete",
+    "phase": "authority_request",
+    "topic": "Authority cooperation",
+    "condition": "Reasoned request and requested risk actions",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 13(9)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Response in intelligible language and action ledger",
+    "negative_or_gap": "Supplier refusal accepted without follow-up",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-038",
+    "role": "importer_pcm",
+    "phase": "pre_market",
+    "topic": "Conforming quasi-machinery only",
+    "condition": "First Union placing from third country",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Incorporation product review",
+    "negative_or_gap": "Partly completed label assumed enough",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-039",
+    "role": "importer_pcm",
+    "phase": "pre_market",
+    "topic": "Incorporation file and hold",
+    "condition": "Before placement; non-conformity and risk conditions",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "IV B existence, required documents, identity and manufacturer contact checks",
+    "negative_or_gap": "Demand complete machine CE under machinery law rather than correct documents",
+    "prior_claim_ids": [
+      "RC-C-024",
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-040",
+    "role": "importer_pcm",
+    "phase": "pre_market",
+    "topic": "Importer identity",
+    "condition": "Product or permitted fallback",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Postal/digital contact intelligible to integrator and authority",
+    "negative_or_gap": "Contact absent",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-041",
+    "role": "importer_pcm",
+    "phase": "delivery",
+    "topic": "Assembly instructions",
+    "condition": "Article 11(7) information",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Localized incorporation instructions",
+    "negative_or_gap": "No incorporation manual",
+    "prior_claim_ids": [
+      "RC-C-024",
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-042",
+    "role": "importer_pcm",
+    "phase": "custody",
+    "topic": "Transport and storage",
+    "condition": "While responsible",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Protection and condition checks",
+    "negative_or_gap": "Damaged interfaces",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-043",
+    "role": "importer_pcm",
+    "phase": "post_market",
+    "topic": "Corrective response",
+    "condition": "Reason to believe non-conformity; notify risk as specified",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Correction/withdrawal/recall ledger",
+    "negative_or_gap": "No downstream action",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-044",
+    "role": "importer_pcm",
+    "phase": "retention",
+    "topic": "Incorporation declaration and file access",
+    "condition": "After placement",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(7)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Declaration copy and IV B retrieval arrangement",
+    "negative_or_gap": "Only supplier invoice retained",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-045",
+    "role": "importer_pcm",
+    "phase": "authority_request",
+    "topic": "Authority cooperation",
+    "condition": "Reasoned request and requested risk action",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 14(8)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Response and follow-up",
+    "negative_or_gap": "Inaccessible documentation",
+    "prior_claim_ids": [
+      "RC-C-024"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-046",
+    "role": "distributor_complete",
+    "phase": "pre_supply",
+    "topic": "Due care",
+    "condition": "Making available",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 15(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Supplier and product due-care procedure",
+    "negative_or_gap": "Distributor relies only on advertising",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-047",
+    "role": "distributor_complete",
+    "phase": "pre_supply",
+    "topic": "CE and documents",
+    "condition": "Before making available",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 15(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "CE, declaration, instructions/language, manufacturer and importer markings",
+    "negative_or_gap": "Wrong product declaration",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-048",
+    "role": "distributor_complete",
+    "phase": "pre_supply",
+    "topic": "Hold and notification",
+    "condition": "Reason to believe non-conformity; notify manufacturer or importer and authority where risk",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 15(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Sales hold and notification evidence",
+    "negative_or_gap": "Sell while conformity unresolved",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-049",
+    "role": "distributor_complete",
+    "phase": "custody",
+    "topic": "Storage and transport",
+    "condition": "While responsible",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 15(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Condition controls",
+    "negative_or_gap": "Damaged safety components",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-050",
+    "role": "distributor_complete",
+    "phase": "post_market",
+    "topic": "Ensure correction",
+    "condition": "Reason to believe non-conformity; risk notification",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 15(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Corrective-action coordination and verification",
+    "negative_or_gap": "Recall notice ignored",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-051",
+    "role": "distributor_complete",
+    "phase": "authority_request",
+    "topic": "Cooperation",
+    "condition": "Reasoned request and requested risk actions",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 15(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Information provision and action tracking",
+    "negative_or_gap": "No traceable supplier",
+    "prior_claim_ids": [
+      "RC-C-025",
+      "RC-C-029"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-052",
+    "role": "distributor_pcm",
+    "phase": "pre_supply",
+    "topic": "Due care",
+    "condition": "Making available",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 16(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Supplier review for incorporation route",
+    "negative_or_gap": "Resale without checks",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-053",
+    "role": "distributor_pcm",
+    "phase": "pre_supply",
+    "topic": "Incorporation documentation",
+    "condition": "Before making available",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 16(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Declaration, assembly instructions/language, manufacturer and importer details",
+    "negative_or_gap": "CE demanded instead of incorporation declaration",
+    "prior_claim_ids": [
+      "RC-C-025",
+      "RC-C-022"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-054",
+    "role": "distributor_pcm",
+    "phase": "pre_supply",
+    "topic": "Hold and notification",
+    "condition": "Reason to believe non-conformity; notify where relevant risk",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 16(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Sales hold, supplier/authority notices",
+    "negative_or_gap": "Ignore risk due to unfinished product",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-055",
+    "role": "distributor_pcm",
+    "phase": "custody",
+    "topic": "Storage and transport",
+    "condition": "While responsible",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 16(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Condition control",
+    "negative_or_gap": "Damage compromising relevant EHSRs",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-056",
+    "role": "distributor_pcm",
+    "phase": "post_market",
+    "topic": "Ensure correction",
+    "condition": "Reason to believe non-conformity; notify where risk",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 16(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Correction/withdrawal/recall coordination",
+    "negative_or_gap": "No corrective follow-through",
+    "prior_claim_ids": [
+      "RC-C-025"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-057",
+    "role": "distributor_pcm",
+    "phase": "authority_request",
+    "topic": "Cooperation",
+    "condition": "Reasoned request and requested risk actions",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 16(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Information response and action log",
+    "negative_or_gap": "No accessible information",
+    "prior_claim_ids": [
+      "RC-C-025",
+      "RC-C-029"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-058",
+    "role": "importer_distributor_escalation",
+    "phase": "role_change",
+    "topic": "Own-brand placement",
+    "condition": "Importer/distributor places in own name or trademark",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 17, own name/trademark",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Branding, product placement and role reassessment",
+    "negative_or_gap": "Treat white-label robot as ordinary distribution",
+    "prior_claim_ids": [
+      "RC-C-026"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-059",
+    "role": "importer_distributor_escalation",
+    "phase": "role_change",
+    "topic": "Compliance-affecting change",
+    "condition": "Importer/distributor modifies placed product such that compliance might be affected",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 17, modification",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Change record and role reassessment independently of Art. 18",
+    "negative_or_gap": "Require Art. 3(16) test before applying Art. 17",
+    "prior_claim_ids": [
+      "RC-C-026",
+      "RC-C-027"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-060",
+    "role": "substantial_modifier",
+    "phase": "role_change",
+    "topic": "Manufacturer obligations and assembly scope",
+    "condition": "Substantial modification under Art. 3(16)",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 18, first paragraph",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Before/after risk assessment; affected product or demonstrated limited assembly scope",
+    "negative_or_gap": "Whole-assembly exclusion without risk analysis",
+    "prior_claim_ids": [
+      "RC-C-027",
+      "RC-C-028"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-061",
+    "role": "substantial_modifier",
+    "phase": "pre_market_service",
+    "topic": "Assessment after substantial modification",
+    "condition": "Manufacturer obligations apply",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 18, second paragraph",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Article 25 route and revised product documentation",
+    "negative_or_gap": "Retain old declaration without reassessment",
+    "prior_claim_ids": [
+      "RC-C-028",
+      "RC-C-032"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-062",
+    "role": "nonprofessional_own_use_modifier",
+    "phase": "role_change",
+    "topic": "Narrow exception",
+    "condition": "Non-professional modifies own machinery for own use",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 18, third paragraph",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Evidence of all three conditions",
+    "negative_or_gap": "Extend exception to business or original own-use manufacture",
+    "prior_claim_ids": [
+      "RC-C-028",
+      "RC-C-011"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-063",
+    "role": "economic_operator",
+    "phase": "traceability",
+    "topic": "Identify supply-chain parties",
+    "condition": "Authority request",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 19(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Upstream/downstream economic operator links",
+    "negative_or_gap": "Only direct consumer list kept; upstream unknown",
+    "prior_claim_ids": [
+      "RC-C-029"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-EO-064",
+    "role": "economic_operator",
+    "phase": "retention",
+    "topic": "Supply-chain record period",
+    "condition": "Supply or receipt event",
+    "source": {
+      "source_id": "S02",
+      "locator": "Article 19(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Event-linked retention minimum",
+    "negative_or_gap": "Use production date instead",
+    "prior_claim_ids": [
+      "RC-C-029"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  }
+]

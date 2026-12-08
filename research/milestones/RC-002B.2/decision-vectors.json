@@ -1,0 +1,3934 @@
+[
+  {
+    "id": "RC-V-001",
+    "function": "route_screen",
+    "name": "Ordinary outside Annex I after affirmative screening",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "OUTSIDE_ANNEX_I_A_CANDIDATE",
+      "routes": [
+        "A"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-002",
+    "function": "route_screen",
+    "name": "Unknown scope",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "unknown",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_SCOPE",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-003",
+    "function": "route_screen",
+    "name": "Claimed exclusion without review",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "out_of_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {}
+    },
+    "expected": {
+      "state": "HOLD_SCOPE",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-004",
+    "function": "route_screen",
+    "name": "Reviewed exclusion",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "out_of_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "OUTSIDE_MACHINERY_SCOPE_CANDIDATE",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-005",
+    "function": "route_screen",
+    "name": "Unresolved more specific law",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "unresolved",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_SECTORAL_OVERLAP",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-006",
+    "function": "route_screen",
+    "name": "Earlier event",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-19",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_TRANSITION",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-007",
+    "function": "route_screen",
+    "name": "Boundary date",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-20",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "OUTSIDE_ANNEX_I_A_CANDIDATE",
+      "routes": [
+        "A"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-008",
+    "function": "route_screen",
+    "name": "Invalid date",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-02-31",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_REGIME",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-009",
+    "function": "route_screen",
+    "name": "Legacy product resold after threshold",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "later_supply",
+      "event_date": "2027-01-21",
+      "regime": "legacy_or_transition",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_TRANSITION",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-010",
+    "function": "route_screen",
+    "name": "Later supply lacks transition review",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "later_supply",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_TRANSITION",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-011",
+    "function": "route_screen",
+    "name": "Unknown product class",
+    "input": {
+      "product_kind": "unknown",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_PRODUCT_CLASS",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-012",
+    "function": "route_screen",
+    "name": "Partly completed machinery placement",
+    "input": {
+      "product_kind": "partly_completed",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "INCORPORATION_PATH_CANDIDATE",
+      "routes": [],
+      "documents": [
+        "IV B",
+        "V B",
+        "XI"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-013",
+    "function": "route_screen",
+    "name": "Partly completed machinery put into service alone",
+    "input": {
+      "product_kind": "partly_completed",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_service",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_INCORPORATION_BOUNDARY",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-014",
+    "function": "route_screen",
+    "name": "Emergency derogation not presumed",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "active",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_EMERGENCY_REVIEW",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-015",
+    "function": "route_screen",
+    "name": "Unknown emergency status",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "unknown",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_EMERGENCY_REVIEW",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-016",
+    "function": "route_screen",
+    "name": "Empty category list but no exhaustive review",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": false,
+      "annex_i_matches": [],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_ANNEX_I",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-017",
+    "function": "route_screen",
+    "name": "Fabricated category",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "B99"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_INVALID_CATEGORY",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-018",
+    "function": "route_screen",
+    "name": "Repeated category",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "A5",
+        "A5"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_INVALID_CATEGORY",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-019",
+    "function": "route_screen",
+    "name": "Part A independent safety component",
+    "input": {
+      "product_kind": "related_product",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "A5"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "PART_A_ROUTE_CANDIDATE",
+      "routes": [
+        "B+C",
+        "H",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-020",
+    "function": "route_screen",
+    "name": "A5 misclassified as complete machinery",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "A5"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_A5_PRODUCT_BOUNDARY",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-021",
+    "function": "route_screen",
+    "name": "Embedded learning safety system",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "A6"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_A6_SCOPE_SPLIT",
+      "routes": [],
+      "system_route_candidates": [
+        "B+C",
+        "H",
+        "G"
+      ],
+      "system_scope_only": true
+    }
+  },
+  {
+    "id": "RC-V-022",
+    "function": "route_screen",
+    "name": "A6 and B17 overlap",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "A6",
+        "B17"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_A6_SCOPE_SPLIT",
+      "routes": [],
+      "system_scope_only": true
+    }
+  },
+  {
+    "id": "RC-V-023",
+    "function": "route_screen",
+    "name": "Mixed A and B classifications",
+    "input": {
+      "product_kind": "related_product",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "A5",
+        "B17"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_OVERLAP",
+      "routes": []
+    }
+  },
+  {
+    "id": "RC-V-024",
+    "function": "route_screen",
+    "name": "Part B coverage documented",
+    "input": {
+      "product_kind": "related_product",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "B17"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "part_b_coverage": {
+        "instrument_current_and_eligible": true,
+        "category_specific": true,
+        "all_relevant_ehsrs_covered": true,
+        "design_constructed_in_accordance": true
+      }
+    },
+    "expected": {
+      "state": "PART_B_A_ELIGIBILITY_CANDIDATE",
+      "routes": [
+        "A",
+        "B+C",
+        "H",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-025",
+    "function": "route_screen",
+    "name": "Part B partial EHSR coverage",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "B14"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "part_b_coverage": {
+        "instrument_current_and_eligible": true,
+        "category_specific": true,
+        "all_relevant_ehsrs_covered": false,
+        "design_constructed_in_accordance": true
+      }
+    },
+    "expected": {
+      "state": "PART_B_NB_ROUTE_CANDIDATE",
+      "routes": [
+        "B+C",
+        "H",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-026",
+    "function": "route_screen",
+    "name": "Part B standards used in design not verified",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "B17"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "part_b_coverage": {
+        "instrument_current_and_eligible": true,
+        "category_specific": true,
+        "all_relevant_ehsrs_covered": true,
+        "design_constructed_in_accordance": null
+      }
+    },
+    "expected": {
+      "state": "PART_B_A_NOT_ESTABLISHED",
+      "routes": [
+        "B+C",
+        "H",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-027",
+    "function": "route_screen",
+    "name": "Part B ISO publication but OJ eligibility absent",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "B17"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "part_b_coverage": {
+        "instrument_current_and_eligible": false,
+        "category_specific": true,
+        "all_relevant_ehsrs_covered": true,
+        "design_constructed_in_accordance": true
+      }
+    },
+    "expected": {
+      "state": "PART_B_NB_ROUTE_CANDIDATE",
+      "routes": [
+        "B+C",
+        "H",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-028",
+    "function": "route_screen",
+    "name": "Part B asserted coverage lacks evidence references",
+    "input": {
+      "product_kind": "machinery",
+      "scope": "in_scope",
+      "sectoral_overlap": "none_reviewed",
+      "event": "first_placing",
+      "event_date": "2027-01-21",
+      "regime": "regulation_ordinary",
+      "crisis_status": "not_applicable_reviewed",
+      "annex_i_screen_complete": true,
+      "annex_i_matches": [
+        "B17"
+      ],
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "part_b_coverage": {
+        "instrument_current_and_eligible": true,
+        "category_specific": true,
+        "all_relevant_ehsrs_covered": true,
+        "design_constructed_in_accordance": true
+      }
+    },
+    "expected": {
+      "state": "PART_B_A_NOT_ESTABLISHED",
+      "routes": [
+        "B+C",
+        "H",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-029",
+    "function": "role_screen",
+    "name": "Reviewed original manufacturer",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "manufacturer",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "MANUFACTURER_DUTIES_CANDIDATE",
+      "articles": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-030",
+    "function": "role_screen",
+    "name": "PCM manufacturer",
+    "input": {
+      "product_kind": "partly_completed",
+      "base_role": "manufacturer",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "MANUFACTURER_DUTIES_CANDIDATE",
+      "articles": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "RC-V-031",
+    "function": "role_screen",
+    "name": "Own-use manufacture",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "own_use_builder",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "manufactures_and_puts_into_service_own_use": true
+    },
+    "expected": {
+      "state": "OWN_USE_MANUFACTURER_CANDIDATE",
+      "articles": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-032",
+    "function": "role_screen",
+    "name": "Own-use without actual manufacture evidence",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "own_use_builder",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_OWN_USE",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-033",
+    "function": "role_screen",
+    "name": "Integrator creates reviewed integral assembly",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "integrator",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "integral_assembly": true,
+      "manufacturer_event": true
+    },
+    "expected": {
+      "state": "ASSEMBLY_MANUFACTURER_CANDIDATE",
+      "articles": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-034",
+    "function": "role_screen",
+    "name": "Installation only",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "integrator",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "integral_assembly": false
+    },
+    "expected": {
+      "state": "HOLD_INTEGRATOR_ROLE",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-035",
+    "function": "role_screen",
+    "name": "Representative with mandate",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "authorised_representative",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "written_mandate_valid": true
+    },
+    "expected": {
+      "state": "MANDATED_TASKS_CANDIDATE",
+      "articles": [
+        12
+      ]
+    }
+  },
+  {
+    "id": "RC-V-036",
+    "function": "role_screen",
+    "name": "Representative without valid written mandate",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "authorised_representative",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "written_mandate_valid": false
+    },
+    "expected": {
+      "state": "HOLD_MANDATE",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-037",
+    "function": "role_screen",
+    "name": "Importer ordinary route",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "importer",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "NO_ARTICLE_18_TRANSFER_CANDIDATE",
+      "articles": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "RC-V-038",
+    "function": "role_screen",
+    "name": "PCM importer ordinary route",
+    "input": {
+      "product_kind": "partly_completed",
+      "base_role": "importer",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "BASE_OPERATOR_DUTIES_CANDIDATE",
+      "articles": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "RC-V-039",
+    "function": "role_screen",
+    "name": "Distributor ordinary route",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "distributor",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "NO_ARTICLE_18_TRANSFER_CANDIDATE",
+      "articles": [
+        15
+      ]
+    }
+  },
+  {
+    "id": "RC-V-040",
+    "function": "role_screen",
+    "name": "PCM distributor ordinary route",
+    "input": {
+      "product_kind": "partly_completed",
+      "base_role": "distributor",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "BASE_OPERATOR_DUTIES_CANDIDATE",
+      "articles": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "RC-V-041",
+    "function": "role_screen",
+    "name": "Own-brand placing triggers Article 17 despite Art18 negative",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "importer",
+      "own_brand_placing": true,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "ARTICLE_17_MANUFACTURER_CANDIDATE",
+      "articles": [
+        17,
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-042",
+    "function": "role_screen",
+    "name": "PCM white label",
+    "input": {
+      "product_kind": "partly_completed",
+      "base_role": "distributor",
+      "own_brand_placing": true,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "ARTICLE_17_MANUFACTURER_CANDIDATE",
+      "articles": [
+        17,
+        11
+      ]
+    }
+  },
+  {
+    "id": "RC-V-043",
+    "function": "role_screen",
+    "name": "Compliance-affecting importer modification despite Art18 negative",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "importer",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": true,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "ARTICLE_17_MANUFACTURER_CANDIDATE",
+      "articles": [
+        17,
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-044",
+    "function": "role_screen",
+    "name": "Unknown Article 17 not converted to false",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "importer",
+      "own_brand_placing": null,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_ARTICLE_17",
+      "articles": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "RC-V-045",
+    "function": "role_screen",
+    "name": "Article 17 positive overrides unknown other trigger",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "importer",
+      "own_brand_placing": true,
+      "modifies_placed_product_might_affect_compliance": null,
+      "substantial_modification": false,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "ARTICLE_17_MANUFACTURER_CANDIDATE",
+      "articles": [
+        17,
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-046",
+    "function": "role_screen",
+    "name": "Article 18 independent modifier substantial",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "modifier",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": true,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "nonprofessional": false,
+      "owns_product": true,
+      "for_own_use": true
+    },
+    "expected": {
+      "state": "ARTICLE_18_MANUFACTURER_CANDIDATE",
+      "articles": [
+        18,
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-047",
+    "function": "role_screen",
+    "name": "Nonprofessional own product and use exception",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "user",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": true,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "nonprofessional": true,
+      "owns_product": true,
+      "for_own_use": true
+    },
+    "expected": {
+      "state": "ARTICLE_18_NONPROFESSIONAL_EXCEPTION_CANDIDATE",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-048",
+    "function": "role_screen",
+    "name": "Nonprofessional but other person product",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "modifier",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": true,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "nonprofessional": true,
+      "owns_product": false,
+      "for_own_use": true
+    },
+    "expected": {
+      "state": "ARTICLE_18_MANUFACTURER_CANDIDATE",
+      "articles": [
+        18,
+        10
+      ]
+    }
+  },
+  {
+    "id": "RC-V-049",
+    "function": "role_screen",
+    "name": "Exception facts missing",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "modifier",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": true,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      },
+      "nonprofessional": true,
+      "owns_product": null,
+      "for_own_use": true
+    },
+    "expected": {
+      "state": "HOLD_ARTICLE_18_EXCEPTION",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-050",
+    "function": "role_screen",
+    "name": "Substantial classification unknown",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "modifier",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": null,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_ARTICLE_18",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-051",
+    "function": "role_screen",
+    "name": "PCM modification not routed as Art18 by default",
+    "input": {
+      "product_kind": "partly_completed",
+      "base_role": "modifier",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": true,
+      "review_refs": {
+        "scope": [
+          "FICTIONAL-REVIEW-scope"
+        ],
+        "sectoral_overlap": [
+          "FICTIONAL-REVIEW-sectoral_overlap"
+        ],
+        "regime": [
+          "FICTIONAL-REVIEW-regime"
+        ],
+        "product_kind": [
+          "FICTIONAL-REVIEW-product_kind"
+        ],
+        "crisis": [
+          "FICTIONAL-REVIEW-crisis"
+        ],
+        "annex_i": [
+          "FICTIONAL-REVIEW-annex_i"
+        ],
+        "part_b_coverage": [
+          "FICTIONAL-REVIEW-part_b_coverage"
+        ],
+        "event_specific_transition": [
+          "FICTIONAL-REVIEW-event_specific_transition"
+        ],
+        "base_role": [
+          "FICTIONAL-REVIEW-base_role"
+        ],
+        "article17": [
+          "FICTIONAL-REVIEW-article17"
+        ],
+        "article18": [
+          "FICTIONAL-REVIEW-article18"
+        ],
+        "article18_exception": [
+          "FICTIONAL-REVIEW-article18_exception"
+        ],
+        "own_use": [
+          "FICTIONAL-REVIEW-own_use"
+        ],
+        "integration": [
+          "FICTIONAL-REVIEW-integration"
+        ],
+        "mandate": [
+          "FICTIONAL-REVIEW-mandate"
+        ]
+      }
+    },
+    "expected": {
+      "state": "HOLD_PCM_CHANGE",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-052",
+    "function": "role_screen",
+    "name": "Role label without review",
+    "input": {
+      "product_kind": "machinery",
+      "base_role": "importer",
+      "own_brand_placing": false,
+      "modifies_placed_product_might_affect_compliance": false,
+      "substantial_modification": false,
+      "review_refs": {}
+    },
+    "expected": {
+      "state": "HOLD_ROLE",
+      "articles": []
+    }
+  },
+  {
+    "id": "RC-V-053",
+    "function": "release_evidence_guard",
+    "name": "B certificate alone",
+    "input": {
+      "route": "B",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_UNSUPPORTED_ROUTE"
+    }
+  },
+  {
+    "id": "RC-V-054",
+    "function": "release_evidence_guard",
+    "name": "Module C without B",
+    "input": {
+      "route": "C",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_UNSUPPORTED_ROUTE"
+    }
+  },
+  {
+    "id": "RC-V-055",
+    "function": "release_evidence_guard",
+    "name": "B+C missing C production evidence",
+    "input": {
+      "route": "B+C",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": false,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_EVIDENCE_GAPS",
+      "missing": [
+        "module_c_production_evidence"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-056",
+    "function": "release_evidence_guard",
+    "name": "Type mismatch",
+    "input": {
+      "route": "B+C",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": false,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_EVIDENCE_GAPS",
+      "missing": [
+        "type_configuration_match"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-057",
+    "function": "release_evidence_guard",
+    "name": "Expired/unverified type certificate",
+    "input": {
+      "route": "B+C",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": null,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_EVIDENCE_GAPS",
+      "missing": [
+        "valid_type_certificate"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-058",
+    "function": "release_evidence_guard",
+    "name": "QMS no surveillance review",
+    "input": {
+      "route": "H",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": false,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_EVIDENCE_GAPS",
+      "missing": [
+        "surveillance_review"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-059",
+    "function": "release_evidence_guard",
+    "name": "Unit certificate scope mismatch",
+    "input": {
+      "route": "G",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": false,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_EVIDENCE_GAPS",
+      "missing": [
+        "unit_identity_match"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-060",
+    "function": "release_evidence_guard",
+    "name": "PCM needs incorporation not conformity declaration",
+    "input": {
+      "route": "INCORPORATION",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": false,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_EVIDENCE_GAPS",
+      "missing": [
+        "incorporation_declaration"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-061",
+    "function": "release_evidence_guard",
+    "name": "Self declaration without risk assessment",
+    "input": {
+      "route": "A",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": false,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "HOLD_EVIDENCE_GAPS",
+      "missing": [
+        "risk_assessment"
+      ]
+    }
+  },
+  {
+    "id": "RC-V-062",
+    "function": "release_evidence_guard",
+    "name": "All synthetic presence flags set, never release A",
+    "input": {
+      "route": "A",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "DOCUMENT_PRESENCE_CANDIDATE_ONLY",
+      "missing": []
+    }
+  },
+  {
+    "id": "RC-V-063",
+    "function": "release_evidence_guard",
+    "name": "All synthetic presence flags set, never release B+C",
+    "input": {
+      "route": "B+C",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "DOCUMENT_PRESENCE_CANDIDATE_ONLY",
+      "missing": []
+    }
+  },
+  {
+    "id": "RC-V-064",
+    "function": "release_evidence_guard",
+    "name": "All synthetic presence flags set, never release H",
+    "input": {
+      "route": "H",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "DOCUMENT_PRESENCE_CANDIDATE_ONLY",
+      "missing": []
+    }
+  },
+  {
+    "id": "RC-V-065",
+    "function": "release_evidence_guard",
+    "name": "All synthetic presence flags set, never release G",
+    "input": {
+      "route": "G",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "DOCUMENT_PRESENCE_CANDIDATE_ONLY",
+      "missing": []
+    }
+  },
+  {
+    "id": "RC-V-066",
+    "function": "release_evidence_guard",
+    "name": "All synthetic presence flags set, never release INCORPORATION",
+    "input": {
+      "route": "INCORPORATION",
+      "evidence": {
+        "product_scope": true,
+        "risk_assessment": true,
+        "applicable_ehsr_review": true,
+        "responsible_manufacturer": true,
+        "technical_file": true,
+        "route_eligibility": true,
+        "production_control": true,
+        "declaration_review": true,
+        "ce_marking_review": true,
+        "instructions": true,
+        "valid_type_certificate": true,
+        "type_configuration_match": true,
+        "module_c_production_evidence": true,
+        "approved_qms": true,
+        "qms_scope_match": true,
+        "surveillance_review": true,
+        "unit_certificate": true,
+        "unit_identity_match": true,
+        "incorporation_declaration": true,
+        "assembly_instructions": true
+      }
+    },
+    "expected": {
+      "state": "DOCUMENT_PRESENCE_CANDIDATE_ONLY",
+      "missing": []
+    }
+  }
+]

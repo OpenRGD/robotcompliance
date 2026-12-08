@@ -1,0 +1,347 @@
+[
+  {
+    "id": "RC-MOD-001",
+    "module": "A",
+    "participant": "manufacturer",
+    "topic": "Assessment and file",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VI(1)-(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Annex IV A file and reviewed risk/requirement decisions",
+    "negative_or_gap": "Self-declaration without technical assessment",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-002",
+    "module": "A",
+    "participant": "manufacturer",
+    "topic": "Production continuity",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VI(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Monitoring against technical file and applicable requirements",
+    "negative_or_gap": "Prototype test assumed to represent all units",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-003",
+    "module": "A",
+    "participant": "manufacturer",
+    "topic": "CE and declaration",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VI(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Per-unit marking and model declaration with retention",
+    "negative_or_gap": "CE before demonstration",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-004",
+    "module": "A",
+    "participant": "authorised_representative",
+    "topic": "Mandated tasks",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VI(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Point 4 tasks expressly specified in mandate",
+    "negative_or_gap": "Delegate technical file creation",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-005",
+    "module": "B",
+    "participant": "manufacturer_notified_body",
+    "topic": "Type and application",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VII(1)-(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "One body, representative specimen(s), file and application scope",
+    "negative_or_gap": "Same application lodged with multiple bodies",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-006",
+    "module": "B",
+    "participant": "notified_body",
+    "topic": "Examination and evaluation",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VII(4)-(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Design assessment, sample trace, test records and evaluation report",
+    "negative_or_gap": "Check only existence of component certificates",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-007",
+    "module": "B",
+    "participant": "notified_body",
+    "topic": "Certificate decision",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VII(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Type identity, scope, conditions and issue/expiry dates or reasoned refusal",
+    "negative_or_gap": "Certificate without type/version match",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-008",
+    "module": "B",
+    "participant": "manufacturer_notified_body",
+    "topic": "Change and certificate review",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VII(7.1)-(7.4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Change log, state-of-art review, approvals and renewal calendar",
+    "negative_or_gap": "Assume approved type survives arbitrary update",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-009",
+    "module": "B",
+    "participant": "manufacturer",
+    "topic": "Renewal application window",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VII(7.4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Date between twelve and six months before expiry for expiry-based renewal",
+    "negative_or_gap": "Wait until expiry",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-010",
+    "module": "B",
+    "participant": "manufacturer_notified_body",
+    "topic": "Certificate custody",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VII(8)-(9)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Retention records with separate authority/body and manufacturer anchors",
+    "negative_or_gap": "Apply one retention clock to all parties",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-011",
+    "module": "B",
+    "participant": "authorised_representative",
+    "topic": "Mandated tasks",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VII(10)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Point 3 and 7.2, 7.4, 9 expressly mandated",
+    "negative_or_gap": "Assume unlimited delegation",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-012",
+    "module": "C",
+    "participant": "manufacturer",
+    "topic": "Production conforms to approved type",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VIII(1)-(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Valid certificate, production and configuration correspondence",
+    "negative_or_gap": "Module B alone treated as release route",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-013",
+    "module": "C",
+    "participant": "manufacturer",
+    "topic": "CE and declaration",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex VIII(3)-(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Per-unit marking and model declaration; mandate if used",
+    "negative_or_gap": "Different configuration marketed under type certificate",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-014",
+    "module": "H",
+    "participant": "manufacturer_notified_body",
+    "topic": "Quality system approval",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IX(1)-(3.1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Assessment application and technical documentation per category",
+    "negative_or_gap": "Unrelated ISO quality certificate assumed equivalent",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-015",
+    "module": "H",
+    "participant": "manufacturer_notified_body",
+    "topic": "Design and production quality",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IX(3.2)-(3.4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Approved QMS, relevant audit competence, policies and records",
+    "negative_or_gap": "Paper procedure without operation evidence",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-016",
+    "module": "H",
+    "participant": "manufacturer_notified_body",
+    "topic": "QMS change control",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IX(3.5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Notice and reasoned body decision or reassessment",
+    "negative_or_gap": "Unreviewed change to approved system",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-017",
+    "module": "H",
+    "participant": "notified_body",
+    "topic": "Surveillance",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IX(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Access, periodic audits and possible unexpected visits/testing",
+    "negative_or_gap": "One approval treated as permanent absence of surveillance",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-018",
+    "module": "H",
+    "participant": "manufacturer",
+    "topic": "CE, declaration and custody",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IX(5)-(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Marking, declaration and required records retained",
+    "negative_or_gap": "No record of approvals and surveillance",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-019",
+    "module": "H",
+    "participant": "notified_body_authorised_representative",
+    "topic": "Decisions and mandate",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IX(7)-(8)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Notification records and expressly delegated tasks",
+    "negative_or_gap": "Unsupported extension of notification scope",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-020",
+    "module": "G",
+    "participant": "manufacturer",
+    "topic": "Unit-specific file",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex X(1)-(2.1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Risk and technical file bound to exact unit and body application",
+    "negative_or_gap": "Re-use unrelated unit file",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-021",
+    "module": "G",
+    "participant": "manufacturer",
+    "topic": "Manufacturing control",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex X(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Production evidence for assessed unit",
+    "negative_or_gap": "No manufacturing control",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-022",
+    "module": "G",
+    "participant": "notified_body",
+    "topic": "Unit verification",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex X(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Appropriate examination/tests and unit certificate",
+    "negative_or_gap": "One prototype certificate treated as blanket fleet approval",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-MOD-023",
+    "module": "G",
+    "participant": "manufacturer_authorised_representative",
+    "topic": "CE, declaration and custody",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex X(5)-(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Unit marking, declaration, document retention, mandate as applicable",
+    "negative_or_gap": "Unauthorized declaration issuance",
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  }
+]

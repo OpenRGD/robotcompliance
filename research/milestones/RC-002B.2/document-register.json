@@ -1,0 +1,1526 @@
+[
+  {
+    "id": "RC-DOC-001",
+    "document_class": "technical_file_complete",
+    "topic": "Product and use baseline",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(a)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Versioned product boundary, intended tasks and environment",
+    "negative_or_gap": "Generic family description without configuration",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-002",
+    "document_class": "technical_file_complete",
+    "topic": "Risk procedure",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(b)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Risk assessment revision and methodology",
+    "negative_or_gap": "Untraceable risk table",
+    "ehsr_reference_prefixes": [
+      "B",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-010",
+      "RC-EHSR-011",
+      "RC-EHSR-012",
+      "RC-EHSR-013",
+      "RC-EHSR-014",
+      "RC-EHSR-015",
+      "RC-EHSR-016",
+      "RC-EHSR-D001",
+      "RC-EHSR-D002",
+      "RC-EHSR-D003",
+      "RC-EHSR-D004",
+      "RC-EHSR-D005",
+      "RC-EHSR-D006",
+      "RC-EHSR-D007",
+      "RC-EHSR-D008",
+      "RC-EHSR-D009",
+      "RC-EHSR-D010"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-003",
+    "document_class": "technical_file_complete",
+    "topic": "Applicable requirements",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(b)(i)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Per-requirement applicability decisions and rationale",
+    "negative_or_gap": "Unknown silently mapped to not applicable",
+    "ehsr_reference_prefixes": [
+      "B",
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-010",
+      "RC-EHSR-011",
+      "RC-EHSR-012",
+      "RC-EHSR-013",
+      "RC-EHSR-014",
+      "RC-EHSR-015",
+      "RC-EHSR-D001",
+      "RC-EHSR-D002",
+      "RC-EHSR-D003"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-004",
+    "document_class": "technical_file_complete",
+    "topic": "Measures and residual risk",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(b)(ii)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Hazard-to-control-to-evidence chain and residual risk register",
+    "negative_or_gap": "Risk closed without test or rationale",
+    "ehsr_reference_prefixes": [
+      "1.1.2",
+      "1.7.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-016",
+      "RC-EHSR-073",
+      "RC-EHSR-D004",
+      "RC-EHSR-D005",
+      "RC-EHSR-D006",
+      "RC-EHSR-D007",
+      "RC-EHSR-D008",
+      "RC-EHSR-D009",
+      "RC-EHSR-D010"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-005",
+    "document_class": "technical_file_complete",
+    "topic": "Design artifacts",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(c)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Mechanical, electrical, control and manufacturing configuration drawings",
+    "negative_or_gap": "Unversioned CAD snapshot",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-006",
+    "document_class": "technical_file_complete",
+    "topic": "Design explanation",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(d)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Functional architecture and operating principles",
+    "negative_or_gap": "Diagrams without interpretation",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-007",
+    "document_class": "technical_file_complete",
+    "topic": "Applied standards and common specifications",
+    "condition": "When applied",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(e)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Edition, OJ/implementing act, scope, restrictions and applied clauses",
+    "negative_or_gap": "ISO publication treated as OJ citation",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-008",
+    "document_class": "technical_file_complete",
+    "topic": "Alternative technical specifications",
+    "condition": "No or partial harmonised/common-spec use",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(f)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Requirement-specific rationale and alternative specification evidence",
+    "negative_or_gap": "Assume alternative automatically creates presumption",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-009",
+    "document_class": "technical_file_complete",
+    "topic": "Verification reports",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(g)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Configuration-bound calculations, test protocols, inspections and observations",
+    "negative_or_gap": "Unattributed PASS score",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-010",
+    "document_class": "technical_file_complete",
+    "topic": "Production controls",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(h)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Manufacturing control and design-conformity records",
+    "negative_or_gap": "Single prototype test used for series output",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-011",
+    "document_class": "technical_file_complete",
+    "topic": "User information",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(i)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Model-bound instructions and Annex III information",
+    "negative_or_gap": "Instructions refer to different firmware",
+    "ehsr_reference_prefixes": [
+      "1.7.1",
+      "1.7.2",
+      "1.7.3",
+      "1.7.4",
+      "1.7.5"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-070",
+      "RC-EHSR-071",
+      "RC-EHSR-072",
+      "RC-EHSR-073",
+      "RC-EHSR-074",
+      "RC-EHSR-075",
+      "RC-EHSR-076",
+      "RC-EHSR-077",
+      "RC-EHSR-078",
+      "RC-EHSR-D054",
+      "RC-EHSR-D055",
+      "RC-EHSR-D056",
+      "RC-EHSR-D057",
+      "RC-EHSR-D058",
+      "RC-EHSR-D059",
+      "RC-EHSR-D060",
+      "RC-EHSR-D061",
+      "RC-EHSR-D062",
+      "RC-EHSR-D063"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-012",
+    "document_class": "technical_file_complete",
+    "topic": "Incorporated quasi-machinery",
+    "condition": "Where appropriate",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(j)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Upstream incorporation declarations and assembly instructions",
+    "negative_or_gap": "Supplier declaration mistaken for final assessment",
+    "ehsr_reference_prefixes": [
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-013",
+    "document_class": "technical_file_complete",
+    "topic": "Incorporated products",
+    "condition": "Where appropriate",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(k)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Applicable upstream declarations with product/version identities",
+    "negative_or_gap": "Component CE assumed to cover integrated product",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-014",
+    "document_class": "technical_file_complete",
+    "topic": "Series measures",
+    "condition": "Series production",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(l)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Change and release gates, production verification plan",
+    "negative_or_gap": "No re-evaluation after manufacturing change",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-015",
+    "document_class": "technical_file_complete",
+    "topic": "Safety software authority access",
+    "condition": "Relevant necessary reasoned competent authority request",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(m)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Controlled retrieval of installed safety software or logic and request audit",
+    "negative_or_gap": "Public source-code publication assumed mandatory",
+    "ehsr_reference_prefixes": [
+      "1.1.9",
+      "1.2.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-023",
+      "RC-EHSR-024",
+      "RC-EHSR-D014",
+      "RC-EHSR-D015",
+      "RC-EHSR-D016",
+      "RC-EHSR-D017",
+      "RC-EHSR-D018",
+      "RC-EHSR-D019",
+      "RC-EHSR-D020",
+      "RC-EHSR-D021",
+      "RC-EHSR-D022",
+      "RC-EHSR-D023",
+      "RC-EHSR-D024",
+      "RC-EHSR-D025",
+      "RC-EHSR-D026",
+      "RC-EHSR-D027",
+      "RC-EHSR-D028",
+      "RC-EHSR-D029",
+      "RC-EHSR-D030",
+      "RC-EHSR-D031",
+      "RC-EHSR-D032",
+      "RC-EHSR-D033",
+      "RC-EHSR-D034",
+      "RC-EHSR-D035"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-016",
+    "document_class": "technical_file_complete",
+    "topic": "Sensor-controlled safety operations",
+    "condition": "Sensor-fed, remotely-driven or autonomous product with safety operations controlled by sensor data, where appropriate",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(n)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "System capabilities, limits, data provenance, development and validation description",
+    "negative_or_gap": "Generic AI benchmark substituted for safety-specific validation",
+    "ehsr_reference_prefixes": [
+      "1.1.9",
+      "1.2.1",
+      "3.2.4",
+      "3.3.3"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-023",
+      "RC-EHSR-024",
+      "RC-EHSR-104",
+      "RC-EHSR-108",
+      "RC-EHSR-D014",
+      "RC-EHSR-D015",
+      "RC-EHSR-D016",
+      "RC-EHSR-D017",
+      "RC-EHSR-D018",
+      "RC-EHSR-D019",
+      "RC-EHSR-D020",
+      "RC-EHSR-D021",
+      "RC-EHSR-D022",
+      "RC-EHSR-D023",
+      "RC-EHSR-D024",
+      "RC-EHSR-D025",
+      "RC-EHSR-D026",
+      "RC-EHSR-D027",
+      "RC-EHSR-D028",
+      "RC-EHSR-D029",
+      "RC-EHSR-D030",
+      "RC-EHSR-D031",
+      "RC-EHSR-D032",
+      "RC-EHSR-D033",
+      "RC-EHSR-D034",
+      "RC-EHSR-D035",
+      "RC-EHSR-D064",
+      "RC-EHSR-D065",
+      "RC-EHSR-D066",
+      "RC-EHSR-D067",
+      "RC-EHSR-D068",
+      "RC-EHSR-D072",
+      "RC-EHSR-D073",
+      "RC-EHSR-D074",
+      "RC-EHSR-D075",
+      "RC-EHSR-D076"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-017",
+    "document_class": "technical_file_complete",
+    "topic": "Assembly and service tests",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV A(o)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Component, fitting and system tests for safe assembly and commissioning",
+    "negative_or_gap": "Tested component but untested relevant interaction",
+    "ehsr_reference_prefixes": [
+      "1.1.2",
+      "1.3.1",
+      "1.3.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-016",
+      "RC-EHSR-033",
+      "RC-EHSR-034",
+      "RC-EHSR-D004",
+      "RC-EHSR-D005",
+      "RC-EHSR-D006",
+      "RC-EHSR-D007",
+      "RC-EHSR-D008",
+      "RC-EHSR-D009",
+      "RC-EHSR-D010"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-018",
+    "document_class": "technical_file_pcm",
+    "topic": "Incorporation purpose",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(a)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Boundary, intended function and integration interfaces",
+    "negative_or_gap": "Advertised standalone use conflicts with classification",
+    "ehsr_reference_prefixes": [
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-019",
+    "document_class": "technical_file_pcm",
+    "topic": "Risk procedure",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(b)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Relevant risk assessment including incorporation dependencies",
+    "negative_or_gap": "Downstream integration used to excuse relevant hazard",
+    "ehsr_reference_prefixes": [
+      "B",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-010",
+      "RC-EHSR-011",
+      "RC-EHSR-012",
+      "RC-EHSR-013",
+      "RC-EHSR-014",
+      "RC-EHSR-015",
+      "RC-EHSR-016",
+      "RC-EHSR-D001",
+      "RC-EHSR-D002",
+      "RC-EHSR-D003",
+      "RC-EHSR-D004",
+      "RC-EHSR-D005",
+      "RC-EHSR-D006",
+      "RC-EHSR-D007",
+      "RC-EHSR-D008",
+      "RC-EHSR-D009",
+      "RC-EHSR-D010"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-020",
+    "document_class": "technical_file_pcm",
+    "topic": "Relevant requirements",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(b)(i)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Relevant EHSR matrix, separate integration-dependent items",
+    "negative_or_gap": "Exclude all requirements indiscriminately",
+    "ehsr_reference_prefixes": [
+      "B",
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-010",
+      "RC-EHSR-011",
+      "RC-EHSR-012",
+      "RC-EHSR-013",
+      "RC-EHSR-014",
+      "RC-EHSR-015",
+      "RC-EHSR-D001",
+      "RC-EHSR-D002",
+      "RC-EHSR-D003"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-021",
+    "document_class": "technical_file_pcm",
+    "topic": "Risk measures",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(b)(ii)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Measures and residual risks linked to assembly constraints",
+    "negative_or_gap": "Residual risk not communicated",
+    "ehsr_reference_prefixes": [
+      "1.1.2",
+      "1.7.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-016",
+      "RC-EHSR-073",
+      "RC-EHSR-D004",
+      "RC-EHSR-D005",
+      "RC-EHSR-D006",
+      "RC-EHSR-D007",
+      "RC-EHSR-D008",
+      "RC-EHSR-D009",
+      "RC-EHSR-D010"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-022",
+    "document_class": "technical_file_pcm",
+    "topic": "Design artifacts",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(c)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Versioned drawings and circuit/interface descriptions",
+    "negative_or_gap": "Unknown revision",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-023",
+    "document_class": "technical_file_pcm",
+    "topic": "Design explanation",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(d)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Functional and interface descriptions",
+    "negative_or_gap": "Undocumented assumptions",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-024",
+    "document_class": "technical_file_pcm",
+    "topic": "Applied standards and common specifications",
+    "condition": "When applied",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(e)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Edition and applied parts with citation scope",
+    "negative_or_gap": "Standard title alone",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-025",
+    "document_class": "technical_file_pcm",
+    "topic": "Alternative specifications",
+    "condition": "No or partial harmonised/common-spec use",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(f)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Requirement-specific technical justification",
+    "negative_or_gap": "Automatic presumption from private specification",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-026",
+    "document_class": "technical_file_pcm",
+    "topic": "Verification reports",
+    "condition": "Relevant EHSRs",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(g)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Component-level tests and design evidence",
+    "negative_or_gap": "Test results outside specified integration envelope",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-027",
+    "document_class": "technical_file_pcm",
+    "topic": "Production controls",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(h)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Manufacturing verification against design",
+    "negative_or_gap": "Uncontrolled component substitution",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-028",
+    "document_class": "technical_file_pcm",
+    "topic": "Assembly instructions",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(i)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Annex XI versioned assembly instructions",
+    "negative_or_gap": "Final machine operating instructions substituted",
+    "ehsr_reference_prefixes": [
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-029",
+    "document_class": "technical_file_pcm",
+    "topic": "Series measures",
+    "condition": "Series production",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(j)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Production and configuration continuity plan",
+    "negative_or_gap": "No integration-limit change review",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-030",
+    "document_class": "technical_file_pcm",
+    "topic": "Safety software authority access",
+    "condition": "Relevant necessary reasoned competent authority request",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(k)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Controlled access and disclosure log",
+    "negative_or_gap": "Public code assumed mandatory",
+    "ehsr_reference_prefixes": [
+      "1.1.9",
+      "1.2.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-023",
+      "RC-EHSR-024",
+      "RC-EHSR-D014",
+      "RC-EHSR-D015",
+      "RC-EHSR-D016",
+      "RC-EHSR-D017",
+      "RC-EHSR-D018",
+      "RC-EHSR-D019",
+      "RC-EHSR-D020",
+      "RC-EHSR-D021",
+      "RC-EHSR-D022",
+      "RC-EHSR-D023",
+      "RC-EHSR-D024",
+      "RC-EHSR-D025",
+      "RC-EHSR-D026",
+      "RC-EHSR-D027",
+      "RC-EHSR-D028",
+      "RC-EHSR-D029",
+      "RC-EHSR-D030",
+      "RC-EHSR-D031",
+      "RC-EHSR-D032",
+      "RC-EHSR-D033",
+      "RC-EHSR-D034",
+      "RC-EHSR-D035"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-031",
+    "document_class": "technical_file_pcm",
+    "topic": "Sensor-controlled safety operations",
+    "condition": "Sensor-fed, remotely-driven or autonomous PCM with safety operations controlled by sensor data, where appropriate",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(l)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "System capabilities, limitations, data, development and validation description",
+    "negative_or_gap": "Generic model card without integration limits",
+    "ehsr_reference_prefixes": [
+      "1.1.9",
+      "1.2.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-023",
+      "RC-EHSR-024",
+      "RC-EHSR-D014",
+      "RC-EHSR-D015",
+      "RC-EHSR-D016",
+      "RC-EHSR-D017",
+      "RC-EHSR-D018",
+      "RC-EHSR-D019",
+      "RC-EHSR-D020",
+      "RC-EHSR-D021",
+      "RC-EHSR-D022",
+      "RC-EHSR-D023",
+      "RC-EHSR-D024",
+      "RC-EHSR-D025",
+      "RC-EHSR-D026",
+      "RC-EHSR-D027",
+      "RC-EHSR-D028",
+      "RC-EHSR-D029",
+      "RC-EHSR-D030",
+      "RC-EHSR-D031",
+      "RC-EHSR-D032",
+      "RC-EHSR-D033",
+      "RC-EHSR-D034",
+      "RC-EHSR-D035"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-032",
+    "document_class": "technical_file_pcm",
+    "topic": "Incorporation safety tests",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex IV B(m)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Component/fitting evidence within integration constraints",
+    "negative_or_gap": "Final system safety asserted from component tests",
+    "ehsr_reference_prefixes": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015",
+      "RC-EHSR-016",
+      "RC-EHSR-D004",
+      "RC-EHSR-D005",
+      "RC-EHSR-D006",
+      "RC-EHSR-D007",
+      "RC-EHSR-D008",
+      "RC-EHSR-D009",
+      "RC-EHSR-D010"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-033",
+    "document_class": "declaration_complete",
+    "topic": "Product identity",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Model/type/batch/serial or substantially modified identity",
+    "negative_or_gap": "Ambiguous family scope",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-034",
+    "document_class": "declaration_complete",
+    "topic": "Responsible entity",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Manufacturer and representative details when applicable",
+    "negative_or_gap": "Incorrect legal signatory",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-035",
+    "document_class": "declaration_complete",
+    "topic": "Installation address",
+    "condition": "Specified permanent lifting installation assembled at site",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Site record and condition",
+    "negative_or_gap": "Applied to all robots without relevance",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-036",
+    "document_class": "declaration_complete",
+    "topic": "Responsibility",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Manufacturer responsibility statement",
+    "negative_or_gap": "Portal assumed issuer",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-037",
+    "document_class": "declaration_complete",
+    "topic": "Traceable object",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Object identification with image if needed",
+    "negative_or_gap": "No configuration link",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-038",
+    "document_class": "declaration_complete",
+    "topic": "Applicable Union acts",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Reviewed applicable legal acts and publication references",
+    "negative_or_gap": "Machinery alone assumed exhaustive",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-039",
+    "document_class": "declaration_complete",
+    "topic": "Technical references",
+    "condition": "As applied",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(7)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Edition, OJ publication date/common specification date or other technical references; partial scope",
+    "negative_or_gap": "False blanket harmonisation claim",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-040",
+    "document_class": "declaration_complete",
+    "topic": "Notified body and assessment",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(8)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Body number, module and certificate/approval references",
+    "negative_or_gap": "Generic certificate not tied to module",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-041",
+    "document_class": "declaration_complete",
+    "topic": "Module A",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(9)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Recorded lawful module A selection",
+    "negative_or_gap": "Part B without full coverage",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-042",
+    "document_class": "declaration_complete",
+    "topic": "Signing details",
+    "condition": "Complete product",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V A(10)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Authorized signature, place/date, identity/function and additional information",
+    "negative_or_gap": "Unsigned generated declaration",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-043",
+    "document_class": "declaration_pcm",
+    "topic": "Product identity",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Exact model and batch/serial",
+    "negative_or_gap": "Complete machine identifier substituted",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-044",
+    "document_class": "declaration_pcm",
+    "topic": "Responsible entity",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(2)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Manufacturer and representative as applicable",
+    "negative_or_gap": "Unknown legal entity",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-045",
+    "document_class": "declaration_pcm",
+    "topic": "Responsibility",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Manufacturer responsibility statement",
+    "negative_or_gap": "Integrator presumed responsible for component declaration",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-046",
+    "document_class": "declaration_pcm",
+    "topic": "Traceable object",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(4)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Object identity and image if necessary",
+    "negative_or_gap": "No integration scope",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-047",
+    "document_class": "declaration_pcm",
+    "topic": "Applied and fulfilled requirements",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(5)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Reviewed EHSRs and IV B file; other legislation if applicable",
+    "negative_or_gap": "Claim entire final machine conforms",
+    "ehsr_reference_prefixes": [
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-048",
+    "document_class": "declaration_pcm",
+    "topic": "Technical references",
+    "condition": "As applied",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(6)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Dated references and partial scope",
+    "negative_or_gap": "Non-applicable standards listed",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-049",
+    "document_class": "declaration_pcm",
+    "topic": "Authority information undertaking",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(7)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Reasoned request response process and method respecting IP",
+    "negative_or_gap": "Unconditional public release promise",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-050",
+    "document_class": "declaration_pcm",
+    "topic": "No service before final conformity",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(8)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Statement and incorporation boundary",
+    "negative_or_gap": "Declaration treated as permission to operate final machine",
+    "ehsr_reference_prefixes": [
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-051",
+    "document_class": "declaration_pcm",
+    "topic": "Signing details",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex V B(9)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Place/date, authorized signatory and function",
+    "negative_or_gap": "Unsigned generated template",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-052",
+    "document_class": "assembly_instructions",
+    "topic": "Safe incorporation conditions",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(1)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Interface and installation envelope",
+    "negative_or_gap": "No constraints on final assembly",
+    "ehsr_reference_prefixes": [
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-053",
+    "document_class": "assembly_instructions",
+    "topic": "General description",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(a)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Model-specific component description",
+    "negative_or_gap": "Generic catalogue",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-054",
+    "document_class": "assembly_instructions",
+    "topic": "Integration and service diagrams",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(b)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Interface drawings, service procedures and functional checks",
+    "negative_or_gap": "No electrical/control interfaces",
+    "ehsr_reference_prefixes": [
+      "1.6.1",
+      "1.6.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-065",
+      "RC-EHSR-066"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-055",
+    "document_class": "assembly_instructions",
+    "topic": "Misuse warnings",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(c)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Experience-based misuse and constraints",
+    "negative_or_gap": "Foreseeable misuse ignored",
+    "ehsr_reference_prefixes": [
+      "1.1.2"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-016",
+      "RC-EHSR-D004",
+      "RC-EHSR-D005",
+      "RC-EHSR-D006",
+      "RC-EHSR-D007",
+      "RC-EHSR-D008",
+      "RC-EHSR-D009",
+      "RC-EHSR-D010"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-056",
+    "document_class": "assembly_instructions",
+    "topic": "Installation and connection",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(d)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Mounting and connection specifications",
+    "negative_or_gap": "No attachment ratings",
+    "ehsr_reference_prefixes": [
+      "1.3.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-033"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-057",
+    "document_class": "assembly_instructions",
+    "topic": "Noise and vibration",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(e)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Integration effect on emissions",
+    "negative_or_gap": "Assume final system reduces all noise",
+    "ehsr_reference_prefixes": [
+      "1.5.8",
+      "1.5.9"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-056",
+      "RC-EHSR-057"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-058",
+    "document_class": "assembly_instructions",
+    "topic": "Relevant EHSRs",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(f)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Mapped relevant requirements",
+    "negative_or_gap": "No links to risk file",
+    "ehsr_reference_prefixes": [
+      "1.1.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-015"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-059",
+    "document_class": "assembly_instructions",
+    "topic": "Tool characteristics",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(g)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Compatible tools and constraints",
+    "negative_or_gap": "Unbounded tool choice",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-060",
+    "document_class": "assembly_instructions",
+    "topic": "Stability conditions",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(h)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Envelope for transport, assembly, testing and breakdown",
+    "negative_or_gap": "Operating stability assumed during lifting",
+    "ehsr_reference_prefixes": [
+      "1.3.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-033"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-061",
+    "document_class": "assembly_instructions",
+    "topic": "Handling and storage",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(i)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Mass and safe handling instructions",
+    "negative_or_gap": "No component mass for frequent separate transport",
+    "ehsr_reference_prefixes": [
+      "1.1.5"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-019"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-062",
+    "document_class": "assembly_instructions",
+    "topic": "Accident and breakdown",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(j)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Recovery and safe unblock procedures",
+    "negative_or_gap": "Restart before risk review",
+    "ehsr_reference_prefixes": [
+      "1.6.1",
+      "1.2.4"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-027",
+      "RC-EHSR-028",
+      "RC-EHSR-029",
+      "RC-EHSR-030",
+      "RC-EHSR-065",
+      "RC-EHSR-D041",
+      "RC-EHSR-D042",
+      "RC-EHSR-D043"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-063",
+    "document_class": "assembly_instructions",
+    "topic": "Adjustment and maintenance",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(k)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Preventive maintenance and adjustment plan",
+    "negative_or_gap": "Unspecified intervals",
+    "ehsr_reference_prefixes": [
+      "1.6.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-065"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-064",
+    "document_class": "assembly_instructions",
+    "topic": "Safe maintenance",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(l)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Protective measures and safe adjustment procedure",
+    "negative_or_gap": "No stored-energy risk analysis",
+    "ehsr_reference_prefixes": [
+      "1.6.1",
+      "1.6.3"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-065",
+      "RC-EHSR-067",
+      "RC-EHSR-D051",
+      "RC-EHSR-D052",
+      "RC-EHSR-D053"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-065",
+    "document_class": "assembly_instructions",
+    "topic": "Safety-relevant spare parts",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(m)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Spare-part specification and replacement constraints",
+    "negative_or_gap": "Arbitrary substitute",
+    "ehsr_reference_prefixes": [
+      "1.6.1"
+    ],
+    "linked_ehsr_ids": [
+      "RC-EHSR-065"
+    ],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-066",
+    "document_class": "assembly_instructions",
+    "topic": "Model and instruction version",
+    "condition": "Where applicable",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2)(n)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Version-to-model relationship",
+    "negative_or_gap": "Latest link overwrites prior revision",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-067",
+    "document_class": "assembly_instructions",
+    "topic": "Sector-specific downstream information",
+    "condition": "Intended for machinery covered by Annex III chapters 2-6",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(2), closing paragraph",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Relevant chapter-specific information handoff",
+    "negative_or_gap": "General manual lacks relevant lifting/mobility details",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  },
+  {
+    "id": "RC-DOC-068",
+    "document_class": "assembly_instructions",
+    "topic": "Declaration linkage",
+    "condition": "Partly completed machinery",
+    "source": {
+      "source_id": "S02",
+      "locator": "Annex XI(3)",
+      "working_text": "02023R1230-20260727"
+    },
+    "candidate_evidence": "Declaration or permitted internet address/machine-readable code",
+    "negative_or_gap": "Dead reference",
+    "ehsr_reference_prefixes": [],
+    "linked_ehsr_ids": [],
+    "review_state": "candidate",
+    "product_result": "not_assessed"
+  }
+]

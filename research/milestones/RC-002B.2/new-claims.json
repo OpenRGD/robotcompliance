@@ -1,0 +1,258 @@
+[
+  {
+    "id": "RC-C-064",
+    "kind": "interpretation",
+    "statement": "Integration into an integral functional assembly can create a new manufacturer-level responsibility; integrator is not by itself a defined economic-operator role.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 3(1)(d),(18); Article 10"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Not every installation creates a new machinery assembly; human classification and applicable law review required.",
+    "applicability_condition": "Establish actual arrangement, common purpose, control, market/service event and responsible entity.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-065",
+    "kind": "legal_fact",
+    "statement": "The written mandate cannot transfer the design/construction duties under Articles 10(1) and 11(1) or drafting of Annex IV technical documentation.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 12(1)-(2)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Other tasks depend on the mandate and relevant module; responsibility is not erased.",
+    "applicability_condition": "A manufacturer appoints an authorised representative.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-066",
+    "kind": "legal_fact",
+    "statement": "Digital user instructions have a lifetime and minimum online availability requirement, and a purchase-time paper request must be fulfilled free within one month.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 10(7)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Separate the paper safety information rule for foreseeable non-professional use; market language and model correspondence still required.",
+    "applicability_condition": "Manufacturer uses digital instructions; paper request at purchase.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-067",
+    "kind": "legal_fact",
+    "statement": "Digital assembly instructions and digital incorporation declarations have a minimum online availability period of ten years from placement.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 11(7)-(8)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not apply Article 10 lifetime rule indiscriminately to Article 11; paper request rule still applies.",
+    "applicability_condition": "Partly completed machinery and digital delivery.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-068",
+    "kind": "legal_fact",
+    "statement": "Importers retain the relevant declaration copy and ensure the corresponding technical file can be made available to authorities.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 13(8); Article 14(7)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not conflate file availability with public disclosure or assume all distributors hold full files.",
+    "applicability_condition": "Importer of complete/related product or partly completed machinery, respectively.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-069",
+    "kind": "legal_fact",
+    "statement": "Distribution entails an independent hold obligation and corrective-action and risk-notification duties under the stated conditions.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 15(3)-(5); Article 16(3)-(5)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Exact recipients and corrective actions depend on product and event.",
+    "applicability_condition": "Distributor with reason to believe non-conformity or relevant risk.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-070",
+    "kind": "interpretation",
+    "statement": "The Article 17 compliance-affecting change test for importers/distributors must be screened separately from the Article 18 substantial modification test.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 17; Article 18; Article 3(16)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No negative Article 18 result establishes that Article 17 is negative; no automatic role clearance.",
+    "applicability_condition": "An actor imports/distributes, changes a placed product, or performs a possible substantial modification.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-071",
+    "kind": "legal_fact",
+    "statement": "The respective EU declarations must be updated and translated as required; their issuance carries manufacturer responsibility.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 21(2)-(4); Article 22(2)-(4)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "The complete-product single declaration rule and incorporation multi-act wording must remain distinct.",
+    "applicability_condition": "Applicable declaration path and Member State language rules.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-072",
+    "kind": "legal_fact",
+    "statement": "Commission common specifications can support a bounded presumption of conformity; replacement and scope must be tracked.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 20(3),(6)-(7)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Private specifications alone do not qualify; no current act or coverage verified here.",
+    "applicability_condition": "Relevant applicable implementing act or part and demonstrated conformity.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-073",
+    "kind": "legal_fact",
+    "statement": "The cybersecurity presumption is limited to the specified requirements in Annex III and to coverage of the eligible certificate or statement.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Article 20(9)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Not blanket cybersecurity or whole-product conformity.",
+    "applicability_condition": "Applicable OJ-referenced scheme under Regulation 2019/881.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-074",
+    "kind": "legal_fact",
+    "statement": "Safety software or programming logic access and sensor-controlled safety-operation documentation are separately conditioned evidence classes.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex IV A(m)-(n); Annex IV B(k)-(l); Articles 10(3),11(3)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "No universal publication of code, data or models is required by these points.",
+    "applicability_condition": "Relevant necessary reasoned authority request; specified sensor-fed/remote/autonomous safety operations, where appropriate.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-075",
+    "kind": "legal_fact",
+    "statement": "Incorporation documentation does not authorize service of the final machinery before its conformity is declared.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex V B(8); Annex XI"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Other legislation may independently require marking; not a conclusion on the final machine.",
+    "applicability_condition": "Partly completed machinery intended for incorporation.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-076",
+    "kind": "legal_fact",
+    "statement": "Module B certificates have a maximum five-year validity; relevant type/file modifications require additional approval and expiry-based renewal has a defined application window.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex VII 6.1,7.2,7.4"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Do not apply the window automatically to other modules or legacy certificates.",
+    "applicability_condition": "Module B certificate and applicable change or expiry review.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-077",
+    "kind": "legal_fact",
+    "statement": "Module B body and manufacturer certificate retention use different event anchors; Module C requires manufacturer declaration custody.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex VII(8)-(9); Annex VIII(3.2)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Distinguish five years after certificate expiry for body and at least ten years after placement/service for manufacturer.",
+    "applicability_condition": "Module B+C pathway.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-078",
+    "kind": "interpretation",
+    "statement": "Approved quality-system surveillance and unit-specific verification require different evidence scopes and should not be represented as interchangeable certificates.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Annex IX(3)-(6); Annex X(2)-(5)"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "Not a rule selecting a module by production volume; actual route and body scope require review.",
+    "applicability_condition": "Module H or G selected under applicable Article 25 route.",
+    "applicability_date": "2027-01-20"
+  },
+  {
+    "id": "RC-C-079",
+    "kind": "research_hypothesis",
+    "statement": "Role- and event-bound evidence routing may reduce omitted duties and wrongful reuse of declarations across supply-chain handoffs compared with a product-only checklist.",
+    "sources": [
+      {
+        "source_id": "S02",
+        "locator": "Articles 10-19,25; Annexes IV-V,XI"
+      }
+    ],
+    "as_of": "2026-12-07",
+    "review_state": "candidate",
+    "limitations": "H-RC-03, untested; no claim of legal or operational conformity.",
+    "applicability_condition": "Fictional blinded classification tasks and documented independent legal review.",
+    "applicability_date": null
+  }
+]

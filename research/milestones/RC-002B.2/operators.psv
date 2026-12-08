@@ -1,0 +1,65 @@
+# locator|role|phase|topic|condition|candidate evidence|negative or gap|prior claim ids
+10(1)|manufacturer_complete|design|EHSR responsibility|Complete machinery or related product in scope|Signed risk assessment and design baseline|Unresolved hazards hidden by CE label|014,036,049
+10(2)|manufacturer_complete|pre_market_service|Technical file and assessment|Before placing or first intended use|File IV A and recorded Article 25 route; declaration and CE only after demonstrated compliance|Certificate alone substituted for complete file|014,020,032
+10(3)|manufacturer_complete|retention|Authority availability|After placement or first service|Retention ledger for technical file and declaration; reasoned authority request workflow for relevant code or logic|Ten years measured from design freeze|015,046
+10(4)|manufacturer_complete|production_post_market|Series continuity and monitoring|Series production; risk-based sample tests and complaint registers where appropriate|Change control, production checks, sample and complaint review|Approved prototype assumed representative forever|016
+10(5)|manufacturer_complete|pre_market_service|Product identity|Marking, with statutory fallback if size or nature prevents it|Product designation, year, model, series/type and available serial/batch identity|Marketing name alone|017
+10(6)|manufacturer_complete|pre_market_service|Manufacturer contact|Product or permitted fallback|Responsible entity and accessible postal/digital contact|Unreachable supplier|017
+10(7)|manufacturer_complete|pre_market_service|Use instructions|Applicable Annex III information and destination languages|Model-bound instructions and access verification|Wrong software version or unreadable local language|018,019
+10(7)(a)-(c)|manufacturer_complete|retention|Digital instruction access|If digital instructions are used|Access marking, offline printable/downloadable copy, lifetime and minimum period tracking|QR code to unavailable page|018
+10(7), paper paragraphs|manufacturer_complete|delivery|Paper safety information|Request at purchase or intended/foreseeable non-professional use as specified|Request log; paper essential safety information when required|Digital-only warnings for foreseeable non-professional users|018,019
+10(8)|manufacturer_complete|delivery|Declaration access|Physical accompanying declaration or permitted digital reference|Model/version link and durable declaration availability|Certificate link instead of declaration|020
+10(9)|manufacturer_complete|post_market|Correction and risk notification|Reason to believe non-conformity; additional immediate notification where risk|Incident classification, correction/withdrawal/recall, authority records|Waiting for complaint escalation after known risk|021
+10(10)|manufacturer_complete|authority_request|Cooperation|Reasoned request and requested risk elimination actions|Scoped document transfer and action records|Refusal based solely on proprietary status|021
+11(1)|manufacturer_pcm|design|Relevant EHSRs|Partly completed machinery before placement|Relevant requirement coverage and unresolved incorporation dependencies|Every EHSR indiscriminately marked inapplicable|022,049
+11(2)|manufacturer_pcm|pre_market|Incorporation technical file|Before placement; relevant requirements demonstrated|Annex IV B and declaration of incorporation|Article 25 Module A substituted for incorporation|022
+11(3)|manufacturer_pcm|retention|Authority availability|After placement|Retention ledger for file and incorporation declaration; relevant code request workflow|Retention anchored to sale contract date without event proof|022,046
+11(4)|manufacturer_pcm|production|Series continuity|Partly completed machinery made in series|Change review and production controls|No revision of integration constraints after redesign|022
+11(5)|manufacturer_pcm|pre_market|Identity|Partly completed machinery marking or statutory fallback|Identity and construction year|No linkage to assembly instructions|022
+11(6)|manufacturer_pcm|pre_market|Contact|Manufacturer contact with permitted fallback|Postal and digital contact, required intelligibility|Only integrator contact shown|022
+11(7)|manufacturer_pcm|delivery|Assembly instructions|Annex XI instructions in appropriate language|Versioned integration manual|Generic complete-machine user manual instead|022
+11(7)(a)-(c)|manufacturer_pcm|retention|Digital assembly instructions|If supplied digitally|Access marking, offline printable/downloadable file and online retention|Login-only transient download|022
+11(7), paper paragraph|manufacturer_pcm|delivery|Paper assembly instructions|Integrator requests paper at purchase|Request and free fulfillment within one month|Charge for required copy|022
+11(8)|manufacturer_pcm|delivery|Incorporation declaration access|Accompanying declaration or permitted digital reference|Annex V B and reference in assembly instructions if digital|CE declaration for final machine|022
+11(9)|manufacturer_pcm|post_market|Corrective response|Reason to believe non-conformity; notify authorities where relevant risk|Corrective/withdrawal/recall and notification log|Downstream integration used to excuse known hazard|022
+11(10)|manufacturer_pcm|authority_request|Authority cooperation|Reasoned request and requested risk reduction|Document response and actions|No access to integration file|022
+12(1)|authorised_representative|appointment|Written mandate and exclusions|Manufacturer elects to appoint Union representative|Signed mandate excluding design/construction and drafting technical documentation|Representative purports to replace manufacturer obligations|023
+12(2)(a)|authorised_representative|retention|Document availability|Minimum mandate task|Document custody and placement date|Mandate omits custody|023
+12(2)(b)|authorised_representative|authority_request|Document response|Reasoned authority request|Request and response ledger|Representative provides unrelated model file|023
+12(2)(c)|authorised_representative|authority_request|Risk cooperation|Authority requests action|Action tracking|Mandate excludes minimum cooperation|023
+13(1)|importer_complete|pre_market|Conforming products only|First Union placing from third country|Supplier and product review|Border clearance treated as conformity|024
+13(2)|importer_complete|pre_market|Manufacturer checks and hold|Before placement; reason to believe non-conformity triggers hold and risk notification as specified|Assessment route, IV A existence, CE, documents, identity and contact checks|CE photo accepted despite missing file assurance|024
+13(3)|importer_complete|pre_market|Importer identity|Product or permitted fallback|Importer postal and digital contact|Manufacturer contact only|024
+13(4)|importer_complete|delivery|Instruction availability|Accompanying Article 10(7) information|Localized delivery checklist|Missing applicable paper safety information|024,019
+13(5)|importer_complete|custody|Transport and storage|While responsible for product|Packaging and condition controls|Transport damages protection devices|024
+13(6)|importer_complete|post_market|Risk-based monitoring|Where appropriate considering product risk|Sample tests, investigations, registers as needed and distributor communications|Known complaint trends ignored|024
+13(7)|importer_complete|post_market|Corrective response|Reason to believe non-conformity; immediate risk notification where applicable|Corrective actions, withdrawal or recall record|Keep shipping suspected products|024
+13(8)|importer_complete|retention|Declaration and access to file|After placement; relevant code on necessary reasoned request|Declaration copy and enforceable access process for file|No means to obtain file from foreign manufacturer|024,046
+13(9)|importer_complete|authority_request|Authority cooperation|Reasoned request and requested risk actions|Response in intelligible language and action ledger|Supplier refusal accepted without follow-up|024
+14(1)|importer_pcm|pre_market|Conforming quasi-machinery only|First Union placing from third country|Incorporation product review|Partly completed label assumed enough|024
+14(2)|importer_pcm|pre_market|Incorporation file and hold|Before placement; non-conformity and risk conditions|IV B existence, required documents, identity and manufacturer contact checks|Demand complete machine CE under machinery law rather than correct documents|024,022
+14(3)|importer_pcm|pre_market|Importer identity|Product or permitted fallback|Postal/digital contact intelligible to integrator and authority|Contact absent|024
+14(4)|importer_pcm|delivery|Assembly instructions|Article 11(7) information|Localized incorporation instructions|No incorporation manual|024,022
+14(5)|importer_pcm|custody|Transport and storage|While responsible|Protection and condition checks|Damaged interfaces|024
+14(6)|importer_pcm|post_market|Corrective response|Reason to believe non-conformity; notify risk as specified|Correction/withdrawal/recall ledger|No downstream action|024
+14(7)|importer_pcm|retention|Incorporation declaration and file access|After placement|Declaration copy and IV B retrieval arrangement|Only supplier invoice retained|024
+14(8)|importer_pcm|authority_request|Authority cooperation|Reasoned request and requested risk action|Response and follow-up|Inaccessible documentation|024
+15(1)|distributor_complete|pre_supply|Due care|Making available|Supplier and product due-care procedure|Distributor relies only on advertising|025
+15(2)|distributor_complete|pre_supply|CE and documents|Before making available|CE, declaration, instructions/language, manufacturer and importer markings|Wrong product declaration|025
+15(3)|distributor_complete|pre_supply|Hold and notification|Reason to believe non-conformity; notify manufacturer or importer and authority where risk|Sales hold and notification evidence|Sell while conformity unresolved|025
+15(4)|distributor_complete|custody|Storage and transport|While responsible|Condition controls|Damaged safety components|025
+15(5)|distributor_complete|post_market|Ensure correction|Reason to believe non-conformity; risk notification|Corrective-action coordination and verification|Recall notice ignored|025
+15(6)|distributor_complete|authority_request|Cooperation|Reasoned request and requested risk actions|Information provision and action tracking|No traceable supplier|025,029
+16(1)|distributor_pcm|pre_supply|Due care|Making available|Supplier review for incorporation route|Resale without checks|025
+16(2)|distributor_pcm|pre_supply|Incorporation documentation|Before making available|Declaration, assembly instructions/language, manufacturer and importer details|CE demanded instead of incorporation declaration|025,022
+16(3)|distributor_pcm|pre_supply|Hold and notification|Reason to believe non-conformity; notify where relevant risk|Sales hold, supplier/authority notices|Ignore risk due to unfinished product|025
+16(4)|distributor_pcm|custody|Storage and transport|While responsible|Condition control|Damage compromising relevant EHSRs|025
+16(5)|distributor_pcm|post_market|Ensure correction|Reason to believe non-conformity; notify where risk|Correction/withdrawal/recall coordination|No corrective follow-through|025
+16(6)|distributor_pcm|authority_request|Cooperation|Reasoned request and requested risk actions|Information response and action log|No accessible information|025,029
+17, own name/trademark|importer_distributor_escalation|role_change|Own-brand placement|Importer/distributor places in own name or trademark|Branding, product placement and role reassessment|Treat white-label robot as ordinary distribution|026
+17, modification|importer_distributor_escalation|role_change|Compliance-affecting change|Importer/distributor modifies placed product such that compliance might be affected|Change record and role reassessment independently of Art. 18|Require Art. 3(16) test before applying Art. 17|026,027
+18, first paragraph|substantial_modifier|role_change|Manufacturer obligations and assembly scope|Substantial modification under Art. 3(16)|Before/after risk assessment; affected product or demonstrated limited assembly scope|Whole-assembly exclusion without risk analysis|027,028
+18, second paragraph|substantial_modifier|pre_market_service|Assessment after substantial modification|Manufacturer obligations apply|Article 25 route and revised product documentation|Retain old declaration without reassessment|028,032
+18, third paragraph|nonprofessional_own_use_modifier|role_change|Narrow exception|Non-professional modifies own machinery for own use|Evidence of all three conditions|Extend exception to business or original own-use manufacture|028,011
+19(1)|economic_operator|traceability|Identify supply-chain parties|Authority request|Upstream/downstream economic operator links|Only direct consumer list kept; upstream unknown|029
+19(2)|economic_operator|retention|Supply-chain record period|Supply or receipt event|Event-linked retention minimum|Use production date instead|029

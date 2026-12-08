@@ -1,0 +1,5545 @@
+[
+  {
+    "ehsr_id": "RC-EHSR-001",
+    "locator": "Annex III Part A(a)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-002",
+    "locator": "Annex III Part A(b)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-003",
+    "locator": "Annex III Part A(c)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-004",
+    "locator": "Annex III Part A(d)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-005",
+    "locator": "Annex III Part A(e)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-006",
+    "locator": "Annex III Part A(f)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-007",
+    "locator": "Annex III Part A(g)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-008",
+    "locator": "Annex III Part A(h)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-009",
+    "locator": "Annex III Part A(i)",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-010",
+    "locator": "Annex III Part B.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-011",
+    "locator": "Annex III Part B.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-012",
+    "locator": "Annex III Part B.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-013",
+    "locator": "Annex III Part B.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-014",
+    "locator": "Annex III Part B.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-015",
+    "locator": "Annex III section 1.1.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-012",
+      "RC-DOC-018",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-028",
+      "RC-DOC-032",
+      "RC-DOC-047",
+      "RC-DOC-050",
+      "RC-DOC-052",
+      "RC-DOC-058"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-012",
+      "RC-DOC-018",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-028",
+      "RC-DOC-032",
+      "RC-DOC-047",
+      "RC-DOC-050",
+      "RC-DOC-052",
+      "RC-DOC-058"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-016",
+    "locator": "Annex III section 1.1.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-017",
+    "locator": "Annex III section 1.1.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-018",
+    "locator": "Annex III section 1.1.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-019",
+    "locator": "Annex III section 1.1.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-061"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-061"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-020",
+    "locator": "Annex III section 1.1.6",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-021",
+    "locator": "Annex III section 1.1.7",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-022",
+    "locator": "Annex III section 1.1.8",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-023",
+    "locator": "Annex III section 1.1.9",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-024",
+    "locator": "Annex III section 1.2.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-025",
+    "locator": "Annex III section 1.2.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-026",
+    "locator": "Annex III section 1.2.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-027",
+    "locator": "Annex III section 1.2.4.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-062"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-062"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-028",
+    "locator": "Annex III section 1.2.4.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-062"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-062"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-029",
+    "locator": "Annex III section 1.2.4.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-062"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-062"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-030",
+    "locator": "Annex III section 1.2.4.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-062"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-062"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-031",
+    "locator": "Annex III section 1.2.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-032",
+    "locator": "Annex III section 1.2.6",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-033",
+    "locator": "Annex III section 1.3.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-056",
+      "RC-DOC-060"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-017",
+      "RC-DOC-056",
+      "RC-DOC-060"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-034",
+    "locator": "Annex III section 1.3.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-017"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-035",
+    "locator": "Annex III section 1.3.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-036",
+    "locator": "Annex III section 1.3.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-037",
+    "locator": "Annex III section 1.3.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-038",
+    "locator": "Annex III section 1.3.6",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-039",
+    "locator": "Annex III section 1.3.7",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-040",
+    "locator": "Annex III section 1.3.8",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-041",
+    "locator": "Annex III section 1.3.8.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-042",
+    "locator": "Annex III section 1.3.8.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-043",
+    "locator": "Annex III section 1.3.9",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-044",
+    "locator": "Annex III section 1.4.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-045",
+    "locator": "Annex III section 1.4.2.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-046",
+    "locator": "Annex III section 1.4.2.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-047",
+    "locator": "Annex III section 1.4.2.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-048",
+    "locator": "Annex III section 1.4.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-049",
+    "locator": "Annex III section 1.5.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-050",
+    "locator": "Annex III section 1.5.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-051",
+    "locator": "Annex III section 1.5.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-052",
+    "locator": "Annex III section 1.5.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-053",
+    "locator": "Annex III section 1.5.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-054",
+    "locator": "Annex III section 1.5.6",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-055",
+    "locator": "Annex III section 1.5.7",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-056",
+    "locator": "Annex III section 1.5.8",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-057"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-057"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-057",
+    "locator": "Annex III section 1.5.9",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-057"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-057"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-058",
+    "locator": "Annex III section 1.5.10",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-059",
+    "locator": "Annex III section 1.5.11",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-060",
+    "locator": "Annex III section 1.5.12",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-061",
+    "locator": "Annex III section 1.5.13",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-062",
+    "locator": "Annex III section 1.5.14",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-063",
+    "locator": "Annex III section 1.5.15",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-064",
+    "locator": "Annex III section 1.5.16",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-065",
+    "locator": "Annex III section 1.6.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-054",
+      "RC-DOC-062",
+      "RC-DOC-063",
+      "RC-DOC-064",
+      "RC-DOC-065"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-054",
+      "RC-DOC-062",
+      "RC-DOC-063",
+      "RC-DOC-064",
+      "RC-DOC-065"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-066",
+    "locator": "Annex III section 1.6.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-054"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-054"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-067",
+    "locator": "Annex III section 1.6.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-064"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-064"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-068",
+    "locator": "Annex III section 1.6.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-069",
+    "locator": "Annex III section 1.6.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-070",
+    "locator": "Annex III section 1.7.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-071",
+    "locator": "Annex III section 1.7.1.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-072",
+    "locator": "Annex III section 1.7.1.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-073",
+    "locator": "Annex III section 1.7.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-004",
+      "RC-DOC-011",
+      "RC-DOC-021"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-074",
+    "locator": "Annex III section 1.7.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-075",
+    "locator": "Annex III section 1.7.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-076",
+    "locator": "Annex III section 1.7.4.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-077",
+    "locator": "Annex III section 1.7.4.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-078",
+    "locator": "Annex III section 1.7.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-079",
+    "locator": "Annex III section 2.1.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-080",
+    "locator": "Annex III section 2.1.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-081",
+    "locator": "Annex III section 2.2.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-082",
+    "locator": "Annex III section 2.2.1.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-083",
+    "locator": "Annex III section 2.2.2.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-084",
+    "locator": "Annex III section 2.2.2.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-085",
+    "locator": "Annex III section 2.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-086",
+    "locator": "Annex III section 2.4.1",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-087",
+    "locator": "Annex III section 2.4.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-088",
+    "locator": "Annex III section 2.4.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-089",
+    "locator": "Annex III section 2.4.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-090",
+    "locator": "Annex III section 2.4.5.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-091",
+    "locator": "Annex III section 2.4.5.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-092",
+    "locator": "Annex III section 2.4.5.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-093",
+    "locator": "Annex III section 2.4.5.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-094",
+    "locator": "Annex III section 2.4.6.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-095",
+    "locator": "Annex III section 2.4.6.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-096",
+    "locator": "Annex III section 2.4.7",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-097",
+    "locator": "Annex III section 2.4.8",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-098",
+    "locator": "Annex III section 2.4.9",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-099",
+    "locator": "Annex III section 2.4.10",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-100",
+    "locator": "Annex III section 3.1.1",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-101",
+    "locator": "Annex III section 3.2.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-102",
+    "locator": "Annex III section 3.2.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-103",
+    "locator": "Annex III section 3.2.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-104",
+    "locator": "Annex III section 3.2.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-105",
+    "locator": "Annex III section 3.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-106",
+    "locator": "Annex III section 3.3.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-107",
+    "locator": "Annex III section 3.3.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-108",
+    "locator": "Annex III section 3.3.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-109",
+    "locator": "Annex III section 3.3.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-110",
+    "locator": "Annex III section 3.3.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-111",
+    "locator": "Annex III section 3.4.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-112",
+    "locator": "Annex III section 3.4.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-113",
+    "locator": "Annex III section 3.4.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-114",
+    "locator": "Annex III section 3.4.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-115",
+    "locator": "Annex III section 3.4.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-116",
+    "locator": "Annex III section 3.4.6",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-117",
+    "locator": "Annex III section 3.4.7",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-118",
+    "locator": "Annex III section 3.5.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-119",
+    "locator": "Annex III section 3.5.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-120",
+    "locator": "Annex III section 3.5.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-121",
+    "locator": "Annex III section 3.5.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-122",
+    "locator": "Annex III section 3.6.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-123",
+    "locator": "Annex III section 3.6.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-124",
+    "locator": "Annex III section 3.6.3.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-125",
+    "locator": "Annex III section 3.6.3.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-126",
+    "locator": "Annex III section 3.6.3.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-127",
+    "locator": "Annex III section 4.1.1",
+    "relationship": "context_only",
+    "operator_article_candidates": [],
+    "document_slot_candidates": [],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-128",
+    "locator": "Annex III section 4.1.2.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-129",
+    "locator": "Annex III section 4.1.2.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-130",
+    "locator": "Annex III section 4.1.2.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-131",
+    "locator": "Annex III section 4.1.2.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-132",
+    "locator": "Annex III section 4.1.2.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-133",
+    "locator": "Annex III section 4.1.2.6",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-134",
+    "locator": "Annex III section 4.1.2.7",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-135",
+    "locator": "Annex III section 4.1.2.8.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-136",
+    "locator": "Annex III section 4.1.2.8.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-137",
+    "locator": "Annex III section 4.1.2.8.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-138",
+    "locator": "Annex III section 4.1.2.8.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-139",
+    "locator": "Annex III section 4.1.2.8.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-140",
+    "locator": "Annex III section 4.1.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-141",
+    "locator": "Annex III section 4.2.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-142",
+    "locator": "Annex III section 4.2.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-143",
+    "locator": "Annex III section 4.2.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-144",
+    "locator": "Annex III section 4.3.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-145",
+    "locator": "Annex III section 4.3.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-146",
+    "locator": "Annex III section 4.3.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-147",
+    "locator": "Annex III section 4.4.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-148",
+    "locator": "Annex III section 4.4.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-149",
+    "locator": "Annex III section 5.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-150",
+    "locator": "Annex III section 5.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-151",
+    "locator": "Annex III section 5.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-152",
+    "locator": "Annex III section 5.4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-153",
+    "locator": "Annex III section 5.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-154",
+    "locator": "Annex III section 5.6",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-155",
+    "locator": "Annex III section 6.1.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-156",
+    "locator": "Annex III section 6.1.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-157",
+    "locator": "Annex III section 6.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-158",
+    "locator": "Annex III section 6.3.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-159",
+    "locator": "Annex III section 6.3.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-160",
+    "locator": "Annex III section 6.3.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-161",
+    "locator": "Annex III section 6.4.1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-162",
+    "locator": "Annex III section 6.4.2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-163",
+    "locator": "Annex III section 6.4.3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-164",
+    "locator": "Annex III section 6.5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D001",
+    "locator": "Annex III Part B.1, first subparagraph and (a)–(e)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D002",
+    "locator": "Annex III Part B.1, paragraph following (e), intended evolution",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D003",
+    "locator": "Annex III Part B.1, paragraph following (e), integral whole",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-019",
+      "RC-DOC-020"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D004",
+    "locator": "Annex III section 1.1.2, (a)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D005",
+    "locator": "Annex III section 1.1.2, (b)(i)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D006",
+    "locator": "Annex III section 1.1.2, (b)(ii)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D007",
+    "locator": "Annex III section 1.1.2, (b)(iii)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D008",
+    "locator": "Annex III section 1.1.2, (c)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D009",
+    "locator": "Annex III section 1.1.2, (d)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D010",
+    "locator": "Annex III section 1.1.2, (e)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-002",
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-002",
+      "RC-DOC-004",
+      "RC-DOC-017",
+      "RC-DOC-019",
+      "RC-DOC-021",
+      "RC-DOC-032",
+      "RC-DOC-055"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D011",
+    "locator": "Annex III section 1.1.6, (a)–(e)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D012",
+    "locator": "Annex III section 1.1.6, (f)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D013",
+    "locator": "Annex III section 1.1.6, (g)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D014",
+    "locator": "Annex III section 1.1.9, paragraph 1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D015",
+    "locator": "Annex III section 1.1.9, paragraph 2, first sentence",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D016",
+    "locator": "Annex III section 1.1.9, paragraph 2, second sentence",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D017",
+    "locator": "Annex III section 1.1.9, paragraph 3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D018",
+    "locator": "Annex III section 1.1.9, paragraph 4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D019",
+    "locator": "Annex III section 1.1.9, paragraph 5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D020",
+    "locator": "Annex III section 1.2.1, first group (a)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D021",
+    "locator": "Annex III section 1.2.1, first group (b)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D022",
+    "locator": "Annex III section 1.2.1, first group (c)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D023",
+    "locator": "Annex III section 1.2.1, first group (d)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D024",
+    "locator": "Annex III section 1.2.1, first group (e)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D025",
+    "locator": "Annex III section 1.2.1, first group (f)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D026",
+    "locator": "Annex III section 1.2.1, second group (a)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D027",
+    "locator": "Annex III section 1.2.1, second group (b)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D028",
+    "locator": "Annex III section 1.2.1, second group (c)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D029",
+    "locator": "Annex III section 1.2.1, particular attention (a)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D030",
+    "locator": "Annex III section 1.2.1, particular attention (b)–(c)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D031",
+    "locator": "Annex III section 1.2.1, particular attention (d),(f)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D032",
+    "locator": "Annex III section 1.2.1, particular attention (e)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D033",
+    "locator": "Annex III section 1.2.1, particular attention (g)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D034",
+    "locator": "Annex III section 1.2.1, particular attention (h)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D035",
+    "locator": "Annex III section 1.2.1, final paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-015",
+      "RC-DOC-016",
+      "RC-DOC-030",
+      "RC-DOC-031"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D036",
+    "locator": "Annex III section 1.2.2, (a)–(g)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D037",
+    "locator": "Annex III section 1.2.2, multiple-action control paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D038",
+    "locator": "Annex III section 1.2.2, danger zone and warning paragraphs",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D039",
+    "locator": "Annex III section 1.2.2, predetermined locations and multiple positions paragraphs",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D040",
+    "locator": "Annex III section 1.2.3, automatic-mode paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D041",
+    "locator": "Annex III section 1.2.4.3, exceptions (a)–(b)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-062"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-062"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D042",
+    "locator": "Annex III section 1.2.4.3, engagement/disengagement paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-062"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-062"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D043",
+    "locator": "Annex III section 1.2.4.3, last two paragraphs",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-062"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-062"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D044",
+    "locator": "Annex III section 1.2.5, (a)–(d) and alternative protective measures",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D045",
+    "locator": "Annex III section 1.2.6, (a)–(b)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D046",
+    "locator": "Annex III section 1.2.6, (c),(e)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D047",
+    "locator": "Annex III section 1.2.6, (d)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D048",
+    "locator": "Annex III section 1.2.6, (f)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D049",
+    "locator": "Annex III section 1.3.7, paragraphs on shared space (a)–(b)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D050",
+    "locator": "Annex III section 1.3.9, whole section",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D051",
+    "locator": "Annex III section 1.6.3, isolator paragraphs",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-064"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-064"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D052",
+    "locator": "Annex III section 1.6.3, stored energy paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-064"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-064"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D053",
+    "locator": "Annex III section 1.6.3, final paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026",
+      "RC-DOC-064"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-064"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D054",
+    "locator": "Annex III section 1.7.4.2, 1(a)–(f)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D055",
+    "locator": "Annex III section 1.7.4.2, 1(g)–(h)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D056",
+    "locator": "Annex III section 1.7.4.2, 1(i)–(k)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D057",
+    "locator": "Annex III section 1.7.4.2, 1(l)–(n)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D058",
+    "locator": "Annex III section 1.7.4.2, 1(o)–(p)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D059",
+    "locator": "Annex III section 1.7.4.2, 1(q)–(t)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D060",
+    "locator": "Annex III section 1.7.4.2, 1(u)(i)–(iii) and associated measurement paragraphs",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D061",
+    "locator": "Annex III section 1.7.4.2, 1(v)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D062",
+    "locator": "Annex III section 1.7.4.2, 1(w)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D063",
+    "locator": "Annex III section 1.7.4.2, 1(x)(i)–(iii) and final paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-011",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-011"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D064",
+    "locator": "Annex III section 3.2.4, paragraph 1",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D065",
+    "locator": "Annex III section 3.2.4, paragraph 2",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D066",
+    "locator": "Annex III section 3.2.4, paragraph 3",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D067",
+    "locator": "Annex III section 3.2.4, paragraph 4",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D068",
+    "locator": "Annex III section 3.2.4, paragraph 5",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D069",
+    "locator": "Annex III section 3.3, paragraphs on remote controls",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D070",
+    "locator": "Annex III section 3.3, final paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D071",
+    "locator": "Annex III section 3.3.2, final paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D072",
+    "locator": "Annex III section 3.3.3, first three paragraphs",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D073",
+    "locator": "Annex III section 3.3.3, remote-controlled situations (a)–(d)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D074",
+    "locator": "Annex III section 3.3.3, paragraph before autonomous alternatives",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D075",
+    "locator": "Annex III section 3.3.3, autonomous alternatives (i)–(ii)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D076",
+    "locator": "Annex III section 3.3.3, final paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-016",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [
+      "RC-DOC-016"
+    ],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D077",
+    "locator": "Annex III section 3.5.1, final paragraph",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D078",
+    "locator": "Annex III section 4.2.2, opening and (a)–(b)",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  },
+  {
+    "ehsr_id": "RC-EHSR-D079",
+    "locator": "Annex III section 6.1.2, whole section",
+    "relationship": "candidate_document_slots_if_relevant",
+    "operator_article_candidates": [
+      10,
+      11
+    ],
+    "document_slot_candidates": [
+      "RC-DOC-003",
+      "RC-DOC-004",
+      "RC-DOC-009",
+      "RC-DOC-020",
+      "RC-DOC-021",
+      "RC-DOC-026"
+    ],
+    "specific_document_slots": [],
+    "applicability": "NOT_EVALUATED",
+    "conformity": "NOT_ASSESSED",
+    "limitation": "General file links are navigation hints, not proof of relevance, document presence or requirement fulfilment. Complete and PCM paths are alternatives."
+  }
+]

@@ -1,0 +1,69 @@
+# locator|document class|topic|condition|evidence candidate|negative or gap|EHSR refs (exact locator prefixes, optional)
+IV A(a)|technical_file_complete|Product and use baseline|Complete product|Versioned product boundary, intended tasks and environment|Generic family description without configuration|
+IV A(b)|technical_file_complete|Risk procedure|Complete product|Risk assessment revision and methodology|Untraceable risk table|B,1.1.1,1.1.2
+IV A(b)(i)|technical_file_complete|Applicable requirements|Complete product|Per-requirement applicability decisions and rationale|Unknown silently mapped to not applicable|B,1.1.1
+IV A(b)(ii)|technical_file_complete|Measures and residual risk|Complete product|Hazard-to-control-to-evidence chain and residual risk register|Risk closed without test or rationale|1.1.2,1.7.2
+IV A(c)|technical_file_complete|Design artifacts|Complete product|Mechanical, electrical, control and manufacturing configuration drawings|Unversioned CAD snapshot|
+IV A(d)|technical_file_complete|Design explanation|Complete product|Functional architecture and operating principles|Diagrams without interpretation|
+IV A(e)|technical_file_complete|Applied standards and common specifications|When applied|Edition, OJ/implementing act, scope, restrictions and applied clauses|ISO publication treated as OJ citation|
+IV A(f)|technical_file_complete|Alternative technical specifications|No or partial harmonised/common-spec use|Requirement-specific rationale and alternative specification evidence|Assume alternative automatically creates presumption|
+IV A(g)|technical_file_complete|Verification reports|Complete product|Configuration-bound calculations, test protocols, inspections and observations|Unattributed PASS score|
+IV A(h)|technical_file_complete|Production controls|Complete product|Manufacturing control and design-conformity records|Single prototype test used for series output|
+IV A(i)|technical_file_complete|User information|Complete product|Model-bound instructions and Annex III information|Instructions refer to different firmware|1.7.1,1.7.2,1.7.3,1.7.4,1.7.5
+IV A(j)|technical_file_complete|Incorporated quasi-machinery|Where appropriate|Upstream incorporation declarations and assembly instructions|Supplier declaration mistaken for final assessment|1.1.1
+IV A(k)|technical_file_complete|Incorporated products|Where appropriate|Applicable upstream declarations with product/version identities|Component CE assumed to cover integrated product|
+IV A(l)|technical_file_complete|Series measures|Series production|Change and release gates, production verification plan|No re-evaluation after manufacturing change|
+IV A(m)|technical_file_complete|Safety software authority access|Relevant necessary reasoned competent authority request|Controlled retrieval of installed safety software or logic and request audit|Public source-code publication assumed mandatory|1.1.9,1.2.1
+IV A(n)|technical_file_complete|Sensor-controlled safety operations|Sensor-fed, remotely-driven or autonomous product with safety operations controlled by sensor data, where appropriate|System capabilities, limits, data provenance, development and validation description|Generic AI benchmark substituted for safety-specific validation|1.1.9,1.2.1,3.2.4,3.3.3
+IV A(o)|technical_file_complete|Assembly and service tests|Complete product|Component, fitting and system tests for safe assembly and commissioning|Tested component but untested relevant interaction|1.1.2,1.3.1,1.3.2
+IV B(a)|technical_file_pcm|Incorporation purpose|Partly completed machinery|Boundary, intended function and integration interfaces|Advertised standalone use conflicts with classification|1.1.1
+IV B(b)|technical_file_pcm|Risk procedure|Partly completed machinery|Relevant risk assessment including incorporation dependencies|Downstream integration used to excuse relevant hazard|B,1.1.1,1.1.2
+IV B(b)(i)|technical_file_pcm|Relevant requirements|Partly completed machinery|Relevant EHSR matrix, separate integration-dependent items|Exclude all requirements indiscriminately|B,1.1.1
+IV B(b)(ii)|technical_file_pcm|Risk measures|Partly completed machinery|Measures and residual risks linked to assembly constraints|Residual risk not communicated|1.1.2,1.7.2
+IV B(c)|technical_file_pcm|Design artifacts|Partly completed machinery|Versioned drawings and circuit/interface descriptions|Unknown revision|
+IV B(d)|technical_file_pcm|Design explanation|Partly completed machinery|Functional and interface descriptions|Undocumented assumptions|
+IV B(e)|technical_file_pcm|Applied standards and common specifications|When applied|Edition and applied parts with citation scope|Standard title alone|
+IV B(f)|technical_file_pcm|Alternative specifications|No or partial harmonised/common-spec use|Requirement-specific technical justification|Automatic presumption from private specification|
+IV B(g)|technical_file_pcm|Verification reports|Relevant EHSRs|Component-level tests and design evidence|Test results outside specified integration envelope|
+IV B(h)|technical_file_pcm|Production controls|Partly completed machinery|Manufacturing verification against design|Uncontrolled component substitution|
+IV B(i)|technical_file_pcm|Assembly instructions|Partly completed machinery|Annex XI versioned assembly instructions|Final machine operating instructions substituted|1.1.1
+IV B(j)|technical_file_pcm|Series measures|Series production|Production and configuration continuity plan|No integration-limit change review|
+IV B(k)|technical_file_pcm|Safety software authority access|Relevant necessary reasoned competent authority request|Controlled access and disclosure log|Public code assumed mandatory|1.1.9,1.2.1
+IV B(l)|technical_file_pcm|Sensor-controlled safety operations|Sensor-fed, remotely-driven or autonomous PCM with safety operations controlled by sensor data, where appropriate|System capabilities, limitations, data, development and validation description|Generic model card without integration limits|1.1.9,1.2.1
+IV B(m)|technical_file_pcm|Incorporation safety tests|Partly completed machinery|Component/fitting evidence within integration constraints|Final system safety asserted from component tests|1.1.1,1.1.2
+V A(1)|declaration_complete|Product identity|Complete product|Model/type/batch/serial or substantially modified identity|Ambiguous family scope|
+V A(2)|declaration_complete|Responsible entity|Complete product|Manufacturer and representative details when applicable|Incorrect legal signatory|
+V A(3)|declaration_complete|Installation address|Specified permanent lifting installation assembled at site|Site record and condition|Applied to all robots without relevance|
+V A(4)|declaration_complete|Responsibility|Complete product|Manufacturer responsibility statement|Portal assumed issuer|
+V A(5)|declaration_complete|Traceable object|Complete product|Object identification with image if needed|No configuration link|
+V A(6)|declaration_complete|Applicable Union acts|Complete product|Reviewed applicable legal acts and publication references|Machinery alone assumed exhaustive|
+V A(7)|declaration_complete|Technical references|As applied|Edition, OJ publication date/common specification date or other technical references; partial scope|False blanket harmonisation claim|
+V A(8)|declaration_complete|Notified body and assessment|Where applicable|Body number, module and certificate/approval references|Generic certificate not tied to module|
+V A(9)|declaration_complete|Module A|Where applicable|Recorded lawful module A selection|Part B without full coverage|
+V A(10)|declaration_complete|Signing details|Complete product|Authorized signature, place/date, identity/function and additional information|Unsigned generated declaration|
+V B(1)|declaration_pcm|Product identity|Partly completed machinery|Exact model and batch/serial|Complete machine identifier substituted|
+V B(2)|declaration_pcm|Responsible entity|Partly completed machinery|Manufacturer and representative as applicable|Unknown legal entity|
+V B(3)|declaration_pcm|Responsibility|Partly completed machinery|Manufacturer responsibility statement|Integrator presumed responsible for component declaration|
+V B(4)|declaration_pcm|Traceable object|Partly completed machinery|Object identity and image if necessary|No integration scope|
+V B(5)|declaration_pcm|Applied and fulfilled requirements|Partly completed machinery|Reviewed EHSRs and IV B file; other legislation if applicable|Claim entire final machine conforms|1.1.1
+V B(6)|declaration_pcm|Technical references|As applied|Dated references and partial scope|Non-applicable standards listed|
+V B(7)|declaration_pcm|Authority information undertaking|Partly completed machinery|Reasoned request response process and method respecting IP|Unconditional public release promise|
+V B(8)|declaration_pcm|No service before final conformity|Partly completed machinery|Statement and incorporation boundary|Declaration treated as permission to operate final machine|1.1.1
+V B(9)|declaration_pcm|Signing details|Partly completed machinery|Place/date, authorized signatory and function|Unsigned generated template|
+XI(1)|assembly_instructions|Safe incorporation conditions|Partly completed machinery|Interface and installation envelope|No constraints on final assembly|1.1.1
+XI(2)(a)|assembly_instructions|General description|Where applicable|Model-specific component description|Generic catalogue|
+XI(2)(b)|assembly_instructions|Integration and service diagrams|Where applicable|Interface drawings, service procedures and functional checks|No electrical/control interfaces|1.6.1,1.6.2
+XI(2)(c)|assembly_instructions|Misuse warnings|Where applicable|Experience-based misuse and constraints|Foreseeable misuse ignored|1.1.2
+XI(2)(d)|assembly_instructions|Installation and connection|Where applicable|Mounting and connection specifications|No attachment ratings|1.3.1
+XI(2)(e)|assembly_instructions|Noise and vibration|Where applicable|Integration effect on emissions|Assume final system reduces all noise|1.5.8,1.5.9
+XI(2)(f)|assembly_instructions|Relevant EHSRs|Where applicable|Mapped relevant requirements|No links to risk file|1.1.1
+XI(2)(g)|assembly_instructions|Tool characteristics|Where applicable|Compatible tools and constraints|Unbounded tool choice|
+XI(2)(h)|assembly_instructions|Stability conditions|Where applicable|Envelope for transport, assembly, testing and breakdown|Operating stability assumed during lifting|1.3.1
+XI(2)(i)|assembly_instructions|Handling and storage|Where applicable|Mass and safe handling instructions|No component mass for frequent separate transport|1.1.5
+XI(2)(j)|assembly_instructions|Accident and breakdown|Where applicable|Recovery and safe unblock procedures|Restart before risk review|1.6.1,1.2.4
+XI(2)(k)|assembly_instructions|Adjustment and maintenance|Where applicable|Preventive maintenance and adjustment plan|Unspecified intervals|1.6.1
+XI(2)(l)|assembly_instructions|Safe maintenance|Where applicable|Protective measures and safe adjustment procedure|No stored-energy risk analysis|1.6.1,1.6.3
+XI(2)(m)|assembly_instructions|Safety-relevant spare parts|Where applicable|Spare-part specification and replacement constraints|Arbitrary substitute|1.6.1
+XI(2)(n)|assembly_instructions|Model and instruction version|Where applicable|Version-to-model relationship|Latest link overwrites prior revision|
+XI(2), closing paragraph|assembly_instructions|Sector-specific downstream information|Intended for machinery covered by Annex III chapters 2-6|Relevant chapter-specific information handoff|General manual lacks relevant lifting/mobility details|
+XI(3)|assembly_instructions|Declaration linkage|Partly completed machinery|Declaration or permitted internet address/machine-readable code|Dead reference|

@@ -1,0 +1,454 @@
+{
+  "scope": "structural integrity and fictional decision tests only; no legal or operational conformity",
+  "checks": [
+    {
+      "name": "baseline hashes locked",
+      "passed": true
+    },
+    {
+      "name": "baseline ZIPs and inherited manifests intact",
+      "passed": true
+    },
+    {
+      "name": "claim schema byte-preserved across all baselines",
+      "passed": true
+    },
+    {
+      "name": "source registry byte-preserved from B.1",
+      "passed": true
+    },
+    {
+      "name": "inherited claim IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "inherited requirement IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "inherited EHSR IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "inherited scenario IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "source IDs preserved",
+      "passed": true
+    },
+    {
+      "name": "claim schema validity",
+      "passed": true
+    },
+    {
+      "name": "new claim IDs additive and unique",
+      "passed": true
+    },
+    {
+      "name": "all claim references resolve",
+      "passed": true
+    },
+    {
+      "name": "all new claims candidates",
+      "passed": true
+    },
+    {
+      "name": "hypothesis untested",
+      "passed": true
+    },
+    {
+      "name": "operator record count and unique IDs",
+      "passed": true
+    },
+    {
+      "name": "document record count and unique IDs",
+      "passed": true
+    },
+    {
+      "name": "category record count and unique IDs",
+      "passed": true
+    },
+    {
+      "name": "module record count and unique IDs",
+      "passed": true
+    },
+    {
+      "name": "retention record count and unique IDs",
+      "passed": true
+    },
+    {
+      "name": "operator articles 10-19 represented",
+      "passed": true
+    },
+    {
+      "name": "operator prior links resolve",
+      "passed": true
+    },
+    {
+      "name": "Annex I navigation categories covered",
+      "passed": true
+    },
+    {
+      "name": "all five module IDs covered",
+      "passed": true
+    },
+    {
+      "name": "document A/B letters complete",
+      "passed": true
+    },
+    {
+      "name": "declaration fields complete",
+      "passed": true
+    },
+    {
+      "name": "assembly letter fields complete",
+      "passed": true
+    },
+    {
+      "name": "source references resolve",
+      "passed": true
+    },
+    {
+      "name": "no candidate assessed",
+      "passed": true
+    },
+    {
+      "name": "document EHSR references resolve",
+      "passed": true
+    },
+    {
+      "name": "crosswalk exactly preserves EHSR universe",
+      "passed": true
+    },
+    {
+      "name": "crosswalk document slots resolve",
+      "passed": true
+    },
+    {
+      "name": "definitions context only",
+      "passed": true
+    },
+    {
+      "name": "crosswalk no automatic applicability",
+      "passed": true
+    },
+    {
+      "name": "scenario queue retained and not assessed",
+      "passed": true
+    },
+    {
+      "name": "retention clocks explicit and candidate",
+      "passed": true
+    },
+    {
+      "name": "certificate body vs manufacturer clock distinct",
+      "passed": true
+    },
+    {
+      "name": "no invented ten-year distributor file custody",
+      "passed": true
+    },
+    {
+      "name": "operator CSV parity",
+      "passed": true
+    },
+    {
+      "name": "document CSV parity",
+      "passed": true
+    },
+    {
+      "name": "vector deterministic regeneration",
+      "passed": true
+    },
+    {
+      "name": "RC-V-001 Ordinary outside Annex I after affirmative screening",
+      "passed": true
+    },
+    {
+      "name": "RC-V-002 Unknown scope",
+      "passed": true
+    },
+    {
+      "name": "RC-V-003 Claimed exclusion without review",
+      "passed": true
+    },
+    {
+      "name": "RC-V-004 Reviewed exclusion",
+      "passed": true
+    },
+    {
+      "name": "RC-V-005 Unresolved more specific law",
+      "passed": true
+    },
+    {
+      "name": "RC-V-006 Earlier event",
+      "passed": true
+    },
+    {
+      "name": "RC-V-007 Boundary date",
+      "passed": true
+    },
+    {
+      "name": "RC-V-008 Invalid date",
+      "passed": true
+    },
+    {
+      "name": "RC-V-009 Legacy product resold after threshold",
+      "passed": true
+    },
+    {
+      "name": "RC-V-010 Later supply lacks transition review",
+      "passed": true
+    },
+    {
+      "name": "RC-V-011 Unknown product class",
+      "passed": true
+    },
+    {
+      "name": "RC-V-012 Partly completed machinery placement",
+      "passed": true
+    },
+    {
+      "name": "RC-V-013 Partly completed machinery put into service alone",
+      "passed": true
+    },
+    {
+      "name": "RC-V-014 Emergency derogation not presumed",
+      "passed": true
+    },
+    {
+      "name": "RC-V-015 Unknown emergency status",
+      "passed": true
+    },
+    {
+      "name": "RC-V-016 Empty category list but no exhaustive review",
+      "passed": true
+    },
+    {
+      "name": "RC-V-017 Fabricated category",
+      "passed": true
+    },
+    {
+      "name": "RC-V-018 Repeated category",
+      "passed": true
+    },
+    {
+      "name": "RC-V-019 Part A independent safety component",
+      "passed": true
+    },
+    {
+      "name": "RC-V-020 A5 misclassified as complete machinery",
+      "passed": true
+    },
+    {
+      "name": "RC-V-021 Embedded learning safety system",
+      "passed": true
+    },
+    {
+      "name": "RC-V-022 A6 and B17 overlap",
+      "passed": true
+    },
+    {
+      "name": "RC-V-023 Mixed A and B classifications",
+      "passed": true
+    },
+    {
+      "name": "RC-V-024 Part B coverage documented",
+      "passed": true
+    },
+    {
+      "name": "RC-V-025 Part B partial EHSR coverage",
+      "passed": true
+    },
+    {
+      "name": "RC-V-026 Part B standards used in design not verified",
+      "passed": true
+    },
+    {
+      "name": "RC-V-027 Part B ISO publication but OJ eligibility absent",
+      "passed": true
+    },
+    {
+      "name": "RC-V-028 Part B asserted coverage lacks evidence references",
+      "passed": true
+    },
+    {
+      "name": "RC-V-029 Reviewed original manufacturer",
+      "passed": true
+    },
+    {
+      "name": "RC-V-030 PCM manufacturer",
+      "passed": true
+    },
+    {
+      "name": "RC-V-031 Own-use manufacture",
+      "passed": true
+    },
+    {
+      "name": "RC-V-032 Own-use without actual manufacture evidence",
+      "passed": true
+    },
+    {
+      "name": "RC-V-033 Integrator creates reviewed integral assembly",
+      "passed": true
+    },
+    {
+      "name": "RC-V-034 Installation only",
+      "passed": true
+    },
+    {
+      "name": "RC-V-035 Representative with mandate",
+      "passed": true
+    },
+    {
+      "name": "RC-V-036 Representative without valid written mandate",
+      "passed": true
+    },
+    {
+      "name": "RC-V-037 Importer ordinary route",
+      "passed": true
+    },
+    {
+      "name": "RC-V-038 PCM importer ordinary route",
+      "passed": true
+    },
+    {
+      "name": "RC-V-039 Distributor ordinary route",
+      "passed": true
+    },
+    {
+      "name": "RC-V-040 PCM distributor ordinary route",
+      "passed": true
+    },
+    {
+      "name": "RC-V-041 Own-brand placing triggers Article 17 despite Art18 negative",
+      "passed": true
+    },
+    {
+      "name": "RC-V-042 PCM white label",
+      "passed": true
+    },
+    {
+      "name": "RC-V-043 Compliance-affecting importer modification despite Art18 negative",
+      "passed": true
+    },
+    {
+      "name": "RC-V-044 Unknown Article 17 not converted to false",
+      "passed": true
+    },
+    {
+      "name": "RC-V-045 Article 17 positive overrides unknown other trigger",
+      "passed": true
+    },
+    {
+      "name": "RC-V-046 Article 18 independent modifier substantial",
+      "passed": true
+    },
+    {
+      "name": "RC-V-047 Nonprofessional own product and use exception",
+      "passed": true
+    },
+    {
+      "name": "RC-V-048 Nonprofessional but other person product",
+      "passed": true
+    },
+    {
+      "name": "RC-V-049 Exception facts missing",
+      "passed": true
+    },
+    {
+      "name": "RC-V-050 Substantial classification unknown",
+      "passed": true
+    },
+    {
+      "name": "RC-V-051 PCM modification not routed as Art18 by default",
+      "passed": true
+    },
+    {
+      "name": "RC-V-052 Role label without review",
+      "passed": true
+    },
+    {
+      "name": "RC-V-053 B certificate alone",
+      "passed": true
+    },
+    {
+      "name": "RC-V-054 Module C without B",
+      "passed": true
+    },
+    {
+      "name": "RC-V-055 B+C missing C production evidence",
+      "passed": true
+    },
+    {
+      "name": "RC-V-056 Type mismatch",
+      "passed": true
+    },
+    {
+      "name": "RC-V-057 Expired/unverified type certificate",
+      "passed": true
+    },
+    {
+      "name": "RC-V-058 QMS no surveillance review",
+      "passed": true
+    },
+    {
+      "name": "RC-V-059 Unit certificate scope mismatch",
+      "passed": true
+    },
+    {
+      "name": "RC-V-060 PCM needs incorporation not conformity declaration",
+      "passed": true
+    },
+    {
+      "name": "RC-V-061 Self declaration without risk assessment",
+      "passed": true
+    },
+    {
+      "name": "RC-V-062 All synthetic presence flags set, never release A",
+      "passed": true
+    },
+    {
+      "name": "RC-V-063 All synthetic presence flags set, never release B+C",
+      "passed": true
+    },
+    {
+      "name": "RC-V-064 All synthetic presence flags set, never release H",
+      "passed": true
+    },
+    {
+      "name": "RC-V-065 All synthetic presence flags set, never release G",
+      "passed": true
+    },
+    {
+      "name": "RC-V-066 All synthetic presence flags set, never release INCORPORATION",
+      "passed": true
+    },
+    {
+      "name": "Part B tri-state coverage invariant (162 cases)",
+      "passed": true
+    },
+    {
+      "name": "Article 17 independent threshold (54 cases)",
+      "passed": true
+    },
+    {
+      "name": "A6 scope isolation (33 cases)",
+      "passed": true
+    },
+    {
+      "name": "build summary matches observed counts",
+      "passed": true
+    },
+    {
+      "name": "manifest finalized separately after recording",
+      "passed": true
+    }
+  ],
+  "passed": 111,
+  "total": 111,
+  "decision_vectors": 66,
+  "property_cases": 249,
+  "failures": []
+}
