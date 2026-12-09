@@ -21,7 +21,7 @@ Initial scope: EU product law and relevant robotics standards metadata; jurisdic
 - Extract atomic candidate claims and separate them from interpretation and engineering proposals; preserve counterexamples and uncertainty.
 - Maintain stable IDs and append-only changes. Record conflicting interpretations rather than silently overwrite them.
 - Use synthetic scenarios before real experiments. Record hypothesis, protocol, comparison baselines, fixtures, assumptions, negative controls, metrics, environment, code version and raw results. Distinguish pilot from independent benchmark and from real-machine safety evaluation.
-- Require independent review appropriate to the claim before publication. For interdisciplinary statements, both legal and qualified engineering review are necessary. The assistant or author who generated a claim is not an independent reviewer.
+- Require independent review appropriate to the claim before publication as approved guidance or scientific findings. Candidate working materials may be publicly disclosed only under the separate public research custody policy. For interdisciplinary statements, both legal and qualified engineering review are necessary. The assistant or author who generated a claim is not an independent reviewer.
 
 ## Authority and accountability
 

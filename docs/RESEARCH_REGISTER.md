@@ -10,6 +10,7 @@ Historical milestones are preserved exactly as delivered on 7 December 2026. Imp
 | RC-002B.2 | Economic operators, documentation and routes | candidate archive |
 | RC-002B.3 | AI and changes; synthetic dependency pilot | candidate archive |
 | RC-RESEARCH-01A | Custody, governance and revalidation | local custody; remote pending |
+| RC-RESEARCH-01B | Public custody proposal and local verification | remote and disclosure approval pending |
 | RC-002B.4 | Independent review and editorial acceptance | not started; pending custody commissioning |
 
 ## Hypotheses, not findings of conformity

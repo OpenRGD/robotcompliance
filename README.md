@@ -1,8 +1,8 @@
 # European Robot Compliance — Research Corpus
 
-**RC-RESEARCH-01A · Custody baseline · 2026-12-08**
+**RC-RESEARCH-01B · Proposed public research custody · 2026-12-09**
 
-Independent research initiative for robotcompliance.eu. Not an EU institution, notified body, certification service, legal opinion or machinery safety authority. This repository is a **private research repository candidate**, not a publishing pipeline. The proposed GitHub home is `OpenRGD/robotcompliance`; the actual remote and its access controls are not yet established. No publication or deployment is authorised by a Git commit or tag.
+Independent research initiative for robotcompliance.eu. Not an EU institution, notified body, certification service, legal opinion or machinery safety authority. This repository is a **working research corpus, not reviewed compliance guidance**. All 91 imported claims remain candidates on editorial HOLD, with zero approvals. The proposed GitHub home is `OpenRGD/robotcompliance` (public); remote custody and owner approval of the exact disclosure scope are pending. Public GitHub disclosure and admission to the public portal are distinct gates. No legal approval, safety approval or deployment is authorised by a Git commit or tag. See [public custody policy](docs/PUBLIC_RESEARCH_CUSTODY.md).
 
 ## Start here
 
@@ -35,4 +35,4 @@ This verifies archive and reading-view parity, source/claim lineage, schema vali
 
 ## Citation proposal
 
-Cite the project name, milestone, record ID or relative path, source locator, repository commit SHA, and access date. For scientific results, additionally identify the exact fixture and code version. Author attribution and licences must be decided before public distribution; no new open-source or content licence is implied by this import.
+Cite the project name, milestone, record ID or relative path, source locator, repository commit SHA, and access date. For scientific results, additionally identify the exact fixture and code version. Confirm attribution and distribution rights before public disclosure. No new open-source or content licence is implied by this import.
