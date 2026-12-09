@@ -1,14 +1,16 @@
 # European Robot Compliance — Research Corpus
 
-**RC-RESEARCH-01B · Proposed public research custody · 2026-12-09**
+**RC-RESEARCH-01B · Public research custody · commissioning in progress · 2026-12-09**
 
-Independent research initiative for robotcompliance.eu. Not an EU institution, notified body, certification service, legal opinion or machinery safety authority. This repository is a **working research corpus, not reviewed compliance guidance**. All 91 imported claims remain candidates on editorial HOLD, with zero approvals. The proposed GitHub home is `OpenRGD/robotcompliance` (public); remote custody and owner approval of the exact disclosure scope are pending. Public GitHub disclosure and admission to the public portal are distinct gates. No legal approval, safety approval or deployment is authorised by a Git commit or tag. See [public custody policy](docs/PUBLIC_RESEARCH_CUSTODY.md).
+Independent research initiative for robotcompliance.eu. Not an EU institution, notified body, certification service, legal opinion or machinery safety authority. This repository is a **working research corpus, not reviewed compliance guidance**. All 91 imported claims remain candidates on editorial HOLD, with zero approvals. The public GitHub home is `OpenRGD/robotcompliance`. The initial push and six custody tags were reported successful by the owner; repository visibility and the baseline commit were independently checked through GitHub metadata. See [remote custody acceptance](docs/REMOTE_CUSTODY_ACCEPTANCE.md) for the evidence and remaining controls. Rights clearance and independent specialist review are not inferred from the push. Public GitHub disclosure and admission to the public portal are distinct gates. No legal approval, safety approval or deployment is authorised by a Git commit or tag. See [public custody policy](docs/PUBLIC_RESEARCH_CUSTODY.md).
 
 ## Start here
 
 - [Research charter](docs/RESEARCH_CHARTER.md) — scope, research questions, methods and responsibility.
 - [Research governance](docs/RESEARCH_GOVERNANCE.md) — provenance, review, change control and release admission.
 - [Research register](docs/RESEARCH_REGISTER.md) — questions, hypotheses, limitations and milestones.
+- [Contribution guidelines](CONTRIBUTING.md) — proposed contribution and review process.
+- [Remote custody acceptance](docs/REMOTE_CUSTODY_ACCEPTANCE.md) — commissioning evidence and open controls.
 - [GitHub commissioning](docs/GITHUB_COMMISSIONING.md) — manual remote and security controls.
 - [Corpus catalog](research/corpus/catalog.json) — immutable archive IDs, file hashes, source and claim counts.
 - [Claim review queue](research/review/claim-index.json) — stable IDs, exact claim digests and HOLD status; 91 candidate records, zero approvals.
@@ -35,4 +37,4 @@ This verifies archive and reading-view parity, source/claim lineage, schema vali
 
 ## Citation proposal
 
-Cite the project name, milestone, record ID or relative path, source locator, repository commit SHA, and access date. For scientific results, additionally identify the exact fixture and code version. Confirm attribution and distribution rights before public disclosure. No new open-source or content licence is implied by this import.
+Cite the project name, milestone, record ID or relative path, source locator, repository commit SHA, and access date. For scientific results, additionally identify the exact fixture and code version. Confirm attribution and distribution rights for the existing corpus and before further public disclosure. No new open-source or content licence is implied by this import.

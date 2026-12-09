@@ -1,0 +1,31 @@
+name: Research custody
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  custody:
+    name: Frozen corpus validation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Preserve imported research baseline
+        run: |
+          git diff --exit-code b8c0a185f899aa88d165d795f78b6e4d296f44d6 HEAD -- research/archive research/milestones research/corpus/catalog.json research/review/claim-index.json
+      - name: Install research dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/rc-venv"
+          "$RUNNER_TEMP/rc-venv/bin/python" -m pip install -r requirements-research.txt
+      - name: Verify custody
+        run: '"$RUNNER_TEMP/rc-venv/bin/python" tools/verify_custody.py'
+      - name: Run negative controls
+        run: '"$RUNNER_TEMP/rc-venv/bin/python" tools/test_custody_negative.py'
