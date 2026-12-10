@@ -1,0 +1,192 @@
+{
+  "milestone": "RC-002B.4",
+  "review_base": "db119500ef7e38b5535839eccf1b3de2822fed8b",
+  "language": "en",
+  "status": "EDITORIAL_PREPARATION_ONLY",
+  "portal_admission": false,
+  "claims_approved": 0,
+  "topics": [
+    {
+      "id": "RC-P001",
+      "title": "From Machinery Directive to Machinery Regulation",
+      "claims": [
+        "RC-C-001",
+        "RC-C-009",
+        "RC-C-010",
+        "RC-C-011",
+        "RC-C-014",
+        "RC-C-047",
+        "RC-C-048"
+      ],
+      "angle": "Timeline and product event; no legacy blanket exemption.",
+      "blocked": "Exact Directive comparison, Article 10 and national transition; legal review.",
+      "status": "outline_only",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-P002",
+      "title": "What Makes a Robot Compliant in the European Union?",
+      "claims": [
+        "RC-C-014",
+        "RC-C-022",
+        "RC-C-026",
+        "RC-C-028",
+        "RC-C-030",
+        "RC-C-032",
+        "RC-C-034",
+        "RC-C-035",
+        "RC-C-036",
+        "RC-C-049",
+        "RC-C-068",
+        "RC-C-071",
+        "RC-C-075"
+      ],
+      "angle": "Product, operator, assessment and documentation; distinguish conformity from certificate or CE mark.",
+      "blocked": "Article 10/20/21/22, marking and incorporation exact locators; legal and safety review.",
+      "status": "outline_only",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-P003",
+      "title": "AI-Enabled Safety Functions under European Robotics Law",
+      "claims": [
+        "RC-C-002",
+        "RC-C-003",
+        "RC-C-012",
+        "RC-C-031",
+        "RC-C-033",
+        "RC-C-037",
+        "RC-C-039",
+        "RC-C-040",
+        "RC-C-041",
+        "RC-C-042",
+        "RC-C-080",
+        "RC-C-081",
+        "RC-C-082",
+        "RC-C-085",
+        "RC-C-086"
+      ],
+      "angle": "Sectoral AI route, safety functions, adaptive constraints and future delegated acts.",
+      "blocked": "Exact Annex I A5/A6 and safety-component definition, delegated-act status, AI transition and separate uses.",
+      "status": "outline_only",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-P004",
+      "title": "Harmonised Standards and the Presumption of Conformity",
+      "claims": [
+        "RC-C-006",
+        "RC-C-007",
+        "RC-C-008",
+        "RC-C-030",
+        "RC-C-031",
+        "RC-C-034",
+        "RC-C-072",
+        "RC-C-073"
+      ],
+      "angle": "ISO publication, EN edition, OJ reference, scope, restrictions and withdrawal are distinct.",
+      "blocked": "RC-003A/003B registry and precise Article 20 check; no new MR harmonisation claim.",
+      "status": "outline_only",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-P005",
+      "title": "Substantial Modification in Adaptive Robotic Systems",
+      "claims": [
+        "RC-C-026",
+        "RC-C-027",
+        "RC-C-028",
+        "RC-C-070",
+        "RC-C-076",
+        "RC-C-083",
+        "RC-C-084",
+        "RC-C-085",
+        "RC-C-087",
+        "RC-C-088",
+        "RC-C-089",
+        "RC-C-091"
+      ],
+      "angle": "Separate legal gates for importer/distributor, substantial change, AI and approved type/QMS.",
+      "blocked": "Exact AI definition and type-certificate sections; qualified product-specific analysis.",
+      "status": "outline_only",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-P006",
+      "title": "The European Regulatory Landscape for Humanoid Robots",
+      "claims": [
+        "RC-C-009",
+        "RC-C-010",
+        "RC-C-033",
+        "RC-C-049",
+        "RC-C-051",
+        "RC-C-052",
+        "RC-C-054",
+        "RC-C-055",
+        "RC-C-056",
+        "RC-C-057",
+        "RC-C-058",
+        "RC-C-059",
+        "RC-C-060",
+        "RC-C-061",
+        "RC-C-062",
+        "RC-C-064",
+        "RC-C-080",
+        "RC-C-086"
+      ],
+      "angle": "Classification by intended use, hazards and context, not shape. Industrial, public and laboratory use are distinct.",
+      "blocked": "Exact mobility, ergonomic, power and lifting provisions; specialist engineering review.",
+      "status": "outline_only",
+      "publication_state": "HOLD"
+    },
+    {
+      "id": "RC-P007",
+      "title": "Towards Continuous Conformity Evidence for Autonomous Robots",
+      "claims": [
+        "RC-C-037",
+        "RC-C-038",
+        "RC-C-040",
+        "RC-C-042",
+        "RC-C-046",
+        "RC-C-063",
+        "RC-C-074",
+        "RC-C-079",
+        "RC-C-087",
+        "RC-C-090",
+        "RC-C-091"
+      ],
+      "angle": "Research methods, synthetic experiment and negative control; explicitly not a normative prescription or real robot validation.",
+      "blocked": "Independent method review, empirical tests, exact safety documentation and rights; no causal claims.",
+      "status": "outline_only",
+      "publication_state": "HOLD"
+    }
+  ],
+  "urgent_update": {
+    "id": "RC-C-005",
+    "proposed_successor": "RC-C-092",
+    "status": "HOLD",
+    "note": "Never reuse original date in draft content. Use corrigendum with separate national implementation caveat."
+  },
+  "monitoring_queue": [
+    {
+      "target": "2023/1230",
+      "watch": "new amendments, delegated and implementing acts; corrected dates; Annex I changes"
+    },
+    {
+      "target": "2026/1744 and AI Act",
+      "watch": "sectoral Article 8 delegated acts and Article 20(10) bridge; amendments and guidance"
+    },
+    {
+      "target": "2024/2853",
+      "watch": "corrigenda and country-specific implementation from national sources"
+    },
+    {
+      "target": "Commission harmonised standards list / OJ",
+      "watch": "new MR decision, edition-specific citations and limitations"
+    },
+    {
+      "target": "ISO 13482, ISO 12100, ISO 3691-4",
+      "watch": "catalogue lifecycle stage changes only"
+    }
+  ]
+}
