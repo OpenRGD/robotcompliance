@@ -1,0 +1,2412 @@
+{
+  "milestone": "RC-002B.4",
+  "reviewed_at": "2026-12-10",
+  "base_commit": "db119500ef7e38b5535839eccf1b3de2822fed8b",
+  "baseline_catalog_blob": "178b7a3f05a195b53568846e56a8e4ce10769e2e",
+  "baseline_review_index_blob": "60710a321eaa4ff84f90c5733dc83bf1e103c95a",
+  "scope": "AI-assisted internal critical desk review of every frozen claim, with selected official HTML indexed excerpts and metadata. No independent legal, engineering or method approval, no full legal corpus or national-law audit, no protected standards text, no full-source snapshots. Evidence links identify retrieved passages and explicit limits; no inferred source access. Original review states unchanged.",
+  "approval_count": 0,
+  "publication_state": "HOLD_ALL",
+  "summary": {
+    "excerpt_corroborated": 36,
+    "clarification_required": 14,
+    "exact_locator_pending": 29,
+    "interpretation_only": 9,
+    "hypothesis_only": 2,
+    "factual_correction_required": 1
+  },
+  "evidence": [
+    {
+      "id": "M0",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Current consolidated version 2026-07-27; M1, M2 and C1; Article 2 and Annex III general principles excerpts. Consolidation is a documentation aid.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M54",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng",
+      "source_id": "S02",
+      "observation": "Article 54 excerpt: corrected general date and early provisions.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M52",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Articles 51–53 excerpt including corrected transition and existing certificate expiry rule.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MS",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+      "source_id": "S17",
+      "observation": "Original OJ Article 2(1),(2)(m) and Article 3(1),(12),(13),(16),(18) excerpts; original dates must not override corrected dates.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MR",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/2023-06-29/eng",
+      "source_id": "S17",
+      "observation": "Earlier corrected consolidation, Article 3(18)–(22) and Articles 17–18 excerpts; current amendment chain still controls.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M17",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+      "source_id": "S17",
+      "observation": "Articles 17 and 18 excerpt.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M19",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1773609169998&uri=CELEX%3A02023R1230-20230629",
+      "source_id": "S17",
+      "observation": "Earlier consolidation, Articles 18–19 excerpt.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M10",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1774491806843&uri=CELEX%3A02023R1230-20230629",
+      "source_id": "S17",
+      "observation": "Earlier consolidation, Article 10(7)–(10) excerpts (digital instructions/declaration, corrective measures and authority cooperation); nonprofessional-paper paragraph not retrieved in this HTML excerpt.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M11",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1783184053902&uri=CELEX%3A32023R1230",
+      "source_id": "S17",
+      "observation": "Original OJ Article 11(1)–(7) excerpt.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M11D",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1787389171434&uri=CELEX%3A02023R1230-20230629",
+      "source_id": "S17",
+      "observation": "Earlier consolidation, Article 11(7)–(8) excerpts, including distinct ten-year digital access periods.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M13",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1774047213516&uri=CELEX%3A02023R1230-20230629",
+      "source_id": "S17",
+      "observation": "Earlier consolidation, Article 13(1)–(2) excerpt.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M14",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Current consolidation, Article 13(7)–(8), Article 14 excerpt, including declaration custody.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M25",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Current consolidation, Article 25(1)–(5) and Article 25a activation conditions.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "ME",
+      "url": "https://eur-lex.europa.eu/legal-content/en/TXT/?qid=1782497498332&uri=CELEX%3A02023R1230-20260529",
+      "source_id": "S02",
+      "observation": "Prior 2026-05-29 consolidated Annex III 1.1.9 and 1.2.1 excerpts. Safety-software identification, intervention evidence, control constraints and distinct log clocks. July amendment changes to Articles 8, 20, 47 separately checked.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MG",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Current Annex III Part B general principles 1–5 and 1.1.1 excerpt; relevance and incorporation boundary.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MGIT",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/ita",
+      "source_id": "S20",
+      "observation": "Italian consolidated Annex III general principles 2–5 and 1.1.2(a)–(c) excerpt.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MM",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+      "source_id": "S17",
+      "observation": "Original OJ Annex III 1.3.1, 1.3.2 and 1.3.7 excerpts; detailed 1.4 guard requirements not all retrieved.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MSUP",
+      "url": "https://eur-lex.europa.eu/legal-content/SL-EN/ALL/?from=EN&uri=CELEX%3A32023R1230",
+      "source_id": "S17",
+      "observation": "Original OJ Annex III 3.1.1 definitions of autonomous mobile machinery and supervisory function; not a full 3.2.4 or 3.3.3 extract.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MIV",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+      "source_id": "S17",
+      "observation": "Annex IV B(a)–(m) and Annex V A excerpt. For complete machinery Annex IV A(m)–(n), retrieve exact current text separately.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MIVR",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Current Annex IV B excerpts including (k),(l); Annex V A introductory excerpt.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MVII",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+      "source_id": "S17",
+      "observation": "Annex VII 7.2–7.4 excerpt: type change, state of art, expiry and renewal window; maximum validity and retention sections require separate exact retrieval.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MVIII",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Current consolidated Annex VIII 3.2 declaration custody and Annex IX 3.5 change notice and surveillance excerpts.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MIX",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "source_id": "S02",
+      "observation": "Current Annex IX 3.1–3.5, 4–6 excerpt; module H quality system and change review.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "MAI",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1688015695976&uri=CELEX%3A32023R1230",
+      "source_id": "S17",
+      "observation": "Original recitals discussing self-evolving ML safety systems and independently assessed components; exact Annex I A5/A6 text still needed.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "M20R",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1688015695976&uri=CELEX%3A32023R1230",
+      "source_id": "S17",
+      "observation": "Original recitals 45–51 on standards, common specifications, voluntary use and bounded cybersecurity presumption; exact Article 20 paragraphs not recovered in these excerpts.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "AI0",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?qid=1790822129312&uri=CELEX%3A02024R1689-20260727",
+      "source_id": "S04",
+      "observation": "Current consolidated Article 2(2) sectoral limitation and amendment M1.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "AI6",
+      "url": "https://eur-lex.europa.eu/legal-content/en/TXT/?qid=1790822129312&uri=CELEX%3A02024R1689-20260727",
+      "source_id": "S04",
+      "observation": "Current consolidated Article 6(1),(1a)–(1c) product classification conditions.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "AI113",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "source_id": "S04",
+      "observation": "Current consolidated Article 113 application dates and scope of Chapter III Sections 1–3.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "AI43",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689",
+      "source_id": "S04",
+      "observation": "Current consolidated Article 43(4) excerpt, including predetermined learning changes.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "OMNI",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744",
+      "source_id": "S03",
+      "observation": "Authentic OJ L 2026/1744, title and Article 3(1)–(3): machinery Art 8, Art 20(10), Art 47.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "CRA",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2847",
+      "source_id": "S05",
+      "observation": "Article 71(2), early reporting and Chapter IV date and general applicability.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "PLD",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1746492721546&uri=CELEX%3A32024L2853",
+      "source_id": "S06",
+      "observation": "Original Article 2(1); old date, superseded by corrigendum.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "PLDC",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/corrigendum/2026-05-07/oj/eng",
+      "source_id": "S22",
+      "observation": "Official corrigendum 2026/90364, 2026-05-07, Article 2(1) date correction.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "PLDIT",
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?qid=1772046929721&uri=CELEX%3A02024L2853-20241118",
+      "source_id": "S06",
+      "observation": "Italian consolidated Article 2(1) includes corrigendum C1.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "PLD22",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A32024L2853",
+      "source_id": "S06",
+      "observation": "EUR-Lex document metadata lists transposition date 2026-12-09; not evidence of national transposition.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "EC",
+      "url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+      "source_id": "S10",
+      "observation": "Commission machinery information confirms general application date.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "OJLIST",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-md_en",
+      "source_id": "S11",
+      "observation": "Commission current guidance reports preparation of new implementing decision. Listed Directive decision 2023/1586 and amendments through 2026-09-04. Search did not establish new MR list status exhaustively.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "ISO1",
+      "url": "https://www.iso.org/standard/73933.html",
+      "source_id": "S12",
+      "observation": "Catalogue edition 3, published 2025-02; scope excludes various other applications, no OJ determination.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "ISO2",
+      "url": "https://www.iso.org/standard/73934.html",
+      "source_id": "S13",
+      "observation": "Catalogue edition 2, published 2025-02; no full-text or OJ determination.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "ISO3",
+      "url": "https://www.iso.org/standard/83498.html",
+      "source_id": "S14",
+      "observation": "Catalogue edition 2 stage 60.00 under publication, 2026-11-11 stage entry; not published.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "ISO4",
+      "url": "https://www.iso.org/standard/12100",
+      "source_id": "S15",
+      "observation": "Catalogue edition 1 remains current, revision stage 90.92; draft ISO/DIS 12100.3.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "ISO5",
+      "url": "https://www.iso.org/standard/83545.html",
+      "source_id": "S16",
+      "observation": "Catalogue edition 2 (2023-06), stage 90.92; scope includes certain AMRs but excludes public-zone hazards and other specified uses.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    },
+    {
+      "id": "ISO5D",
+      "url": "https://www.iso.org/standard/88615.html",
+      "source_id": "S16",
+      "observation": "Draft edition 3, stage 40.60; no publication date inferred.",
+      "access_date": "2026-12-10",
+      "retrieval": "official indexed HTML excerpt or catalogue; not independently archived"
+    }
+  ],
+  "source_triage": [
+    {
+      "source_id": "S01",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2006/42/oj",
+      "status": "reference_retained",
+      "note": "Directive transition is cited by Commission and Article 52; full current Directive not independently retrieved.",
+      "evidence_ids": []
+    },
+    {
+      "source_id": "S02",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng",
+      "status": "current_version_rechecked",
+      "note": "Consolidation 2026-07-27 confirmed; selected exact excerpts, no full document capture.",
+      "evidence_ids": [
+        "M0",
+        "M54",
+        "M52",
+        "M14",
+        "M25",
+        "ME",
+        "MG",
+        "MIVR",
+        "MVIII",
+        "MIX"
+      ]
+    },
+    {
+      "source_id": "S03",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744",
+      "status": "authentic_amendment_excerpt",
+      "note": "OJ 2026/1744 and Article 3 retrieved.",
+      "evidence_ids": [
+        "OMNI"
+      ]
+    },
+    {
+      "source_id": "S04",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02024R1689-20260727",
+      "status": "current_version_rechecked",
+      "note": "Article 2(2), 6 and 113 and 43(4) excerpt review.",
+      "evidence_ids": [
+        "AI0",
+        "AI6",
+        "AI113",
+        "AI43"
+      ]
+    },
+    {
+      "source_id": "S05",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+      "status": "article_excerpt_rechecked",
+      "note": "Article 71(2) retrieved; no all-articles review.",
+      "evidence_ids": [
+        "CRA"
+      ]
+    },
+    {
+      "source_id": "S06",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
+      "status": "correction_required",
+      "note": "Add C1 corrigendum and distinguish transposition metadata from national implementation.",
+      "evidence_ids": [
+        "PLD",
+        "PLDIT",
+        "PLD22"
+      ]
+    },
+    {
+      "source_id": "S07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+      "status": "not_rechecked",
+      "note": "GPSR applicability and later amendments out of this desk-review scope.",
+      "evidence_ids": []
+    },
+    {
+      "source_id": "S08",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+      "status": "not_rechecked",
+      "note": "Data Act phased obligations require separate review.",
+      "evidence_ids": []
+    },
+    {
+      "source_id": "S09",
+      "source_url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=OJ%3AC%3A2022%3A247%3AFULL",
+      "status": "not_rechecked",
+      "note": "Blue Guide is guidance, not a binding act; no fresh retrieval.",
+      "evidence_ids": []
+    },
+    {
+      "source_id": "S10",
+      "source_url": "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+      "status": "official_information_rechecked",
+      "note": "Commission machinery page supports application date.",
+      "evidence_ids": [
+        "EC"
+      ]
+    },
+    {
+      "source_id": "S11",
+      "source_url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-md_en",
+      "status": "official_information_rechecked",
+      "note": "Directive OJ list and preparation note observed; absence of a new MR decision not proved.",
+      "evidence_ids": [
+        "OJLIST"
+      ]
+    },
+    {
+      "source_id": "S12",
+      "source_url": "https://www.iso.org/standard/73933.html",
+      "status": "metadata_rechecked",
+      "note": "2025 edition 3 published.",
+      "evidence_ids": [
+        "ISO1"
+      ]
+    },
+    {
+      "source_id": "S13",
+      "source_url": "https://www.iso.org/standard/73934.html",
+      "status": "metadata_rechecked",
+      "note": "2025 edition 2 published.",
+      "evidence_ids": [
+        "ISO2"
+      ]
+    },
+    {
+      "source_id": "S14",
+      "source_url": "https://www.iso.org/standard/83498.html",
+      "status": "metadata_rechecked",
+      "note": "Edition 2 under publication (stage 60.00).",
+      "evidence_ids": [
+        "ISO3"
+      ]
+    },
+    {
+      "source_id": "S15",
+      "source_url": "https://www.iso.org/standard/12100",
+      "status": "metadata_rechecked",
+      "note": "2010 edition remains published; draft revision ISO/DIS 12100.3.",
+      "evidence_ids": [
+        "ISO4"
+      ]
+    },
+    {
+      "source_id": "S16",
+      "source_url": "https://www.iso.org/standard/83545.html",
+      "status": "metadata_rechecked",
+      "note": "2023 edition published; draft revision exists.",
+      "evidence_ids": [
+        "ISO5",
+        "ISO5D"
+      ]
+    },
+    {
+      "source_id": "S17",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1230/oj",
+      "status": "selected_oj_excerpts",
+      "note": "Original act and corrected older text excerpts; uncorrected dates must not control.",
+      "evidence_ids": [
+        "MS",
+        "MR",
+        "M17",
+        "M19",
+        "M10",
+        "M11",
+        "M11D",
+        "M13",
+        "MM",
+        "MSUP",
+        "MIV",
+        "MVII",
+        "MAI",
+        "M20R"
+      ]
+    },
+    {
+      "source_id": "S18",
+      "source_url": "https://eur-lex.europa.eu/eli/dir/2006/42/2026-05-30/eng",
+      "status": "not_rechecked",
+      "note": "Full historical Directive comparison not repeated.",
+      "evidence_ids": []
+    },
+    {
+      "source_id": "S19",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/2748/oj",
+      "status": "linked_amendment_rechecked",
+      "note": "M1 and Chapter IVa/Article 25a observed in consolidated MR; authentic amendment not separately read in full.",
+      "evidence_ids": []
+    },
+    {
+      "source_id": "S20",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/ita",
+      "status": "selected_current_it_excerpts",
+      "note": "Current Italian general principles consulted; not a complete bilingual audit.",
+      "evidence_ids": [
+        "MGIT"
+      ]
+    },
+    {
+      "source_id": "S21",
+      "source_url": "https://eur-lex.europa.eu/eli/C/2024/6142/oj",
+      "status": "not_rechecked",
+      "note": "Commission Article 6 data notice not freshly retrieved.",
+      "evidence_ids": []
+    }
+  ],
+  "records": [
+    {
+      "claim_id": "RC-C-001",
+      "claim_sha256": "2cdb4300ed1e784d00a96c8cfb1d116e1933eaed563c2a7b3dee93f7f19fa148",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 54; consolidated version"
+        },
+        {
+          "source_id": "S10",
+          "locator": "Machinery Regulation section"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M54",
+        "EC"
+      ],
+      "review_note": "General date confirmed; retain provision-specific earlier dates and transition exception; do not describe entry into force as application.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-002",
+      "claim_sha256": "093319941f5e7a36b1cb17299adf48416a94824cf5705e8bac0ce5fd4d4a0cdf",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S03",
+          "locator": "Title and amending provisions"
+        },
+        {
+          "source_id": "S02",
+          "locator": "Amendment M2"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M0",
+        "OMNI"
+      ],
+      "review_note": "The amending act is identified in the consolidation and authentic OJ; monitor specific operative changes instead of relying on its title.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-003",
+      "claim_sha256": "09343260c8ffee79d7a6c2f7144a3131a9581a70c7737bf5206eaf3414f6e271",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S04",
+          "locator": "Article 113, third paragraph point (c)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "AI113",
+        "AI0"
+      ],
+      "review_note": "State Sections 1–3 of Chapter III, except Article 6(5); distinguish the Section B limitation under Article 2(2). Dates are not a postponement of all obligations.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-004",
+      "claim_sha256": "16903c489ace534e7cd8c7ff0149fe47047afd606e8e5cdff65173a172a43c97",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S05",
+          "locator": "Article 71(2)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "CRA"
+      ],
+      "review_note": "Article 71(2) supports both dates; include Chapter IV from 11 June 2026 if presenting a complete timeline and assess product/actor scope.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-005",
+      "claim_sha256": "e22d32b1cd1673cb1fb505f103f0c87a0c0d0821b47faa7559d8c07e1164cd23",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S06",
+          "locator": "Article 2(1)"
+        }
+      ],
+      "disposition": "factual_correction_required",
+      "evidence_ids": [
+        "PLD",
+        "PLDC",
+        "PLDIT",
+        "PLD22"
+      ],
+      "review_note": "Original date is obsolete: the 7 May 2026 corrigendum changes Article 2(1) to after 8 December 2026. Do not equate this with national implementation. Proposed successor RC-C-092.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-006",
+      "claim_sha256": "e1a01633a428de12a95d475b8beef97f467d8b2b3e644a9e09ce8ea171c328f8",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "official_guidance",
+      "original_sources": [
+        {
+          "source_id": "S11",
+          "locator": "Summary list note"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "OJLIST"
+      ],
+      "review_note": "Commission page still reports preparation; classify as dated official information. No independent exhaustive OJ decision search completed, so do not assert that a new list cannot exist.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-007",
+      "claim_sha256": "550d3488e515715022a7e991c88eea7c10aed197568ff9b0dafc05870fdc7bd0",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "standard_metadata",
+      "original_sources": [
+        {
+          "source_id": "S12",
+          "locator": "Publication status and edition"
+        },
+        {
+          "source_id": "S13",
+          "locator": "Publication status and edition"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ISO1",
+        "ISO2"
+      ],
+      "review_note": "Both catalogue editions published February 2025; no conclusion on EN adoption, OJ citation, technical compliance or scope for a humanoid.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-008",
+      "claim_sha256": "d4aa4903b59fa89aca7fd4104c7c46ce671ff4b40bf6d4ef8a4efc8928b353de",
+      "origin": "research/milestones/RC-002A/seed-claims.json",
+      "kind": "standard_metadata",
+      "original_sources": [
+        {
+          "source_id": "S14",
+          "locator": "Status and lifecycle"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ISO3"
+      ],
+      "review_note": "Edition 2 remains at stage 60.00 under publication in the retrieved catalogue. Recheck before publication; do not infer availability or harmonisation.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-009",
+      "claim_sha256": "12ed35e9eced66f859af39d0a8d71330deba9b54dd276f8f7b7e9fb5073fa87b",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 2(1); Article 3"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MS",
+        "M0"
+      ],
+      "review_note": "Use the enumerated product categories, definitions and exclusions; the phrase about the label robot is an explanatory inference, not a quoted statutory test.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-010",
+      "claim_sha256": "e92c7786bdc135df033912b0dfce3118cb71cbe218d1730362352008d53abe0e",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 2(2)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MS"
+      ],
+      "review_note": "Replace broad narrow-exclusion wording in any editorial draft with the exact criteria in Article 2(2)(m): specially designed and constructed for research purposes for temporary laboratory use. Separate field trial and market event analysis.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-011",
+      "claim_sha256": "b04733e536b450396ce92d442c37ad655b07eb0df16e0adc7d240cbf2fd5cc03",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 3(1); Article 3(18)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "MR",
+        "MS"
+      ],
+      "review_note": "Article 3(18)(b) covers own-use manufacture plus putting into service; no general exemption from manufacturer obligations, no automatic finding for a prototype.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-012",
+      "claim_sha256": "22fdaa4516641838ef820fe46b81461d08c9a2654424ca2f16c87b217ccafb6f",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 3; Annex II points 18–19"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MAI",
+        "MS"
+      ],
+      "review_note": "Separate a qualifying independently marketed digital safety component from ordinary software and an embedded system. Recital supports concept; recheck exact Article 3 safety-component definition and Annex II points 18–19.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-013",
+      "claim_sha256": "adfe55055e2dc7ee8dcf91f2142f6b337ae9e58cf20c71ba56d705229c39343f",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Articles 8–9"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "OMNI"
+      ],
+      "review_note": "Article 8 AI amendment recovered, but exact Article 9 risk-specific interaction text was not recovered. Obtain Article 9 and identify the specific overlapping risk and legislation.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-014",
+      "claim_sha256": "e4dfd7d95701d7731448969cdeeb4d9c89730db62e83da4780b959a4d2aa9225",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(1)–(2); Annex IV A"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M25",
+        "MIV"
+      ],
+      "review_note": "Assessment routes and documentation are corroborated; exact Article 10(1)–(2) passage not retrieved. Separate timing and declaration steps.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-015",
+      "claim_sha256": "e4fff088cacebcc89e2c3bc1c9685293a7ae00d6173ce27c525d0572f8d462bc",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(3)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MIV",
+        "M11"
+      ],
+      "review_note": "Do not infer Article 10(3) from Article 11(3); retrieve the exact complete-machine custody and code-access clauses and their event anchor.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-016",
+      "claim_sha256": "ea2b1c6423042633c3d308bf7f979f44ea15a3ecdf1d86750d27f0d5b78823c7",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(4)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M11"
+      ],
+      "review_note": "Article 11(4) confirms parallel series-production issue only. Obtain Article 10(4) before treating the complete-product duty as source-checked.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-017",
+      "claim_sha256": "9daf38196534cdd2d3978defc64b9491062322c64d41b713b14e805ad77f67b8",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(5)–(6)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M11",
+        "MS"
+      ],
+      "review_note": "Article 11(5)–(6) concerns partly completed machinery, not Article 10(5)–(6). Verify complete-product identifiers and contact placement exceptions.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-018",
+      "claim_sha256": "9ab13da22ddbef75848761b2417b5e48f47e53401babcf923c7fc78c2a3246dd",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(7)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M10"
+      ],
+      "review_note": "Digital instructions must match model, be accessible offline and online for applicable period; free paper copy upon purchase-time request within one month. Retain national language requirements.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-019",
+      "claim_sha256": "0ec7234020300b79c4531784d97657a6021679c0a49eb486668ecc342c2d8a22",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(7), non-professional users paragraph"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M10"
+      ],
+      "review_note": "The non-professional-paper paragraph was not recovered in the inspected HTML excerpt; verify intended or reasonably foreseeable nonprofessional use and essential safe-use information, not mere presence of bystanders.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-020",
+      "claim_sha256": "9f9252541b64e40a82f7aa2ca7620729350e49f9db3aeea997bd3935c6de1271",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(8); Article 21; Annex V A"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M10",
+        "MIV"
+      ],
+      "review_note": "Digital declaration link alternative and distinct placement/service retention anchor corroborated. Do not substitute URL availability for assessment.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-021",
+      "claim_sha256": "5121bd858d9e920df2d64ae7599bf8bae106b9b07751502d739090102937d16a",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(9)–(10)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "M10"
+      ],
+      "review_note": "Use specific immediate corrective measures where manufacturer considers or has reason to believe nonconformity; risk notifications and reasoned-request cooperation are conditional. Generic investigate wording is less precise.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-022",
+      "claim_sha256": "f955cab1222358a1754694f7885620131ecdfdd5d083c713330b834a7587779e",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 11(1)–(3), (7); Article 22; Annex IV B; Annex XI"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "M11",
+        "M11D",
+        "MIV"
+      ],
+      "review_note": "Incorporation documentation path supported. Add Article 11(8) and Annex V B to locator set, and retain separate CE-marking assessment under other legislation.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-023",
+      "claim_sha256": "329bbf808d8d68cc84be0f41c1735a6b632da689d3e99447336c92157ad281ca",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 12"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "MR"
+      ],
+      "review_note": "Article 3(19) confirms a written mandate for specified tasks. Obtain full Article 12 limits when turning this into procedural guidance.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-024",
+      "claim_sha256": "98c1f106b185c666e9010f88fcf0d2870c33fcf11a7f154c8d50029b709127aa",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Articles 13–14"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M13",
+        "M14"
+      ],
+      "review_note": "Complete products require relevant assessment, CE and documents; partly completed products have their own technical-document and assembly checks.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-025",
+      "claim_sha256": "b670559e5c25a1da0215700371dcd39281f48b79bb38bc02df89296448b8d6a5",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Articles 15–16"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MR"
+      ],
+      "review_note": "Only distributor role definition and end of Article 16 retrieved; verify Article 15 and 16 complete due-care/check requirements and triggers.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-026",
+      "claim_sha256": "9f7903e4f1ecdb4482cc18da76b3d49e9b86959753975f73351c005ce516f272",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 17"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M17"
+      ],
+      "review_note": "Own-brand placement or modification that might affect applicable compliance triggers manufacturer treatment under Articles 10/11; applies to importer/distributor, not all modifiers.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-027",
+      "claim_sha256": "6fab95401c0dc651eb9ccabf61cd16dfe0329c1ca42f9cc7a96e58f0b85a8314",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 3(16)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MS"
+      ],
+      "review_note": "Express logic explicitly: post-market/service, not foreseen/planned, new hazard or increased risk, plus alternative (a) OR (b). Avoid reading both alternatives as cumulative.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-028",
+      "claim_sha256": "5df404631af6be0cf109732eb7dd8cfe3f623fe48a8a8de84f60e1e2d8e8770f",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 18"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M17",
+        "M19"
+      ],
+      "review_note": "Own-use nonprofessional exception is limited to Article 18 manufacturer treatment; affected product within an assembly requires demonstrated risk-assessment boundary.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-029",
+      "claim_sha256": "e64278e6042990c6b20c3b66cc664624ae42aed83c6813cf23738a2792227ad1",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 19"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M19"
+      ],
+      "review_note": "Retain supply-chain identification for at least ten years after supply or receipt; not a blanket rule for all documents.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-030",
+      "claim_sha256": "a053ea1914c82d303a65b0d79ff2deb60ab042f558fcaa2a6fa48e972f16886f",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 20(1)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M20R",
+        "OJLIST"
+      ],
+      "review_note": "OJ index and recitals support bounded presumption concept, but obtain Article 20(1) and edition/restriction/withdrawal details before any product claim.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-031",
+      "claim_sha256": "4d12882aa7a253483ea9f023b955c615e9ebd48a154cc3377b8cca3d7f333ecb",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 20(10); Article 8 paragraphs 3–4"
+        },
+        {
+          "source_id": "S03",
+          "locator": "Article 3; Article 1 amendment to Annex I"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "OMNI",
+        "AI0"
+      ],
+      "review_note": "Article 20(10) bridge is time/subject bounded; Article 8 delegates sectoral requirements. Do not assume relevant AI harmonised standards or common specifications exist.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-032",
+      "claim_sha256": "d88da6c5b809c8c5d9057bef93231b6e5ce589bb8b051bbb6c0685d4dba12c3d",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Articles 23–24"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M25",
+        "MVIII"
+      ],
+      "review_note": "Assessment route and declaration/marking context available; obtain Articles 23–24 including notified-body number only where required and affixing rules.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-033",
+      "claim_sha256": "a83ecddfc1369bd9f3eb6b857ec571ef60630224e97b649030b83bbe67c086a2",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 25(2); Annex I A5–A6"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "M25",
+        "MAI",
+        "M54"
+      ],
+      "review_note": "Part A routes require notified-body involvement. Exact A6 boundary must be read with A5, not inferred from recital alone; replace vague can require wording for a classified product.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-034",
+      "claim_sha256": "fdcdfaba1b45c1faa95fa8e0ad4060769091a2df42af4140619230b7a4f4a890",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 25(3); Annex I B"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M25"
+      ],
+      "review_note": "Part B Module A needs actual design/construction according to category-specific harmonised standards or common specifications covering all relevant EHSRs. Mere coverage mapping is insufficient.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-035",
+      "claim_sha256": "e4e4577df52d38c1ad4480a6cc1bad9b9f0151ec1cf97a837d0d6a3eb247ab0a",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 25(4); Annex VI"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M25"
+      ],
+      "review_note": "Ordinary Article 25(4) internal control applies to machinery/related products outside Annex I; not a route for partly completed machinery and not all-law clearance.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-036",
+      "claim_sha256": "95e8cfbeb212172328be423a4e9c4fa52165e48955be21a784cb80ac887c3d1f",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III Part B point 1; section 1.1.2"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "MG",
+        "MGIT",
+        "M0"
+      ],
+      "review_note": "Risk assessment and ordered reduction, foreseeable misuse, lifecycle and intended adaptive evolution corroborated. Preserve conditions and residual-risk distinction.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-037",
+      "claim_sha256": "1ca7dda5080da0de2ece7693655a6023b61ab6b1ce0d30f9d8d49d54d1811441",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III section 1.1.9"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "Identification/protection of relevant software/data and intervention context corroborated at excerpt level; verify exact hardware access condition before technical specification.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-038",
+      "claim_sha256": "f0cae8a19ab97a9f998281cbeebdccb2b13e70ea6ca07cbd2d4407fe34f17c57",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III section 1.1.9"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "Safety-software identification and legitimate/illegitimate intervention evidence corroborated; not all telemetry or an authorisation to collect personal data.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-039",
+      "claim_sha256": "287b1a39e1475066242d685d75c7428fa1adbfde5a9c2b364c155c143086b9cf",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III section 1.2.1 first group (a)–(e)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "Control-system hardware/logic fault, external influence, human error and hazardous rule-change constraints corroborated. Do not require a particular architectural design from this alone.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-040",
+      "claim_sha256": "ddc196f284290a72974aeb689647478722a03e6b6d6356e3718939116e9fa941",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III section 1.2.1 first group (f)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "Five-year clock runs from the relevant uploaded safety-software version after market/service; exclusive conformity demonstration after reasoned authority request.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-041",
+      "claim_sha256": "909ee22b5c2ce14ba64f31eae262cdcc5144be7d85cbff1c460d0df22e91a1fc",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III section 1.2.1 second group (a),(c)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "Special rule for self-evolving control with varying autonomy; task/movement bounds and correctability. Avoid applying unchanged to all fixed automated systems.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-042",
+      "claim_sha256": "74322091b98ad3f603bbd8b87c850bcfabd5a9377af82fe750b6d9c8d6e5794a",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III section 1.2.1 second group (b)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "One-year clock from collection concerns defined safety decision data after market/service; limited purpose. Not blanket recording of every AI output.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-043",
+      "claim_sha256": "2e33d17e2ad57e918ccc6974c838a20b63d36befaf722754cb8337b28e7c4429",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III sections 1.2.3–1.2.4"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "Unexpected start context present; obtain complete 1.2.3–1.2.4 requirements and exceptions, including automatic operation and emergency-stop boundary.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-044",
+      "claim_sha256": "44a3497dc60a2424203bb1049bde390dd5663c9a47a56cabb5fca7e869cbe4a3",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III sections 1.3.1–1.3.2, 1.3.7–1.4"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "MM"
+      ],
+      "review_note": "Stability, strength and moving-part risks corroborated; detailed guard clauses need separate check. No universal robot force or torque values inferred.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-045",
+      "claim_sha256": "646028d96be4db2abeb40653eb0a4da751ea3d114134c446b0ef208bfb449d7b",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III section 3.2.4"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MSUP"
+      ],
+      "review_note": "Definition of supervisory function retrieved; exact 3.2.4 obligations not recovered. Classify mobility and autonomous mode before any applicability conclusion.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-046",
+      "claim_sha256": "01d96a4b2c04fc6ffc405628a9569e8f24571820698bbe2c6d68dc71cb3f877e",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex IV A–B"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MIV",
+        "MIVR"
+      ],
+      "review_note": "Part B risk and software/sensor documentation directly corroborated. Recheck Part A(m)–(n) exact clauses; keep conditional authority access distinct from public disclosure.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-047",
+      "claim_sha256": "1841cee82a74c8a346d474a5d959c454264d4d0ad7ae2db9b91c2f511869c602",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Articles 51–54; Annex XII"
+        },
+        {
+          "source_id": "S18",
+          "locator": "Articles 5, 12, 13; Annexes I, IV, VII"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M52",
+        "M54",
+        "EC"
+      ],
+      "review_note": "Current corrected transition preserves eligible products already lawfully placed before 20 January 2027, and certificate expiry rule. Chapter VI applies earlier; no generic exemption for modified legacy machines.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-048",
+      "claim_sha256": "ee130f8c01a9c520014b3d9ded5e2ea2668f932e0c6d646f66de711035dd6056",
+      "origin": "research/milestones/RC-002B/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 25a–25e"
+        },
+        {
+          "source_id": "S19",
+          "locator": "Amendment introducing Chapter IVa"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M25"
+      ],
+      "review_note": "Article 25a activation needs implementing act, designation and active emergency mode; 25c(7) has a continuing exception. Do not infer activation or availability.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-049",
+      "claim_sha256": "f134bf5c336e72b121abbfb842ff2c341c64341729d75ac5b21a87aa0a6255bf",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III Part B points 2–5; 1.1.1"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "MG",
+        "MGIT"
+      ],
+      "review_note": "General principles 2–5 and 1.1.1 support six-chapter screening and named exceptions; partly completed machinery only relevant/incorporable requirements, with safety integration always applicable.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-050",
+      "claim_sha256": "252095734c0d86ad2c5eec330a8b63ca22dc91a9da35df7ebeb7e2aae6f8ee41",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.1.2(e)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MGIT"
+      ],
+      "review_note": "General safety integration text retrieved only in part; obtain 1.1.2(e) exact testing, equipment and functional-test conditions.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-051",
+      "claim_sha256": "8d47e0a1536755e69e0e554395a21d79adeac947bbba55a58f4b61d00043b4b0",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.1.6(f)–(g)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M0"
+      ],
+      "review_note": "Exact 1.1.6(f)–(g) wording not retrieved in the inspected HTML; recheck adaptive interface and comprehensibility context before article or test criteria.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-052",
+      "claim_sha256": "d2067b7625112a0621c394b652502ad04e947edd474a3c20a8384b5784e85447",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.2.6"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "General control and wireless connection context does not substitute for 1.2.6. Obtain its exact scope on interruption, restoration and fluctuation.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-053",
+      "claim_sha256": "9aa8a664480113221b562b5fe1a856a7067eb73224b49b2ef7530fe8c1305fbd",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.2.4.3"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MSUP"
+      ],
+      "review_note": "Exact 1.2.4.3 and travelling-function exception not recovered. Do not design or release stop systems from this summary.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-054",
+      "claim_sha256": "323350fa8ff312d04ea755fe03791fc814637f93927cd15e114d5cb6bc856bc4",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.3.7"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "MM"
+      ],
+      "review_note": "Moving-part contact hazards, coexistence, interaction and associated psychological stress corroborated; no numerical limits derived.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-055",
+      "claim_sha256": "ae30ef3f3694d6a421e301ab1d46c854dc4f8b7fea725b8c86bb585b47a6f6d3",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.6.3"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M0"
+      ],
+      "review_note": "Obtain 1.6.3 complete isolation and retained-energy/circuit conditions; distinguish isolation from safe physical state.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-056",
+      "claim_sha256": "406a19c4cf80d148c389384f4ede87c5d644ea4911c890814290c8c2de7613a4",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 3.2.4 paragraphs 1–2"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MSUP"
+      ],
+      "review_note": "Definitions support limited orders, not visibility or operational gating details. Retrieve 3.2.4 paragraphs 1–2.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-057",
+      "claim_sha256": "64ff89b685b7b2bb80c2d3e420be8b68b27496d6a9926cd209e9a285c003ab90",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 3.2.4 paragraphs 3–5"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MSUP"
+      ],
+      "review_note": "Do not infer data/alert/inactive-state requirements from the definition alone; retrieve 3.2.4 paragraphs 3–5.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-058",
+      "claim_sha256": "3808cab00c4c387cbefbc508049bc43ecc09da9a7eea2446280057a98388b0e0",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 3.3 final paragraph"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MSUP"
+      ],
+      "review_note": "Autonomous mode definition supports local safety context but final paragraph of 3.3 not recovered; retrieve exact allocation of control responsibilities.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-059",
+      "claim_sha256": "66b6c2d713bb5cbb7f1b826a9db17c3014e87b3b48f085f230aedcd96e82f4a2",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 3.3.3"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MSUP"
+      ],
+      "review_note": "Obtain 3.3.3 exact travelling exception and each risk-based alternative. No blanket exception for other functions.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-060",
+      "claim_sha256": "70dcec6a8151e122198e8c8b0878863c27986e58c881a5c0487f6be61703d935",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 3.5.1 final paragraph"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MSUP"
+      ],
+      "review_note": "Obtain 3.5.1 final paragraph on autonomous charging; no finding on charging station or movement safety from excerpt.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-061",
+      "claim_sha256": "b5136e45d17d951975680fb2b84762585b196874efac8e852968ff8baca432f1",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 4.1.1(a); Chapter 4 opening paragraph"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M0"
+      ],
+      "review_note": "Retrieve Chapter 4 opening and 4.1.1(a) definition; do not classify every manipulation as lifting or exclude all humanoids.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-062",
+      "claim_sha256": "1ebafd544f568e7dbe5b112eadb74fe871f10407c084159b7087b794d3428edb",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 4.2.2; 6.1.2"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M0"
+      ],
+      "review_note": "Retrieve 4.2.2 and 6.1.2 thresholds and people-lifting exception; no load exemption decision.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-063",
+      "claim_sha256": "9532ec1a5363484f8f64150b1607d63e9ca8224f25199c46de0ecc8e2400c064",
+      "origin": "research/milestones/RC-002B.1/new-claims.json",
+      "kind": "research_hypothesis",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.1.6(g); 1.3.7"
+        }
+      ],
+      "disposition": "hypothesis_only",
+      "evidence_ids": [
+        "MM"
+      ],
+      "review_note": "H-RC-02 is a proposed hypothesis, not a legal reading. Confirm 1.1.6(g), preregister independent fixtures/metrics and demonstrate failure cases before empirical claim.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-064",
+      "claim_sha256": "33b352ad3192618419ce82d0f874e84c65e6468eff2f4ce18c69a67fb41068df",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 3(1)(d),(18); Article 10"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "MS",
+        "MR"
+      ],
+      "review_note": "Assembly as integral whole and manufacturer definitions support rationale; role attribution and assessment of an actual installation need factual and legal review.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-065",
+      "claim_sha256": "c6f7428079f1d71dd0d3c3390493d91850a99740b58442b37891a8f3ab091d93",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 12(1)-(2)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MR"
+      ],
+      "review_note": "Written mandate definition recovered, but Article 12(1)–(2) prohibited delegation details not fully retrieved. Do not use the draft as a mandate template.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-066",
+      "claim_sha256": "7c4948c5d3b2010480fcf3302231f9dbbbfde17bb019a6e90ea39e35a1776668",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 10(7)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M10"
+      ],
+      "review_note": "Duplicates aspects of RC-C-018. Cross-link rather than duplicate editorial text; retain model, language, lifetime/minimum and purchase request conditions.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-067",
+      "claim_sha256": "a153ae9e2f4a304fefdb0a3dcda743ea4acc5144361c02fa752f4d816da5dfc6",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 11(7)-(8)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M11",
+        "M11D"
+      ],
+      "review_note": "Ten-year digital assembly and incorporation availability corroborated; distinct from complete-machine lifetime rule. Separate paper instructions from declaration.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-068",
+      "claim_sha256": "9834368fcb41c9ee2e82d8ecddb2e7c9a32bf324cbf851ec55b48cdf32be83c3",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 13(8); Article 14(7)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "M14"
+      ],
+      "review_note": "Article 13(8) and 14(7) corroborate ten-year declaration custody and technical-file availability, not general publication or distributor file retention.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-069",
+      "claim_sha256": "671a87f2bc89964e884d9bb6c68c473386353d7229f689ae0da237faf697e3ca",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 15(3)-(5); Article 16(3)-(5)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MR"
+      ],
+      "review_note": "Retrieve Article 15(3)–(5) and 16(3)–(5) independently; distinguish pre-supply hold, post-supply correction and risk notifications.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-070",
+      "claim_sha256": "efeaf97693fccc3493d7d0c05d37736a86dcce5c5fa3f76784b0fd3a6ce5974e",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 17; Article 18; Article 3(16)"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "M17",
+        "MS"
+      ],
+      "review_note": "Separate Article 17 and Article 18 gates supported by textual distinction; inference is screening design, not determination of an operator's liability.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-071",
+      "claim_sha256": "25132dee67b89389570fb82e26a42501a8d3a6aeae37c42652c8cf876292aa41",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 21(2)-(4); Article 22(2)-(4)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "MIV",
+        "M10",
+        "M11D"
+      ],
+      "review_note": "Declaration forms and accompaniment context recovered, not full Article 21/22(2)–(4) updating, translations and multi-act language. Preserve distinct paths.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-072",
+      "claim_sha256": "16149be0926f6267d7b519518d43a317bddee51f716decc953b8fa085a9cce2e",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 20(3),(6)-(7)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M20R"
+      ],
+      "review_note": "Recitals corroborate common-specification mechanism concept; exact Article 20(3),(6)–(7) and relevant acts still need retrieval.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-073",
+      "claim_sha256": "35dd3dc3f6077ae9ddcd48585ff0be10f32fe6688e1705a9a8f6ed21a9888a73",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Article 20(9)"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M20R"
+      ],
+      "review_note": "Recital 51 supplies context only. Retrieve Article 20(9) specified Annex III clauses, scheme and coverage before relying on presumption.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-074",
+      "claim_sha256": "be0ad4dff92a48aa34c64fec5ec4a70a4f2b61926b34c8f8d36c3a41b6efe9e7",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex IV A(m)-(n); Annex IV B(k)-(l); Articles 10(3),11(3)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MIV",
+        "MIVR",
+        "M11"
+      ],
+      "review_note": "Part B(k)–(l) and Article 11(3) recovered; need current Part A(m)–(n) and Article 10(3). Distinguish justified necessary access from description obligations and IP disclosure.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-075",
+      "claim_sha256": "f0df3b02650bf08365372466d2e2ca150b4c05f36ae6f9055462b0d7d660417f",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex V B(8); Annex XI"
+        }
+      ],
+      "disposition": "exact_locator_pending",
+      "evidence_ids": [
+        "M11D",
+        "MIV"
+      ],
+      "review_note": "Incorporation pathway supported; exact Annex V B(8) and final machinery clause still to retrieve. No service approval inferred.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-076",
+      "claim_sha256": "5fc8b74fc4ca5a7122b221f32f0824560c834acf8f9bceffdb4136bb72342308",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex VII 6.1,7.2,7.4"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MVII"
+      ],
+      "review_note": "7.2–7.4 corroborated; include state-of-art review, 12-to-6-month expiry window, and late-application limitation. Obtain 6.1 exact maximum validity before confirming all clauses.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-077",
+      "claim_sha256": "8e7b738d9d45fd900e5cbb9184fa6f2ee5d4c5ed98faefdf2d19421f6cd04a25",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex VII(8)-(9); Annex VIII(3.2)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "MVII",
+        "MVIII"
+      ],
+      "review_note": "Module C declaration retention retrieved, but body and manufacturer Article VII retention clocks require both exact clauses; use Annex VII points 8–9, not Article VII.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-078",
+      "claim_sha256": "3fdc5f6b0f9da98b6b155f6ad311c898964e1bfe0448a5eadc63d3ddb7431f4e",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex IX(3)-(6); Annex X(2)-(5)"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "MIX",
+        "M25"
+      ],
+      "review_note": "Different assessment objects supported by H scope and Article 25 routes. Retrieve Annex X detailed unit verification, avoid selection by volume alone.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-079",
+      "claim_sha256": "c5abf67a4f04f8f504a047552290bdd06a2f8b799e62d7becca5b996a88d896a",
+      "origin": "research/milestones/RC-002B.2/new-claims.json",
+      "kind": "research_hypothesis",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Articles 10-19,25; Annexes IV-V,XI"
+        }
+      ],
+      "disposition": "hypothesis_only",
+      "evidence_ids": [
+        "M17",
+        "M25",
+        "MIV"
+      ],
+      "review_note": "H-RC-03 remains untested. Need independently labeled handoff cases and a product-only comparison; do not treat regulatory references as experimental evidence.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-080",
+      "claim_sha256": "f12c23b84fdd587615cd723669b9cd3050698d20a0171b1d7233697265de4a50",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S04",
+          "locator": "Art. 2(2); Annex I B(21)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "AI0"
+      ],
+      "review_note": "Article 2(2) limits direct Section B Article 6(1) route to listed provisions and conditional sandbox provisions. Verify other uses and actual dates separately.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-081",
+      "claim_sha256": "ab9d113b8e969e8f3a69df58de8fbf517614d017fa123244c106690caac86b0f",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S04",
+          "locator": "Art. 6(1),(1a)-(1c); Art. 3(14)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "AI6",
+        "AI113"
+      ],
+      "review_note": "Include both Article 6(1) conditions, malfunction override (1b), and exclusion of third-party assessment solely for non-health/safety risks (1c). Date not a general machinery exemption.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-082",
+      "claim_sha256": "e7522608a4026700c0d312e0f5ab4469ab59025833de9a3cbbf553d535a8a8a8",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S03",
+          "locator": "Art. 1(40)-(41); Art. 3(1)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "OMNI"
+      ],
+      "review_note": "Article 3(1) of 2026/1744 directly adds machinery Article 8 paragraphs; delegated acts must apply by 2 August 2028. No assumption of adoption or operative text; cite exact amended clause.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-083",
+      "claim_sha256": "ff4ea87048d6340120a0ce9eb92168479113cdf09a72ed79cf4904e75bbbb4d9",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Art. 3(16); Art. 18; Art. 17"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "MS",
+        "M17"
+      ],
+      "review_note": "Independent Article 17 and Article 18 screening supported, but permissibility and other obligations require separate factual, legal and safety review.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-084",
+      "claim_sha256": "0fafa0e233dc025af3558c8d1ea82bdc46f919f2fccfb37e19519afb05e91847",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S04",
+          "locator": "Art. 3(23); Art. 43(4)"
+        }
+      ],
+      "disposition": "clarification_required",
+      "evidence_ids": [
+        "AI43",
+        "AI0"
+      ],
+      "review_note": "Reassessment rule corroborated, but exact Article 3(23) definition not retrieved in this review. Separate from Section B direct applicability; include assessed intended purpose only after exact check.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-085",
+      "claim_sha256": "f93d47e8bdcce559076df4ddb0ad1b289b0eb75e95de00a82d1b9dd3341cfc03",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S04",
+          "locator": "Art. 43(4); Annex IV 2(f)"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "AI43",
+        "AI0"
+      ],
+      "review_note": "Article 43(4) predetermined changes exception requires initial assessment and Annex IV 2(f) documentation. Not a blanket learning or machinery-law exemption.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-086",
+      "claim_sha256": "6436aa761fffcf834ffeb4430863ff76272d57421974f5366e85948d38ce804d",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex I A5-A6; Annex III 1.2.1"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "MAI",
+        "M25",
+        "M54"
+      ],
+      "review_note": "Classification distinction justified as a research interpretation. Exact A6 scope and other Annex I categories must be checked before automated route guidance.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-087",
+      "claim_sha256": "46c4db75766d6bb8cc76092f83707b2f32c32429f10cfe02a23876aa7deb3a72",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III General Principles 1; 1.2.1(d)"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "M0",
+        "ME"
+      ],
+      "review_note": "Risk assessment of intended evolution and safety limits support review proposal; a planned change does not by itself establish safe release.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-088",
+      "claim_sha256": "b9e6c3e5a86d0e429ce7f8daa8fcd6b887b6ca2403330412a0129aefdff93c3b",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex VII 7.1-7.5; Annex VIII 2-3"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "MVII",
+        "MS"
+      ],
+      "review_note": "Type modification/state-of-art review triggers are distinct from substantial modification. Body decides additional approval/renewal; check exact certificate scope.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-089",
+      "claim_sha256": "40b97e34b19698115d01c597b139ee36dd9e665856c167c734cf66976988dd07",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "legal_fact",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex IX 3.5"
+        }
+      ],
+      "disposition": "excerpt_corroborated",
+      "evidence_ids": [
+        "MIX"
+      ],
+      "review_note": "Annex IX 3.5 supports notice of intended quality-system change and notified-body determination. Not every product software update changes QMS.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-090",
+      "claim_sha256": "7030fe430e907f4a15ab5e0c609b89d2fad82bf961d678d234345a0bc341800f",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex III 1.1.9; 1.2.1(f) and second group (b)"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "ME"
+      ],
+      "review_note": "Two different evidence classes and clocks corroborated; interpretation concerns data architecture, not mandate for indiscriminate telemetry or specific ledger.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    },
+    {
+      "claim_id": "RC-C-091",
+      "claim_sha256": "738fde340c49647dee9f5a68c0845d612f2df713b737e32d4e0a7c1f33a86444",
+      "origin": "research/milestones/RC-002B.3/new-claims.json",
+      "kind": "interpretation",
+      "original_sources": [
+        {
+          "source_id": "S02",
+          "locator": "Annex IV A(b),(m),(n); Art. 10(4)"
+        }
+      ],
+      "disposition": "interpretation_only",
+      "evidence_ids": [
+        "MIVR",
+        "M0"
+      ],
+      "review_note": "Versioned evidence scope and dependency analysis are research proposals; Annex IV context does not prescribe a graph. Synthetic pilot cannot establish real-machine evidence validity.",
+      "independent_review": false,
+      "publication_state": "HOLD"
+    }
+  ],
+  "correction": {
+    "status": "PROPOSED_SUCCESSOR_NOT_ADMITTED",
+    "supersedes_candidate": {
+      "claim_id": "RC-C-005",
+      "claim_sha256": "e22d32b1cd1673cb1fb505f103f0c87a0c0d0821b47faa7559d8c07e1164cd23",
+      "reason": "Temporal-scope date conflicts with official corrigendum 2026/90364."
+    },
+    "proposed_source": {
+      "id": "S22",
+      "kind": "legal_act",
+      "title": "Corrigendum to Directive (EU) 2024/2853 (OJ L 2026/90364, 7 May 2026)",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/corrigendum/2026-05-07/oj/eng",
+      "review_status": "official_corrigendum_excerpt_checked",
+      "checked_at": "2026-12-10",
+      "notes": "Corrects Article 2(1); no inference about national implementation or other dates."
+    },
+    "proposed_claim": {
+      "id": "RC-C-092",
+      "kind": "legal_fact",
+      "statement": "Article 2(1) of Directive (EU) 2024/2853, as corrected by OJ L 2026/90364 of 7 May 2026, covers products placed on the market or put into service after 8 December 2026.",
+      "sources": [
+        {
+          "source_id": "S06",
+          "locator": "Article 2(1), read with corrigendum C1"
+        },
+        {
+          "source_id": "S22",
+          "locator": "Correction of Article 2(1) on page 11 of original act"
+        }
+      ],
+      "as_of": "2026-12-10",
+      "review_state": "candidate",
+      "limitations": "EU temporal scope only; Article 22 transposition deadline and each Member State's implementation and transition rules need separate checking. Not approved legal guidance.",
+      "applicability_condition": "Products within the directive's scope, subject to national implementation and applicable transitional rules.",
+      "applicability_date": "2026-12-09"
+    },
+    "publication_state": "HOLD"
+  }
+}
