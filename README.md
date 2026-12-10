@@ -4,8 +4,11 @@
 
 Independent research initiative for robotcompliance.eu. Not an EU institution, notified body, certification service, legal opinion or machinery safety authority. This repository is a **working research corpus, not reviewed compliance guidance**. All 91 imported claims remain candidates on editorial HOLD, with zero approvals. The public GitHub home is `OpenRGD/robotcompliance`. The initial push and six custody tags were reported successful by the owner; repository visibility and the baseline commit were independently checked through GitHub metadata. See [remote custody acceptance](docs/REMOTE_CUSTODY_ACCEPTANCE.md) for the evidence and remaining controls. Rights clearance and independent specialist review are not inferred from the push. Public GitHub disclosure and admission to the public portal are distinct gates. No legal approval, safety approval or deployment is authorised by a Git commit or tag. See [public custody policy](docs/PUBLIC_RESEARCH_CUSTODY.md).
 
+> **Current research correction (10 December 2026):** the frozen claim RC-C-005 uses a superseded date for Directive (EU) 2024/2853 Article 2(1). The [critical review and proposed successor](research/review/RC-002B.4/README.md) identify the official corrigendum 2026/90364. All research remains candidate/HOLD; no approved portal content.
+
 ## Start here
 
+- [RC-002B.4 critical review](research/review/RC-002B.4/README.md) — 91 candidate observations, source gaps, correction and editorial preparation.
 - [Research charter](docs/RESEARCH_CHARTER.md) — scope, research questions, methods and responsibility.
 - [Research governance](docs/RESEARCH_GOVERNANCE.md) — provenance, review, change control and release admission.
 - [Research register](docs/RESEARCH_REGISTER.md) — questions, hypotheses, limitations and milestones.
