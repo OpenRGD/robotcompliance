@@ -29,3 +29,5 @@ jobs:
         run: '"$RUNNER_TEMP/rc-venv/bin/python" tools/verify_custody.py'
       - name: Run negative controls
         run: '"$RUNNER_TEMP/rc-venv/bin/python" tools/test_custody_negative.py'
+      - name: Validate technical standards research
+        run: '"$RUNNER_TEMP/rc-venv/bin/python" research/standards/RC-003A/validate.py'
