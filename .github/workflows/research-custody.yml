@@ -31,3 +31,5 @@ jobs:
         run: '"$RUNNER_TEMP/rc-venv/bin/python" tools/test_custody_negative.py'
       - name: Validate technical standards research
         run: '"$RUNNER_TEMP/rc-venv/bin/python" research/standards/RC-003A/validate.py'
+      - name: Validate architecture reconciliation research
+        run: '"$RUNNER_TEMP/rc-venv/bin/python" research/standards/RC-003A.1/validate.py'
