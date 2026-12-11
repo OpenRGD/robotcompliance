@@ -1,0 +1,599 @@
+{
+  "milestone": "RC-003A",
+  "baseline_commit": "e33b4a6bc8f604f5c65ad5a00f3d16fa065bbb18",
+  "as_of": "2026-12-11",
+  "status": "RESEARCH_CANDIDATE_NOT_NORMATIVE",
+  "scope": "Internal architectural recommendations from public catalogue metadata and existing candidate legal mappings, not clause-level ISO/IEC compliance findings or authority to actuate. Owners named as proposed destinations, not audited implementations or mandatory dependencies.",
+  "observed_architecture": [
+    {
+      "repository": "OpenRGD/openrgd",
+      "path": "README.md",
+      "blob_sha": "c7ba3207ab3a2aa023358a5688468c2e539dfe84",
+      "note": "Non-actuating canonical spec/tooling; candidate execution contract.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/openrgd/blob/main/README.md"
+    },
+    {
+      "repository": "OpenRGD/openrgd",
+      "path": "STRUCTURE.md",
+      "blob_sha": "94c3b1e7acc00b5570917afb148b5d28e83067e7",
+      "note": "Seven canonical domains and candidate model-to-hardware path.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/openrgd/blob/main/STRUCTURE.md"
+    },
+    {
+      "repository": "OpenRGD/openrgd",
+      "path": "docs/reconciliation/RUNTIME_BOUNDARY.md",
+      "blob_sha": "e50629cb08a9547b4efefb017e34e0dfcaac92d0",
+      "note": "Externalized runtime and hardware-specific adapter boundaries.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/openrgd/blob/main/docs/reconciliation/RUNTIME_BOUNDARY.md"
+    },
+    {
+      "repository": "OpenRGD/rgd-periph",
+      "path": "README.md",
+      "blob_sha": "b39b34ec512e05627f3eecdbe053f739a918bab8",
+      "note": "Acquisition ownership, source lifecycle and non-actuating boundary.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/rgd-periph/blob/main/README.md"
+    },
+    {
+      "repository": "OpenRGD/rgd-reality-ingress",
+      "path": "README.md",
+      "blob_sha": "c55041d0ad8e04e0ace06d42def22ac0b4a60636",
+      "note": "Observation provenance, raw versus derived, non-actuating.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/rgd-reality-ingress/blob/main/README.md"
+    },
+    {
+      "repository": "OpenRGD/rgd-calibration",
+      "path": "README.md",
+      "blob_sha": "8f36fcfda23892e6d0f8022fafd88735328994e1",
+      "note": "Passive calibration, experimental integration; no correction writes or physical acceptance.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/rgd-calibration/blob/main/README.md"
+    },
+    {
+      "repository": "OpenRGD/rgd-cognition",
+      "path": "README.md",
+      "blob_sha": "058971c024e1b5d71c638d6eded95d43c8928b0c",
+      "note": "Model-agnostic cognitive runtime description only.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/rgd-cognition/blob/main/README.md"
+    },
+    {
+      "repository": "OpenRGD/rgd-memory",
+      "path": "README.md",
+      "blob_sha": "c1b91c5fc78729021953e014cfd59d0093d64a6c",
+      "note": "Chronon-derived memory description only.",
+      "observed_on": "2026-12-11",
+      "source_url": "https://github.com/OpenRGD/rgd-memory/blob/main/README.md"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "RC-ARCH-01",
+      "title": "Context-bound product and operating envelope",
+      "domains": [
+        "00_core",
+        "01_foundation",
+        "02_operation"
+      ],
+      "proposed_owners": "Canonical Core / product profile owner",
+      "standard_ids": [
+        "RC-STD-001",
+        "RC-STD-002",
+        "RC-STD-003",
+        "RC-STD-004",
+        "RC-STD-006",
+        "RC-STD-019",
+        "RC-STD-021",
+        "RC-STD-026",
+        "RC-STD-032"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-010",
+        "RC-EHSR-016",
+        "RC-EHSR-D002"
+      ],
+      "claim_ids": [
+        "RC-C-009",
+        "RC-C-010",
+        "RC-C-036",
+        "RC-C-049",
+        "RC-C-064"
+      ],
+      "decision": "Use existing canonical profile, configuration and risk references. Distinguish intended use, foreseeable misuse, environment, persons exposed, limits and product/assembly boundary. Unknown classification cannot grant operation.",
+      "negative_control": "Negative: same physical body in industrial cell and public hotel must not inherit the same assessment or authorisation.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-02",
+      "title": "Risk-derived safety-function specification",
+      "domains": [
+        "02_operation"
+      ],
+      "proposed_owners": "Operation / qualified safety engineering",
+      "standard_ids": [
+        "RC-STD-001",
+        "RC-STD-007",
+        "RC-STD-008",
+        "RC-STD-009",
+        "RC-STD-011",
+        "RC-STD-012"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-010",
+        "RC-EHSR-016",
+        "RC-EHSR-024",
+        "RC-EHSR-D023",
+        "RC-EHSR-D031"
+      ],
+      "claim_ids": [
+        "RC-C-036",
+        "RC-C-039",
+        "RC-C-041",
+        "RC-C-043"
+      ],
+      "decision": "Each candidate safety function has hazard links, triggering conditions, safe state/response, operating modes, fault assumptions, timing, dependencies, assessment method and validation evidence. Required and achieved PL/SIL separate and unknown until assessed. Do not prescribe numerical limits from metadata.",
+      "negative_control": "Negative: a generic boolean safety_ok or a software unit test cannot establish PL/SIL or authorise a function.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-03",
+      "title": "Cognition proposes; local safety and execution decide",
+      "domains": [
+        "03_agency",
+        "02_operation"
+      ],
+      "proposed_owners": "Cognition / embodied runtime / Body Adapter / local safety system",
+      "standard_ids": [
+        "RC-STD-007",
+        "RC-STD-009",
+        "RC-STD-032"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-024",
+        "RC-EHSR-D021",
+        "RC-EHSR-D023",
+        "RC-EHSR-D026",
+        "RC-EHSR-D028",
+        "RC-EHSR-D035"
+      ],
+      "claim_ids": [
+        "RC-C-039",
+        "RC-C-041",
+        "RC-C-058",
+        "RC-C-081",
+        "RC-C-086"
+      ],
+      "decision": "Preserve CognitionProposal -> ActionIntent -> Somatic Translator -> CapabilityPlan -> Operation Safety Gate -> DecisionTrace -> Body Adapter. Gate is a candidate operational boundary, not a certified safety controller. Risk-derived protective functions must not be bypassed by planner, cloud, UI, middleware or administrative permission. Ensure local protective response does not wait for evidence persistence or remote authorization.",
+      "negative_control": "Negative: stale/invalid plan or loss of remote service cannot open an actuation path; absence of logging must not block necessary protective response.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-04",
+      "title": "Physical safe state and dynamic stability",
+      "domains": [
+        "01_foundation",
+        "02_operation"
+      ],
+      "proposed_owners": "Hardware / Body Adapter / qualified safety engineering",
+      "standard_ids": [
+        "RC-STD-001",
+        "RC-STD-010",
+        "RC-STD-011",
+        "RC-STD-012",
+        "RC-STD-032"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-029",
+        "RC-EHSR-032",
+        "RC-EHSR-033",
+        "RC-EHSR-067",
+        "RC-EHSR-D047",
+        "RC-EHSR-D052"
+      ],
+      "claim_ids": [
+        "RC-C-044",
+        "RC-C-052",
+        "RC-C-053",
+        "RC-C-055",
+        "RC-C-059"
+      ],
+      "decision": "Represent stored energy, gravity/load, stability and power dependence in risk-derived scenarios. Separate normal stop, protective stop, emergency stop and isolation; response and reset behavior require validation on the actual body. No universal cut-power instruction or stop trajectory.",
+      "negative_control": "Negative: zero command or de-energized actuator is not automatically a physically safe state for a balancing machine. Never test a hazardous assumption on a free-standing robot.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-05",
+      "title": "Perception and calibration evidence quality",
+      "domains": [
+        "01_foundation",
+        "03_agency"
+      ],
+      "proposed_owners": "PERIPH / Reality Ingress / Perception / Calibration / Proprioception",
+      "standard_ids": [
+        "RC-STD-007",
+        "RC-STD-008",
+        "RC-STD-020",
+        "RC-STD-022",
+        "RC-STD-032"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-023",
+        "RC-EHSR-024",
+        "RC-EHSR-039",
+        "RC-EHSR-D021",
+        "RC-EHSR-D026",
+        "RC-EHSR-D027"
+      ],
+      "claim_ids": [
+        "RC-C-037",
+        "RC-C-038",
+        "RC-C-039",
+        "RC-C-042",
+        "RC-C-044"
+      ],
+      "decision": "Preserve acquisition ownership, source identity, calibration reference, units, clock domain, freshness and uncertainty; separate raw, derived, simulated and measured observations. Sensor identity or nominal calibration does not establish safety-rated perception. Risk-critical observation failure invokes defined local protective behavior.",
+      "negative_control": "Negative: mismatched calibration, stale frame, unknown clock or simulated observation cannot silently satisfy a physical safety evidence requirement.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-06",
+      "title": "Modular compatibility and integration responsibility",
+      "domains": [
+        "00_core",
+        "01_foundation",
+        "02_operation"
+      ],
+      "proposed_owners": "PERIPH / Module Manager / Actuator Registry / integrator",
+      "standard_ids": [
+        "RC-STD-003",
+        "RC-STD-020",
+        "RC-STD-029",
+        "RC-STD-016"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-010",
+        "RC-EHSR-023",
+        "RC-EHSR-D003",
+        "RC-EHSR-D034"
+      ],
+      "claim_ids": [
+        "RC-C-022",
+        "RC-C-037",
+        "RC-C-064",
+        "RC-C-074"
+      ],
+      "decision": "Versioned module declarations include interface, physical units, limits, dependencies, failure modes, ownership and compatibility evidence. Consume existing contracts rather than create a parallel registry. Module availability and a compatible API do not prove safety of assembled robot.",
+      "negative_control": "Negative: interchangeable module name or connector cannot carry over integration or safety evidence after substitution.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-07",
+      "title": "Cybersecurity zones and safety interaction",
+      "domains": [
+        "00_core",
+        "02_operation",
+        "06_ether"
+      ],
+      "proposed_owners": "Core trust / PERIPH / runtime / release owners",
+      "standard_ids": [
+        "RC-STD-013",
+        "RC-STD-014",
+        "RC-STD-015",
+        "RC-STD-016"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-023",
+        "RC-EHSR-D014",
+        "RC-EHSR-D015",
+        "RC-EHSR-D017",
+        "RC-EHSR-D019"
+      ],
+      "claim_ids": [
+        "RC-C-037",
+        "RC-C-038",
+        "RC-C-073",
+        "RC-C-090"
+      ],
+      "decision": "Treat identity, least privilege, update authenticity and fault containment as distinct from safety integrity. Map trust zones and communication paths; preserve local protective action when network/authentication/logging is unavailable. Do not conflate security SL with functional safety SIL.",
+      "negative_control": "Negative: authenticated software, encrypted bus or valid signature cannot alone grant motion or demonstrate safe behavior.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-08",
+      "title": "Configuration-bound change and release evidence",
+      "domains": [
+        "05_evolution",
+        "00_core"
+      ],
+      "proposed_owners": "EVOL / Core / Calibration / evidence owners",
+      "standard_ids": [
+        "RC-STD-001",
+        "RC-STD-007",
+        "RC-STD-008",
+        "RC-STD-009",
+        "RC-STD-015",
+        "RC-STD-023"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-D002",
+        "RC-EHSR-D019",
+        "RC-EHSR-D025",
+        "RC-EHSR-D030"
+      ],
+      "claim_ids": [
+        "RC-C-026",
+        "RC-C-027",
+        "RC-C-028",
+        "RC-C-040",
+        "RC-C-083",
+        "RC-C-087",
+        "RC-C-088",
+        "RC-C-089",
+        "RC-C-091"
+      ],
+      "decision": "Reference actual hardware, firmware, AI model, calibration, control configuration and risk revision. Reuse evidence only as candidate after impact assessment with unresolved dependencies explicit. Keep Article 17, Article 18, type review and AI routes separate. No silent inheritance across bodies.",
+      "negative_control": "Negative: identical model name or passing software replay after actuator replacement does not prove equivalence.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-09",
+      "title": "Evidence plane independent of protection",
+      "domains": [
+        "00_core",
+        "05_evolution"
+      ],
+      "proposed_owners": "Chronograf / Chronon / Reality Ingress / evidence owners",
+      "standard_ids": [
+        "RC-STD-001",
+        "RC-STD-008",
+        "RC-STD-015",
+        "RC-STD-017"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-D019",
+        "RC-EHSR-D025",
+        "RC-EHSR-D027"
+      ],
+      "claim_ids": [
+        "RC-C-038",
+        "RC-C-040",
+        "RC-C-042",
+        "RC-C-074",
+        "RC-C-090",
+        "RC-C-091"
+      ],
+      "decision": "Use existing provenance/time/evidence references, not a parallel ledger. Distinguish observation time, receipt time, clock uncertainty, source and configuration. Separate statutory log classes and access/retention policy from all telemetry. Evidence pipeline cannot hold up an immediate protective response.",
+      "negative_control": "Negative: a correct hash is not an authenticated measurement, independent review, legal timestamp or permission to operate.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-10",
+      "title": "Human interaction and service operation",
+      "domains": [
+        "03_agency",
+        "02_operation"
+      ],
+      "proposed_owners": "Console / Voice / Visual Feedback / service operator",
+      "standard_ids": [
+        "RC-STD-004",
+        "RC-STD-005",
+        "RC-STD-019",
+        "RC-STD-026",
+        "RC-STD-034"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-020",
+        "RC-EHSR-039",
+        "RC-EHSR-104",
+        "RC-EHSR-D013",
+        "RC-EHSR-D064",
+        "RC-EHSR-D067"
+      ],
+      "claim_ids": [
+        "RC-C-051",
+        "RC-C-054",
+        "RC-C-056",
+        "RC-C-057",
+        "RC-C-063"
+      ],
+      "decision": "Separate communicative intent from executed action, operational supervision and independently validated protective devices. Keep service management responsibilities outside product certification. Dashboard connection and ordinary voice/visual feedback are not safety functions unless specifically qualified.",
+      "negative_control": "Negative: reassuring message, display status or operator heartbeat cannot substitute for measured physical safety or validated supervision.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-11",
+      "title": "AI dataset and model lifecycle",
+      "domains": [
+        "03_agency",
+        "05_evolution"
+      ],
+      "proposed_owners": "WAM / Reality Ingress / Cognition / dataset owners",
+      "standard_ids": [
+        "RC-STD-017",
+        "RC-STD-018",
+        "RC-STD-023",
+        "RC-STD-031",
+        "RC-STD-033"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-D002",
+        "RC-EHSR-D023",
+        "RC-EHSR-D026",
+        "RC-EHSR-D027"
+      ],
+      "claim_ids": [
+        "RC-C-039",
+        "RC-C-041",
+        "RC-C-042",
+        "RC-C-081",
+        "RC-C-082",
+        "RC-C-085",
+        "RC-C-087"
+      ],
+      "decision": "Propose versioned dataset lineage, declared collection purpose and rights, provenance, train/validation/test separation and evaluation envelope, model/configuration links and known limitations. Cross-embodiment transfer triggers context/impact review. ISO/CD 26264-1 is a watch item, not an adopted constraint or dependency.",
+      "negative_control": "Negative: model score, dataset size or successful transfer to a simulated body cannot confer real-world safety or authorisation.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "id": "RC-ARCH-12",
+      "title": "Regulatory registry remains offline to actuation",
+      "domains": [
+        "00_core",
+        "02_operation"
+      ],
+      "proposed_owners": "Robot Compliance / Core interface owner",
+      "standard_ids": [
+        "RC-STD-001",
+        "RC-STD-021",
+        "RC-STD-025",
+        "RC-STD-028",
+        "RC-STD-034"
+      ],
+      "ehsr_ids": [
+        "RC-EHSR-010",
+        "RC-EHSR-024"
+      ],
+      "claim_ids": [
+        "RC-C-030",
+        "RC-C-034",
+        "RC-C-072",
+        "RC-C-073",
+        "RC-C-091"
+      ],
+      "decision": "Keep StandardsFamily/Edition, CatalogueObservation, ENAdoption, OJCitation, ApplicabilityReview and EvidenceMapping separate. Store regulatory reference with legal act, dates and exact provision; no mutable global compliant flag. Optional version-pinned import of references; no network dependency for robot operation.",
+      "negative_control": "Negative: a new ISO publication, catalogue stage or website availability must never alter operational safety limits or grant a robot permission.",
+      "status": "CANDIDATE_HANDOFF",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    }
+  ],
+  "scenario_screening": [
+    {
+      "scenario_id": "RC-F01",
+      "context": "industrial manipulator",
+      "standards": [
+        "RC-STD-001",
+        "RC-STD-002",
+        "RC-STD-003",
+        "RC-STD-005",
+        "RC-STD-007",
+        "RC-STD-008",
+        "RC-STD-009"
+      ],
+      "scope_question": "Check integration, task, guarding and collaboration; no universal collaborative status.",
+      "result": "UNDETERMINED"
+    },
+    {
+      "scenario_id": "RC-F02",
+      "context": "warehouse AMR",
+      "standards": [
+        "RC-STD-001",
+        "RC-STD-006",
+        "RC-STD-007",
+        "RC-STD-009",
+        "RC-STD-032"
+      ],
+      "scope_question": "Check truck definition, zone and active-stability scope; draft is watch only.",
+      "result": "UNDETERMINED"
+    },
+    {
+      "scenario_id": "RC-F03",
+      "context": "hotel service humanoid",
+      "standards": [
+        "RC-STD-001",
+        "RC-STD-004",
+        "RC-STD-019",
+        "RC-STD-020",
+        "RC-STD-026",
+        "RC-STD-034"
+      ],
+      "scope_question": "Check actual intended purpose, public exposure and exclusions; 2014 personal-care scope not presumed; service management is not product safety.",
+      "result": "UNDETERMINED"
+    },
+    {
+      "scenario_id": "RC-F04",
+      "context": "industrial humanoid",
+      "standards": [
+        "RC-STD-001",
+        "RC-STD-002",
+        "RC-STD-003",
+        "RC-STD-007",
+        "RC-STD-009",
+        "RC-STD-032",
+        "RC-STD-034"
+      ],
+      "scope_question": "Separate manipulator, mobility and integrated application; draft scopes do not grant conformity.",
+      "result": "UNDETERMINED"
+    },
+    {
+      "scenario_id": "RC-F05",
+      "context": "research prototype",
+      "standards": [
+        "RC-STD-001",
+        "RC-STD-007",
+        "RC-STD-010",
+        "RC-STD-012",
+        "RC-STD-020"
+      ],
+      "scope_question": "Check statutory research exclusion separately; lab use does not establish no hazards.",
+      "result": "UNDETERMINED"
+    },
+    {
+      "scenario_id": "RC-F06",
+      "context": "robot after software update",
+      "standards": [
+        "RC-STD-001",
+        "RC-STD-007",
+        "RC-STD-008",
+        "RC-STD-015",
+        "RC-STD-017",
+        "RC-STD-023",
+        "RC-STD-033"
+      ],
+      "scope_question": "Separate modification, type review, QMS, cyber and model evaluation; no inherited clearance.",
+      "result": "UNDETERMINED"
+    }
+  ],
+  "authority_boundary": {
+    "standard_root": "OpenRGD/openrgd",
+    "canonical_spec_changes": "NOT_AUTHORISED_BY_THIS_RESEARCH",
+    "runtime": "existing independent embodied runtime and hardware owners",
+    "regulatory_registry": "OpenRGD/robotcompliance; offline reference only",
+    "portal": "HOLD",
+    "real_robot_operation": "NOT_AUTHORISED",
+    "required_or_achieved_PL_SIL": "NOT_ASSESSED"
+  },
+  "handoff_order": [
+    "P0: Core/Operation/Runtime — reconcile product context, safety-function identity, local protective authority and physical-state boundaries (RC-ARCH-01 through 04).",
+    "P0: Calibration/PERIPH/Reality Ingress — verify observation and module evidence interfaces without claiming safety rating (05–06).",
+    "P1: EVOL/Core/Chronograf — configuration identity, change impact and independent evidence plane (07–09).",
+    "P1: Console/Voice/WAM — human interaction, dataset/model lifecycle (10–11).",
+    "P1: Robot Compliance — separate edition/OJ/application records, no runtime dependency (12)."
+  ]
+}
