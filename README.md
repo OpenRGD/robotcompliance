@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-003A.1 safety boundary reconciliation](research/standards/RC-003A.1/README.md) — source-grounded architecture and existing-owner handoffs; no physical approval.
+
 - [RC-003A technical standards and architecture](research/standards/RC-003A/README.md) — edition-level metadata registry, architecture candidates and six scenario screens; editorial HOLD.
 
 - [RC-002B.4 critical review](research/review/RC-002B.4/README.md) — 91 candidate observations, source gaps, correction and editorial preparation.

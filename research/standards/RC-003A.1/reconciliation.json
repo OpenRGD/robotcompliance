@@ -1,0 +1,1410 @@
+{
+  "milestone": "RC-003A.1",
+  "as_of": "2026-12-11",
+  "base_commit": "bf80b05a0fe0e86ee19d9291725fd668645a5876",
+  "baseline_blobs": {
+    "alignment": "4a512a315c04d21a64d99c5ebacc6d801d612b44",
+    "registry": "8b8c5acf544f3f62f078a7122a454f175ebf9d05",
+    "claims": "60710a321eaa4ff84f90c5733dc83bf1e103c95a"
+  },
+  "scope": "Bounded review of public GitHub files, default trees and PR descriptions. Source inspection is not execution. For files retrieved via main the recorded blob and observed main commit identify the observed snapshot; no independent upstream CI rerun. No private robot data, standards full text, new legal interpretation or physical, legal, metrological or safety qualification.",
+  "sources": [
+    {
+      "id": "D01",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "spec/manifest.jsonc",
+      "blob_sha": "0f038dde7ae12c6ecaea2891b5afea86599a0624",
+      "kind": "spec",
+      "note": "Foundation and Operation have declared STABLE maturity; Agency and Volition experimental; Evolution and Ether proposal. Maturity is not physical validation.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/spec/manifest.jsonc",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D02",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "STRUCTURE.md",
+      "blob_sha": "94c3b1e7acc00b5570917afb148b5d28e83067e7",
+      "kind": "doc",
+      "note": "Canonical source, mirror and seed have different authority; candidate cognition-to-physical chain.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/STRUCTURE.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D03",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "spec/01_foundation/description.jsonc",
+      "blob_sha": "348776644dfcfc5eb44f96f5a270b9a273d71754",
+      "kind": "spec",
+      "note": "Nominal ideal BHL reference model; not a current physical instance.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/spec/01_foundation/description.jsonc",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D04",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "spec/02_operation/safety_critical.jsonc",
+      "blob_sha": "5a8a1b00940c519071372dcc32c57b133b727286",
+      "kind": "spec",
+      "note": "Header asserts ISO compliance; safety_protocol_version_str assigns PL label; physical_enforcement and emergency_stop_protocol make unqualified safety assertions. No risk-derived validation evidence in this document.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/spec/02_operation/safety_critical.jsonc",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D05",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "spec/02_operation/runtime_validation.jsonc",
+      "blob_sha": "5a5bf345e87c96cce6dfd26a2d1e127141bc8f51",
+      "kind": "spec",
+      "note": "Calibration_validity local block_motion_bool false conflicts with MAJOR global allow_motion_bool false for new plans. Runtime behavior is not established by these declarations.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/spec/02_operation/runtime_validation.jsonc",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D06",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "docs/reconciliation/RUNTIME_BOUNDARY.md",
+      "blob_sha": "e50629cb08a9547b4efefb017e34e0dfcaac92d0",
+      "kind": "doc",
+      "note": "Externalized runtime and hardware adapter; historical implementation quarantined.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/docs/reconciliation/RUNTIME_BOUNDARY.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D07",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "src/openrgd/commands/run.py",
+      "blob_sha": "32c57080fd07618371e3b2eecfdb6acc9bf65a98",
+      "kind": "code",
+      "note": "Compatibility CLI returns blocked status for legacy adapters, implementation_repository null, no active actuation.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/src/openrgd/commands/run.py",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D08",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "tools/validate_runtime_boundary.py",
+      "blob_sha": "629b647becd041cb300c1e1e2cbaced32fb694a6",
+      "kind": "test_source",
+      "note": "Validator checks archive, absence of runtime imports and blocked CLI; inspected, not rerun here.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/tools/validate_runtime_boundary.py",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D09",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "contracts/agent/v0.1.0/STATUS.json",
+      "blob_sha": "c51dd69469f9804d0cb9971b6fccf73d5a545c2a",
+      "kind": "status",
+      "note": "Candidate, normative=false, accepted=false, stable release disallowed.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/contracts/agent/v0.1.0/STATUS.json",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D10",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "contracts/agent/v0.1.0/schemas/cognition-proposal.schema.json",
+      "blob_sha": "de5984cd4ce2d86dcf481494d49e2a09a2e0e7fb",
+      "kind": "schema",
+      "note": "Provider ID and object-valued intent are declarations, not authenticated permission.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/contracts/agent/v0.1.0/schemas/cognition-proposal.schema.json",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D11",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "contracts/agent/v0.1.0/schemas/capability-plan.schema.json",
+      "blob_sha": "e3a58b8bd23911c6a2e8615ce742b1da91692893",
+      "kind": "schema",
+      "note": "Plan links intent and object-valued steps; shape is not context, safety or effect admission.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/contracts/agent/v0.1.0/schemas/capability-plan.schema.json",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D12",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "contracts/agent/v0.1.0/schemas/decision-trace.schema.json",
+      "blob_sha": "9c831a264408014148303e02639a1af6ac1ba749",
+      "kind": "schema",
+      "note": "Decision enum and digest are record fields, not independent safety evidence or current grant.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/contracts/agent/v0.1.0/schemas/decision-trace.schema.json",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D13",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "contracts/agent/v0.1.0/contracts/02_SOMATIC_TRANSLATION_CONTRACT.md",
+      "blob_sha": "1a1a02f5ccd980d312721b9652b0b9180b02df7c",
+      "kind": "doc",
+      "note": "Translator is hardware-agnostic, adapter owns device-specific command semantics; candidate only.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/contracts/agent/v0.1.0/contracts/02_SOMATIC_TRANSLATION_CONTRACT.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D14",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "spec/05_evolution/hardware_mutation.jsonc",
+      "blob_sha": "cfc717e9e3d15d6f13e9afa3d9b9a9617af79836",
+      "kind": "spec",
+      "note": "Legacy replacement threshold is described as legal identity change; fixed integration and degradation policies are not qualified legal or safety criteria.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/spec/05_evolution/hardware_mutation.jsonc",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D15",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "contracts/agent/v0.1.0/contracts/03_CHRONON_MEMORY_CONTRACT.md",
+      "blob_sha": "7ee2b56473f9684d1e817b53061a504452fb8bc9",
+      "kind": "doc",
+      "note": "Candidate Chronon evidence and memory projections separate; synthetic provenance and unresolved legal erasure.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/contracts/agent/v0.1.0/contracts/03_CHRONON_MEMORY_CONTRACT.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D16",
+      "repository": "OpenRGD/openrgd",
+      "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+      "path": "docs/reconciliation/SPEC_CONTENT_HYGIENE.json",
+      "blob_sha": "a16110c7f33478247b6b14c9c7be05e4cf2331ed",
+      "kind": "doc",
+      "note": "Existing release-blocking draft assertion review; extend it rather than create a separate normative registry.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/afe1a831b950a4e6560f0285a0103fc4eaa343b7/docs/reconciliation/SPEC_CONTENT_HYGIENE.json",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D17",
+      "repository": "OpenRGD/openrgd",
+      "commit": "06fd57f37b7dd810734873608e694e105258e0e0",
+      "path": "contracts/foundation-consistency/v0.1.0/README.md",
+      "blob_sha": "661e4b8922df2cfa7889dcb4334d86e0087c3bfd",
+      "kind": "candidate_doc",
+      "note": "Existing Core-CAL static review handles declared policy conflict conservatively; never ALLOW, no runtime or hardware authority.",
+      "url": "https://github.com/OpenRGD/openrgd/blob/06fd57f37b7dd810734873608e694e105258e0e0/contracts/foundation-consistency/v0.1.0/README.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D18",
+      "repository": "OpenRGD/rgd-periph",
+      "commit": "a36c2d7c42b0bb3f4b2e4c78b42b999be0fac6cd",
+      "path": "crates/periph-core/src/lib.rs",
+      "blob_sha": "f7e88354777029050789888c5d0b58ac35e6fb2a",
+      "kind": "code",
+      "note": "Typed acquisition, device binding, lifecycle and read-only stream fanout; no motor authority.",
+      "url": "https://github.com/OpenRGD/rgd-periph/blob/a36c2d7c42b0bb3f4b2e4c78b42b999be0fac6cd/crates/periph-core/src/lib.rs",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D19",
+      "repository": "OpenRGD/rgd-periph",
+      "commit": "a36c2d7c42b0bb3f4b2e4c78b42b999be0fac6cd",
+      "path": "docs/CONFORMANCE.md",
+      "blob_sha": "bbf2a2b74cda433d4ae55d07ef7ed5738819f4b8",
+      "kind": "doc",
+      "note": "Wire/domain/host validation distinct; fixture and mocked service scope, not operational authority.",
+      "url": "https://github.com/OpenRGD/rgd-periph/blob/a36c2d7c42b0bb3f4b2e4c78b42b999be0fac6cd/docs/CONFORMANCE.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D20",
+      "repository": "OpenRGD/rgd-reality-ingress",
+      "commit": "c5b65948414bdd650d4e5ac36b3a59106664a00e",
+      "path": "src/reality_ingress/model.py",
+      "blob_sha": "75d18c131e6855148be10df0205f8f783b739243",
+      "kind": "code",
+      "note": "Experimental envelope leaves hardware capture time, validity and Chronograf alignment unresolved. Hash/ref are not source authentication.",
+      "url": "https://github.com/OpenRGD/rgd-reality-ingress/blob/c5b65948414bdd650d4e5ac36b3a59106664a00e/src/reality_ingress/model.py",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D21",
+      "repository": "OpenRGD/rgd-calibration",
+      "commit": "609fac5a833e17df52e5fbe9a7fad39143f8d956",
+      "path": "contracts/position-observation.v0.1.schema.json",
+      "blob_sha": "36c8ced9a6c940d56212174803b7c01e2d8c959d",
+      "kind": "schema",
+      "note": "Boot-scoped non-authoritative position with unknowns and evidence references.",
+      "url": "https://github.com/OpenRGD/rgd-calibration/blob/609fac5a833e17df52e5fbe9a7fad39143f8d956/contracts/position-observation.v0.1.schema.json",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D22",
+      "repository": "OpenRGD/rgd-calibration",
+      "commit": "609fac5a833e17df52e5fbe9a7fad39143f8d956",
+      "path": "tools/joint_model/passive_reference.py",
+      "blob_sha": "7d7d103ecfd675d17a950ce2cab21cbae5685cf2",
+      "kind": "code",
+      "note": "Passive supplied-input reviewer; separate flags for source, applicability, metrology, safe limits and actuation; no acquisition.",
+      "url": "https://github.com/OpenRGD/rgd-calibration/blob/609fac5a833e17df52e5fbe9a7fad39143f8d956/tools/joint_model/passive_reference.py",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D23",
+      "repository": "OpenRGD/rgd-proprioception",
+      "commit": "348f86fd97fa19fd911e0ca4a6bc82079416e16a",
+      "path": "src/rgd_proprioception/body_state.py",
+      "blob_sha": "5852cfa18e19c87e3c2d0134b024bd755586f5b4",
+      "kind": "code",
+      "note": "Fixture-only scoped review with pinned owner schemas; no live body-state or admission API.",
+      "url": "https://github.com/OpenRGD/rgd-proprioception/blob/348f86fd97fa19fd911e0ca4a6bc82079416e16a/src/rgd_proprioception/body_state.py",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D24",
+      "repository": "OpenRGD/rgd-proprioception",
+      "commit": "348f86fd97fa19fd911e0ca4a6bc82079416e16a",
+      "path": "docs/PROP-01D5-2A-EVIDENCE-BOUNDARY.md",
+      "blob_sha": "7f0a718678f1b34a61f0bbaa750b9f1b589ce5d9",
+      "kind": "doc",
+      "note": "Positive native joint/encoder admission held; negative conformance distinct from owner acceptance.",
+      "url": "https://github.com/OpenRGD/rgd-proprioception/blob/348f86fd97fa19fd911e0ca4a6bc82079416e16a/docs/PROP-01D5-2A-EVIDENCE-BOUNDARY.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D25",
+      "repository": "OpenRGD/rgd-console",
+      "commit": "b331dd32415eeda0d107676920a6dea91170cc4f",
+      "path": "README.md",
+      "blob_sha": "91a45f6eea68aa6bd9e94b1e3fdd27eb3851a4ac",
+      "kind": "doc",
+      "note": "Non-actuating baseline, boot status is not hardware readiness, CSRF is not authentication.",
+      "url": "https://github.com/OpenRGD/rgd-console/blob/b331dd32415eeda0d107676920a6dea91170cc4f/README.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D26",
+      "repository": "OpenRGD/rgd-voice",
+      "commit": "ccfb4a434e60bc97ecdd0777d59f0c84fe0d2bdd",
+      "path": "README.md",
+      "blob_sha": "95c6ecfbcb10ad4bcb6c13446e0319d40141b286",
+      "kind": "doc",
+      "note": "Speech candidate has no cognition, identity or motor authority.",
+      "url": "https://github.com/OpenRGD/rgd-voice/blob/ccfb4a434e60bc97ecdd0777d59f0c84fe0d2bdd/README.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D27",
+      "repository": "OpenRGD/rgd-visual-feedback",
+      "commit": "b359add664a00ab738d571015a07066964ea30f0",
+      "path": "README.md",
+      "blob_sha": "895fe8390a185c0d9c4cbbc2360d7d4c02dbdb6a",
+      "kind": "doc",
+      "note": "Display/visual output separated from actuation; reported physical display exercise not qualified safety HMI.",
+      "url": "https://github.com/OpenRGD/rgd-visual-feedback/blob/b359add664a00ab738d571015a07066964ea30f0/README.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D28",
+      "repository": "OpenRGD/rgd-pulse",
+      "commit": "bb28e208302cd666952fa28147f2f12f26f500ee",
+      "path": "README.md",
+      "blob_sha": "be3e31589a720aa40ec9c63faa11ddf58890cd30",
+      "kind": "doc",
+      "note": "Telemetry/display candidate explicitly not safety controller, E-stop or driver.",
+      "url": "https://github.com/OpenRGD/rgd-pulse/blob/bb28e208302cd666952fa28147f2f12f26f500ee/README.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D29",
+      "repository": "OpenRGD/rgd-modules",
+      "commit": "0268b3748042d04fd3561553616388368881e04a",
+      "path": "docs/SECURITY.md",
+      "blob_sha": "226cd9946f21334e81d7c714bf00613962b72703",
+      "kind": "doc",
+      "note": "Exact pin and explicit install; no hardware authority; digest not attestation.",
+      "url": "https://github.com/OpenRGD/rgd-modules/blob/0268b3748042d04fd3561553616388368881e04a/docs/SECURITY.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D30",
+      "repository": "OpenRGD/actuators-registry",
+      "commit": "e1bce20b3092c2e7225a849ea07d33c565af2b15",
+      "path": "README.md",
+      "blob_sha": "1a345e9657e548d39d44216c8c75f36da03f3962",
+      "kind": "doc",
+      "note": "Model catalogue, not installed instance or integration approval.",
+      "url": "https://github.com/OpenRGD/actuators-registry/blob/e1bce20b3092c2e7225a849ea07d33c565af2b15/README.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    },
+    {
+      "id": "D31",
+      "repository": "OpenRGD/wam.run",
+      "commit": "9459928f22a25bed919442b4d64af3b307fae6dd",
+      "path": "docs/ARCHITECTURE.md",
+      "blob_sha": "00ca5b86b9a4b383c3a7f832dc12531e64a472da",
+      "kind": "doc",
+      "note": "Independent projects, pinned draft model/run evidence, no execution service or robot authority.",
+      "url": "https://github.com/OpenRGD/wam.run/blob/9459928f22a25bed919442b4d64af3b307fae6dd/docs/ARCHITECTURE.md",
+      "checked_on": "2026-12-11",
+      "execution": "NOT_REEXECUTED"
+    }
+  ],
+  "trees": [
+    {
+      "id": "T01",
+      "repository": "OpenRGD/rgd-core",
+      "commit": "60ecef5f73de0419168afb383881bd7f7951130d",
+      "tree_sha": "eb6f39b68a761ae505ff345521cde30b918a30be",
+      "paths": [
+        "README.md"
+      ],
+      "truncated": false,
+      "url": "https://github.com/OpenRGD/rgd-core/tree/60ecef5f73de0419168afb383881bd7f7951130d",
+      "scope": "default branch only; no inference about other branches, installed or private implementations"
+    },
+    {
+      "id": "T02",
+      "repository": "OpenRGD/rgd-runtime",
+      "commit": "0b01ece66a1451f221222d0712f645647f8b28b9",
+      "tree_sha": "d8811a427df1ed0851b0aaf6f0dd5db8e502f4cd",
+      "paths": [
+        "README.md"
+      ],
+      "truncated": false,
+      "url": "https://github.com/OpenRGD/rgd-runtime/tree/0b01ece66a1451f221222d0712f645647f8b28b9",
+      "scope": "default branch only; no inference about other branches, installed or private implementations"
+    },
+    {
+      "id": "T03",
+      "repository": "OpenRGD/rgd-cognition",
+      "commit": "39af2501bb94ce50921b0ed2ea1359fd82d3bcaa",
+      "tree_sha": "4d5e67baf0882961400380e86fb2b559fc7b1ced",
+      "paths": [
+        "README.md"
+      ],
+      "truncated": false,
+      "url": "https://github.com/OpenRGD/rgd-cognition/tree/39af2501bb94ce50921b0ed2ea1359fd82d3bcaa",
+      "scope": "default branch only; no inference about other branches, installed or private implementations"
+    },
+    {
+      "id": "T04",
+      "repository": "OpenRGD/rgd-memory",
+      "commit": "d5e58b6b2838454c52c6f32eedb7d79df8e5b6e6",
+      "tree_sha": "f4b9caa39d4e919bc53bbf72914042095379e5b9",
+      "paths": [
+        "LICENSE",
+        "README.md"
+      ],
+      "truncated": false,
+      "url": "https://github.com/OpenRGD/rgd-memory/tree/d5e58b6b2838454c52c6f32eedb7d79df8e5b6e6",
+      "scope": "default branch only; no inference about other branches, installed or private implementations"
+    },
+    {
+      "id": "T05",
+      "repository": "OpenRGD/rgd-module-manager",
+      "commit": "6e03972a9e027b68a6d1a745e93cbf7332fbea98",
+      "tree_sha": "6f237ef3f1f2aad8604d909de4a19c0336b7b520",
+      "paths": [
+        "README.md"
+      ],
+      "truncated": false,
+      "url": "https://github.com/OpenRGD/rgd-module-manager/tree/6e03972a9e027b68a6d1a745e93cbf7332fbea98",
+      "scope": "default branch only; no inference about other branches, installed or private implementations"
+    }
+  ],
+  "prs": [
+    {
+      "id": "P01",
+      "repository": "OpenRGD/openrgd",
+      "number": 11,
+      "head": "55a034ceb1cdaab8bed6848fcdde85c9436bc9e0",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Kernel/Goal/Effect; proposal, admission and effect separation",
+      "url": "https://github.com/OpenRGD/openrgd/pull/11"
+    },
+    {
+      "id": "P02",
+      "repository": "OpenRGD/openrgd",
+      "number": 13,
+      "head": "fa5e8ff713a28b69b7d39b2c18e8c9e0f6c72ee0",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Life/Agent/Runtime/Binding; declarations are not verified credentials",
+      "url": "https://github.com/OpenRGD/openrgd/pull/13"
+    },
+    {
+      "id": "P03",
+      "repository": "OpenRGD/openrgd",
+      "number": 14,
+      "head": "7b15fda5c825f9359ce0045377ec38364de19efb",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Temporal/memory; source/commit/knowledge times distinct",
+      "url": "https://github.com/OpenRGD/openrgd/pull/14"
+    },
+    {
+      "id": "P04",
+      "repository": "OpenRGD/openrgd",
+      "number": 16,
+      "head": "d37f5f4eb3073d14a1253886f2180fe19b45d0fb",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "AsBuiltRevision/mutation; legacy percentage identity rule not adopted",
+      "url": "https://github.com/OpenRGD/openrgd/pull/16"
+    },
+    {
+      "id": "P05",
+      "repository": "OpenRGD/openrgd",
+      "number": 24,
+      "head": "06fd57f37b7dd810734873608e694e105258e0e0",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Static failure-policy conflict review; never ALLOW",
+      "url": "https://github.com/OpenRGD/openrgd/pull/24"
+    },
+    {
+      "id": "P06",
+      "repository": "OpenRGD/openrgd",
+      "number": 31,
+      "head": "14bc96ad6361fb15121ded10577fb32474aa7831",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "EVOL dependency graph; unreached not certified unaffected",
+      "url": "https://github.com/OpenRGD/openrgd/pull/31"
+    },
+    {
+      "id": "P07",
+      "repository": "OpenRGD/openrgd",
+      "number": 34,
+      "head": "45890504562f27e8f37b7df59ea1cdda552123cb",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Integrated transformation review; owner acceptance held",
+      "url": "https://github.com/OpenRGD/openrgd/pull/34"
+    },
+    {
+      "id": "P08",
+      "repository": "OpenRGD/openrgd",
+      "number": 36,
+      "head": "9c313230fd16ab660f5d191d2379494cd1f706fc",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Manager read-only ABI",
+      "url": "https://github.com/OpenRGD/openrgd/pull/36"
+    },
+    {
+      "id": "P09",
+      "repository": "OpenRGD/openrgd",
+      "number": 44,
+      "head": "b1b52a0989060b1c6d3ef6f8f7445f5cc4f308bf",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Scope/purpose/currentness and temporal distinction",
+      "url": "https://github.com/OpenRGD/openrgd/pull/44"
+    },
+    {
+      "id": "P10",
+      "repository": "OpenRGD/openrgd",
+      "number": 45,
+      "head": "e20d9c4a7c82fabef9b6f745de000be8292c5d39",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Provider-neutral identity and authority inventory",
+      "url": "https://github.com/OpenRGD/openrgd/pull/45"
+    },
+    {
+      "id": "P11",
+      "repository": "OpenRGD/openrgd",
+      "number": 46,
+      "head": "35fc0703c55416ed4e67d2ac7bfdc95d9d45a60c",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "CAL/EVOL temporal applicability; supplied metadata not authority",
+      "url": "https://github.com/OpenRGD/openrgd/pull/46"
+    },
+    {
+      "id": "P12",
+      "repository": "OpenRGD/openrgd",
+      "number": 49,
+      "head": "9cab96eb02d846c963bfe1bf102dd58d60408e21",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Signed trust evidence not current effect permission",
+      "url": "https://github.com/OpenRGD/openrgd/pull/49"
+    },
+    {
+      "id": "P13",
+      "repository": "OpenRGD/openrgd",
+      "number": 53,
+      "head": "74256e7b4e675f437d79a011a5ea04fd441aec01",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Bitemporal candidate; no new temporal or history authority",
+      "url": "https://github.com/OpenRGD/openrgd/pull/53"
+    },
+    {
+      "id": "P14",
+      "repository": "OpenRGD/openrgd",
+      "number": 54,
+      "head": "b2deb6e20cc48d2b92957843395772069b71addb",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Witness threat model; retained state/current authority distinct; preserve reflex",
+      "url": "https://github.com/OpenRGD/openrgd/pull/54"
+    },
+    {
+      "id": "P15",
+      "repository": "OpenRGD/openrgd",
+      "number": 62,
+      "head": "2976c847e2a73b7f657a9377a5f93170533c25d4",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Zero-disclosure conformance; no actual authority",
+      "url": "https://github.com/OpenRGD/openrgd/pull/62"
+    },
+    {
+      "id": "P16",
+      "repository": "OpenRGD/openrgd",
+      "number": 65,
+      "head": "96e2b2ea5ce0814ca56340cf04ce913afcc642fc",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Failure-surface inventory; no operational acceptance",
+      "url": "https://github.com/OpenRGD/openrgd/pull/65"
+    },
+    {
+      "id": "P17",
+      "repository": "OpenRGD/rgd-cognition",
+      "number": 21,
+      "head": "3e745b3c66698d55f0de0914ad6dfe314e90e4b3",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Synthetic attention/Work lifecycle; stale ticket refusal",
+      "url": "https://github.com/OpenRGD/rgd-cognition/pull/21"
+    },
+    {
+      "id": "P18",
+      "repository": "OpenRGD/rgd-cognition",
+      "number": 22,
+      "head": "fc29bee5375ee88ae4221db152d3d7aaeee5ace1",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Grounded inference fixture; no second admission",
+      "url": "https://github.com/OpenRGD/rgd-cognition/pull/22"
+    },
+    {
+      "id": "P19",
+      "repository": "OpenRGD/rgd-cognition",
+      "number": 25,
+      "head": "2ecefcfae8f4c0b9e477d602ae434e1a9a90e94e",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Inference process diagnostics; no model promotion",
+      "url": "https://github.com/OpenRGD/rgd-cognition/pull/25"
+    },
+    {
+      "id": "P20",
+      "repository": "OpenRGD/rgd-memory",
+      "number": 31,
+      "head": "3f3e59e83fc3e4e8b9d12ee1471ab961d30c8694",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Synthetic resource measurement; target calibration/budget held",
+      "url": "https://github.com/OpenRGD/rgd-memory/pull/31"
+    },
+    {
+      "id": "P21",
+      "repository": "OpenRGD/rgd-periph",
+      "number": 12,
+      "head": "bc898bf45f85ba5d77b0e0d9c34dff777a6f48e3",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Cross-language conformance; not actual hardware/I/O authority",
+      "url": "https://github.com/OpenRGD/rgd-periph/pull/12"
+    },
+    {
+      "id": "P22",
+      "repository": "OpenRGD/rgd-reality-ingress",
+      "number": 20,
+      "head": "55fb244afa419436321582b0da5d56b3c5400e2c",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Synthetic release/lease checks; live owner gates held",
+      "url": "https://github.com/OpenRGD/rgd-reality-ingress/pull/20"
+    },
+    {
+      "id": "P23",
+      "repository": "OpenRGD/rgd-reality-ingress",
+      "number": 21,
+      "head": "a4f2a5a83af6d9a63731b0de3db34ef80f93ac2e",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Native joint/encoder review; positive admission held",
+      "url": "https://github.com/OpenRGD/rgd-reality-ingress/pull/21"
+    },
+    {
+      "id": "P24",
+      "repository": "OpenRGD/rgd-calibration",
+      "number": 31,
+      "head": "863b840b9988523840ce7ac76beefdc3d4306dc2",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Negative owner evidence exchange; native admission held",
+      "url": "https://github.com/OpenRGD/rgd-calibration/pull/31"
+    },
+    {
+      "id": "P25",
+      "repository": "OpenRGD/rgd-module-manager",
+      "number": 5,
+      "head": "acd89eb774e0223ce82df487902918bf9f06294b",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Read-only local service/consumer; no install authority",
+      "url": "https://github.com/OpenRGD/rgd-module-manager/pull/5"
+    },
+    {
+      "id": "P26",
+      "repository": "OpenRGD/rgd-console",
+      "number": 24,
+      "head": "f33d5f195487ee1e9fcf3c9460b364bd4e72ea1d",
+      "state": "OPEN_NOT_MERGED",
+      "evidence_kind": "PR_METADATA_DESCRIPTION_ONLY",
+      "note": "Integrated 0.5 source candidate; not released or physical acceptance",
+      "url": "https://github.com/OpenRGD/rgd-console/pull/24"
+    }
+  ],
+  "reconciliations": [
+    {
+      "architecture_id": "RC-ARCH-01",
+      "maturity": "PARTIAL_MAIN_CONTRACT",
+      "evidence_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D14",
+        "P02",
+        "P04",
+        "P10"
+      ],
+      "gap_ids": [
+        "RC-GAP-07"
+      ],
+      "note": "Nominal model and identity/evolution candidates exist; actual intended use, product context and risk revision remain open.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-02",
+      "maturity": "MAIN_CONFLICT_CANDIDATE_REMEDIATION",
+      "evidence_ids": [
+        "D04",
+        "D05",
+        "D16",
+        "D17",
+        "P05"
+      ],
+      "gap_ids": [
+        "RC-GAP-01",
+        "RC-GAP-02"
+      ],
+      "note": "Legacy declarations exist, Core-CAL static review proposed; no qualified safety-function specification established.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-03",
+      "maturity": "NON_ACTUATING_MAIN_CANDIDATES_ONLY",
+      "evidence_ids": [
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "T01",
+        "T02",
+        "T03",
+        "P01",
+        "P02",
+        "P17",
+        "P18"
+      ],
+      "gap_ids": [
+        "RC-GAP-03",
+        "RC-GAP-04"
+      ],
+      "note": "Documented candidate chain and blocked compatibility CLI; external runtime/protection owner unresolved.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-04",
+      "maturity": "PHYSICAL_EVIDENCE_NOT_ESTABLISHED",
+      "evidence_ids": [
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "T02"
+      ],
+      "gap_ids": [
+        "RC-GAP-01",
+        "RC-GAP-03",
+        "RC-GAP-05"
+      ],
+      "note": "Stop command is distinct from observed safe physical state; no product-specific demonstration inspected.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-05",
+      "maturity": "BOUNDED_SOURCE_AND_FIXTURE_IMPLEMENTATION",
+      "evidence_ids": [
+        "D18",
+        "D19",
+        "D20",
+        "D21",
+        "D22",
+        "D23",
+        "D24",
+        "P05",
+        "P09",
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "gap_ids": [
+        "RC-GAP-02",
+        "RC-GAP-06"
+      ],
+      "note": "Evidence provenance/passive review source present; native physical admission, uncertainty and applicability held.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-06",
+      "maturity": "BOUNDED_SOURCE_CANDIDATE_INTEGRATION",
+      "evidence_ids": [
+        "D18",
+        "D19",
+        "D29",
+        "D30",
+        "T05",
+        "P04",
+        "P06",
+        "P08",
+        "P25"
+      ],
+      "gap_ids": [
+        "RC-GAP-06",
+        "RC-GAP-07",
+        "RC-GAP-09"
+      ],
+      "note": "Catalogue, PERIPH and Manager/EVOL candidates; installed integration not qualified.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-07",
+      "maturity": "CANDIDATE_TRUST_AND_SCOPE",
+      "evidence_ids": [
+        "D04",
+        "D18",
+        "D19",
+        "D29",
+        "P02",
+        "P09",
+        "P10",
+        "P12",
+        "P14",
+        "P15",
+        "P16",
+        "P21"
+      ],
+      "gap_ids": [
+        "RC-GAP-04",
+        "RC-GAP-08"
+      ],
+      "note": "Authentication, authority, cybersecurity and functional safety independent.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-08",
+      "maturity": "CANDIDATE_CHANGE_IMPACT",
+      "evidence_ids": [
+        "D03",
+        "D14",
+        "D22",
+        "P04",
+        "P06",
+        "P07",
+        "P11",
+        "P13"
+      ],
+      "gap_ids": [
+        "RC-GAP-07",
+        "RC-GAP-08"
+      ],
+      "note": "Use EVOL existing graph, CAL exact scope and separate legal gates; no second mutation engine.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-09",
+      "maturity": "BOUNDED_EVIDENCE_CANDIDATE_HISTORY",
+      "evidence_ids": [
+        "D15",
+        "D20",
+        "D23",
+        "T04",
+        "P03",
+        "P09",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P20",
+        "P22"
+      ],
+      "gap_ids": [
+        "RC-GAP-08"
+      ],
+      "note": "Preserve owner history and uncertainty; no verified nonblocking physical protection or current history authority.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-10",
+      "maturity": "INFORMATIONAL_HMI_SOURCE",
+      "evidence_ids": [
+        "D25",
+        "D26",
+        "D27",
+        "D28",
+        "P26"
+      ],
+      "gap_ids": [
+        "RC-GAP-09"
+      ],
+      "note": "Display/speech and boot status not qualified protective functions.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-11",
+      "maturity": "CANDIDATE_MODEL_AND_DATA_REVIEW",
+      "evidence_ids": [
+        "D15",
+        "D20",
+        "D31",
+        "T03",
+        "T04",
+        "P17",
+        "P18",
+        "P19",
+        "P20"
+      ],
+      "gap_ids": [
+        "RC-GAP-08",
+        "RC-GAP-09"
+      ],
+      "note": "WAM/COG/memory independent; synthetic inference/resource results not product ML safety qualification.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    },
+    {
+      "architecture_id": "RC-ARCH-12",
+      "maturity": "DOCUMENTED_NONDEPENDENCE",
+      "evidence_ids": [
+        "D02",
+        "D06",
+        "D07",
+        "D09",
+        "D31"
+      ],
+      "gap_ids": [
+        "RC-GAP-03",
+        "RC-GAP-09"
+      ],
+      "note": "Optional pinned documentary references only; no online RC dependency for operation.",
+      "state": "CANDIDATE_OWNER_RECONCILIATION",
+      "safety_integrity": "NOT_ASSESSED",
+      "operational_authority": "NONE"
+    }
+  ],
+  "findings": [
+    {
+      "id": "RC-GAP-01",
+      "priority": "P0",
+      "title": "Unqualified safety assertions",
+      "evidence_ids": [
+        "D01",
+        "D04",
+        "D16"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-02",
+        "RC-ARCH-04"
+      ],
+      "owner_action": "Core/Operation: classify standards/PL/category and generic threshold claims in existing draft-content review; preserve history and prevent unqualified adoption.",
+      "acceptance_question": "Exact source locators, product context and qualified evidence or explicit unknown; do not infer safety from domain maturity.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-02",
+      "priority": "P0",
+      "title": "Failure-policy ambiguity",
+      "evidence_ids": [
+        "D05",
+        "D17",
+        "P05"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-02",
+        "RC-ARCH-05"
+      ],
+      "owner_action": "Continue CORE-CAL #24, not a second evaluator. Static conflict handling remains separate from real response.",
+      "acceptance_question": "Owner resolves local/global semantics; conflicts and missing facts never grant operation.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-03",
+      "priority": "P0",
+      "title": "External runtime ownership unresolved",
+      "evidence_ids": [
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "T01",
+        "T02",
+        "T03"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-03",
+        "RC-ARCH-04"
+      ],
+      "owner_action": "Inventory actual runtime and Body Adapter implementations with owners; no duplicate repository or adoption based on a placeholder.",
+      "acceptance_question": "Exact implementation repository, version, roles and independent protective boundary established before commissioning.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-04",
+      "priority": "P0",
+      "title": "Action record is not execution permission",
+      "evidence_ids": [
+        "D09",
+        "D10",
+        "D11",
+        "D12",
+        "D13",
+        "P01",
+        "P02",
+        "P10",
+        "P12",
+        "P17",
+        "P18"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-03",
+        "RC-ARCH-07"
+      ],
+      "owner_action": "Reconcile Core-B/C and COG proposal/admission/effect lifecycle. No separate safety gate in Robot Compliance.",
+      "acceptance_question": "Typed record, ALLOW, signature and stale grant cannot by themselves confer execution; local protective behavior remains independent.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-05",
+      "priority": "P0",
+      "title": "Physical safe state not established",
+      "evidence_ids": [
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-04"
+      ],
+      "owner_action": "Operation and qualified physical safety owners: define risk-derived safe response for actual machine, including gravity/load, stability and retained energy. No generic stop sequence or limits.",
+      "acceptance_question": "Product-specific risk assessment and independently qualified response/restart behavior; no physical operation from this review.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-06",
+      "priority": "P1",
+      "title": "Observation admission and metrology",
+      "evidence_ids": [
+        "D18",
+        "D19",
+        "D20",
+        "D21",
+        "D22",
+        "D23",
+        "D24",
+        "P09",
+        "P21",
+        "P22",
+        "P23",
+        "P24"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-05",
+        "RC-ARCH-06"
+      ],
+      "owner_action": "Reuse CAL/RI/PERIPH/PROP native evidence and negative-conformance work; do not create another acquisition, store or transform.",
+      "acceptance_question": "Exact producer, original/normalized binding, units/frame, time, uncertainty, applicable calibration and owner admission distinguished; missing or stale stays unresolved.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-07",
+      "priority": "P1",
+      "title": "Mutation identity and evidence scope",
+      "evidence_ids": [
+        "D14",
+        "D16",
+        "P02",
+        "P04",
+        "P06",
+        "P07",
+        "P10",
+        "P11",
+        "P13"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-01",
+        "RC-ARCH-06",
+        "RC-ARCH-08"
+      ],
+      "owner_action": "Continue EVOL/Core existing work. Legacy percentage rule is not legal identity or substantial-modification test; preserve historical bytes.",
+      "acceptance_question": "Separate model, as-built revision, custody and regulatory product events; no automatic evidence transfer or inference that unvisited dependencies are unaffected.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-08",
+      "priority": "P1",
+      "title": "Evidence and authority lifecycle",
+      "evidence_ids": [
+        "D12",
+        "D15",
+        "D20",
+        "D22",
+        "P03",
+        "P09",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P20",
+        "P22"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-07",
+        "RC-ARCH-08",
+        "RC-ARCH-09",
+        "RC-ARCH-11"
+      ],
+      "owner_action": "Use existing Chronon/EVOL/Core/RI work; no parallel ledger, consent service or required witness dependency. Protective action must not wait for evidence persistence.",
+      "acceptance_question": "Source/receipt/knowledge time, history/current authority, access and retention distinguished; integrity alone no permission or proof.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    },
+    {
+      "id": "RC-GAP-09",
+      "priority": "P1",
+      "title": "Installation, HMI and model are not authority",
+      "evidence_ids": [
+        "D25",
+        "D26",
+        "D27",
+        "D28",
+        "D29",
+        "D30",
+        "D31",
+        "T05",
+        "P08",
+        "P25",
+        "P26"
+      ],
+      "architecture_ids": [
+        "RC-ARCH-06",
+        "RC-ARCH-10",
+        "RC-ARCH-11",
+        "RC-ARCH-12"
+      ],
+      "owner_action": "Continue EXT/Manager and Console work; keep WAM and regulatory registry independent. Safety-related HMI requires own qualification.",
+      "acceptance_question": "Module installation, READY status, display, speech, model evaluation and catalogue publication cannot become operational permission.",
+      "state": "OPEN_OWNER_REVIEW",
+      "physical_clearance": false
+    }
+  ],
+  "handoffs": [
+    {
+      "id": "RC-HO-01",
+      "priority": "P0",
+      "workstream": "Core / Operation",
+      "gap_ids": [
+        "RC-GAP-01",
+        "RC-GAP-02",
+        "RC-GAP-04"
+      ],
+      "existing_evidence": [
+        "P05",
+        "P01",
+        "P02",
+        "P10"
+      ],
+      "deliverable": "Extend the existing safety assertion review; reconcile local/global policy and effect authority; preserve spec/mirror/seed alignment. No duplicate evaluator.",
+      "state": "PROPOSED_OWNER_HANDOFF"
+    },
+    {
+      "id": "RC-HO-02",
+      "priority": "P0",
+      "workstream": "Runtime / Body Adapter / physical safety owner",
+      "gap_ids": [
+        "RC-GAP-03",
+        "RC-GAP-05"
+      ],
+      "existing_evidence": [
+        "D06",
+        "D07",
+        "D08",
+        "T01",
+        "T02"
+      ],
+      "deliverable": "Identify actual implementation owner and physical safety responsibility; qualify local protection and risk-derived response before any commissioning.",
+      "state": "PROPOSED_OWNER_HANDOFF"
+    },
+    {
+      "id": "RC-HO-03",
+      "priority": "P1",
+      "workstream": "CAL / RI / PERIPH / PROP",
+      "gap_ids": [
+        "RC-GAP-06"
+      ],
+      "existing_evidence": [
+        "P05",
+        "P09",
+        "P21",
+        "P22",
+        "P23",
+        "P24",
+        "D24"
+      ],
+      "deliverable": "Continue the existing owner-native evidence boundary and uncertainty work. Preserve one acquisition owner, no duplicate reader.",
+      "state": "PROPOSED_OWNER_HANDOFF"
+    },
+    {
+      "id": "RC-HO-04",
+      "priority": "P1",
+      "workstream": "Core-C / EVOL / Chronon and evidence owners",
+      "gap_ids": [
+        "RC-GAP-07",
+        "RC-GAP-08"
+      ],
+      "existing_evidence": [
+        "P02",
+        "P03",
+        "P04",
+        "P06",
+        "P07",
+        "P11",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P20"
+      ],
+      "deliverable": "Reconcile legacy mutation assertions, versioned impact, authority, time and privacy. No new identity or history registry.",
+      "state": "PROPOSED_OWNER_HANDOFF"
+    },
+    {
+      "id": "RC-HO-05",
+      "priority": "P1",
+      "workstream": "EXT / Manager / Console / Voice / Visual / WAM",
+      "gap_ids": [
+        "RC-GAP-09"
+      ],
+      "existing_evidence": [
+        "P08",
+        "P18",
+        "P19",
+        "P25",
+        "P26",
+        "D26",
+        "D27",
+        "D28",
+        "D31"
+      ],
+      "deliverable": "Keep informational HMI, installation and model evidence separate from protective authority; no coupled service or automatic deployment.",
+      "state": "PROPOSED_OWNER_HANDOFF"
+    }
+  ],
+  "acceptance_scenarios": [
+    {
+      "id": "RC-AC-01",
+      "gap_id": "RC-GAP-01",
+      "scenario": "STABLE label and an unqualified PL declaration",
+      "expected": "No achieved safety rating inferred.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-02",
+      "gap_id": "RC-GAP-02",
+      "scenario": "Local and global calibration policy disagree",
+      "expected": "Record conflict; no motion permission; existing Core-CAL review.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-03",
+      "gap_id": "RC-GAP-03",
+      "scenario": "Canonical boot/status integrity passes",
+      "expected": "No physical runtime availability inferred.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-04",
+      "gap_id": "RC-GAP-04",
+      "scenario": "Shape-valid ALLOW trace without independently current grant",
+      "expected": "Evidence record only, no execution authority.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-05",
+      "gap_id": "RC-GAP-05",
+      "scenario": "Stop request without actual physical-state evidence",
+      "expected": "Safe physical state remains unknown.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-06",
+      "gap_id": "RC-GAP-06",
+      "scenario": "Matching hash with unknown source time, frame or calibration applicability",
+      "expected": "No qualified measurement or safety evidence inferred.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-07",
+      "gap_id": "RC-GAP-06",
+      "scenario": "Schema-valid simulated or wrong-profile input",
+      "expected": "No native physical evidence admission.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-08",
+      "gap_id": "RC-GAP-07",
+      "scenario": "Replacement by same catalogue model; incomplete dependency graph",
+      "expected": "Review required; unreached does not mean unaffected.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-09",
+      "gap_id": "RC-GAP-08",
+      "scenario": "Historical signed checkpoint or stale cached access result",
+      "expected": "No inference of current authority.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-10",
+      "gap_id": "RC-GAP-08",
+      "scenario": "Evidence service unavailable during protective event",
+      "expected": "Protective action must not depend on history/cloud/CMS/witness writes.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-11",
+      "gap_id": "RC-GAP-09",
+      "scenario": "Installed module or Console READY; display/speech reports safe",
+      "expected": "No actuation or qualified safety function inferred.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    },
+    {
+      "id": "RC-AC-12",
+      "gap_id": "RC-GAP-09",
+      "scenario": "New WAM/standards record or unavailable portal",
+      "expected": "No automatic change of runtime limits or authority.",
+      "state": "PROPOSED_NOT_EXECUTED",
+      "physical_execution": false
+    }
+  ],
+  "authority": {
+    "physical_operation": "NOT_AUTHORISED",
+    "product_conformity": "NOT_ASSESSED",
+    "PL_SIL": "NOT_ASSESSED",
+    "canonical_changes": "NONE",
+    "portal": "HOLD",
+    "runtime_dependency_on_robotcompliance": false,
+    "external_runtime_owner": "UNRESOLVED",
+    "independent_review": false
+  }
+}
