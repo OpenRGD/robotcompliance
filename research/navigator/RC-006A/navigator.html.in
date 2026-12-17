@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Robot Compliance — Guided research navigator</title>
+<style>
+:root{color-scheme:light;--ink:#172a38;--muted:#536575;--line:#d7e1e7;--blue:#245f80;--bg:#f4f7f9}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:28px 20px 60px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:16px}header strong{letter-spacing:.015em}small,.muted{color:var(--muted);font-size:.875rem}h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;letter-spacing:-.03em;margin:28px 0 10px}h2{font-size:1.25rem;margin:0 0 12px}h3{font-size:1rem;margin:0 0 5px}p{margin:8px 0 15px}a{color:var(--blue)}.progress{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:24px 0}.progress span{padding:9px 5px;border-bottom:3px solid var(--line);font-size:.85rem;color:var(--muted)}.progress [aria-current=step]{border-color:var(--blue);color:var(--blue);font-weight:700}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;margin:14px 0}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.choice{display:flex;gap:10px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:14px;cursor:pointer}.choice:has(input:checked){border-color:var(--blue);background:#eff6fa}.choice input{margin-top:5px;flex-shrink:0}.choice strong{display:block}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}label.field{display:flex;flex-direction:column;gap:6px;font-weight:600}select,input[type=date]{font:inherit;width:100%;padding:11px 9px;border:1px solid #aebcc6;border-radius:8px;background:white;color:var(--ink)}button{font:inherit;font-weight:600;padding:11px 17px;border-radius:9px;border:1px solid var(--line);background:white;color:var(--ink);cursor:pointer}button.primary{background:var(--blue);border-color:var(--blue);color:white}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d29638;outline-offset:3px}.actions{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:22px;flex-wrap:wrap}.notice{border-left:3px solid #9a7436;padding:7px 12px;background:#fff9ed;font-size:.9rem}.item{padding:13px 0;border-bottom:1px solid var(--line)}.item:last-child{border-bottom:0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.metrics div{background:#f1f5f8;border-radius:9px;padding:12px}.metrics strong{display:block;font-size:1.5rem}details{border:1px solid var(--line);border-radius:9px;padding:12px;margin:10px 0}summary{cursor:pointer;font-weight:650}ul{padding-left:22px}#error{color:#982b2b;font-weight:600}footer{margin-top:24px}code{overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:600px){main{padding:18px 12px}.choices,.fields{grid-template-columns:1fr}.panel{padding:17px}.progress span{font-size:.76rem}.metrics{gap:5px}.metrics div{padding:8px;font-size:.8rem}header{align-items:flex-start}}@media print{body{background:white}.actions,.progress,button{display:none!important}.panel{border:0;padding:0}details{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header><strong>ROBOT COMPLIANCE <span class="muted"> / Navigator</span></strong><small>Research preview · RC-006A</small></header>
+<h1>Explore your robot's compliance questions</h1>
+<p class="muted">A guided research plan, not certification or a legal assessment.</p>
+<div id="progress" class="progress" aria-label="Progress"></div>
+<div class="notice">Historical knowledge snapshot: 17 December 2026. All responses are self-declared. No compliance determination, safety clearance, or permission to operate is produced.</div>
+<div id="error" role="alert"></div>
+<section id="panel" class="panel" aria-labelledby="step-title"></section>
+<footer class="muted">Offline prototype. No account, analytics, network requests or stored form data. Source links open the cited material only when selected. Not a public portal release.</footer>
+</main>
+<script type="application/json" id="rc-data">__RC_DATA__</script>
+<script>__RC_ENGINE__</script>
+<script>__RC_UI__</script>
+</body></html>

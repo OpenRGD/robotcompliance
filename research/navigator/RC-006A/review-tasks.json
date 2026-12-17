@@ -1,0 +1,242 @@
+[
+  {
+    "id": "scope",
+    "priority": "P0",
+    "title": "Define the product and intended use",
+    "question": "Establish the supplied product boundary, intended tasks, foreseeable misuse, environment, exclusions and other relevant legislation.",
+    "claim_ids": [
+      "RC-C-009",
+      "RC-C-010",
+      "RC-C-013",
+      "RC-C-036"
+    ]
+  },
+  {
+    "id": "event",
+    "priority": "P0",
+    "title": "Establish the relevant market or service event",
+    "question": "Record dates and original placing/putting into service where relevant. Review applicable regime and transition; a date alone does not determine legal scope.",
+    "claim_ids": [
+      "RC-C-001",
+      "RC-C-047",
+      "RC-C-048"
+    ]
+  },
+  {
+    "id": "actor",
+    "priority": "P0",
+    "title": "Identify the accountable economic operator",
+    "question": "Confirm actual roles and supply/assembly boundary; distinguish an employer or user from the manufacturer.",
+    "claim_ids": [
+      "RC-C-011",
+      "RC-C-014",
+      "RC-C-022",
+      "RC-C-026",
+      "RC-C-028",
+      "RC-C-064"
+    ]
+  },
+  {
+    "id": "annex",
+    "priority": "P0",
+    "title": "Review Annex I category and assessment routes",
+    "question": "Screen all relevant categories and qualifying instrument coverage before selecting any procedure. Do not infer a Module A route from missing matches.",
+    "claim_ids": [
+      "RC-C-033",
+      "RC-C-034",
+      "RC-C-035"
+    ]
+  },
+  {
+    "id": "risk",
+    "priority": "P0",
+    "title": "Risk assessment and local protective functions",
+    "question": "Determine actual hazards, protective functions, relevant requirements, validation and physical safe-state evidence for the specific body.",
+    "claim_ids": [
+      "RC-C-036",
+      "RC-C-039",
+      "RC-C-041",
+      "RC-C-049",
+      "RC-C-054"
+    ]
+  },
+  {
+    "id": "current",
+    "priority": "P0",
+    "title": "Refresh primary legal and standards sources",
+    "question": "Resolve new amendments, harmonised references, restrictions, applicability dates and source gaps before a real assessment.",
+    "claim_ids": [
+      "RC-C-006",
+      "RC-C-030",
+      "RC-C-031",
+      "RC-C-072",
+      "RC-C-073"
+    ]
+  },
+  {
+    "id": "docs",
+    "priority": "P1",
+    "title": "Plan configuration-bound documentation",
+    "question": "Identify which technical-file, declaration or incorporation records apply. A requested or existing document is not proof of conformity.",
+    "claim_ids": [
+      "RC-C-020",
+      "RC-C-022",
+      "RC-C-046",
+      "RC-C-071",
+      "RC-C-074"
+    ]
+  },
+  {
+    "id": "lab",
+    "priority": "P0",
+    "title": "Research exclusion and own use",
+    "question": "Check the exact temporary laboratory research conditions and any first operational use; a prototype label alone is insufficient.",
+    "claim_ids": [
+      "RC-C-010",
+      "RC-C-011",
+      "RC-C-047"
+    ]
+  },
+  {
+    "id": "pcm",
+    "priority": "P0",
+    "title": "Partly completed machinery boundary",
+    "question": "Review incorporation and final assembly responsibilities; distinguish a candidate incomplete product from a standalone service machine.",
+    "claim_ids": [
+      "RC-C-009",
+      "RC-C-022",
+      "RC-C-064",
+      "RC-C-075"
+    ]
+  },
+  {
+    "id": "role17",
+    "priority": "P0",
+    "title": "Independent importer/distributor review",
+    "question": "Review own-brand placement and modifications that might affect compliance separately from the substantial-modification test.",
+    "claim_ids": [
+      "RC-C-024",
+      "RC-C-025",
+      "RC-C-026",
+      "RC-C-070"
+    ]
+  },
+  {
+    "id": "mandate",
+    "priority": "P1",
+    "title": "Authorised representative mandate",
+    "question": "Identify the written mandate and its lawful scope; do not infer transfer of design or technical-file drafting duties.",
+    "claim_ids": [
+      "RC-C-023",
+      "RC-C-065"
+    ]
+  },
+  {
+    "id": "integration",
+    "priority": "P0",
+    "title": "Own-use or assembly manufacturer review",
+    "question": "Establish actual manufacture, first use and assembly interactions; installation or internal use alone is not a classification.",
+    "claim_ids": [
+      "RC-C-011",
+      "RC-C-014",
+      "RC-C-064"
+    ]
+  },
+  {
+    "id": "change",
+    "priority": "P0",
+    "title": "Separate modification and assessment gates",
+    "question": "Review original and changed configurations, Art. 17/18 gates, approved type or QMS effects and applicability of AI change rules separately.",
+    "claim_ids": [
+      "RC-C-027",
+      "RC-C-028",
+      "RC-C-070",
+      "RC-C-083",
+      "RC-C-084",
+      "RC-C-088",
+      "RC-C-089",
+      "RC-C-091"
+    ]
+  },
+  {
+    "id": "ai",
+    "priority": "P0",
+    "title": "AI and safety-function boundary",
+    "question": "Determine whether AI is a safety component, embedded self-evolving safety system or other use. Assess sectoral and direct AI Act scope separately.",
+    "claim_ids": [
+      "RC-C-012",
+      "RC-C-031",
+      "RC-C-033",
+      "RC-C-080",
+      "RC-C-081",
+      "RC-C-082",
+      "RC-C-085",
+      "RC-C-086"
+    ]
+  },
+  {
+    "id": "mobility",
+    "priority": "P0",
+    "title": "Mobility and physical stability",
+    "question": "Evaluate travel, braking, loads, stability, supervision, energy and safe physical response for the actual machine.",
+    "claim_ids": [
+      "RC-C-044",
+      "RC-C-045",
+      "RC-C-052",
+      "RC-C-053",
+      "RC-C-055",
+      "RC-C-056",
+      "RC-C-057",
+      "RC-C-058",
+      "RC-C-059",
+      "RC-C-060"
+    ]
+  },
+  {
+    "id": "public",
+    "priority": "P0",
+    "title": "Human exposure and interaction",
+    "question": "Distinguish users, bystanders and non-professional use; review foreseeable misuse, interfaces and interaction risks.",
+    "claim_ids": [
+      "RC-C-018",
+      "RC-C-019",
+      "RC-C-051",
+      "RC-C-054"
+    ]
+  },
+  {
+    "id": "integrity",
+    "priority": "P1",
+    "title": "Software and evidence integrity",
+    "question": "Review configuration identity, safety-related change records and distinct retention obligations. EN 50742 is an issuer-metadata watch candidate, not an OJ clearance.",
+    "claim_ids": [
+      "RC-C-037",
+      "RC-C-038",
+      "RC-C-040",
+      "RC-C-042",
+      "RC-C-073",
+      "RC-C-090"
+    ]
+  },
+  {
+    "id": "other",
+    "priority": "P0",
+    "title": "No close fictional analogue",
+    "question": "Define the actual application with a competent reviewer; absence of a matching research template cannot exclude requirements or standards.",
+    "claim_ids": [
+      "RC-C-009",
+      "RC-C-036",
+      "RC-C-049"
+    ]
+  },
+  {
+    "id": "chronology",
+    "priority": "P0",
+    "title": "Resolve event chronology",
+    "question": "The declared dates or scenario/event combination need clarification. Do not use this input to determine a legal regime or modification status.",
+    "claim_ids": [
+      "RC-C-027",
+      "RC-C-047"
+    ]
+  }
+]
