@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-003B European harmonisation and OJ evidence](research/standards/RC-003B/README.md) — dated MD reference mapping and pending MR publication; no inferred carryover.
+
 - [RC-003A.1 safety boundary reconciliation](research/standards/RC-003A.1/README.md) — source-grounded architecture and existing-owner handoffs; no physical approval.
 
 - [RC-003A technical standards and architecture](research/standards/RC-003A/README.md) — edition-level metadata registry, architecture candidates and six scenario screens; editorial HOLD.
