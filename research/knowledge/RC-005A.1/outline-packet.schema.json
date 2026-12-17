@@ -1,0 +1,344 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:openrgd:robotcompliance:rc-outline-v1",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "rc-outline-v1"
+    },
+    "graph_sha256": {
+      "const": "1f144296049ebf4a0cdd3f1befaab3e4656aa76eabbfb1217165de5b37296169"
+    },
+    "graph_release_commit": {
+      "const": "cd9e46c878eacc77dace7cabfe97715d50af7d49"
+    },
+    "source_baseline_commit": {
+      "const": "e9de1264316d0428659343c296b35dc6afe0d710"
+    },
+    "as_of": {
+      "const": "2026-12-17"
+    },
+    "target_domain": {
+      "const": "robotcompliance.eu"
+    },
+    "target_binding": {
+      "const": "OWNER_REVIEW_REQUIRED_NOT_REGISTERED_BY_PACKET"
+    },
+    "outline_id": {
+      "enum": [
+        "RC-P001",
+        "RC-P002",
+        "RC-P003",
+        "RC-P004",
+        "RC-P005",
+        "RC-P006",
+        "RC-P007"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "const": "en"
+    },
+    "angle": {
+      "type": "string",
+      "minLength": 1
+    },
+    "open_questions": {
+      "type": "string",
+      "minLength": 1
+    },
+    "outline_origins": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pointer": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "git_blob": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "repository_url": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "input",
+          "pointer",
+          "path",
+          "git_blob",
+          "sha256",
+          "repository_url"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^RC-C-[0-9]{3}$"
+          },
+          "admission": {
+            "const": "FROZEN_CANDIDATE"
+          },
+          "candidate_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "review_disposition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "review_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitations": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "currentness": {
+            "enum": [
+              "HISTORICAL_SNAPSHOT_NOT_CURRENT_LAW",
+              "OBSOLETE_DATE_DO_NOT_REUSE"
+            ]
+          },
+          "proposed_successor_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "origins": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "input": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "pointer": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "git_blob": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{40}$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "repository_url": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "input",
+                "pointer",
+                "path",
+                "git_blob",
+                "sha256",
+                "repository_url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "admission",
+          "candidate_text",
+          "review_disposition",
+          "review_note",
+          "limitations",
+          "currentness",
+          "proposed_successor_id",
+          "origins"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "bibliography": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claim_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "verification_status": {
+            "const": "UNVERIFIED_FOR_CMS"
+          },
+          "verified_at": {
+            "type": "null"
+          },
+          "origins": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "input": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "pointer": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "git_blob": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{40}$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "repository_url": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "input",
+                "pointer",
+                "path",
+                "git_blob",
+                "sha256",
+                "repository_url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "source_id",
+          "title",
+          "url",
+          "locator",
+          "claim_ids",
+          "verification_status",
+          "verified_at",
+          "origins"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "state": {
+      "const": "OUTLINE_ONLY_NO_CMS_WRITE"
+    },
+    "authority": {
+      "type": "object",
+      "properties": {
+        "editorial": {
+          "const": "HOLD"
+        },
+        "product_conformity": {
+          "const": "NOT_ASSESSED"
+        },
+        "legal_presumption": {
+          "const": "NOT_DETERMINED"
+        },
+        "operational_authority": {
+          "const": "NONE"
+        },
+        "independent_review": {
+          "const": false
+        }
+      },
+      "required": [
+        "editorial",
+        "product_conformity",
+        "legal_presumption",
+        "operational_authority",
+        "independent_review"
+      ],
+      "additionalProperties": false
+    },
+    "packet_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "version",
+    "graph_sha256",
+    "graph_release_commit",
+    "source_baseline_commit",
+    "as_of",
+    "target_domain",
+    "target_binding",
+    "outline_id",
+    "title",
+    "language",
+    "angle",
+    "open_questions",
+    "outline_origins",
+    "claims",
+    "bibliography",
+    "state",
+    "authority",
+    "packet_sha256"
+  ],
+  "additionalProperties": false
+}

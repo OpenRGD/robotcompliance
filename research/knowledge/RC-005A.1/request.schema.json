@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:openrgd:robotcompliance:rc-query-v1",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "rc-query-v1"
+        },
+        "graph_sha256": {
+          "const": "1f144296049ebf4a0cdd3f1befaab3e4656aa76eabbfb1217165de5b37296169"
+        },
+        "operation": {
+          "const": "search"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "\\S"
+        },
+        "kind": {
+          "enum": [
+            "claim",
+            "legal_act",
+            "provision",
+            "ehsr",
+            "requirement",
+            "standard_family",
+            "standard_edition",
+            "oj_citation",
+            "economic_role",
+            "operator_duty",
+            "document_slot",
+            "assessment_module",
+            "category",
+            "retention_rule",
+            "scenario",
+            "change_scenario",
+            "architecture_decision",
+            "architecture_gap",
+            "monitor_source",
+            "editorial_outline",
+            "watch_event",
+            "source"
+          ]
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [
+        "version",
+        "graph_sha256",
+        "operation",
+        "text",
+        "offset",
+        "limit"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "rc-query-v1"
+        },
+        "graph_sha256": {
+          "const": "1f144296049ebf4a0cdd3f1befaab3e4656aa76eabbfb1217165de5b37296169"
+        },
+        "operation": {
+          "const": "inspect"
+        },
+        "node_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 150,
+          "pattern": "^[A-Za-z0-9._:-]+$"
+        },
+        "mode": {
+          "enum": [
+            "neighbors",
+            "standard",
+            "requirement",
+            "scenario",
+            "claim",
+            "impact"
+          ]
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [
+        "version",
+        "graph_sha256",
+        "operation",
+        "node_id",
+        "mode",
+        "offset",
+        "limit"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "rc-query-v1"
+        },
+        "graph_sha256": {
+          "const": "1f144296049ebf4a0cdd3f1befaab3e4656aa76eabbfb1217165de5b37296169"
+        },
+        "operation": {
+          "const": "prepare_outline"
+        },
+        "outline_id": {
+          "enum": [
+            "RC-P001",
+            "RC-P002",
+            "RC-P003",
+            "RC-P004",
+            "RC-P005",
+            "RC-P006",
+            "RC-P007"
+          ]
+        }
+      },
+      "required": [
+        "version",
+        "graph_sha256",
+        "operation",
+        "outline_id"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}
