@@ -50,3 +50,15 @@ jobs:
           path: ${{ runner.temp }}/rc-kg/rc-kg.json
           retention-days: 30
           if-no-files-found: error
+      - name: Validate semantic query and editorial packets
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s research/knowledge/RC-005A.1 -p 'test_*.py' -v
+          "$RUNNER_TEMP/rc-venv/bin/python" research/knowledge/RC-005A.1/semantic.py export-outlines --out-dir "$RUNNER_TEMP/rc-outlines"
+          "$RUNNER_TEMP/rc-venv/bin/python" research/knowledge/RC-005A.1/semantic.py verify-packet "$RUNNER_TEMP/rc-outlines/RC-P001.json"
+      - name: Preserve candidate editorial preparation
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-outline-preparation-v1
+          path: ${{ runner.temp }}/rc-outlines/
+          retention-days: 30
+          if-no-files-found: error

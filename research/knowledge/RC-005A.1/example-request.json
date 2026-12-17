@@ -1,0 +1,9 @@
+{
+  "version": "rc-query-v1",
+  "graph_sha256": "1f144296049ebf4a0cdd3f1befaab3e4656aa76eabbfb1217165de5b37296169",
+  "operation": "inspect",
+  "node_id": "RC-STD-035",
+  "mode": "standard",
+  "offset": 0,
+  "limit": 20
+}
