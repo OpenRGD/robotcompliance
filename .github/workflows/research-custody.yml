@@ -37,3 +37,16 @@ jobs:
         run: '"$RUNNER_TEMP/rc-venv/bin/python" research/standards/RC-003B/validate.py'
       - name: Validate regulatory monitoring offline
         run: '"$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s research/monitoring/RC-004A -p "test_*.py" -v'
+      - name: Validate compliance knowledge graph
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s research/knowledge/RC-005A -p 'test_*.py' -v
+          mkdir -p "$RUNNER_TEMP/rc-kg"
+          "$RUNNER_TEMP/rc-venv/bin/python" research/knowledge/RC-005A/graph.py export --out "$RUNNER_TEMP/rc-kg/rc-kg.json"
+          "$RUNNER_TEMP/rc-venv/bin/python" research/knowledge/RC-005A/graph.py verify "$RUNNER_TEMP/rc-kg/rc-kg.json"
+      - name: Preserve derived research graph
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-knowledge-graph-v1
+          path: ${{ runner.temp }}/rc-kg/rc-kg.json
+          retention-days: 30
+          if-no-files-found: error
