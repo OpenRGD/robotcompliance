@@ -1,0 +1,123 @@
+{
+  "schema_version": "0.1.0-candidate",
+  "baseline_commit": "e9de1264316d0428659343c296b35dc6afe0d710",
+  "as_of": "2026-12-17",
+  "inputs": {
+    "catalog": {
+      "path": "research/corpus/catalog.json",
+      "git_blob": "178b7a3f05a195b53568846e56a8e4ce10769e2e"
+    },
+    "index": {
+      "path": "research/review/claim-index.json",
+      "git_blob": "60710a321eaa4ff84f90c5733dc83bf1e103c95a"
+    },
+    "claim_a": {
+      "path": "research/milestones/RC-002A/seed-claims.json",
+      "git_blob": "f1b089b5a12bdb458c7df145a2fae29fd0324638"
+    },
+    "claim_b": {
+      "path": "research/milestones/RC-002B/new-claims.json",
+      "git_blob": "edce645d9ba51e1e0f72a69d81b6ad3afc77a8ac"
+    },
+    "claim_b1": {
+      "path": "research/milestones/RC-002B.1/new-claims.json",
+      "git_blob": "1ef68103a8425b3b57de409c3286746f8a7c95fd"
+    },
+    "claim_b2": {
+      "path": "research/milestones/RC-002B.2/new-claims.json",
+      "git_blob": "d7e63ff9b09d63e3c635ea61a29c8aceae7f1cce"
+    },
+    "claim_b3": {
+      "path": "research/milestones/RC-002B.3/new-claims.json",
+      "git_blob": "da6666f22a0026579be8426384424d3fff71ae4f"
+    },
+    "sources": {
+      "path": "research/milestones/RC-002B.3/sources.json",
+      "git_blob": "3273f6430e069c19df0bebe77bab42b07a452f20"
+    },
+    "provisions": {
+      "path": "research/milestones/RC-002B/provision-inventory.json",
+      "git_blob": "ce0880e7d6f4759678f213a65176a85539b617f8"
+    },
+    "requirements": {
+      "path": "research/milestones/RC-002B/requirements-map.json",
+      "git_blob": "1817f5cfde3cd5c79c204c889a4de1732a27d0a3"
+    },
+    "scenarios": {
+      "path": "research/milestones/RC-002B/scenario-fixtures.json",
+      "git_blob": "2e95ba7e39e258b58f086d4516b6f988237f51a8"
+    },
+    "ehsr": {
+      "path": "research/milestones/RC-002B.1/ehsr-register.json",
+      "git_blob": "094a27ebc39e3872460b518503d2d70f09f7b7a7"
+    },
+    "scenario_ehsr": {
+      "path": "research/milestones/RC-002B.1/scenario-review-queue.json",
+      "git_blob": "6b3df2c411026886b32d7fee9fa3cabb678feee0"
+    },
+    "operators": {
+      "path": "research/milestones/RC-002B.2/operator-register.json",
+      "git_blob": "4e632be7abccbe4fb17177d39ca3d08c4f44a08f"
+    },
+    "documents": {
+      "path": "research/milestones/RC-002B.2/document-register.json",
+      "git_blob": "228648707471dd9ab5b5f523598b0bd5d47afe11"
+    },
+    "modules": {
+      "path": "research/milestones/RC-002B.2/module-register.json",
+      "git_blob": "8195118bdb312509d228d51185f5cdf0eef58ae9"
+    },
+    "categories": {
+      "path": "research/milestones/RC-002B.2/annex-i-register.json",
+      "git_blob": "76c7d414761af8452a4084c69d9c81af0b4096a7"
+    },
+    "crosswalk": {
+      "path": "research/milestones/RC-002B.2/ehsr-document-crosswalk.json",
+      "git_blob": "cdb2043bfeb89b1de39f5a11ac2c22cc231f8073"
+    },
+    "retention": {
+      "path": "research/milestones/RC-002B.2/retention-register.json",
+      "git_blob": "0da052f13f7fde0b5f6d029a420fb92c506f6572"
+    },
+    "scenario_roles": {
+      "path": "research/milestones/RC-002B.2/scenario-review-queue.json",
+      "git_blob": "c687d7f2a3837c73ae52bea20d02d46238f95305"
+    },
+    "changes": {
+      "path": "research/milestones/RC-002B.3/change-scenarios.json",
+      "git_blob": "a967ae2108d996a11c0d67f0425b762694c95327"
+    },
+    "fixture": {
+      "path": "research/milestones/RC-002B.3/graph-fixture.json",
+      "git_blob": "65d1d0198fe62b66c1f40c33ce32774103e676dd"
+    },
+    "critical": {
+      "path": "research/review/RC-002B.4/critical-review.json",
+      "git_blob": "e041ef4d7c47fe907f4e61bcb0ba410dd64d820b"
+    },
+    "editorial": {
+      "path": "research/review/RC-002B.4/editorial-plan.json",
+      "git_blob": "40216f63b61d900f9a076f08cf0db2981eac2527"
+    },
+    "standards": {
+      "path": "research/standards/RC-003A/standards-registry.json",
+      "git_blob": "8b8c5acf544f3f62f078a7122a454f175ebf9d05"
+    },
+    "architecture": {
+      "path": "research/standards/RC-003A/architecture-alignment.json",
+      "git_blob": "4a512a315c04d21a64d99c5ebacc6d801d612b44"
+    },
+    "reconciliation": {
+      "path": "research/standards/RC-003A.1/reconciliation.json",
+      "git_blob": "394144c0cb54679ee819a5793c9ffc9594b5eaa6"
+    },
+    "oj": {
+      "path": "research/standards/RC-003B/oj-evidence.json",
+      "git_blob": "f228e8d9d72eb5e893749de0ea93d9e76d2c053d"
+    },
+    "monitor": {
+      "path": "research/monitoring/RC-004A/sources.json",
+      "git_blob": "505c9bfb5083978ec9b83a0817da97d5bc46370a"
+    }
+  }
+}
