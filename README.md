@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-006A.1 Navigator browser and UX refinement](research/navigator/RC-006A.1/README.md) — compact results, enriched export and real Chromium browser acceptance.
+
 - [RC-006A interactive compliance navigator](research/navigator/RC-006A/README.md) — offline guided research prototype; no conformity determination or portal release.
 
 - [RC-005A.1 semantic query and CMS preparation contract](research/knowledge/RC-005A.1/README.md) — snapshot-bound lookup and seven outline-only packets; no CMS writes.

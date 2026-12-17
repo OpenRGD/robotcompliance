@@ -74,3 +74,33 @@ jobs:
           path: ${{ runner.temp }}/rc-nav/
           retention-days: 30
           if-no-files-found: error
+  browser:
+    name: Guided Navigator browser acceptance
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install research and pinned browser dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/rc-browser-venv"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" -m pip install -r requirements-research.txt -r research/navigator/RC-006A.1/requirements-browser.txt
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" -m playwright install --with-deps chromium
+      - name: Generate exact offline preview
+        run: |
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" research/navigator/RC-006A/build.py --out-dir "$RUNNER_TEMP/rc-browser-preview"
+      - name: Exercise Navigator in Chromium
+        run: |
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" research/navigator/RC-006A.1/browser_acceptance.py "$RUNNER_TEMP/rc-browser-preview/navigator.html" --out "$RUNNER_TEMP/rc-browser-evidence"
+      - name: Preserve browser evidence and preview
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-navigator-browser-v1
+          path: |
+            ${{ runner.temp }}/rc-browser-evidence/
+            ${{ runner.temp }}/rc-browser-preview/navigator.html
+          retention-days: 30
+          if-no-files-found: error
