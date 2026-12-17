@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "baseline_commit": "c49323872476c37b50e6e21bb4b7573cd31333e6",
+  "oj_baseline_blob": "f228e8d9d72eb5e893749de0ea93d9e76d2c053d",
+  "normalization_profile": "rc-monitor-v1",
+  "sources": [
+    {
+      "id": "RC-MON-01",
+      "label": "OJ L — new acts",
+      "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=222",
+      "kind": "rss",
+      "priority": "P0",
+      "required_markers": [],
+      "claim_refs": [
+        "RC-C-001",
+        "RC-C-005",
+        "RC-C-006",
+        "RC-C-030",
+        "RC-C-031",
+        "RC-C-047",
+        "RC-C-072",
+        "RC-C-073"
+      ],
+      "standard_refs": [
+        "RC-STD-035"
+      ],
+      "oj_source_refs": [
+        "OJ-S07",
+        "OJ-S08"
+      ]
+    },
+    {
+      "id": "RC-MON-02",
+      "label": "Commission — Machinery Regulation harmonised standards",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en",
+      "kind": "html",
+      "priority": "P0",
+      "required_markers": [
+        "2023/1230",
+        "harmonised standards"
+      ],
+      "claim_refs": [
+        "RC-C-006",
+        "RC-C-030",
+        "RC-C-031",
+        "RC-C-034",
+        "RC-C-072",
+        "RC-C-073"
+      ],
+      "standard_refs": [
+        "RC-STD-001",
+        "RC-STD-002",
+        "RC-STD-003",
+        "RC-STD-035"
+      ],
+      "oj_source_refs": [
+        "OJ-S07",
+        "OJ-S08"
+      ]
+    },
+    {
+      "id": "RC-MON-03",
+      "label": "Commission — Machinery Directive harmonised standards",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-md_en",
+      "kind": "html",
+      "priority": "P0",
+      "required_markers": [
+        "2006/42",
+        "harmonised standards"
+      ],
+      "claim_refs": [
+        "RC-C-006",
+        "RC-C-030",
+        "RC-C-047"
+      ],
+      "standard_refs": [
+        "RC-STD-001",
+        "RC-STD-002",
+        "RC-STD-003",
+        "RC-STD-007"
+      ],
+      "oj_source_refs": [
+        "OJ-S01",
+        "OJ-S04"
+      ]
+    },
+    {
+      "id": "RC-MON-04",
+      "label": "EUR-Lex — Machinery Regulation current text",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+      "kind": "html",
+      "priority": "P0",
+      "required_markers": [
+        "2023/1230",
+        "machinery",
+        "article 1"
+      ],
+      "claim_refs": [
+        "RC-C-001",
+        "RC-C-009",
+        "RC-C-027",
+        "RC-C-028",
+        "RC-C-030",
+        "RC-C-031",
+        "RC-C-034",
+        "RC-C-036",
+        "RC-C-037",
+        "RC-C-040",
+        "RC-C-042",
+        "RC-C-047",
+        "RC-C-049",
+        "RC-C-073",
+        "RC-C-080",
+        "RC-C-082"
+      ],
+      "standard_refs": [],
+      "oj_source_refs": [
+        "OJ-S06"
+      ]
+    },
+    {
+      "id": "RC-MON-05",
+      "label": "EUR-Lex — AI Act current text",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/en",
+      "kind": "html",
+      "priority": "P1",
+      "required_markers": [
+        "2024/1689",
+        "artificial intelligence",
+        "article 1"
+      ],
+      "claim_refs": [
+        "RC-C-002",
+        "RC-C-003",
+        "RC-C-031",
+        "RC-C-080",
+        "RC-C-081",
+        "RC-C-082",
+        "RC-C-084",
+        "RC-C-085"
+      ],
+      "standard_refs": [],
+      "oj_source_refs": []
+    },
+    {
+      "id": "RC-MON-06",
+      "label": "EUR-Lex — Cyber Resilience Act reference",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2847",
+      "kind": "html",
+      "priority": "P1",
+      "required_markers": [
+        "2024/2847",
+        "cybersecurity",
+        "article 1"
+      ],
+      "claim_refs": [
+        "RC-C-004",
+        "RC-C-037",
+        "RC-C-073"
+      ],
+      "standard_refs": [
+        "RC-STD-013",
+        "RC-STD-014",
+        "RC-STD-015",
+        "RC-STD-016"
+      ],
+      "oj_source_refs": []
+    },
+    {
+      "id": "RC-MON-07",
+      "label": "EUR-Lex — Product Liability Directive reference",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+      "kind": "html",
+      "priority": "P1",
+      "required_markers": [
+        "2024/2853",
+        "defective products",
+        "article 1"
+      ],
+      "claim_refs": [
+        "RC-C-005"
+      ],
+      "standard_refs": [],
+      "oj_source_refs": []
+    },
+    {
+      "id": "RC-MON-08",
+      "label": "EUR-Lex — Product Liability corrigendum reference",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/corrigendum/2026-05-07/oj/eng",
+      "kind": "html",
+      "priority": "P1",
+      "required_markers": [
+        "2024/2853",
+        "2026/90364",
+        "corrigendum"
+      ],
+      "claim_refs": [
+        "RC-C-005"
+      ],
+      "standard_refs": [],
+      "oj_source_refs": []
+    },
+    {
+      "id": "RC-MON-09",
+      "label": "ISO — service robot safety edition 2",
+      "url": "https://www.iso.org/standard/83498.html",
+      "kind": "html",
+      "priority": "P1",
+      "required_markers": [
+        "13482",
+        "service robots",
+        "edition"
+      ],
+      "claim_refs": [
+        "RC-C-008"
+      ],
+      "standard_refs": [
+        "RC-STD-004",
+        "RC-STD-026"
+      ],
+      "oj_source_refs": []
+    },
+    {
+      "id": "RC-MON-10",
+      "label": "CENELEC — EN 50742 issuer announcement",
+      "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-11-en-50742-2026/",
+      "kind": "html",
+      "priority": "P1",
+      "required_markers": [
+        "50742",
+        "corruption"
+      ],
+      "claim_refs": [
+        "RC-C-037",
+        "RC-C-038",
+        "RC-C-040",
+        "RC-C-073",
+        "RC-C-090"
+      ],
+      "standard_refs": [
+        "RC-STD-035"
+      ],
+      "oj_source_refs": [
+        "OJ-S09"
+      ]
+    }
+  ],
+  "feed_keywords": [
+    "machinery",
+    "harmonised standards",
+    "harmonized standards",
+    "robot",
+    "2023/1230",
+    "2006/42/ec",
+    "2024/1689",
+    "2024/2847",
+    "2024/2853",
+    "artificial intelligence",
+    "cyber resilience",
+    "defective products"
+  ],
+  "expected_event": {
+    "id": "RC-WATCH-MR-OJ-01",
+    "date": "2026-12-31",
+    "state": "AWAIT_AUTHENTIC_OJ",
+    "source_refs": [
+      "RC-MON-01",
+      "RC-MON-02"
+    ],
+    "note": "Announced date only; passage of time, press releases and feed matches do not establish publication."
+  }
+}
