@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-004A regulatory monitoring](research/monitoring/RC-004A/README.md) — read-only source observations, change candidates and review queue; no automatic publication.
+
 - [RC-003B European harmonisation and OJ evidence](research/standards/RC-003B/README.md) — dated MD reference mapping and pending MR publication; no inferred carryover.
 
 - [RC-003A.1 safety boundary reconciliation](research/standards/RC-003A.1/README.md) — source-grounded architecture and existing-owner handoffs; no physical approval.
