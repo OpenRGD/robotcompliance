@@ -17,7 +17,7 @@ def verify(r):
         if not ok: raise ValueError(name)
         checks.append(name)
     paths={"registry":"research/standards/RC-003A/standards-registry.json","architecture":"research/standards/RC-003A/architecture-alignment.json","reconciliation":"research/standards/RC-003A.1/reconciliation.json","claim_index":"research/review/claim-index.json"}
-    ck("pinned baseline",r["base_commit"]=="46be85ac8045d14ea1a114b2e0df54cfd5d542c8" and r["baseline_blobs"]=={"registry":"8b8c5acf544f3f62f078a7122a454f175ebf9d05","architecture":"4a512a315c04d21a64d99c5ebacc6d801d612b44","reconciliation":"394144c0cb54679ee819a5793c9ffc9594b5eaa6","claim_index":"60710a321eaa4ff84f90c5733dc83bf1e103c95a"} and all(blob(ROOT/p)==r["baseline_blobs"][k] for k,p in paths.items()))
+    ck("pinned baseline",r["baseline_commit"]=="46be85ac8045d14ea1a114b2e0df54cfd5d542c8" and r["baseline_blobs"]=={"registry":"8b8c5acf544f3f62f078a7122a454f175ebf9d05","architecture":"4a512a315c04d21a64d99c5ebacc6d801d612b44","reconciliation":"394144c0cb54679ee819a5793c9ffc9594b5eaa6","claim_index":"60710a321eaa4ff84f90c5733dc83bf1e103c95a"} and all(blob(ROOT/p)==r["baseline_blobs"][k] for k,p in paths.items()))
     b={k:load(ROOT/p) for k,p in paths.items()}
     originals=b["registry"]["records"]
     src=r["sources"]; si={x["id"]:x for x in src}
