@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-006A interactive compliance navigator](research/navigator/RC-006A/README.md) — offline guided research prototype; no conformity determination or portal release.
+
 - [RC-005A.1 semantic query and CMS preparation contract](research/knowledge/RC-005A.1/README.md) — snapshot-bound lookup and seven outline-only packets; no CMS writes.
 
 - [RC-005A compliance knowledge graph](research/knowledge/RC-005A/README.md) — deterministic, provenance-linked research projection and explicit queries; no conformity inference.
