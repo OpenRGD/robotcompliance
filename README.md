@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-007A.1 Navigator workspace](portal/RC-007A.1/README.md) — topic views, self-reported research checklist and local resume file.
+
 - [RC-007A portal architecture and visual identity](portal/RC-007A/README.md) — separate informational shell and offline research preview; no deployment.
 
 - [RC-006A.1 Navigator browser and UX refinement](research/navigator/RC-006A.1/README.md) — compact results, enriched export and real Chromium browser acceptance.
