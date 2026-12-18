@@ -2,7 +2,10 @@
 "use strict";
 const D=JSON.parse(document.getElementById("rc-data").textContent), N=globalThis.RCNavigator;
 const panel=document.getElementById("panel"), progress=document.getElementById("progress"), error=document.getElementById("error");
+const portalMode=document.body.dataset.portal==="research-preview";
+const suggestedContext=portalMode?new URLSearchParams(location.search).get("context"):null;
 let answers={...N.DEFAULTS},step=0;
+if(suggestedContext&&Object.hasOwn(D.scenarios,suggestedContext))answers.context=suggestedContext;
 const labels=["Context","Product","Lifecycle","Review"];
 const friendly={F01:"Industrial robot arm",F02:"Mobile warehouse robot",F03:"Hospitality humanoid",F04:"Industrial humanoid",F05:"Research prototype",F06:"Robot after an update",other:"Other / Not sure"};
 const descriptions={F01:"Robot arm integrated into a guarded work cell.",F02:"Mobile robot transporting goods in a warehouse.",F03:"Service robot operating near guests and staff.",F04:"Humanoid working in an industrial environment.",F05:"Prototype intended for temporary laboratory research.",F06:"A robot that has already been placed on the market or put into service."};
@@ -54,10 +57,11 @@ function item(parent,title,body){const div=el("div",null,"item");append(div,el("
 function exportPlan(p){const data=new Blob([JSON.stringify(exportData(p),null,2)],{type:"application/json"}),u=URL.createObjectURL(data);const a=el("a");a.href=u;a.download="robot-compliance-review-plan.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 function render(focus=true){
   error.textContent="";panel.replaceChildren();progress.replaceChildren();
-  labels.forEach((v,i)=>{const a=el("span",(i+1)+". "+v);if(i===step)a.setAttribute("aria-current","step");if(i<step)a.classList.add("done");progress.append(a)});
+  labels.forEach((v,i)=>{const a=el("span",(i+1)+". "+v);if(i===step)a.setAttribute("aria-current","step");if(i<step){a.classList.add("done");if(portalMode){a.textContent="";const b=button((i+1)+". "+v,()=>{step=i;render()});b.setAttribute("aria-label","Edit "+v);a.append(b)}}progress.append(a)});
   if(step===0){
     heading("Choose the closest research context");
     panel.append(el("p","Pick an example close to your use case. You can choose Other if none fits.","muted"));
+    if(portalMode&&suggestedContext===answers.context&&D.scenarios[suggestedContext])panel.append(el("p","Suggested context: "+friendly[answers.context]+". You can change this before continuing.","context-summary"));
     const grid=el("div",null,"choices");grid.setAttribute("role","radiogroup");grid.setAttribute("aria-label","Research context");
     const options=Object.values(D.scenarios).map(s=>[s.id,friendly[s.id],descriptions[s.id]]);
     options.push(["other","Other / Not sure","Start with general review questions without assuming a matching robot type."]);
@@ -65,6 +69,7 @@ function render(focus=true){
     panel.append(grid);nav();
   }else if(step===1){
     heading("Describe the product");
+    if(portalMode)panel.append(el("p","Reference context: "+friendly[answers.context],"context-summary"));
     panel.append(el("p","Select your current understanding. Unknown is a valid answer.","muted"));
     const g=el("div",null,"fields");
     choose("product","Supplied product boundary",[["unknown","Unknown / not reviewed"],["machinery","Complete machinery (declared)"],["related_product","Related product (declared)"],["partly_completed","Partly completed machinery (declared)"]],g);
@@ -74,6 +79,7 @@ function render(focus=true){
     panel.append(g);nav();
   }else if(step===2){
     heading("Lifecycle and responsibility");
+    if(portalMode)panel.append(el("p","Reference context: "+friendly[answers.context]+". Product: "+answers.product.replaceAll("_"," ")+".","context-summary"));
     const g=el("div",null,"fields");
     choose("event","Relevant event",[["unknown","Unknown"],["first_placing","First placing on the market"],["first_service","First putting into service"],["later_supply","Later supply"],["post_market_change","Post-market change"],["research_only","Laboratory research only (declared)"]],g);
     choose("role","Your possible role",[["unknown","Unknown / multiple roles"],["manufacturer","Manufacturer"],["own_use_builder","Own-use builder"],["integrator","Integrator"],["importer","Importer"],["distributor","Distributor"],["authorised_representative","Authorised representative"],["user","User / operator"],["modifier","Modifier"]],g);
@@ -94,6 +100,15 @@ function render(focus=true){
     const tools=el("div",null,"result-actions");
     append(tools,button("Export review plan",()=>exportPlan(p),true),button("Edit answers",()=>{step=0;render()}),button("Print",()=>window.print()));
     panel.append(tools);
+    if(portalMode)section("Your declared answers",b=>{
+      b.append(el("p","These are your selections, not reviewed facts.","muted"));
+      const dl=el("dl",null,"answers-list");
+      for(const [key,label] of [["context","Reference context"],["product","Product boundary"],["exposure","Human exposure"],["mobility","Mobility"],["ai","AI"],["event","Event"],["role","Role"],["event_date","Event date"],["original_event_date","Original event date"],["change","Change example"]]){
+        const v=answers[key];const value=key==="context"?friendly[v]:key==="change"&&v!=="unknown"?D.changes[v].label:v?v.replaceAll("_"," "):"Not provided";
+        append(dl,el("dt",label),el("dd",value));
+      }
+      b.append(dl);
+    },"declared-answers");
     if(p.unresolved_inputs.length)panel.append(el("p","Still to clarify: "+p.unresolved_inputs.map(x=>x.replaceAll("_"," ")).join(", ")+".","muted"));
     if(p.flags.length)panel.append(el("p","Input consistency needs review: "+p.flags.map(x=>x.replaceAll("_"," ").toLowerCase()).join("; ")+".","notice"));
     const timing=p.temporal_hint==="EVENT_DATE_UNKNOWN"?"Event date not provided.":p.temporal_hint.startsWith("BEFORE")?"Declared date precedes the historical general application date. Review the applicable regime and transition.":"Declared date is on or after the historical general application date. Review the actual event and current regime.";

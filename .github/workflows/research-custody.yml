@@ -104,3 +104,19 @@ jobs:
             ${{ runner.temp }}/rc-browser-preview/navigator.html
           retention-days: 30
           if-no-files-found: error
+      - name: Generate portal shell and research preview
+        run: |
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-007A/build.py --out "$RUNNER_TEMP/rc-portal"
+      - name: Exercise portal navigation in Chromium
+        run: |
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-007A/browser_acceptance.py "$RUNNER_TEMP/rc-portal" --out "$RUNNER_TEMP/rc-portal-evidence"
+      - name: Preserve portal artifacts and browser evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-portal-preview-v1
+          path: |
+            ${{ runner.temp }}/rc-portal/
+            ${{ runner.temp }}/rc-portal-evidence/
+          retention-days: 30
+          if-no-files-found: error

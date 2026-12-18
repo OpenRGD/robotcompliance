@@ -1,0 +1,108 @@
+{
+  "version": "rc-portal-v1-candidate",
+  "canonical_host": "robotcompliance.eu",
+  "language": "en",
+  "research_snapshot": "2026-12-17",
+  "indexing": "HOLD",
+  "routes": [
+    [
+      "home",
+      "",
+      "Robot Compliance"
+    ],
+    [
+      "regulations",
+      "regulations",
+      "Regulations"
+    ],
+    [
+      "standards",
+      "standards",
+      "Standards"
+    ],
+    [
+      "humanoids",
+      "humanoids",
+      "Humanoids"
+    ],
+    [
+      "research",
+      "research",
+      "Research"
+    ],
+    [
+      "navigator",
+      "navigator",
+      "Navigator"
+    ],
+    [
+      "about",
+      "about",
+      "About"
+    ]
+  ],
+  "aliases": [
+    [
+      "www.robotcompliance.eu",
+      "preserve_path"
+    ],
+    [
+      "roboticscompliance.eu",
+      "preserve_path"
+    ],
+    [
+      "www.roboticscompliance.eu",
+      "preserve_path"
+    ],
+    [
+      "roboticcompliance.eu",
+      "preserve_path"
+    ],
+    [
+      "www.roboticcompliance.eu",
+      "preserve_path"
+    ],
+    [
+      "humanoidcompliance.eu",
+      "/humanoids"
+    ],
+    [
+      "www.humanoidcompliance.eu",
+      "/humanoids"
+    ],
+    [
+      "robotregulation.eu",
+      "/regulations"
+    ],
+    [
+      "www.robotregulation.eu",
+      "/regulations"
+    ],
+    [
+      "robotstandards.eu",
+      "/standards"
+    ],
+    [
+      "www.robotstandards.eu",
+      "/standards"
+    ]
+  ],
+  "authority": {
+    "editorial": "HOLD",
+    "product_conformity": "NOT_ASSESSED",
+    "legal_presumption": "NOT_DETERMINED",
+    "operational_authority": "NONE",
+    "independent_review": false
+  },
+  "cms": {
+    "target_domain": "robotcompliance.eu",
+    "proposed_site_code": "robotcompliance",
+    "admission": "OWNER_REVIEW_PENDING",
+    "public_delivery": "NOT_ADMITTED",
+    "source": "https://github.com/OpenRGD/robotcompliance/tree/main/research/knowledge/RC-005A.1"
+  },
+  "build_modes": {
+    "shell": "Informational foundation only; no candidate records, Navigator engine or editorial content. Noindex.",
+    "preview": "Offline research preview; no deployment config, candidate Navigator and dated corpus summaries. Noindex is not access control."
+  }
+}
