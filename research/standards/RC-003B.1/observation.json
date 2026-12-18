@@ -1,0 +1,25 @@
+{
+  "schema": "rc-mr-publication-observation-v1",
+  "observed_on": "2026-12-19",
+  "status": "AWAIT_AUTHENTIC_OJ",
+  "adoption_reported": "2026-12-16",
+  "announcement_date": "2026-12-17",
+  "expected_publication": "2026-12-31",
+  "ordinary_application": "2027-01-20",
+  "actual_publication": null,
+  "act": null,
+  "celex": null,
+  "preliminary": {
+    "url": "https://single-market-economy.ec.europa.eu/document/download/d02869f2-2f4f-46c3-b75f-165b2af12f9d_en?filename=Preliminary+first+full+list+of+harmonised+standards+under+MR.pdf",
+    "status": "LINK_OBSERVED_DOWNLOAD_UNAVAILABLE",
+    "rows_ingested": 0
+  },
+  "sources": [
+    "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en",
+    "https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en",
+    "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en"
+  ],
+  "actual_rows_ingested": 0,
+  "publication_state": "HOLD",
+  "monitor": "RC-WATCH-MR-OJ-01"
+}
