@@ -135,3 +135,31 @@ jobs:
         run: |
           python3 portal/RC-007A.2/build.py --out "$RUNNER_TEMP/rc-public"
           "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-007A.2/accept.py "$RUNNER_TEMP/rc-public"
+      - name: Validate standards explorer candidate
+        run: |
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" -m unittest discover -s portal/RC-008A -p 'test_*.py' -v
+          python3 portal/RC-008A/build.py --out "$RUNNER_TEMP/rc-catalogue-preview"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-008A/accept.py "$RUNNER_TEMP/rc-catalogue-preview" --production "$RUNNER_TEMP/rc-public" --evidence "$RUNNER_TEMP/rc-catalogue-evidence"
+      - name: Preserve catalogue preview and browser evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-008a-catalogue-preview-v1
+          path: |
+            ${{ runner.temp }}/rc-catalogue-preview/
+            ${{ runner.temp }}/rc-catalogue-evidence/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Validate exact v0.2 release output
+        run: |
+          python3 portal/RC-008A/build.py --release --out "$RUNNER_TEMP/rc-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-008A/accept.py "$RUNNER_TEMP/rc-release" --release --production "$RUNNER_TEMP/rc-public" --evidence "$RUNNER_TEMP/rc-release-evidence"
+      - name: Preserve release output and browser evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-008a1-release-v02
+          path: |
+            ${{ runner.temp }}/rc-release/
+            ${{ runner.temp }}/rc-release-evidence/
+          retention-days: 30
+          if-no-files-found: error

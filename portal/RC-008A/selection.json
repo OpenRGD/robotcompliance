@@ -1,0 +1,122 @@
+{
+  "version": "rc-008a-documentary-preview-v1",
+  "baseline_commit": "d6e5ca4ad25aeb87bb030254e4f4684e6fba18ea",
+  "observed_on": "2026-12-18",
+  "admission": "PREVIEW_ONLY",
+  "inputs": {
+    "registry": {
+      "path": "research/standards/RC-003A/standards-registry.json",
+      "git_blob": "8b8c5acf544f3f62f078a7122a454f175ebf9d05"
+    },
+    "oj": {
+      "path": "research/standards/RC-003B/oj-evidence.json",
+      "git_blob": "f228e8d9d72eb5e893749de0ea93d9e76d2c053d"
+    }
+  },
+  "records": [
+    {
+      "id": "RC-STD-001",
+      "designation": "ISO 12100:2010",
+      "topic": "Risk assessment and reduction",
+      "oj_ids": [
+        "RC-OJ-001"
+      ]
+    },
+    {
+      "id": "RC-STD-002",
+      "designation": "ISO 10218-1:2025",
+      "topic": "Industrial robot design",
+      "oj_ids": [
+        "RC-OJ-002",
+        "RC-OJ-013"
+      ]
+    },
+    {
+      "id": "RC-STD-003",
+      "designation": "ISO 10218-2:2025",
+      "topic": "Industrial robot applications and cells",
+      "oj_ids": [
+        "RC-OJ-003",
+        "RC-OJ-014"
+      ]
+    },
+    {
+      "id": "RC-STD-004",
+      "designation": "ISO 13482:2014",
+      "topic": "Personal care robots",
+      "oj_ids": [
+        "RC-OJ-004"
+      ]
+    },
+    {
+      "id": "RC-STD-005",
+      "designation": "ISO/TS 15066:2016",
+      "topic": "Collaborative industrial robotics",
+      "oj_ids": []
+    },
+    {
+      "id": "RC-STD-006",
+      "designation": "ISO 3691-4:2023",
+      "topic": "Driverless industrial trucks",
+      "oj_ids": [
+        "RC-OJ-005"
+      ]
+    },
+    {
+      "id": "RC-STD-007",
+      "designation": "ISO 13849-1:2023",
+      "topic": "Safety-related control systems",
+      "oj_ids": [
+        "RC-OJ-006",
+        "RC-OJ-015"
+      ]
+    },
+    {
+      "id": "RC-STD-010",
+      "designation": "IEC 60204-1:2016+AMD1:2021 CSV",
+      "topic": "Electrical equipment of machinery",
+      "oj_ids": [
+        "RC-OJ-012"
+      ]
+    },
+    {
+      "id": "RC-STD-012",
+      "designation": "ISO 14118:2017",
+      "topic": "Unexpected start-up prevention",
+      "oj_ids": [
+        "RC-OJ-009"
+      ]
+    },
+    {
+      "id": "RC-STD-013",
+      "designation": "IEC 62443-3-2:2020",
+      "topic": "Industrial automation security risk assessment",
+      "oj_ids": []
+    },
+    {
+      "id": "RC-STD-017",
+      "designation": "ISO/IEC 23894:2023",
+      "topic": "AI risk management",
+      "oj_ids": []
+    },
+    {
+      "id": "RC-STD-025",
+      "designation": "ISO/DIS 12100.3",
+      "topic": "Risk assessment revision project",
+      "oj_ids": []
+    },
+    {
+      "id": "RC-STD-026",
+      "designation": "ISO 13482 edition 2",
+      "topic": "Service robot safety revision project",
+      "oj_ids": []
+    },
+    {
+      "id": "RC-STD-035",
+      "designation": "EN 50742:2026",
+      "topic": "Machinery safety and protection against corruption",
+      "oj_ids": []
+    }
+  ],
+  "notes": "Scoped recheck of publisher identifiers/lifecycle and selected dated Directive references on 18 Dec 2026. ISO 13482 edition 2 is a project, EN 50742:2026 is issuer-reported. IEC consolidated designation is not an exact EN citation. No full-text redistribution, current-law determination or research claim admission."
+}
