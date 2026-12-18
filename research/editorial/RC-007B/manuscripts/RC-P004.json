@@ -1,0 +1,72 @@
+{
+  "id": "RC-P004",
+  "slug": "harmonised-standards-and-presumption-of-conformity",
+  "title": "Harmonised Standards and the Presumption of Conformity",
+  "summary": "Why an international edition, a European adoption and an Official Journal citation must be treated as separate objects in robotics regulatory research.",
+  "review_questions": [
+    "Refresh the first Machinery Regulation implementing decision at actual Official Journal publication; do not treat the announcement or preliminary list as a citation.",
+    "Check exact edition/amendment sets, scope, restrictions and dates. Obtain legal and technical specialist review and licensed access where necessary."
+  ],
+  "sections": [
+    {
+      "heading": "Three different objects",
+      "paragraphs": [
+        "Technical standards provide a common vocabulary for engineering teams. In regulatory research, however, a standard's title or international edition is only part of the picture. Keep the publisher's document, the European adoption and the published legal reference as separate records. Their editions, amendments and dates may differ.",
+        "This matters when comparing robotics standards across projects. An edition available in a publisher's catalogue is not necessarily the precise European reference listed for a particular legal act. Likewise, a draft revision should not silently replace a published edition in a technical file."
+      ],
+      "claim_ids": [
+        "RC-C-007",
+        "RC-C-008",
+        "RC-C-030"
+      ],
+      "supplemental_source_ids": []
+    },
+    {
+      "heading": "What a presumption actually covers",
+      "paragraphs": [
+        "Article 20(1) of the Machinery Regulation links the presumption to conformity with a harmonised standard or relevant part whose reference has been published in the Official Journal, and to the essential health and safety requirements covered. The reference itself does not establish that a product has been designed, tested or assessed correctly.",
+        "For an engineering team, the useful questions are which legal act the reference belongs to, which exact edition and amendments it identifies, what scope and restrictions apply, when it has effect, and what evidence demonstrates conformity to the relevant provisions. Keep those questions separate from the product-specific assessment route."
+      ],
+      "claim_ids": [
+        "RC-C-030",
+        "RC-C-034"
+      ],
+      "supplemental_source_ids": [
+        "OJ-S06"
+      ]
+    },
+    {
+      "heading": "The next Machinery Regulation list",
+      "paragraphs": [
+        "On 17 December 2026 the European Commission announced that it had adopted a decision covering around 800 harmonised standards in support of the new Machinery Regulation. Its machinery standards page gives 16 December as the adoption date and 31 December 2026 as the planned Official Journal publication date. This is a dated observation, not an assertion that individual references have already been published.",
+        "At the time of this draft, the research programme has not acquired and checked the authentic final decision and its full annex. The older Machinery Directive listing and the new Regulation listing must be recorded separately. Decision (EU) 2026/2015 provides for repeal of Decision (EU) 2023/1586 on 20 January 2027; that repeal should not be confused with the withdrawal date of an individual row or a product-specific transition."
+      ],
+      "claim_ids": [
+        "RC-C-006",
+        "RC-C-030"
+      ],
+      "supplemental_source_ids": [
+        "OJ-S04",
+        "OJ-S07",
+        "OJ-S08"
+      ]
+    },
+    {
+      "heading": "A practical register for robotics",
+      "paragraphs": [
+        "The proposed Robot Compliance register records an edition, its European reference set, a legal act, a decision and row locator, dates, restrictions, a review status and the evidence still needed. It distinguishes exact, partial and earlier-edition observations. Unresolved data stays explicit rather than becoming an assertion of absence.",
+        "Other possible routes, including common specifications and particular cybersecurity or AI-related provisions, require their own legal sources and conditions. A standards index cannot settle those questions. We use the register to organise documentary research, not to issue approvals or certify machines."
+      ],
+      "claim_ids": [
+        "RC-C-030",
+        "RC-C-031",
+        "RC-C-034",
+        "RC-C-072",
+        "RC-C-073"
+      ],
+      "supplemental_source_ids": [
+        "OJ-S06"
+      ]
+    }
+  ]
+}
