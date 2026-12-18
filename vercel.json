@@ -5,7 +5,6 @@
   "buildCommand": "test \"${VERCEL_ENV:-}\" = preview && python3 -m pip install --target .rc-preview-deps -r requirements-research.txt && PYTHONPATH=\"$PWD/.rc-preview-deps\" python3 portal/RC-007A/build.py --out rc-portal",
   "outputDirectory": "rc-portal/preview",
   "cleanUrls": false,
-  "public": false,
   "headers": [
     {
       "source": "/:path*",
