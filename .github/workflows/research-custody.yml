@@ -35,6 +35,8 @@ jobs:
         run: '"$RUNNER_TEMP/rc-venv/bin/python" research/standards/RC-003A.1/validate.py'
       - name: Validate European harmonisation research
         run: '"$RUNNER_TEMP/rc-venv/bin/python" research/standards/RC-003B/validate.py'
+      - name: Validate Official Journal intake and catalogue expansion offline
+        run: '"$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s research/standards/RC-003B.1 -p "test_*.py" -v'
       - name: Validate regulatory monitoring offline
         run: '"$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s research/monitoring/RC-004A -p "test_*.py" -v'
       - name: Validate compliance knowledge graph

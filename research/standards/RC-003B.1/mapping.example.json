@@ -1,0 +1,31 @@
+{
+  "schema": "rc-oj-intake-v1",
+  "source": {
+    "kind": "SYNTHETIC",
+    "url": "https://example.invalid/synthetic-oj",
+    "act": null,
+    "celex": null,
+    "legal_base": "2023/1230",
+    "publication_date": null,
+    "effective_date": null,
+    "observed_on": "2026-12-19",
+    "sha256": "REPLACE_WITH_EXACT_SOURCE_SHA256"
+  },
+  "tables": [
+    {
+      "table": 1,
+      "annex": "Synthetic annex",
+      "expected_rows": 3,
+      "reference_col": 2,
+      "number_col": 1,
+      "restriction_col": null,
+      "coverage_col": null,
+      "skips": [
+        {
+          "row": 1,
+          "reason": "header"
+        }
+      ]
+    }
+  ]
+}

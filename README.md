@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-003B.1 Official Journal intake](research/standards/RC-003B.1/README.md) — source-bound offline intake and candidate catalogue; awaiting authentic publication.
+
 - [RC-008A.1 catalogue release](portal/RC-008A/README.md#rc-008a1--release-candidate-v02-18-december-2026) — explicit documentary v0.2 build, source recheck and release scope.
 
 - [RC-008A standards explorer](portal/RC-008A/README.md) — selected documentary catalogue candidate; no public deployment or research claim admission.
