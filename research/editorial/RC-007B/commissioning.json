@@ -1,0 +1,47 @@
+{
+  "version": "rc-commissioning-v1",
+  "date": "2026-12-18",
+  "site_code_proposed": "robotcompliance",
+  "domain": "robotcompliance.eu",
+  "content_type_proposed": "post",
+  "language": "en",
+  "cms_admission": "PENDING_OWNER_ACCEPTANCE",
+  "publication": "HOLD",
+  "order": [
+    "RC-P004",
+    "RC-P001",
+    "RC-P007",
+    "RC-P002",
+    "RC-P005",
+    "RC-P006",
+    "RC-P003"
+  ],
+  "manuscript_ids": [
+    "RC-P001",
+    "RC-P004",
+    "RC-P007"
+  ],
+  "reason": "Prioritise durable foundational explanation and the announced OJ event, then publish the original research method after review; other topics need separate source/specialist work. No publication order is authorised.",
+  "source_observations": [
+    {
+      "id": "OJ-S06",
+      "observed_on": "2026-12-18",
+      "scope": "Selected indexed EUR-Lex consolidated text, Articles 20, 52 and corrected dates; not a new complete legal audit."
+    },
+    {
+      "id": "OJ-S04",
+      "observed_on": "2026-12-18",
+      "scope": "Selected decision Article 2 repeal excerpt."
+    },
+    {
+      "id": "OJ-S07",
+      "observed_on": "2026-12-18",
+      "scope": "Official Commission index reports adoption and planned publication; no authentic decision annex acquired."
+    },
+    {
+      "id": "OJ-S08",
+      "observed_on": "2026-12-18",
+      "scope": "Official announcement dated 17 December; no individual OJ reference verified."
+    }
+  ]
+}

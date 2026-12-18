@@ -1,0 +1,63 @@
+{
+  "id": "RC-P001",
+  "slug": "from-machinery-directive-to-machinery-regulation",
+  "title": "From Machinery Directive to Machinery Regulation",
+  "summary": "The January 2027 transition is a question of product scope, lifecycle events and evidence, not simply the age of a robot.",
+  "review_questions": [
+    "Check the authentic corrected text, the exact applicable product classification, Article 10 duties and national measures before publication.",
+    "Review transitional treatment of previously marketed equipment and the separate substantial-modification analysis; obtain qualified legal review."
+  ],
+  "sections": [
+    {
+      "heading": "A transition is more than a calendar date",
+      "paragraphs": [
+        "The transition from Directive 2006/42/EC to Regulation (EU) 2023/1230 is an important moment for European robotics. The corrected Regulation generally applies from 20 January 2027; some provisions operate earlier. In particular, teams should use the corrected text rather than rely on the date in the original 2023 publication. The calendar provides a starting point for analysis, not an answer for every product.",
+        "Article 52 protects the continued making available of products lawfully placed on the market under the Directive before the transition date, subject to its conditions. It also addresses the validity of existing type-examination certificates and approval decisions until expiry. The Regulation's Chapter VI applies to the specified earlier products under the transitional provision. These rules should be read together rather than reduced to a general exemption for old equipment."
+      ],
+      "claim_ids": [
+        "RC-C-001",
+        "RC-C-047"
+      ],
+      "supplemental_source_ids": [
+        "OJ-S06"
+      ]
+    },
+    {
+      "heading": "Identify the product and the relevant event",
+      "paragraphs": [
+        "A robot project may involve a complete machine, an incomplete assembly, a component, an experimental platform or several integrated products. Begin with the supplied configuration and its actual intended use. Keep the date of construction distinct from placing on the market, putting into service, later supply and subsequent modification. The correct event and product classification need to be established from evidence.",
+        "An internal prototype is not automatically outside the machinery framework. For research equipment, investigate the precise conditions of the temporary laboratory research exclusion. Where a team builds equipment for its own operational use, investigate whether the manufacturer's responsibilities are engaged. A prototype label, a development environment or a purchase date is not a substitute for this assessment."
+      ],
+      "claim_ids": [
+        "RC-C-009",
+        "RC-C-010",
+        "RC-C-011"
+      ],
+      "supplemental_source_ids": []
+    },
+    {
+      "heading": "Turn the transition into an evidence review",
+      "paragraphs": [
+        "For each product configuration, assemble a timeline of relevant events, a description of intended use, the identified operator roles, the applicable legal sources, the technical documentation already available and the open safety questions. Record which edition or configuration each item describes. This is a suggested working method, not a prescribed legal checklist.",
+        "A change made after initial supply or service may need separate legal and engineering assessment. Keep the original conformity records and distinguish them from evidence for the changed product. The objective is to make the reasoning behind an assessment traceable rather than to transfer conclusions between configurations by default."
+      ],
+      "claim_ids": [
+        "RC-C-014",
+        "RC-C-047"
+      ],
+      "supplemental_source_ids": []
+    },
+    {
+      "heading": "What to do next",
+      "paragraphs": [
+        "Before selecting a conformity assessment route, obtain a qualified product-specific review and check the current authentic acts, amendments, transitional conditions and applicable national requirements. The Robot Compliance research programme maintains a dated documentary corpus for this purpose. It does not determine the conformity of an individual machine."
+      ],
+      "claim_ids": [
+        "RC-C-009",
+        "RC-C-014",
+        "RC-C-047"
+      ],
+      "supplemental_source_ids": []
+    }
+  ]
+}

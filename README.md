@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-007B editorial commissioning](research/editorial/RC-007B/README.md) — three source-linked manuscripts and seven-item queue, pending shared CMS owner admission.
+
 - [RC-007A.2 Public Foundation v0.1](portal/RC-007A.2/README.md) — informational production build, public routes and SEO; research preview and CMS remain separate.
 
 - [DESIGN.md](DESIGN.md) — selected Sirio-derived visual identity, typography, tokens and attribution.

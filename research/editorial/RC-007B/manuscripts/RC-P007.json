@@ -1,0 +1,68 @@
+{
+  "id": "RC-P007",
+  "slug": "towards-continuous-conformity-evidence-for-autonomous-robots",
+  "title": "Towards Continuous Conformity Evidence for Autonomous Robots",
+  "summary": "A synthetic research experiment investigates whether explicit dependencies can help identify evidence requiring review when a robot configuration changes.",
+  "review_questions": [
+    "Independent method review and broader blinded fixtures are needed; no physical validation or safety performance claim.",
+    "Review the distinction between legal conditions and research proposals, rights, actual evidence coverage and the original experiment before publication."
+  ],
+  "sections": [
+    {
+      "heading": "Evidence changes with configuration",
+      "paragraphs": [
+        "Autonomous robots bring together hardware, software, models, calibration and operational assumptions. A change to one of these elements can affect the scope of existing technical evidence. Our research asks how to make that relationship visible, so that a review can distinguish affected records, unresolved dependencies and candidates for further reuse.",
+        "This is a method for organising research and review. It does not make a legal determination about substantial modification, demonstrate a safety function or authorise an update. Those decisions remain subject to the actual product, risk assessment and qualified evaluation."
+      ],
+      "claim_ids": [
+        "RC-C-087",
+        "RC-C-091"
+      ],
+      "supplemental_source_ids": [
+        "RC-EVID-EXPERIMENT"
+      ]
+    },
+    {
+      "heading": "A graph-based research method",
+      "paragraphs": [
+        "In the proposed approach, configuration elements, functions and evidence objects are represented as separate nodes. Directed links express declared dependencies. Starting from a changed configuration element, a traversal identifies evidence records linked through the declared graph. The review queue then asks an appropriate owner to investigate those records.",
+        "The graph must be treated as an incomplete model of the system unless its relevant dependencies have been established. A reachable record is not automatically invalid; a record that was not reached is not automatically valid. The method is deliberately separated from execution authority and any safety-related decision."
+      ],
+      "claim_ids": [
+        "RC-C-091"
+      ],
+      "supplemental_source_ids": [
+        "RC-EVID-EXPERIMENT"
+      ]
+    },
+    {
+      "heading": "The synthetic pilot",
+      "paragraphs": [
+        "The RC-002B.3 pilot contains ten fictional change cases and six evidence classes per case. The expected review sets were authored from the same synthetic fixture, not independently established. We compared direct-edge screening, full review of every evidence class, and transitive traversal of the declared graph.",
+        "{{experiment_summary}}",
+        "The result illustrates a possible reduction in review workload within this particular fixture. It does not estimate a real-world false-negative rate, causal safety improvement or regulatory compliance."
+      ],
+      "claim_ids": [
+        "RC-C-091"
+      ],
+      "supplemental_source_ids": [
+        "RC-EVID-EXPERIMENT"
+      ]
+    },
+    {
+      "heading": "A missing dependency changes the conclusion",
+      "paragraphs": [
+        "A negative control removes a dependency that connects perception to a stop-related evidence path. When the incomplete graph is falsely declared complete, the traversal misses an affected record. When incompleteness is acknowledged, the result instead holds unresolved evidence for review. The experiment demonstrates why a completeness declaration is a substantive assumption rather than a harmless metadata field.",
+        "A useful next study would use independently labelled, heterogeneous change cases, explicit unknown-dependency conditions and repeated comparisons. Measure missed review items and unnecessary review work separately. Include changes affecting multiple modules and scenarios where the available evidence cannot support a conclusion. Only after a suitable independent protocol and safety review should physical robot experiments be considered."
+      ],
+      "claim_ids": [
+        "RC-C-091",
+        "RC-C-079",
+        "RC-C-063"
+      ],
+      "supplemental_source_ids": [
+        "RC-EVID-EXPERIMENT"
+      ]
+    }
+  ]
+}
