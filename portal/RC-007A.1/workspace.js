@@ -35,7 +35,7 @@ function restoreControl(container,D,onRestore,error){
  row.append(b,input,el("small","Open a local JSON file to replace this session. No upload.","muted"));container.append(row);
 }
 function mount({D,p,panel,renderTask,error,onRestore}){
- const views=[["overview","Overview"],["tasks","Review tasks"],["standards","Standards"],["evidence","Evidence & sources"]],nav=el("nav",null,"ws-nav"),body=el("div"),panes={},buttons={};
+ const views=[["overview","Overview"],["tasks","Review tasks"],["standards","Standards"],["evidence","Evidence & sources"]],nav=el("nav",null,"ws-nav"),body=el("div",null,"ws-content"),panes={},buttons={};
  nav.setAttribute("aria-label","Workspace sections");
  if(W.message){const msg=el("p",W.message,"context-summary");msg.setAttribute("role","status");panel.append(msg)}
  for(const [id,title] of views){
