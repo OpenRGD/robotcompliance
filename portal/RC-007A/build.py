@@ -13,8 +13,10 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 # ROOT is the repository root; the Navigator remains the sole projection owner.
 NAV=ROOT/"research/navigator/RC-006A"
-spec=importlib.util.spec_from_file_location("rc_portal_navigator",NAV/"build.py")
-nav=importlib.util.module_from_spec(spec);spec.loader.exec_module(nav)
+def load_nav():
+    spec=importlib.util.spec_from_file_location("rc_portal_navigator",NAV/"build.py")
+    nav=importlib.util.module_from_spec(spec);spec.loader.exec_module(nav)
+    return nav
 C=json.loads((HERE/"site.json").read_text(encoding="utf-8"))
 DESIGN=HERE.parent/"RC-007A.1B"
 def design_css():
@@ -51,6 +53,8 @@ def href(key,current,mode,query=""):
     require(not query or (mode=="preview" and key=="navigator" and re.fullmatch(r"\?context=F0[1-6]",query)),"query scope")
     prefix="../" if current!="home" and current!="404" else "./"
     route=PATHS[key]
+    if mode=="public":
+        return "/"+route
     if mode=="preview":
         return prefix+(route+"/" if route else "")+"index.html"+query
     return prefix+(route+"/" if route else "")
@@ -67,7 +71,7 @@ def header(current,mode):
     for k in MAIN:
         links.append('<a href="'+e(href(k,current,mode))+'"'+(' aria-current="page"' if k==current else '')+(' class="nav-cta"' if k=="navigator" else '')+'>'+e(LABELS[k])+'</a>')
     text="Research preview · 17 December 2026 snapshot · Candidate information, not legal guidance" if mode=="preview" else "Portal foundation · Editorial admission pending · Independent research initiative"
-    return '<a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="utility"><div class="wrap"><span>Independent European robotics research</span>'+link("about",current,mode,"About this project")+'</div></div><div class="wrap header-inner">'+logo(current,mode)+'<span class="masthead-note">Regulatory knowledge, standards<br>and responsible robot design</span></div><div class="nav-band"><nav class="wrap site-nav" aria-label="Main navigation">'+''.join(links)+'</nav></div></header><div class="preview-strip"><div class="wrap">'+e(text)+'</div></div>'
+    return '<a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="utility"><div class="wrap"><span>Independent European robotics research</span>'+link("about",current,mode,"About this project")+'</div></div><div class="wrap header-inner">'+logo(current,mode)+'<span class="masthead-note">Regulatory knowledge, standards<br>and responsible robot design</span></div><div class="nav-band"><nav class="wrap site-nav" aria-label="Main navigation">'+''.join(links)+'</nav></div></header>'+('' if mode=="public" else '<div class="preview-strip"><div class="wrap">'+e(text)+'</div></div>')
 def footer(current,mode):
     return '<footer class="site-footer"><div class="wrap footer-inner"><div>'+logo(current,mode)+'<p>Independent research on European robotics regulation, technical standards and safety. Not an EU institution, notified body or certification service. No legal or operational determination.</p><p class="credit">Design adapted from '+external("https://www.inps.design/","Sirio — INPS Design")+' ('+external("https://creativecommons.org/licenses/by/4.0/","CC BY 4.0")+'); independent identity, no affiliation.</p></div><div class="footer-links">'+link("about",current,mode,"Methodology & scope")+external(GITHUB,"Research repository")+'</div></div></footer>'
 def pagehead(key,mode,eyebrow,title,description):
@@ -136,7 +140,7 @@ def replace_one(s,old,new):
     require(s.count(old)==1,"template anchor "+old[:50])
     return s.replace(old,new)
 def integrated(data):
-    h=nav.render(data)
+    h=load_nav().render(data)
     h=replace_one(h,'<body><main>','<body data-portal="research-preview">'+header("navigator","preview")+'<main id="main-content" class="nav-main">')
     h=replace_one(h,'<header><strong>ROBOT COMPLIANCE <span class="muted"> / Navigator</span></strong><small>Research preview · RC-006A.1</small></header>','<div class="breadcrumb">'+link("home","navigator","preview","Home")+' / Navigator</div><span class="eyebrow">05 / Guided research</span>')
     h=replace_one(h,"<h1>Explore robot compliance</h1>","<h1>Plan a compliance review</h1>")
@@ -174,6 +178,7 @@ def generate(out,mode,data=None,stats=None,topics=None):
     return files
 def main():
     parser=ArgumentParser(description=__doc__);parser.add_argument("--out",type=Path,required=True);args=parser.parse_args()
+    nav=load_nav()
     require(C["authority"]==nav.graph.AUTHORITY and C["indexing"]=="HOLD","portal authority")
     args.out.mkdir(parents=True,exist_ok=False)
     shell=generate(args.out/"shell","shell")

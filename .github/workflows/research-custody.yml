@@ -120,3 +120,7 @@ jobs:
             ${{ runner.temp }}/rc-portal-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate public foundation output
+        run: |
+          python3 portal/RC-007A.2/build.py --out "$RUNNER_TEMP/rc-public"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-007A.2/accept.py "$RUNNER_TEMP/rc-public"

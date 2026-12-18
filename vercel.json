@@ -1,0 +1,188 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "python3 portal/RC-007A.2/build.py --out rc-public",
+  "outputDirectory": "rc-public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.robotcompliance\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "roboticscompliance\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.roboticscompliance\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "roboticcompliance\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.roboticcompliance\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "humanoidcompliance\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/humanoids",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.humanoidcompliance\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/humanoids",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "robotregulation\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/regulations",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.robotregulation\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/regulations",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "robotstandards\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/standards",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.robotstandards\\.eu"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/standards",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "robotcompliance\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "robotcompliance-equipecreative\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://robotcompliance.eu/:path*",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/:path*",
+      "missing": [
+        {
+          "type": "host",
+          "value": "robotcompliance\\.eu"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
+}

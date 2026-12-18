@@ -1,0 +1,49 @@
+{
+  "version": "0.1.0",
+  "canonical": "https://robotcompliance.eu",
+  "scope": "INFORMATIONAL_FOUNDATION_ONLY",
+  "pages": {
+    "home": {
+      "title": "European robot compliance",
+      "description": "Independent European robotics research on regulation, technical standards and responsible robot design. Explore sources, research methods and preparation for review."
+    },
+    "regulations": {
+      "title": "European robotics regulations",
+      "description": "Explore official EU legislative sources and the questions behind product scope, lifecycle, economic operators, machinery safety, AI and cybersecurity."
+    },
+    "standards": {
+      "title": "Technical standards for robotics",
+      "description": "Explore standards families, edition identity, European adoption and Official Journal references through primary catalogue and Commission sources."
+    },
+    "humanoids": {
+      "title": "Humanoid robot compliance research",
+      "description": "Investigate how intended use, human exposure, mobility and integration shape the research questions for humanoid and service robots."
+    },
+    "research": {
+      "title": "Robotics compliance research programme",
+      "description": "Explore Robot Compliance's open source-linked research methods, documentary graph, change monitoring and editorial programme."
+    },
+    "navigator": {
+      "title": "Prepare a robot compliance review",
+      "description": "Prepare for a qualified review by documenting your robot's intended use, lifecycle, risks, responsibilities and available technical evidence."
+    },
+    "about": {
+      "title": "About Robot Compliance",
+      "description": "Learn about the independent research initiative, methodology, source custody, limitations, design attribution and public website data handling."
+    }
+  },
+  "publication": {
+    "editorial_corpus": "HOLD",
+    "interactive_navigator": "NOT_PUBLIC",
+    "cms": "NOT_ADMITTED"
+  },
+  "released_paths": [
+    "/",
+    "/regulations",
+    "/standards",
+    "/humanoids",
+    "/research",
+    "/navigator",
+    "/about"
+  ]
+}
