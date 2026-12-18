@@ -49,6 +49,11 @@ def main():
         for link in q.get("a"):
             href=link.get("href","")
             if href.startswith("/") and not href.startswith("//"):ck("local target "+href,href in R["released_paths"])
+    target="https://paky.dev/projects/robot-compliance/"
+    about=Page((root/"about.html").read_text())
+    ck("one exact personal research context reference",sum(a.get("href")==target for a in about.get("a"))==1)
+    ck("context reference confined to About",all("paky.dev" not in p.read_text() for p in root.glob("*.html") if p.name!="about.html"))
+    ck("no expanded attribution or normative authority","not a statement of individual authorship, legal advice or conformity" in (root/"about.html").read_text())
     ck("404 noindex",'<meta name="robots" content="noindex,nofollow">' in (root/"404.html").read_text())
     ck("robots allows admitted pages","Allow: /" in (root/"robots.txt").read_text())
     ck("sitemap exact",set(x.text for x in ET.parse(root/"sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc"))=={R["canonical"]+p for p in R["released_paths"]})
@@ -72,6 +77,9 @@ def main():
                     pg.evaluate("document.fonts.ready")
                     ck(str(width)+" "+path+" HTTP 200 and fit",resp.status==200 and pg.evaluate("document.documentElement.scrollWidth <= innerWidth"))
                     ck(str(width)+" "+path+" actual font",pg.evaluate('document.fonts.check(\'400 18px "Titillium Web"\')'))
+                pg.goto(url+"/about")
+                context_link=pg.get_by_role("link",name="European Robot Compliance on paky.dev")
+                ck(str(width)+" contextual reference visible",context_link.count()==1 and context_link.is_visible() and context_link.get_attribute("href")==target)
                 pg.goto(url+"/");pg.get_by_role("navigation",name="Main navigation").get_by_role("link",name="Navigator").click()
                 ck(str(width)+" real navigation and availability",url+"/navigator"==pg.url and "Navigator in development" in pg.locator("main").inner_text())
                 ck(str(width)+" no external requests",not blocked)
