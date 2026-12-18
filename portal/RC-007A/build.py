@@ -122,6 +122,9 @@ def integrated(data):
     h=replace_one(h,'<footer class="muted">','<footer class="navigator-note">')
     h=replace_one(h,'</main>\n<script type="application/json"', '</main>'+footer("navigator","preview")+'\n<script type="application/json"')
     h=replace_one(h,"</style>","</style><style>"+CSS+"</style>")
+    workspace=(HERE.parent/"RC-007A.1/workspace.js").read_text(encoding="utf-8")
+    require("</script" not in workspace.lower(),"workspace script delimiter")
+    h=replace_one(h,'<script type="application/json" id="rc-data">','<script>'+workspace+'</script>\n<script type="application/json" id="rc-data">')
     return h
 def vercel_config():
     redirects=[]

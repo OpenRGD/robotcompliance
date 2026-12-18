@@ -16,7 +16,7 @@ function exportData(p){
   const taskIds=[...new Set(p.tasks.flatMap(t=>t.claim_ids))].sort();
   const linkedIds=[...new Set(p.requirements.flatMap(r=>r.claim_ids))].sort();
   const present=[...new Set([...taskIds,...linkedIds])].filter(id=>Object.hasOwn(D.claims,id)).sort();
-  return {...p,export_version:"rc-review-export-v1.1",
+  return {...p,export_version:portalMode?"rc-review-export-v1.2":"rc-review-export-v1.1",...(portalMode?RCWorkspace.exportProgress():{}),
     graph_release_commit:D.graph_release_commit,
     projection_consumer_commit:D.consumer_commit,
     claim_records:present.map(id=>D.claims[id]),
@@ -66,7 +66,7 @@ function render(focus=true){
     const options=Object.values(D.scenarios).map(s=>[s.id,friendly[s.id],descriptions[s.id]]);
     options.push(["other","Other / Not sure","Start with general review questions without assuming a matching robot type."]);
     for(const [id,title,desc] of options){const l=el("label",null,"choice"),r=el("input");r.type="radio";r.name="context";r.value=id;r.setAttribute("aria-label",title);r.checked=answers.context===id;r.addEventListener("change",()=>{answers.context=id;answers.change="unknown"});const b=el("span");append(b,el("strong",title),el("small",desc));append(l,r,b);grid.append(l)}
-    panel.append(grid);nav();
+    panel.append(grid);nav();if(portalMode)RCWorkspace.restoreControl(panel,D,p=>{answers={...p.answers};step=3;render()},error);
   }else if(step===1){
     heading("Describe the product");
     if(portalMode)panel.append(el("p","Reference context: "+friendly[answers.context],"context-summary"));
@@ -92,6 +92,7 @@ function render(focus=true){
     panel.append(g);nav("Build review plan");
   }else{
     let p;try{p=N.plan(D,answers)}catch(e){step=2;render(false);error.textContent=e.message;return}
+    if(portalMode)RCWorkspace.sync(p);
     heading("Your research review plan");
     panel.append(el("p",p.analogue?p.analogue.label+" · fictional reference case":"No matching reference scenario selected","muted"));
     panel.append(el("div","Review required — no conformity or operational decision.","notice"));
@@ -99,6 +100,7 @@ function render(focus=true){
     for(const [n,t] of [[p.tasks.length,"Review topics"],[p.standards.length,"Candidate standards"],[p.requirements.length,"Requirement references"]]){const x=el("div");append(x,el("strong",n),el("small",t));m.append(x)}panel.append(m);
     const tools=el("div",null,"result-actions");
     append(tools,button("Export review plan",()=>exportPlan(p),true),button("Edit answers",()=>{step=0;render()}),button("Print",()=>window.print()));
+    if(portalMode)tools.append(button("Save workspace",()=>RCWorkspace.save(p)));
     panel.append(tools);
     if(portalMode)section("Your declared answers",b=>{
       b.append(el("p","These are your selections, not reviewed facts.","muted"));
@@ -139,14 +141,15 @@ function render(focus=true){
       if(pending.length){b.append(el("h3","Unpublished projects / status to refresh ("+pending.length+")"));pending.forEach(s=>standardItem(b,s))}
     },"standards");
     if(p.additional_watch.length)section("Additional standards watch ("+p.additional_watch.length+")",b=>{b.append(el("p","Separate issuer-metadata watch candidates, not scenario standard matches.","muted"));p.additional_watch.forEach(s=>standardItem(b,s))},"watch-standards");
-    if(p.analogue)section("Reference-case risks and unknowns",b=>{b.append(el("p","Examples from a fictional case, not an assessment of your product.","muted"));list(b,p.risks);list(b,D.scenarios[p.analogue.id].unknowns);b.append(el("p",D.scenarios[p.analogue.id].role_question));if(p.change_analogue)b.append(el("p",D.changes[p.change_analogue.id].question))});
+    if(p.analogue)section("Reference-case risks and unknowns",b=>{b.append(el("p","Examples from a fictional case, not an assessment of your product.","muted"));list(b,p.risks);list(b,D.scenarios[p.analogue.id].unknowns);b.append(el("p",D.scenarios[p.analogue.id].role_question));if(p.change_analogue)b.append(el("p",D.changes[p.change_analogue.id].question))},"case-risks");
     section("Requirement references ("+p.requirements.length+")",b=>{
       if(!p.requirements.length)b.append(el("p","No template-based mapping. Applicability remains unknown."));
       for(const r of p.requirements){const x=item(b,r.id+" — "+r.label,r.question);if(r.evidence_requests.length){x.append(el("small","Candidate evidence requests — not collected"));list(x,r.evidence_requests)}for(const s of r.source_refs){append(x,link(s.url,s.locator),el("br"))}origin(x,r)}
-    });
-    section("Document review candidates ("+p.documents.length+")",b=>{b.append(el("p","Selected linked slots only; not a complete file checklist or proof of document presence.","muted"));for(const d of p.documents){const x=item(b,d.id+" — "+d.label,"Applicability not determined.");origin(x,d)}});
-    section("Assessment boundaries and provenance",b=>{list(b,Object.entries(p.unreviewed_screens).map(([k,v])=>k.replaceAll("_"," ")+": "+v));b.append(el("p","Graph digest: "+p.graph_sha256,"muted"));b.append(el("p","Projection digest: "+p.projection_sha256,"muted"));b.append(el("p","No reviewed facts, authenticated evidence or current-law decision. No document release or certification."))});
-    const a=el("div",null,"actions");append(a,el("small","Review plan only · no saved session"),button("Start over",()=>{answers={...N.DEFAULTS};step=0;render()}));panel.append(a);
+    },"requirements");
+    section("Document review candidates ("+p.documents.length+")",b=>{b.append(el("p","Selected linked slots only; not a complete file checklist or proof of document presence.","muted"));for(const d of p.documents){const x=item(b,d.id+" — "+d.label,"Applicability not determined.");origin(x,d)}},"documents");
+    section("Assessment boundaries and provenance",b=>{list(b,Object.entries(p.unreviewed_screens).map(([k,v])=>k.replaceAll("_"," ")+": "+v));b.append(el("p","Graph digest: "+p.graph_sha256,"muted"));b.append(el("p","Projection digest: "+p.projection_sha256,"muted"));b.append(el("p","No reviewed facts, authenticated evidence or current-law decision. No document release or certification."))},"boundaries");
+    if(portalMode)RCWorkspace.mount({D,p,panel,renderTask,error,onRestore:p=>{answers={...p.answers};step=3;render()}});
+    const a=el("div",null,"actions");append(a,el("small",portalMode?"Local workspace · save a file before leaving":"Review plan only · no saved session"),button("Start over",()=>{if(portalMode)RCWorkspace.reset();answers={...N.DEFAULTS};step=0;render()}));panel.append(a);
   }
   if(focus)document.getElementById("step-title")?.focus();
 }
