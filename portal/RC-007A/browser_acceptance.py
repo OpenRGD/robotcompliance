@@ -53,7 +53,13 @@ def main():
                 for page in ("","regulations/","standards/","humanoids/","research/","navigator/","about/"):
                     load(pg,"/"+mode+"/"+page+"index.html")
                     ck("single main heading "+mode+"/"+page,pg.locator("h1").count()==1)
-                    if page=="":pg.screenshot(path=a.out/(mode+"-desktop-home.png"),full_page=True)
+                    if page=="":
+                        loaded=pg.evaluate("""async()=>{await document.fonts.ready;const fonts=['400 18px "Titillium Web"','600 18px "Titillium Web"','700 18px "Titillium Web"','400 18px Lora','400 18px "Roboto Mono"'];return (await Promise.all(fonts.map(async x=>(await document.fonts.load(x)).length>0))).every(Boolean)}""")
+                        ck("all pinned font faces loaded "+mode,loaded)
+                        ck("editorial typography "+mode,"Lora" in pg.locator(".deck").evaluate("(e)=>getComputedStyle(e).fontFamily"))
+                        ck("documentary list layout "+mode,pg.locator(".cards .tile").first.evaluate("(e)=>getComputedStyle(e).display")=="grid")
+                        ck("independent masthead "+mode,pg.locator(".utility").inner_text().startswith("Independent European robotics research"))
+                        pg.screenshot(path=a.out/(mode+"-desktop-home.png"),full_page=True)
                     if mode=="preview" and page in ("standards/","research/"):pg.screenshot(path=a.out/("preview-"+page.rstrip("/")+".png"),full_page=True)
                     # Verify every internal static link resolves to a generated file, ignoring approved fragment and query.
                     for url in pg.locator('a[href]').evaluate_all("(xs)=>xs.map(x=>x.href)"):
@@ -86,6 +92,8 @@ def main():
             ck("export retains research HOLD",export["authority"]["editorial"]=="HOLD" and export["authority"]["product_conformity"]=="NOT_ASSESSED" and export["answers"]["context"]=="F03")
             ck("desktop no script errors or external requests",not errors and not blocked)
             ck("workspace opens overview",pg.locator("#ws-view-overview").is_visible() and pg.locator("#ws-view-tasks").is_hidden())
+            ck("workspace desktop side navigation",pg.locator(".ws-nav").evaluate("(e)=>getComputedStyle(e).flexDirection")=="column" and pg.locator(".ws-content").evaluate("(e)=>getComputedStyle(e).gridColumnStart")=="2")
+            ck("navigator uses reference typography","Titillium Web" in pg.locator("body").evaluate("(e)=>getComputedStyle(e).fontFamily"))
             ck("progress is not a conformity score","never conformity" in pg.locator("#ws-view-overview").inner_text())
             pg.locator("#ws-view-overview .ws-next-row button").first.click()
             ck("next question opens task view",pg.locator("#ws-view-tasks").is_visible())
@@ -167,6 +175,7 @@ def main():
             pg.screenshot(path=a.out/"preview-mobile-navigator-review.png",full_page=True)
             pg.locator('[data-workspace-tab="tasks"]').click()
             ck("mobile workspace tasks fit",pg.evaluate("document.documentElement.scrollWidth<=innerWidth"))
+            ck("mobile workspace menu reflows",pg.locator(".ws-nav").evaluate("(e)=>getComputedStyle(e).display")=="grid")
             pg.locator("[data-workspace-task] input[type=checkbox]").first.check()
             pg.locator('[data-workspace-tab="overview"]').click()
             ck("mobile workspace progress",pg.locator("#ws-progress-text").inner_text().startswith("1 of "))

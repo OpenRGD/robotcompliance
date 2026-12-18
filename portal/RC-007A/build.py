@@ -16,7 +16,28 @@ NAV=ROOT/"research/navigator/RC-006A"
 spec=importlib.util.spec_from_file_location("rc_portal_navigator",NAV/"build.py")
 nav=importlib.util.module_from_spec(spec);spec.loader.exec_module(nav)
 C=json.loads((HERE/"site.json").read_text(encoding="utf-8"))
-CSS=(HERE/"portal.css").read_text(encoding="utf-8")
+DESIGN=HERE.parent/"RC-007A.1B"
+def design_css():
+    import base64
+    t=json.loads((DESIGN/"tokens.json").read_text(encoding="utf-8"))
+    def blob(b):return hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()
+    declarations=[]
+    for name,color in t["colors"].items():
+        if not re.fullmatch(r"[a-z-]+",name) or not re.fullmatch(r"#[a-fA-F0-9]{6}",color):raise ValueError("invalid design token")
+        declarations.append("--rc-"+name+":"+color)
+    out=[":root{"+";".join(declarations)+"}"]
+    for row in t["fonts"]:
+        b=(DESIGN/row["file"]).read_bytes()
+        if blob(b)!=row["git_blob"] or b[:4]!=b"wOF2":raise ValueError("font source drift")
+        out.append('@font-face{font-family:"'+row["family"]+'";font-style:normal;font-weight:'+str(row["weight"])+';font-display:swap;src:url(data:font/woff2;base64,'+base64.b64encode(b).decode("ascii")+') format("woff2")}')
+    for row in t["font_license_source"]["files"]:
+        notice=(DESIGN/row["file"]).read_text(encoding="utf-8")
+        if "SIL OPEN FONT LICENSE" not in notice or "*/" in notice or "</style" in notice.lower():raise ValueError("font license")
+        out.append("/* "+notice+" */")
+    out.append((HERE/"portal.css").read_text(encoding="utf-8"))
+    out.append((DESIGN/"sirio.css").read_text(encoding="utf-8"))
+    return "\n".join(out)
+CSS=design_css()
 GITHUB="https://github.com/OpenRGD/robotcompliance"
 LABELS={x[0]:x[2] for x in C["routes"]}
 PATHS={x[0]:x[1] for x in C["routes"]}
@@ -39,16 +60,16 @@ def external(url,label,cls=""):
     require(url.startswith("https://"),"external URL")
     return '<a'+(' class="'+e(cls)+'"' if cls else '')+' href="'+e(url)+'" target="_blank" rel="noopener noreferrer">'+e(label)+'</a>'
 def logo(current,mode):
-    mark='<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#176c73"/><path d="M10 28V12h9l7 8-7 8M19 12l10 0M26 20h4M19 28h10" stroke="#fff" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="12" r="2" fill="#d3ede6"/><circle cx="30" cy="28" r="2" fill="#d3ede6"/></svg>'
-    return '<a class="brand" aria-label="Robot Compliance home" href="'+e(href("home",current,mode))+'">'+mark+'<span><span class="brand-word">robot<em>compliance</em></span><span class="brand-caption">European robotics research</span></span></a>'
+    mark='<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M3 3h34v34H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 28V12h9l7 8-7 8M19 12h10M26 20h4M19 28h10" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="square"/><path d="M30 7v5h5" fill="none" stroke="#18cee7" stroke-width="2"/></svg>'
+    return '<a class="brand" aria-label="Robot Compliance home" href="'+e(href("home",current,mode))+'">'+mark+'<span><span class="brand-word">Robot Compliance</span><span class="brand-caption">European robotics research</span></span></a>'
 def header(current,mode):
     links=[]
     for k in MAIN:
         links.append('<a href="'+e(href(k,current,mode))+'"'+(' aria-current="page"' if k==current else '')+(' class="nav-cta"' if k=="navigator" else '')+'>'+e(LABELS[k])+'</a>')
     text="Research preview · 17 December 2026 snapshot · Candidate information, not legal guidance" if mode=="preview" else "Portal foundation · Editorial admission pending · Independent research initiative"
-    return '<a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="wrap header-inner">'+logo(current,mode)+'<nav class="site-nav" aria-label="Main navigation">'+''.join(links)+'</nav></div></header><div class="preview-strip"><div class="wrap">'+e(text)+'</div></div>'
+    return '<a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="utility"><div class="wrap"><span>Independent European robotics research</span>'+link("about",current,mode,"About this project")+'</div></div><div class="wrap header-inner">'+logo(current,mode)+'<span class="masthead-note">Regulatory knowledge, standards<br>and responsible robot design</span></div><div class="nav-band"><nav class="wrap site-nav" aria-label="Main navigation">'+''.join(links)+'</nav></div></header><div class="preview-strip"><div class="wrap">'+e(text)+'</div></div>'
 def footer(current,mode):
-    return '<footer class="site-footer"><div class="wrap footer-inner"><div>'+logo(current,mode)+'<p>Independent research on European robotics regulation, technical standards and safety. Not an EU institution, notified body or certification service. No legal or operational determination.</p></div><div class="footer-links">'+link("about",current,mode,"Methodology & scope")+external(GITHUB,"Research repository")+'</div></div></footer>'
+    return '<footer class="site-footer"><div class="wrap footer-inner"><div>'+logo(current,mode)+'<p>Independent research on European robotics regulation, technical standards and safety. Not an EU institution, notified body or certification service. No legal or operational determination.</p><p class="credit">Design adapted from '+external("https://www.inps.design/","Sirio — INPS Design")+' ('+external("https://creativecommons.org/licenses/by/4.0/","CC BY 4.0")+'); independent identity, no affiliation.</p></div><div class="footer-links">'+link("about",current,mode,"Methodology & scope")+external(GITHUB,"Research repository")+'</div></div></footer>'
 def pagehead(key,mode,eyebrow,title,description):
     return '<section class="page-head"><div class="wrap"><div class="breadcrumb">'+link("home",key,mode,"Home")+' / '+e(LABELS[key])+'</div><span class="eyebrow">'+e(eyebrow)+'</span><h1>'+e(title)+'</h1><p>'+e(description)+'</p></div></section>'
 def section(title,description,body,alt=False):
@@ -60,11 +81,11 @@ def callout(title,body):
     return '<aside class="callout"><h3>'+e(title)+'</h3><p>'+e(body)+'</p></aside>'
 def home(mode,stats):
     btn=link("navigator","home",mode,"Start a guided review","btn") if mode=="preview" else link("navigator","home",mode,"Explore the Navigator","btn")
-    flow=''.join('<div class="flow-row"><span class="number">'+n+'</span><div><strong>'+e(t)+'</strong><small>'+e(d)+'</small></div></div>' for n,t,d in [("01","Describe the context","Product, environment and lifecycle"),("02","Explore references","Regulations, standards and evidence"),("03","Prepare the review","Questions and documentation to investigate")])
-    hero='<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Regulatory intelligence for robotics</span><h1>Understand robot compliance.<br>Before you build.</h1><p>Explore European regulatory research, technical standards and the questions behind responsible robot design.</p><div class="hero-actions">'+btn+link("research","home",mode,"Explore the research","btn secondary")+'</div><small class="hero-note">Independent research · Source-linked knowledge · No certification claims</small></div><div class="flow-diagram"><div class="flow-caption">A practical research path</div>'+flow+'</div></div></section>'
+    steps=''.join('<li><span>'+n+'</span><strong>'+e(t)+'</strong></li>' for n,t in [("01","Describe the product and intended use"),("02","Explore references and open questions"),("03","Prepare your research review")])
+    hero='<section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Knowledge portal / European robotics</span><h1>European robot compliance</h1><p class="deck">A source-linked research resource for understanding European regulations, technical standards and the questions behind responsible robot design.</p><div class="hero-actions">'+link("regulations","home",mode,"Explore regulations","btn")+link("research","home",mode,"Research methodology","btn secondary")+'</div><small class="hero-note">Independent research. Not a certification or legal guidance service.</small></div><aside class="service-intro"><span class="eyebrow">Guided service</span><h2>Plan a compliance review</h2><p>Start from your robot, not a list of regulations.</p>'+btn+'<ol class="service-steps">'+steps+'</ol></aside></div></section>'
     area=[("01","Regulations","Explore the legal framework, product boundaries and lifecycle questions.","regulations"),("02","Standards","Navigate technical standard families, editions and official-reference research.","standards"),("03","Humanoids","Understand how context changes the questions for bipedal and service robots.","humanoids"),("04","Research","Follow the open research programme, methods and source custody.","research"),("05","Navigator","Start from your robot's intended use and prepare a review plan.","navigator")]
     tiles=[tile(n,t,d,link(k,"home",mode,"Explore "+t.lower()),k=="navigator") for n,t,d,k in area]
-    body=hero+section("Explore the knowledge","Five connected areas. One coherent research corpus.",cards(tiles))
+    body=hero+section("Browse by topic","Find the area relevant to your work.",cards(tiles))
     if mode=="preview":
         counts=[(stats["nodes"],"Graph nodes"),(stats["edges"],"Documentary links"),(stats["node_kinds"]["standard_edition"],"Edition records"),(stats["node_kinds"]["claim"],"Candidate claims")]
         m='<div class="metrics-strip">'+''.join('<div><strong>'+f'{n:,}'+'</strong><small>'+e(t)+'</small></div>' for n,t in counts)+'</div>'
@@ -110,7 +131,7 @@ def about(mode):
     return pagehead("about",mode,"About / Methodology","Research with explicit boundaries","Robot Compliance is an independent research initiative, not an EU authority, notified body or certification provider.")+section("What the portal does","",cards([tile("01","Preserve sources","Versioned documentary references and explicit corrections."),tile("02","Connect knowledge","Research relationships, candidate mappings and limitations."),tile("03","Support review","Prepare questions for qualified legal and engineering assessment.")]))+section("What it does not do","",callout("No automatic approval","A citation, standard edition, graph link, review plan or research test is not a conformity certificate, risk assessment, safety rating or authority to operate."),True)
 def document(key,mode,body):
     title=LABELS.get(key,"Page not found")
-    return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; img-src \'none\'; connect-src \'none\'; base-uri \'none\'; form-action \'none\'"><title>'+e(title+' | Robot Compliance')+'</title><style>'+CSS+'</style></head><body data-portal="'+e("research-preview" if mode=="preview" else "public-shell")+'">'+header(key,mode)+'<main id="main-content" class="portal-main">'+body+'</main>'+footer(key,mode)+'</body></html>\n'
+    return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\'; img-src \'none\'; font-src data:; connect-src \'none\'; base-uri \'none\'; form-action \'none\'"><title>'+e(title+' | Robot Compliance')+'</title><style>'+CSS+'</style></head><body data-portal="'+e("research-preview" if mode=="preview" else "public-shell")+'">'+header(key,mode)+'<main id="main-content" class="portal-main">'+body+'</main>'+footer(key,mode)+'</body></html>\n'
 def replace_one(s,old,new):
     require(s.count(old)==1,"template anchor "+old[:50])
     return s.replace(old,new)
@@ -122,6 +143,7 @@ def integrated(data):
     h=replace_one(h,'<footer class="muted">','<footer class="navigator-note">')
     h=replace_one(h,'</main>\n<script type="application/json"', '</main>'+footer("navigator","preview")+'\n<script type="application/json"')
     h=replace_one(h,"</style>","</style><style>"+CSS+"</style>")
+    h=replace_one(h,"connect-src 'none';","connect-src 'none'; font-src data:;")
     workspace=(HERE.parent/"RC-007A.1/workspace.js").read_text(encoding="utf-8")
     require("</script" not in workspace.lower(),"workspace script delimiter")
     h=replace_one(h,'<script type="application/json" id="rc-data">','<script>'+workspace+'</script>\n<script type="application/json" id="rc-data">')
