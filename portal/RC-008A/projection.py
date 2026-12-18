@@ -74,7 +74,7 @@ def project(root=ROOT, selection=None):
     records[new["id"]] = {
         "designation": new["designation"], "domain": "cybersecurity",
         "publication_status": "issuer_reported", "document_kind": new["document_kind"],
-        "source": {"url": sources["OJ-S09"]["url"], "authority": new["issuer"]},
+        "source": {"url": sources["OJ-S09"]["url"], "authority": new["issuer"], "observed_on": new["observed_on"]},
         "publication_month": None,
     }
     output, ids, slugs, seen_oj = [], set(), set(), set()
@@ -99,11 +99,15 @@ def project(root=ROOT, selection=None):
             refs.append({"reference": row["reference_set"], "relationship": row["relationship"], "locator": row["locator"]})
         relationships = {r["relationship"] for r in refs}
         evidence = "exact" if "exact_edition" in relationships else "partial" if "partial_reference_set" in relationships else "not_included"
+        publisher_url = record["source"]["url"]
+        if key == "RC-STD-001":
+            require(publisher_url == "https://www.iso.org/standard/12100", "ISO 12100 legacy URL drift")
+            publisher_url = "https://www.iso.org/standard/51528.html"
         output.append({
             "slug": slug, "designation": record["designation"], "topic": item["topic"],
             "domain": record["domain"], "lifecycle": record["publication_status"],
             "kind": record["document_kind"], "issuer": record["source"]["authority"],
-            "publisher_url": safe_url(record["source"]["url"]), "observed_on": s["observed_on"],
+            "publisher_url": safe_url(publisher_url), "observed_on": record["source"]["observed_on"],
             "publication_month": record["publication_month"], "md_evidence": evidence, "references": refs,
         })
     require(bool(output), "empty selection")

@@ -150,3 +150,16 @@ jobs:
             ${{ runner.temp }}/rc-catalogue-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate exact v0.2 release output
+        run: |
+          python3 portal/RC-008A/build.py --release --out "$RUNNER_TEMP/rc-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-008A/accept.py "$RUNNER_TEMP/rc-release" --release --production "$RUNNER_TEMP/rc-public" --evidence "$RUNNER_TEMP/rc-release-evidence"
+      - name: Preserve release output and browser evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-008a1-release-v02
+          path: |
+            ${{ runner.temp }}/rc-release/
+            ${{ runner.temp }}/rc-release-evidence/
+          retention-days: 30
+          if-no-files-found: error

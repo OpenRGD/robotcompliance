@@ -14,9 +14,13 @@ class Projection(unittest.TestCase):
         expected = {"slug","designation","topic","domain","lifecycle","kind","issuer","publisher_url","observed_on","publication_month","md_evidence","references"}
         for row in self.rows:
             self.assertEqual(set(row),expected)
-            self.assertEqual(row["observed_on"],"2026-12-18")
+            self.assertIn(row["observed_on"],{"2026-12-11","2026-12-17"})
             for ref in row["references"]:
                 self.assertEqual(set(ref),{"reference","relationship","locator"})
+
+    def test_corrected_publisher_link(self):
+        row = next(r for r in self.rows if r["designation"] == "ISO 12100:2010")
+        self.assertEqual(row["publisher_url"], "https://www.iso.org/standard/51528.html")
 
     def test_editions_and_partial_sets(self):
         rows = {r["designation"]:r for r in self.rows}
