@@ -335,3 +335,24 @@ jobs:
             ${{ runner.temp }}/rc-geo-release-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate topical linking candidate
+        run: |
+          python3 -m unittest discover -s portal/RC-012A -p 'test_topical_links.py' -v
+          python3 portal/RC-012A/links_build.py --out "$RUNNER_TEMP/rc-links-preview"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-012A/accept_topical_links.py "$RUNNER_TEMP/rc-links-preview" "$RUNNER_TEMP/rc-geo-preview" --evidence "$RUNNER_TEMP/rc-links-preview-evidence"
+      - name: Validate topical linking release-shaped output
+        run: |
+          python3 portal/RC-012A/links_build.py --release-shape --out "$RUNNER_TEMP/rc-links-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-012A/accept_topical_links.py "$RUNNER_TEMP/rc-links-release" "$RUNNER_TEMP/rc-geo-release" --release-shape --evidence "$RUNNER_TEMP/rc-links-release-evidence"
+      - name: Preserve topical linking candidate and validation evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-012a5-topical-linking-candidate
+          path: |
+            ${{ runner.temp }}/rc-links-preview/
+            ${{ runner.temp }}/rc-links-preview-evidence/
+            ${{ runner.temp }}/rc-links-release/
+            ${{ runner.temp }}/rc-links-release-evidence/
+          retention-days: 30
+          if-no-files-found: error
