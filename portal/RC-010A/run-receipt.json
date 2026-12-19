@@ -1,0 +1,55 @@
+{
+  "version": "rc-monitor-status-v1",
+  "review_state": "TECHNICAL_LOG_REVIEW",
+  "origin": "WORKFLOW_LOG_SUMMARY",
+  "run_id": 50298511069,
+  "head_sha": "0ec091b4b19e8abf50b4ecf1588c73c61d297038",
+  "reported_at": "2026-12-18T12:48:31Z",
+  "outcome": "PARTIAL_SOURCE_ACCESS",
+  "successful_observations": 3,
+  "source_count": 10,
+  "watch_state": "AWAIT_ANNOUNCED_EVENT",
+  "results": [
+    {
+      "source_id": "RC-MON-01",
+      "status": "FEED_CHANGE_CANDIDATE"
+    },
+    {
+      "source_id": "RC-MON-02",
+      "status": "SOURCE_ERROR"
+    },
+    {
+      "source_id": "RC-MON-03",
+      "status": "REPRESENTATION_CHANGED"
+    },
+    {
+      "source_id": "RC-MON-04",
+      "status": "SOURCE_ERROR"
+    },
+    {
+      "source_id": "RC-MON-05",
+      "status": "SOURCE_ERROR"
+    },
+    {
+      "source_id": "RC-MON-06",
+      "status": "SOURCE_ERROR"
+    },
+    {
+      "source_id": "RC-MON-07",
+      "status": "SOURCE_ERROR"
+    },
+    {
+      "source_id": "RC-MON-08",
+      "status": "SOURCE_ERROR"
+    },
+    {
+      "source_id": "RC-MON-09",
+      "status": "SOURCE_ERROR"
+    },
+    {
+      "source_id": "RC-MON-10",
+      "status": "UNCHANGED_OBSERVATION"
+    }
+  ],
+  "source_note": "Reviewed console summary of scheduled run; full report archive not independently decoded."
+}
