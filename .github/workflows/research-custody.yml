@@ -291,3 +291,26 @@ jobs:
           path: ${{ runner.temp }}/rc-seo-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate semantic entity candidate
+        run: |
+          python3 -m unittest discover -s portal/RC-012A -p 'test_semantic.py' -v
+          python3 portal/RC-012A/build.py --out "$RUNNER_TEMP/rc-semantic-preview"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-012A/accept_semantic.py "$RUNNER_TEMP/rc-semantic-preview" "$RUNNER_TEMP/rc-profiles-preview" --evidence "$RUNNER_TEMP/rc-semantic-preview-evidence"
+      - name: Validate semantic release-shaped output
+        run: |
+          python3 portal/RC-012A/build.py --release-shape --out "$RUNNER_TEMP/rc-semantic-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-012A/accept_semantic.py "$RUNNER_TEMP/rc-semantic-release" "$RUNNER_TEMP/rc-profiles-release" --release-shape --evidence "$RUNNER_TEMP/rc-semantic-release-evidence"
+          python3 portal/RC-012A/audit.py "$RUNNER_TEMP/rc-semantic-release" --out "$RUNNER_TEMP/rc-semantic-release-evidence/seo.json"
+          python3 -c 'import json,sys; p=json.load(open(sys.argv[1])); assert p["pages"]==14 and not p["warnings"]' "$RUNNER_TEMP/rc-semantic-release-evidence/seo.json"
+      - name: Preserve semantic candidate and validation evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-012a3-semantic-candidate
+          path: |
+            ${{ runner.temp }}/rc-semantic-preview/
+            ${{ runner.temp }}/rc-semantic-preview-evidence/
+            ${{ runner.temp }}/rc-semantic-release/
+            ${{ runner.temp }}/rc-semantic-release-evidence/
+          retention-days: 30
+          if-no-files-found: error
