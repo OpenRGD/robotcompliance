@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-012A.1 SEO baseline](portal/RC-012A/README.md) — canonical property inventory and reproducible static SEO checks.
+
 - [RC-011A.1 Robotics Profiles v0.6](portal/RC-011A/README.md#rc-011a1--public-profiles-v06-release-candidate) — five documentary profiles and hub, explicit release candidate.
 
 - [RC-011A Robotics Profiles](portal/RC-011A/README.md) — five documentary preparation paths; preview only.

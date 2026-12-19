@@ -281,3 +281,13 @@ jobs:
             ${{ runner.temp }}/rc-profiles-release-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate release SEO baseline
+        run: |
+          python3 portal/RC-012A/audit.py "$RUNNER_TEMP/rc-profiles-release" --out "$RUNNER_TEMP/rc-seo-evidence/report.json"
+      - name: Preserve SEO baseline evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-012a1-seo-baseline
+          path: ${{ runner.temp }}/rc-seo-evidence/
+          retention-days: 30
+          if-no-files-found: error
