@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "true",
-  "buildCommand": "python3 portal/RC-012A/build.py --out rc-public --release",
+  "buildCommand": "python3 portal/RC-012A/geo_build.py --out rc-public --release",
   "outputDirectory": "rc-public",
   "cleanUrls": true,
   "trailingSlash": false,
@@ -181,6 +181,25 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "robotcompliance\\.eu"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
         }
       ]
     }

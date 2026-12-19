@@ -314,3 +314,24 @@ jobs:
             ${{ runner.temp }}/rc-semantic-release-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate GEO discovery candidate
+        run: |
+          python3 -m unittest discover -s portal/RC-012A -p 'test_geo.py' -v
+          python3 portal/RC-012A/geo_build.py --out "$RUNNER_TEMP/rc-geo-preview"
+          python3 portal/RC-012A/accept_geo.py "$RUNNER_TEMP/rc-geo-preview" "$RUNNER_TEMP/rc-semantic-preview" --evidence "$RUNNER_TEMP/rc-geo-preview-evidence"
+      - name: Validate exact GEO production release output
+        run: |
+          python3 portal/RC-012A/geo_build.py --release --out "$RUNNER_TEMP/rc-geo-release"
+          python3 portal/RC-012A/accept_geo.py "$RUNNER_TEMP/rc-geo-release" "$RUNNER_TEMP/rc-semantic-release" --release --evidence "$RUNNER_TEMP/rc-geo-release-evidence"
+      - name: Preserve GEO discovery candidate and validation evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-012a4a-geo-release-v062
+          path: |
+            ${{ runner.temp }}/rc-geo-preview/
+            ${{ runner.temp }}/rc-geo-preview-evidence/
+            ${{ runner.temp }}/rc-geo-release/
+            ${{ runner.temp }}/rc-geo-release-evidence/
+          retention-days: 30
+          if-no-files-found: error

@@ -94,7 +94,7 @@ def main():
     ck(all(not any(s in json.dumps(g) for s in ("RC-C-","RC-STD-","RC-OJ-","graph_sha256","review_queue")) for g in graphs.values()),"no internal research data")
     ck((root/"sitemap.xml").exists()==a.release,"sitemap mode unchanged")
     cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
-    ck(cfg["buildCommand"]=="python3 portal/RC-012A/build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public","exact production build")
+    ck(cfg["buildCommand"] in {"python3 portal/RC-012A/build.py --out rc-public --release","python3 portal/RC-012A/geo_build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public","exact production build")
     ck(cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu" and len(cfg["redirects"])==13 and cfg["cleanUrls"] is True and cfg["trailingSlash"] is False,"canonical routing boundary")
     a.evidence.mkdir(parents=True,exist_ok=False)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(Serve,directory=str(root)));Thread(target=server.serve_forever,daemon=True).start()
