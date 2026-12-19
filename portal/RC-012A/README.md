@@ -35,3 +35,7 @@ CI runs against the exact release output, checking sitemap coverage, unique titl
 ## Structured data
 
 See [RC-012A.3 — semantic entities](SEMANTIC-ENTITIES.md). Candidate only; shared SEO owner reconciliation and production admission remain separate.
+
+## GEO discovery
+
+See [RC-012A.4 — GEO & AI Discovery](GEO-DISCOVERY.md). Candidate only, with source-bound public text index, existing crawler preference parity and an explicit measurement baseline.

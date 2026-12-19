@@ -1,0 +1,106 @@
+{
+  "version": "rc-geo-baseline-v1",
+  "observed_on": "2026-12-19",
+  "source": "Google Search Console via connected OpenSEO canonical property",
+  "period": {
+    "start": "2026-11-19",
+    "end": "2026-12-16",
+    "date_basis": "Pacific Time, provider reporting lag"
+  },
+  "google_web_page_rows": 0,
+  "google_generative_ai_page_rows": 0,
+  "interpretation": "No rows returned in this report; not a measurement of global AI mentions, citation frequency or total market demand.",
+  "prompts": [
+    {
+      "id": "GEO-Q01",
+      "prompt": "What is the transition from the Machinery Directive to the EU Machinery Regulation for robot manufacturers?",
+      "target": "https://robotcompliance.eu/regulations",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q02",
+      "prompt": "Where can I find selected robotics safety standards and verify their exact editions?",
+      "target": "https://robotcompliance.eu/standards",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q03",
+      "prompt": "Where can I track the EU machinery harmonised standards list and distinguish announced from confirmed dates?",
+      "target": "https://robotcompliance.eu/monitor",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q04",
+      "prompt": "What documentation should I gather before a qualified robot compliance assessment?",
+      "target": "https://robotcompliance.eu/navigator",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q05",
+      "prompt": "How can I prepare a review of an integrated industrial robot cell?",
+      "target": "https://robotcompliance.eu/profiles/industrial-robots",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q06",
+      "prompt": "What evidence should I collect when preparing an autonomous mobile robot safety review?",
+      "target": "https://robotcompliance.eu/profiles/autonomous-mobile-robots",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q07",
+      "prompt": "How can I investigate the safety of a humanoid robot intended for public spaces?",
+      "target": "https://robotcompliance.eu/profiles/humanoid-robots",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q08",
+      "prompt": "What should a service robot manufacturer document about its intended users and environment?",
+      "target": "https://robotcompliance.eu/profiles/service-robots",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q09",
+      "prompt": "What should I document when preparing a review of a laboratory research robot?",
+      "target": "https://robotcompliance.eu/profiles/research-robots",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q10",
+      "prompt": "Which application-specific preparation resources exist for European robot compliance?",
+      "target": "https://robotcompliance.eu/profiles",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q11",
+      "prompt": "How does Robot Compliance distinguish research observations from legal determinations?",
+      "target": "https://robotcompliance.eu/research",
+      "measurement_state": "NOT_RUN"
+    },
+    {
+      "id": "GEO-Q12",
+      "prompt": "What is Robot Compliance and what is the scope of its research?",
+      "target": "https://robotcompliance.eu/about",
+      "measurement_state": "NOT_RUN"
+    }
+  ],
+  "protocol": {
+    "fields": [
+      "observed_at_utc",
+      "provider_surface",
+      "market_language",
+      "exact_prompt_id",
+      "source_urls_as_displayed",
+      "canonical_target_cited",
+      "domain_cited",
+      "answer_evidence_reference",
+      "limitations"
+    ],
+    "rules": [
+      "Use the exact prompt without forcing the brand name except the two identity/control prompts.",
+      "Separate cited links from bare mentions and from incorrect citations.",
+      "Do not infer ranking, training or causal effect from a single response.",
+      "No scheduled paid tracker or automated external queries admitted."
+    ]
+  }
+}
