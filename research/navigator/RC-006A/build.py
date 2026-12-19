@@ -158,7 +158,7 @@ def project():
     return result
 def render(data):
     template=(HERE/"navigator.html.in").read_text(encoding="utf-8")
-    engine=(HERE/"navigator.js").read_text(encoding="utf-8")
+    engine=(HERE/"review-topics.js").read_text(encoding="utf-8")+"\n"+(HERE/"navigator.js").read_text(encoding="utf-8")
     ui=(HERE/"ui.js").read_text(encoding="utf-8")
     # JSON is inert text, escape HTML-significant characters even in source data.
     packed=graph.canonical(data).decode("utf-8").replace("<",r"\u003c").replace(">",r"\u003e").replace("&",r"\u0026")

@@ -8,6 +8,10 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-009A.1 Navigator v0.3](portal/RC-009A/README.md#rc-009a1--public-beta-v03-release-candidate) — bounded guided public preparation beta release candidate.
+
+- [RC-009A Navigator public beta](portal/RC-009A/README.md) — bounded preparation checklist preview, shared topic selection and local export; production unchanged.
+
 - [RC-003B.1 Official Journal intake](research/standards/RC-003B.1/README.md) — source-bound offline intake and candidate catalogue; awaiting authentic publication.
 
 - [RC-008A.1 catalogue release](portal/RC-008A/README.md#rc-008a1--release-candidate-v02-18-december-2026) — explicit documentary v0.2 build, source recheck and release scope.
