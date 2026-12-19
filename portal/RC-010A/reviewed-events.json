@@ -1,0 +1,150 @@
+{
+  "version": "rc-reviewed-timeline-v1",
+  "reviewed_on": "2026-12-19",
+  "review_scope": "SELECTED_PRIMARY_SOURCE_METADATA_AND_DATE_EXCERPTS",
+  "events": [
+    {
+      "id": "md-amendment",
+      "date": "2026-09-07",
+      "topic": "machinery",
+      "kind": "published_act",
+      "title": "Machinery Directive reference list amended",
+      "summary": "Decision (EU) 2026/2015 amends the reference list under Decision (EU) 2023/1586. Consult the authentic annex and transition provisions.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/2015/oj",
+          "locator": "Decision 2026/2015, OJ L 7 September 2026; Articles 1–3"
+        }
+      ],
+      "route": "/standards"
+    },
+    {
+      "id": "cra-reporting",
+      "date": "2026-09-11",
+      "topic": "cybersecurity",
+      "kind": "legal_date",
+      "title": "Cyber Resilience Act reporting provisions",
+      "summary": "Article 71 specifies this application date for Article 14 of Regulation (EU) 2024/2847. Product and operator scope need separate review.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2847",
+          "locator": "Regulation 2024/2847, Article 71(2)"
+        }
+      ],
+      "route": "/regulations"
+    },
+    {
+      "id": "pld-transposition",
+      "date": "2026-12-09",
+      "topic": "liability",
+      "kind": "legal_date",
+      "title": "Product Liability Directive transposition date",
+      "summary": "Article 22 sets this deadline for Member States. National implementation and transitional circumstances must be checked separately.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+          "locator": "Directive 2024/2853, Articles 21–22"
+        }
+      ],
+      "route": "/regulations"
+    },
+    {
+      "id": "en50742-announcement",
+      "date": "2026-12-11",
+      "topic": "standards",
+      "kind": "issuer_update",
+      "title": "EN 50742:2026 issuer update",
+      "summary": "CENELEC describes a machinery safety standard addressing digital interference. This issuer update is not an individual Official Journal citation.",
+      "sources": [
+        {
+          "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-12-11-en-50742-2026/",
+          "locator": "CEN-CENELEC update dated 11 December 2026"
+        }
+      ],
+      "route": "/standards"
+    },
+    {
+      "id": "mr-list-adoption",
+      "date": "2026-12-16",
+      "topic": "standards",
+      "kind": "commission_announcement",
+      "title": "First Machinery Regulation standards list: adoption reported",
+      "summary": "The Commission reports adoption on 16 December and announced the list on 17 December. Approximately 800 references are expected; the authentic final annex has not been ingested by this project.",
+      "sources": [
+        {
+          "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en",
+          "locator": "Commission Machinery (MR) index"
+        },
+        {
+          "url": "https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en",
+          "locator": "Commission announcement, 17 December 2026"
+        }
+      ],
+      "route": "/standards"
+    },
+    {
+      "id": "mr-oj-watch",
+      "date": "2026-12-31",
+      "topic": "standards",
+      "kind": "expected_event",
+      "title": "Expected Official Journal publication",
+      "summary": "The Commission announces this publication date. Authentic act, identifier and annex review remain pending. Passing the date does not establish publication.",
+      "sources": [
+        {
+          "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en",
+          "locator": "Commission Machinery (MR) index"
+        },
+        {
+          "url": "https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en",
+          "locator": "Commission announcement, 17 December 2026"
+        }
+      ],
+      "route": "/standards"
+    },
+    {
+      "id": "mr-general-application",
+      "date": "2027-01-20",
+      "topic": "machinery",
+      "kind": "legal_date",
+      "title": "Machinery Regulation general application date",
+      "summary": "Article 54, as corrected, specifies this date for general application. Earlier application provisions and transition rules remain separate.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+          "locator": "Regulation 2023/1230, corrected Article 54"
+        }
+      ],
+      "route": "/regulations"
+    },
+    {
+      "id": "md-decision-repeal",
+      "date": "2027-01-20",
+      "topic": "machinery",
+      "kind": "legal_date",
+      "title": "Repeal date for Decision (EU) 2023/1586",
+      "summary": "Article 2 of Decision (EU) 2026/2015 provides this repeal date. The Directive reference list and the Regulation reference list are separate.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/2015/oj",
+          "locator": "Decision 2026/2015, Article 2"
+        }
+      ],
+      "route": "/standards"
+    },
+    {
+      "id": "cra-general-application",
+      "date": "2027-12-11",
+      "topic": "cybersecurity",
+      "kind": "legal_date",
+      "title": "Cyber Resilience Act general application date",
+      "summary": "Article 71 specifies this general application date for Regulation (EU) 2024/2847, with separate earlier dates for certain provisions.",
+      "sources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R2847",
+          "locator": "Regulation 2024/2847, Article 71(2)"
+        }
+      ],
+      "route": "/regulations"
+    }
+  ]
+}

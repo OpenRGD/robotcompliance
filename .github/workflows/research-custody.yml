@@ -37,6 +37,8 @@ jobs:
         run: '"$RUNNER_TEMP/rc-venv/bin/python" research/standards/RC-003B/validate.py'
       - name: Validate Official Journal intake and catalogue expansion offline
         run: '"$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s research/standards/RC-003B.1 -p "test_*.py" -v'
+      - name: Validate public monitor projection offline
+        run: '"$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s portal/RC-010A -p "test_*.py" -v'
       - name: Validate regulatory monitoring offline
         run: '"$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s research/monitoring/RC-004A -p "test_*.py" -v'
       - name: Validate compliance knowledge graph
@@ -223,5 +225,19 @@ jobs:
           path: |
             ${{ runner.temp }}/rc-dossier-release/
             ${{ runner.temp }}/rc-dossier-release-evidence/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Validate regulatory monitor public candidate
+        run: |
+          python3 portal/RC-010A/build.py --out "$RUNNER_TEMP/rc-monitor-preview"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-010A/accept.py "$RUNNER_TEMP/rc-monitor-preview" --baseline "$RUNNER_TEMP/rc-dossier-preview" --evidence "$RUNNER_TEMP/rc-monitor-evidence"
+      - name: Preserve monitor preview and browser evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-010a-monitor-preview-v1
+          path: |
+            ${{ runner.temp }}/rc-monitor-preview/
+            ${{ runner.temp }}/rc-monitor-evidence/
           retention-days: 30
           if-no-files-found: error

@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-010A Regulatory Monitor](portal/RC-010A/README.md) — dated documentary timeline and reviewed technical monitoring receipt; candidate only, production unchanged.
+
 - [RC-009B.1 Documentation Toolkit v0.4](portal/RC-009B/README.md#rc-009b1--public-toolkit-v04-release-candidate) — bounded local documentary dossier release candidate.
 
 - [RC-009B Documentation & Evidence Toolkit](portal/RC-009B/README.md) — local dossier candidate with six registers and v0.3 workspace compatibility; production unchanged.

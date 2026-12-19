@@ -50,6 +50,9 @@ jobs:
             args+=(--previous "$RUNNER_TEMP/rc-prev/state.json" --previous-run-id "$RC_PREVIOUS_RUN")
           fi
           python3 research/monitoring/RC-004A/monitor.py "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Prepare bounded public status candidate (review required)
+        run: |
+          python3 portal/RC-010A/projection.py --report "$RUNNER_TEMP/rc-out/report.json" --run-id "$GITHUB_RUN_ID" --head-sha "$GITHUB_SHA" --out "$RUNNER_TEMP/rc-out/public-status-candidate.json"
       - name: Preserve observation and review report
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -57,6 +60,7 @@ jobs:
           path: |
             ${{ runner.temp }}/rc-out/state.json
             ${{ runner.temp }}/rc-out/report.json
+            ${{ runner.temp }}/rc-out/public-status-candidate.json
           retention-days: 30
           if-no-files-found: error
       - name: Mark total source outage
