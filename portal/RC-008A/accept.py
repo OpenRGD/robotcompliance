@@ -54,7 +54,7 @@ def main():
         ck("candidate robots","Disallow: /" in (root/"robots.txt").read_text())
     ck("production not modified",not (production/"catalogue.js").exists() and "Standards explorer" not in (production/"standards.html").read_text(encoding="utf-8") and (production/"sitemap.xml").exists())
     cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text(encoding="utf-8"))
-    ck("production command exact",cfg["buildCommand"] in {"python3 portal/RC-008A/build.py --out rc-public --release","python3 portal/RC-009A/build.py --out rc-public --release","python3 portal/RC-009B/build.py --out rc-public --release","python3 portal/RC-010A/build.py --out rc-public --release","python3 portal/RC-011A/build.py --out rc-public --release","python3 portal/RC-012A/build.py --out rc-public --release","python3 portal/RC-012A/geo_build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public")
+    ck("production command exact",cfg["buildCommand"] in {"python3 portal/RC-008A/build.py --out rc-public --release","python3 portal/RC-009A/build.py --out rc-public --release","python3 portal/RC-009B/build.py --out rc-public --release","python3 portal/RC-010A/build.py --out rc-public --release","python3 portal/RC-011A/build.py --out rc-public --release","python3 portal/RC-012A/build.py --out rc-public --release","python3 portal/RC-012A/geo_build.py --out rc-public --release","python3 portal/RC-012A/links_build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public")
     ck("noncanonical noindex preserved",cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu")
     a.evidence.mkdir(parents=True,exist_ok=False)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(Serve,directory=str(root)))

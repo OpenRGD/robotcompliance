@@ -21,7 +21,7 @@ class Serve(SimpleHTTPRequestHandler):
         super().do_GET()
     def log_message(self,*a):pass
 def main():
-    p=argparse.ArgumentParser();p.add_argument("root",type=Path);p.add_argument("baseline",type=Path);p.add_argument("--release-shape",action="store_true");p.add_argument("--evidence",type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("root",type=Path);p.add_argument("baseline",type=Path);p.add_argument("--release",action="store_true");p.add_argument("--evidence",type=Path,required=True);a=p.parse_args()
     root=a.root.resolve();old=a.baseline.resolve();checks=0
     def ck(ok,label):
         nonlocal checks
@@ -61,11 +61,15 @@ def main():
     ck(n["contextual_edges"]>b["contextual_edges"],"contextual connectivity improved")
     ck(all(x==1 for x in n["profile_depth"].values()),"all profiles one contextual click from home")
     ck(n["contextual_reachable"]==14,"all pages reachable without global navigation")
-    ck((root/"llms.txt").read_text()==llms(canonical_pages(root,a.release_shape)),"discovery parity")
-    seo=seo_run(root) if a.release_shape else None
+    ck((root/"llms.txt").read_text()==llms(canonical_pages(root,a.release)),"discovery parity")
+    seo=seo_run(root) if a.release else None
     if seo:ck(seo["pages"]==14 and not seo["warnings"],"SEO guard")
     cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
-    ck(cfg["buildCommand"]=="python3 portal/RC-012A/geo_build.py --out rc-public --release","production entrypoint unchanged")
+    ck(cfg["buildCommand"]=="python3 portal/RC-012A/links_build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public","exact production entrypoint")
+    ck(cfg["cleanUrls"] is True and cfg["trailingSlash"] is False and len(cfg["redirects"])==13,"canonical route boundary preserved")
+    ck(len(cfg["headers"])==3 and cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu" and cfg["headers"][1]["headers"]==[{"key":"X-Robots-Tag","value":"noindex, nofollow"}],"noncanonical header boundary preserved")
+    ck(cfg["headers"][2]=={"source":"/llms.txt","has":[{"type":"host","value":r"robotcompliance\.eu"}],"headers":[{"key":"Content-Type","value":"text/plain; charset=utf-8"},{"key":"X-Robots-Tag","value":"noindex, follow"}]},"canonical discovery header boundary preserved")
+    ck(b["contextual_edges"]==55 and n["contextual_edges"]==72 and all(x==2 for x in b["profile_depth"].values()),"exact contextual baseline delta")
     a.evidence.mkdir(parents=True,exist_ok=False)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(Serve,directory=str(root)));Thread(target=server.serve_forever,daemon=True).start()
     local="http://127.0.0.1:"+str(server.server_port)
@@ -98,7 +102,7 @@ def main():
             ck(pg.locator(".rc-profile-links").count()==14 and pg.locator(".rc-profile-links a").count()==27,"no-JS reverse links")
             ctx.close();browser.close()
     finally:server.shutdown();server.server_close()
-    report={"checks":checks,"status":"PASS","mode":"release_shape" if a.release_shape else "preview","before":b,"after":n,"changed_pages":len(expected_changed),"reverse_reference_links":27,"external_links":4,"seo":seo,"scope":"local output and browser acceptance; no inbound backlink, ranking or citation claim"}
+    report={"checks":checks,"status":"PASS","mode":"release" if a.release else "preview","before":b,"after":n,"changed_pages":len(expected_changed),"reverse_reference_links":27,"external_links":4,"seo":seo,"scope":"local output and browser acceptance; no inbound backlink, ranking or citation claim"}
     (a.evidence/"report.json").write_text(json.dumps(report,indent=2)+"\n")
-    print("RC-012A.5-ACCEPTANCE",json.dumps(report,sort_keys=True))
+    print("RC-012A.5A-RELEASE-ACCEPTANCE" if a.release else "RC-012A.5A-PREVIEW-ACCEPTANCE",json.dumps(report,sort_keys=True))
 if __name__=="__main__":main()

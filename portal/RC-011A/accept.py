@@ -66,7 +66,7 @@ def main():
             ck(('data-portal="profiles-v0.6"' if a.release else 'data-portal="profiles-preview"') in h,"profile release mode "+f.name)
     ck(len(set(titles))==6 and None not in titles,"unique new page titles")
     cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
-    ck(cfg["buildCommand"] in {"python3 portal/RC-011A/build.py --out rc-public --release","python3 portal/RC-012A/build.py --out rc-public --release","python3 portal/RC-012A/geo_build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public","exact build")
+    ck(cfg["buildCommand"] in {"python3 portal/RC-011A/build.py --out rc-public --release","python3 portal/RC-012A/build.py --out rc-public --release","python3 portal/RC-012A/geo_build.py --out rc-public --release","python3 portal/RC-012A/links_build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public","exact build")
     ck(cfg["cleanUrls"] is True and cfg["trailingSlash"] is False,"clean nested URLs")
     ck(cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu" and len(cfg["redirects"])==13,"redirect/noindex boundary")
     catalogue_ids=parse(root/"standards.html").ids

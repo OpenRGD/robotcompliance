@@ -28,3 +28,7 @@ python3 -m unittest discover -s portal/RC-012A -p 'test_topical_links.py' -v
 python3 portal/RC-012A/links_build.py --out rc-links-preview
 python3 portal/RC-012A/links_build.py --release-shape --out rc-links-release
 ```
+
+## RC-012A.5A — Public topical release v0.6.3
+
+The explicit `--release` entrypoint generates the production output. Default preview remains noindex/no sitemap, with the reserved rc-public output rejected unless release is explicit. The only Vercel config change is the build command; preserve all redirects, headers, DNS, protection, discovery files, and runtime assets. Exact release acceptance checks the 55-to-72 contextual-edge delta, one-click profile access, 27 exact edition/profile reverse links, four external resources, graph parity, and responsive/no-JS navigation. Hosted qualification and production postflight must verify the live links and canonical scope; no new publication, legal or scientific claim, shared entity, external repository edit, or ranking/AI citation claim. Previous v0.6.2 deployment is the rollback baseline. Existing root response header observation remains a separate hardening task.
