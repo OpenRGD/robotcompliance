@@ -21,3 +21,7 @@ python3 -m unittest discover -s portal/RC-012A -p 'test_semantic.py' -v
 python3 portal/RC-012A/build.py --out rc-semantic-preview
 python3 portal/RC-012A/build.py --release-shape --out rc-semantic-release
 ```
+
+## RC-012A.3A — Public semantic release v0.6.1
+
+The explicit `--release` entrypoint is the only production build for this increment. Default preview remains noindex with no sitemap. Full minimal Organization and WebSite definitions now appear consistently on all 14 pages with the same stable IDs; both humanoid pages define the same descriptive topic locally. Reference closure is checked per page and across pages, with consistent overlapping definitions. This is repeated static representation, not duplicated master records. Google does not require Organization markup on every page; the consistent minimal definitions are for self-contained graphs. Keep existing HTML (except the documented About links), scripts, CSP, routes, sitemap, robots, database, DNS and monitor unchanged. The 404 remains noindex and unmarked. Existing CI validates both historical builds and this exact release; hosted preview and canonical postflight are required. Google URL Inspection reflects Google's last crawled version, not a live rich-results validation; external Rich Results Test and shared SEO owner reconciliation remain separate.

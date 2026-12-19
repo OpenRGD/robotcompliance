@@ -106,9 +106,8 @@ def graphs(pages,catalogue,profiles,timeline,life):
         return list(dict.fromkeys(public_ref(pages[route],route,u) for u in urls))
     out={}
     for route,p in pages.items():
-        graph=[]
-        if route in {"/","/about"}:
-            graph.extend([organization(),website()])
+        # Stable identities, locally resolvable even when a crawler sees a single page.
+        graph=[organization(),website()]
         wp={"@type":"CollectionPage" if route in COLLECTIONS else "AboutPage" if route=="/about" else "WebPage",
             "@id":url(route)+"#webpage","url":url(route),"name":p.name,"description":p.meta["description"][0],
             "inLanguage":"en","isPartOf":ref(SITE),"publisher":ref(ORG)}
@@ -154,8 +153,12 @@ def graphs(pages,catalogue,profiles,timeline,life):
             slug="humanoid-robots" if route=="/humanoids" else route.rsplit("/",1)[1]
             v=by_slug[slug];topic=url("/profiles/"+slug)+"#topic"
             wp["about"]=ref(topic)
+            if route=="/humanoids":
+                public_ref(p,route,url("/profiles/"+slug))
+            else:
+                visible(route,v["title"])
+            graph.append({"@type":"Thing","@id":topic,"name":v["title"]})
             if route.startswith("/profiles/"):
-                graph.append({"@type":"Thing","@id":topic,"name":visible(route,v["title"])})
                 wp["citation"]=citations(route,[r["publisher_url"] for r in v["references"]])
                 wp["relatedLink"]=citations(route,[url("/standards#"+r["slug"]) for r in v["references"]]+[url("/regulations"),url("/monitor"),url("/navigator")])
         graph.append(wp)

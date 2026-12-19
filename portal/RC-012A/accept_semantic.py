@@ -28,7 +28,7 @@ class Serve(SimpleHTTPRequestHandler):
         super().do_GET()
     def log_message(self,*a):pass
 def main():
-    p=argparse.ArgumentParser();p.add_argument("root",type=Path);p.add_argument("baseline",type=Path);p.add_argument("--release-shape",action="store_true");p.add_argument("--evidence",type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("root",type=Path);p.add_argument("baseline",type=Path);p.add_argument("--release",action="store_true");p.add_argument("--evidence",type=Path,required=True);a=p.parse_args()
     root=a.root.resolve();old=a.baseline.resolve();checks=0;definitions={};references=set();graphs={};counts={}
     def ck(ok,label):
         nonlocal checks
@@ -49,11 +49,15 @@ def main():
             extra=stripped[len(before[:before.index("</main>")]):stripped.index("</main>")]
             ck(extra.startswith('<section class="section alt">') and stripped.replace(extra,"",1)==before,"only documented about addition")
         else:ck(stripped==before,"visible output unchanged "+route)
-        ck(facts.meta["robots"]==["index,follow" if a.release_shape else "noindex,nofollow"],"robots "+route)
+        ck(facts.meta["robots"]==["index,follow" if a.release else "noindex,nofollow"],"robots "+route)
         g=json.loads(matches[0]);graphs[route]=g
         ck(set(g)=={"@context","@graph"} and g["@context"]==SCHEMA,"schema context "+route)
         nodes=g["@graph"];ids=[n["@id"] for n in nodes];ck(len(ids)==len(set(ids)),"unique top-level IDs "+route)
         by={n["@id"]:n for n in nodes}
+        local_refs={n["@id"] for n in walk(nodes) if set(n)=={"@id"}}
+        local_ids={n["@id"] for n in walk(nodes) if "@id" in n and set(n)!={"@id"}}
+        ck(local_refs<=local_ids,"locally resolved IDs "+route)
+        ck(ORG in by and SITE in by,"shared identities on page "+route)
         wp=by[url(route)+"#webpage"]
         ck(wp["url"]==url(route) and wp["name"]==facts.name and wp["description"]==facts.meta["description"][0],"page metadata parity "+route)
         ck(wp["isPartOf"]=={"@id":SITE} and wp["publisher"]=={"@id":ORG},"site/publisher identity "+route)
@@ -80,9 +84,18 @@ def main():
     ck(counts=={"/regulations":8,"/standards":14,"/monitor":9,"/profiles":5},"collection counts")
     ck(references<=set(definitions),"all identity references resolve")
     for key in [ORG,SITE]:
-        ds=definitions[key];ck(len(ds)==2 and ds[0]==ds[1],"consistent shared identity "+key)
+        ds=definitions[key];ck(len(ds)==len(ROUTES) and all(x==ds[0] for x in ds),"consistent shared identity "+key)
+    topic=BASE+"/profiles/humanoid-robots#topic"
+    ck(len(definitions[topic])==2 and definitions[topic][0]==definitions[topic][1],"shared humanoid topic identity")
+    for key,ds in definitions.items():
+        for left in ds:
+            for right in ds:
+                ck(all(left[k]==right[k] for k in set(left)&set(right)),"consistent overlapping definitions "+key)
     ck(all(not any(s in json.dumps(g) for s in ("RC-C-","RC-STD-","RC-OJ-","graph_sha256","review_queue")) for g in graphs.values()),"no internal research data")
-    ck((root/"sitemap.xml").exists()==a.release_shape,"sitemap mode unchanged")
+    ck((root/"sitemap.xml").exists()==a.release,"sitemap mode unchanged")
+    cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
+    ck(cfg["buildCommand"]=="python3 portal/RC-012A/build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public","exact production build")
+    ck(cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu" and len(cfg["redirects"])==13 and cfg["cleanUrls"] is True and cfg["trailingSlash"] is False,"canonical routing boundary")
     a.evidence.mkdir(parents=True,exist_ok=False)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(Serve,directory=str(root)));Thread(target=server.serve_forever,daemon=True).start()
     local="http://127.0.0.1:"+str(server.server_port)
@@ -107,7 +120,7 @@ def main():
             ck(not errors and not blocked,"no browser errors or external calls: "+str(errors[:2]))
             ctx.close();browser.close()
     finally:server.shutdown();server.server_close()
-    report={"checks":checks,"pages":len(graphs),"collections":counts,"unique_defined_ids":len(definitions),"top_level_node_occurrences":sum(len(x["@graph"]) for x in graphs.values()),"mode":"release_shape" if a.release_shape else "preview","status":"PASS","scope":"local semantic and browser acceptance; not Google rich results or index acceptance"}
+    report={"checks":checks,"pages":len(graphs),"collections":counts,"unique_defined_ids":len(definitions),"top_level_node_occurrences":sum(len(x["@graph"]) for x in graphs.values()),"mode":"release" if a.release else "preview","status":"PASS","scope":"local semantic and browser acceptance; not Google rich results or index acceptance"}
     (a.evidence/"report.json").write_text(json.dumps(report,indent=2)+"\n")
-    print("RC-012A.3-ACCEPTANCE",json.dumps(report,sort_keys=True))
+    print("RC-012A.3A-RELEASE-ACCEPTANCE" if a.release else "RC-012A.3A-PREVIEW-ACCEPTANCE",json.dumps(report,sort_keys=True))
 if __name__=="__main__":main()
