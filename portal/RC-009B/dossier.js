@@ -36,8 +36,8 @@ function sameContext(m,a,b){
 function record(m,r){
   need(exact(r,keys),"Invalid record fields.");
   need(Number.isSafeInteger(r.id)&&r.id>=1&&r.id<1000000,"Invalid record ID.");
-  need(Object.hasOwn(registers,r.register),"Unknown register.");
-  need(Object.hasOwn(statuses,r.status),"Unknown collection status.");
+  need(typeof r.register==="string"&&Object.hasOwn(registers,r.register),"Unknown register.");
+  need(typeof r.status==="string"&&Object.hasOwn(statuses,r.status),"Unknown collection status.");
   const p=prep.plan(m,r.context);
   need(typeof r.task_id==="string"&&(r.task_id===""||p.tasks.some(t=>t.id===r.task_id)),"Topic does not belong to record declarations.");
   return {id:r.id,register:r.register,title:text(r.title,100,"Title",true),reference:text(r.reference,180,"Reference"),

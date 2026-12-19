@@ -13,4 +13,11 @@ test("reject invalid inputs",()=>{for(const r of [entry({title:""}),entry({title
 test("reject invalid imports without changing state",()=>{const x=D.upsert(m,blank(),entry());for(const r of [{...x,version:"wrong"},{...x,approved:true},{...x,records:[x.records[0],x.records[0]]},{...x,next_id:1},{...x,records:[{...x.records[0],context:{}}]}])assert.throws(()=>D.restore(m,r));assert.equal(x.records.length,1)});
 test("entry limits",()=>{let x=blank();for(let i=0;i<D.MAX_RECORDS;i++)x=D.upsert(m,x,entry({title:"Entry "+i}));assert.throws(()=>D.upsert(m,x,entry()));assert.equal(x.records.length,100)});
 test("plain text export all registers and prior context",()=>{let x=D.upsert(m,blank(),entry({notes:"<img src=x onerror=alert(1)>"}));x=D.pack(m,N.record(m,{...a,context:"F03"},[]),x.records,x.next_id);const s=D.report(m,x);assert(s.includes("Earlier declarations"));assert(s.includes("<img src=x"));assert(s.includes("Change history (0)"));assert(s.includes("qualified review"));assert(s.includes("E-1"))});
+test("reject non-string register and status in edits and restored files",()=>{
+  const x=D.upsert(m,blank(),entry());
+  for(const delta of [{register:["technical"]},{status:["to_collect"]}]){
+    assert.throws(()=>D.upsert(m,blank(),entry(delta)));
+    assert.throws(()=>D.restore(m,{...x,records:[{...x.records[0],...delta}]}));
+  }
+});
 console.log("RC-009B-UNIT",count,"PASS");
