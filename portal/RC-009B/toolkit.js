@@ -104,7 +104,7 @@ function create({m,logic,el,button,download}){
     select.addEventListener("change",()=>{selected=select.value;onChange();refresh()});
     refresh();
   }
-  return {maxBytes:D.MAX_BYTES,isOpen:()=>active,open:()=>{active=true},close:()=>{active=false},record,parse,apply,reset,mount};
+  return {maxBytes:D.MAX_BYTES,hasEntries:()=>rows.length>0,isOpen:()=>active,open:()=>{active=true},close:()=>{active=false},record,parse,apply,reset,mount};
 }
 globalThis.RCEvidenceToolkit=Object.freeze({create});
 })();

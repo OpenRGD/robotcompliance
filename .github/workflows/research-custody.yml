@@ -211,3 +211,17 @@ jobs:
             ${{ runner.temp }}/rc-dossier-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate exact Documentation Toolkit v0.4 release output
+        run: |
+          python3 portal/RC-009B/build.py --release --out "$RUNNER_TEMP/rc-dossier-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-009B/accept.py "$RUNNER_TEMP/rc-dossier-release" --release --baseline "$RUNNER_TEMP/rc-navigator-release" --evidence "$RUNNER_TEMP/rc-dossier-release-evidence"
+          cmp "$RUNNER_TEMP/rc-dossier-preview/navigator-beta.js" "$RUNNER_TEMP/rc-dossier-release/navigator-beta.js"
+      - name: Preserve Documentation Toolkit v0.4 release output and browser evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-009b1-release-v04
+          path: |
+            ${{ runner.temp }}/rc-dossier-release/
+            ${{ runner.temp }}/rc-dossier-release-evidence/
+          retention-days: 30
+          if-no-files-found: error

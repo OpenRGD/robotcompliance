@@ -14,3 +14,7 @@ python3 portal/RC-009A/build.py --out rc-navigator-beta
 python3 portal/RC-009B/build.py --out rc-dossier-preview
 python3 portal/RC-009B/accept.py rc-dossier-preview --baseline rc-navigator-beta --evidence rc-dossier-evidence
 ```
+
+## RC-009B.1 — Public Toolkit v0.4 release candidate
+
+Explicit `--release` builds the same seven canonical public pages with the local dossier enabled, visible v0.4 label, updated Navigator SEO and data-handling text. The offline preview remains noindex without a sitemap. All files other than Navigator HTML, its bundle and About must match v0.3 byte-for-byte; the preview and release script bundles must match. Restore of a valid file over an existing dossier requires confirmation; cancelling or invalid input preserves the current session. No data leaves the browser through the toolkit, and no document attachment, independent verification, authenticated audit history or legal assessment is introduced. Existing Vercel routes, noncanonical noindex and preview protection remain unchanged. Public cutover requires exact CI and hosted source checks; retain v0.3 deployment for rollback. Original Navigator workspace files remain importable; new dossier files are not reverse-compatible with v0.3. No new database or CMS admission.

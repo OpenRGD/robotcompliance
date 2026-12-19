@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 from functools import partial
 from playwright.sync_api import sync_playwright,expect
 import json
+import xml.etree.ElementTree as ET
 
 class Serve(SimpleHTTPRequestHandler):
     def do_GET(self):
@@ -16,7 +17,7 @@ class Serve(SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
 
 def main():
-    p=ArgumentParser();p.add_argument("preview",type=Path);p.add_argument("--baseline",type=Path,required=True);p.add_argument("--evidence",type=Path,required=True);a=p.parse_args()
+    p=ArgumentParser();p.add_argument("preview",type=Path);p.add_argument("--baseline",type=Path,required=True);p.add_argument("--evidence",type=Path,required=True);p.add_argument("--release",action="store_true");a=p.parse_args()
     root=a.preview.resolve();old=a.baseline.resolve();checks=0
     def ck(name,v):
         nonlocal checks
@@ -25,9 +26,31 @@ def main():
     ck("same output file set",set(f.name for f in root.iterdir())==set(f.name for f in old.iterdir()))
     for f in old.iterdir():
         if f.name not in {"navigator.html","navigator-beta.js","about.html"}:ck(f.name+" unchanged",f.read_bytes()==(root/f.name).read_bytes())
-    ck("no sitemap and noindex",not (root/"sitemap.xml").exists() and all('content="noindex,nofollow"' in f.read_text(encoding="utf-8") for f in root.glob("*.html")))
+    for f in root.glob("*.html"):
+        body=f.read_text(encoding="utf-8")
+        robots="index,follow" if a.release and f.name!="404.html" else "noindex,nofollow"
+        ck(f.name+" robots",f'content="{robots}"' in body)
+        if a.release and f.name!="404.html":
+            canonical="/" if f.name=="index.html" else "/"+f.stem
+            ck(f.name+" canonical",f'href="https://robotcompliance.eu{canonical}"' in body)
+        ck(f.name+" isolated script",('src="/navigator-beta.js"' in body)==(f.name=="navigator.html"))
+    if a.release:
+        ck("public robots","Allow: /" in (root/"robots.txt").read_text())
+        paths={"/","/standards","/regulations","/humanoids","/research","/navigator","/about"}
+        ck("public sitemap exact",{x.text for x in ET.parse(root/"sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}=={"https://robotcompliance.eu"+p for p in paths})
+    else:
+        ck("preview robots","Disallow: /" in (root/"robots.txt").read_text() and not (root/"sitemap.xml").exists())
     ck("no research payload",all(x not in (root/"navigator-beta.js").read_text(encoding="utf-8") for x in ("RC-C-","RC-STD-","RC-OJ-","graph_sha256","RCWorkspace","RCNavigator","unreviewed_screens")))
-    ck("production still v0.3","RC-009A/build.py --out rc-public --release" in (Path(__file__).resolve().parents[2]/"vercel.json").read_text())
+    cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
+    ck("exact release build",cfg["buildCommand"]=="python3 portal/RC-009B/build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public")
+    ck("noncanonical noindex preserved",cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu")
+    ck("13 host redirects preserved",len(cfg["redirects"])==13 and all(x["permanent"] and x["destination"].startswith("https://robotcompliance.eu/") for x in cfg["redirects"]))
+    page=(root/"navigator.html").read_text(encoding="utf-8")
+    ck("v0.4 label","Documentation Toolkit · v0.4" in page and ('data-portal="dossier-v0.4"' if a.release else 'data-portal="dossier-preview"') in page)
+    ck("Navigator SEO","Compliance Navigator &amp; Documentation Toolkit | Robot Compliance" in page and "six documentary registers" in page)
+    ck("CSP script self only","script-src 'self';" in page and "unsafe-eval" not in page and "connect-src 'none';" in page)
+    ck("privacy copy","Original evidence documents are not uploaded or embedded." in (root/"about.html").read_text(encoding="utf-8"))
+    ck("local file reminder","Save a local dossier before leaving" in page)
     a.evidence.mkdir(parents=True,exist_ok=False)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(Serve,directory=str(root)));Thread(target=server.serve_forever,daemon=True).start()
     url="http://127.0.0.1:"+str(server.server_port)
@@ -86,6 +109,11 @@ def main():
                 pg.locator("#prep-file").set_input_files({"name":"bad.json","mimeType":"application/json","buffer":b'{"version":"bad"}'})
                 expect(pg.locator("#prep-error")).to_contain_text("not restored")
                 ck(f"{width} invalid file preserves dossier","2 / 100" in pg.locator("#ev-count").inner_text())
+                pg.once("dialog",lambda d:d.dismiss())
+                pg.locator("#prep-file").set_input_files({"name":"dossier.json","mimeType":"application/json","buffer":saved})
+                expect(pg.locator("#prep-status")).to_contain_text("Restore cancelled")
+                ck(f"{width} cancelled restore preserves context","1 need context review" in pg.locator("#ev-count").inner_text())
+                pg.once("dialog",lambda d:d.accept())
                 pg.locator("#prep-file").set_input_files({"name":"dossier.json","mimeType":"application/json","buffer":saved})
                 expect(pg.locator("#prep-status")).to_contain_text("restored")
                 ck(f"{width} restored dossier",pg.get_by_text("Technical file",exact=True).is_visible() and "2 / 100" in pg.locator("#ev-count").inner_text())
@@ -94,6 +122,7 @@ def main():
                 pg.get_by_role("button",name="Remove",exact=True).click()
                 ck(f"{width} remove","1 / 100" in pg.locator("#ev-count").inner_text())
                 legacy=json.dumps(d["workspace"]).encode()
+                pg.once("dialog",lambda d:d.accept())
                 pg.locator("#prep-file").set_input_files({"name":"legacy.json","mimeType":"application/json","buffer":legacy})
                 expect(pg.locator("#prep-status")).to_contain_text("restored")
                 ck(f"{width} legacy restore",pg.locator('[data-topic="scope"] input').is_checked())
@@ -106,6 +135,6 @@ def main():
             ck("no-JS preparation remains accessible",pg.locator("#prep-fallback").is_visible() and pg.locator("#prep-shell").is_hidden())
             ctx.close();browser.close()
     finally:server.shutdown();server.server_close()
-    (a.evidence/"report.json").write_text(json.dumps({"checks":checks,"status":"PASS","scope":"local candidate"})+"\n")
-    print("RC-009B-ACCEPTANCE",checks,"PASS")
+    (a.evidence/"report.json").write_text(json.dumps({"checks":checks,"status":"PASS","scope":"local release" if a.release else "local candidate"})+"\n")
+    print("RC-009B-RELEASE-ACCEPTANCE" if a.release else "RC-009B-ACCEPTANCE",checks,"PASS")
 if __name__=="__main__":main()

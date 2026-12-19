@@ -67,6 +67,7 @@ input.addEventListener("change",async()=>{
     const raw=JSON.parse(await f.text());
     const r=toolkit?toolkit.parse(raw):logic.restore(m,raw);
     if(request!==revision)return;
+    if(toolkit?.hasEntries()&&!window.confirm("Replace the current dossier with this file? Save your current dossier first if needed.")){announce("Restore cancelled. Current dossier kept.");return;}
     const w=toolkit?toolkit.apply(r):r;
     answers=w.answers;marks=new Set(w.marked_task_ids);step=m.steps.length;render(true);announce("Workspace restored. Checklist marks are self-reported.");
   }catch(e){if(request===revision)error.textContent="Workspace not restored. "+e.message}
