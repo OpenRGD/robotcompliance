@@ -256,3 +256,28 @@ jobs:
             ${{ runner.temp }}/rc-monitor-release-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate robotics profiles candidate
+        run: |
+          python3 portal/RC-011A/build.py --out "$RUNNER_TEMP/rc-profiles-preview"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-011A/accept.py "$RUNNER_TEMP/rc-profiles-preview" "$RUNNER_TEMP/rc-monitor-preview" --evidence "$RUNNER_TEMP/rc-profiles-evidence"
+      - name: Preserve profiles candidate
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-011a-profiles-preview
+          path: |
+            ${{ runner.temp }}/rc-profiles-preview/
+            ${{ runner.temp }}/rc-profiles-evidence/
+          retention-days: 30
+      - name: Validate exact Robotics Profiles v0.6 release output
+        run: |
+          python3 portal/RC-011A/build.py --release --out "$RUNNER_TEMP/rc-profiles-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-011A/accept.py "$RUNNER_TEMP/rc-profiles-release" "$RUNNER_TEMP/rc-monitor-release" --release --evidence "$RUNNER_TEMP/rc-profiles-release-evidence"
+      - name: Preserve Robotics Profiles v0.6 release output
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-011a1-release-v06
+          path: |
+            ${{ runner.temp }}/rc-profiles-release/
+            ${{ runner.temp }}/rc-profiles-release-evidence/
+          retention-days: 30
+          if-no-files-found: error

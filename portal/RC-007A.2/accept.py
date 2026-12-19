@@ -57,7 +57,7 @@ def main():
     ck("404 noindex",'<meta name="robots" content="noindex,nofollow">' in (root/"404.html").read_text())
     ck("robots allows admitted pages","Allow: /" in (root/"robots.txt").read_text())
     ck("sitemap exact",set(x.text for x in ET.parse(root/"sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc"))=={R["canonical"]+p for p in R["released_paths"]})
-    ck("only public output in deploy",CFG["outputDirectory"]=="rc-public" and CFG["buildCommand"] in {"python3 portal/RC-007A.2/build.py --out rc-public","python3 portal/RC-008A/build.py --out rc-public --release","python3 portal/RC-009A/build.py --out rc-public --release","python3 portal/RC-009B/build.py --out rc-public --release","python3 portal/RC-010A/build.py --out rc-public --release"} and "preview" not in CFG["outputDirectory"])
+    ck("only public output in deploy",CFG["outputDirectory"]=="rc-public" and CFG["buildCommand"] in {"python3 portal/RC-007A.2/build.py --out rc-public","python3 portal/RC-008A/build.py --out rc-public --release","python3 portal/RC-009A/build.py --out rc-public --release","python3 portal/RC-009B/build.py --out rc-public --release","python3 portal/RC-010A/build.py --out rc-public --release","python3 portal/RC-011A/build.py --out rc-public --release"} and "preview" not in CFG["outputDirectory"])
     ck("13 host redirects",len(CFG["redirects"])==13 and all(x["permanent"] and x["destination"].startswith(R["canonical"]+"/") for x in CFG["redirects"]))
     ck("noindex only noncanonical hosts",CFG["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu")
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(Serve,directory=str(root)));Thread(target=server.serve_forever,daemon=True).start()

@@ -1,0 +1,132 @@
+{
+  "version": "rc-profiles-v1",
+  "profiles": [
+    {
+      "slug": "industrial-robots",
+      "title": "Industrial Robots",
+      "intro": "Industrial arms, collaborative applications and integrated production cells. Start by documenting the supplied machine, tooling and final installation.",
+      "questions": [
+        "What is supplied: an arm, a complete application or a cell assembled by an integrator?",
+        "Who can enter the working space during production, setup and maintenance?",
+        "Which interfaces, energy sources and tooling can affect the final application?",
+        "What validation records describe protective functions and unexpected motion?"
+      ],
+      "evidence": [
+        "Cell layout and integration boundary",
+        "Tooling, payload and operating modes",
+        "Risk assessment and safety-function validation records",
+        "Electrical diagrams, maintenance and change records"
+      ],
+      "standards": [
+        "ISO 12100:2010",
+        "ISO 10218-1:2025",
+        "ISO 10218-2:2025",
+        "ISO/TS 15066:2016",
+        "ISO 13849-1:2023",
+        "IEC 60204-1:2016+AMD1:2021 CSV",
+        "ISO 14118:2017"
+      ],
+      "context": "Industrial arm or cell"
+    },
+    {
+      "slug": "autonomous-mobile-robots",
+      "title": "Autonomous Mobile Robots",
+      "intro": "Mobile robots for material transport and other moving applications. Establish the operating environment before comparing the product with technical references.",
+      "questions": [
+        "What loads, routes, surfaces and speed ranges are intended?",
+        "Where can pedestrians, vehicles or other machines share the route?",
+        "What evidence describes stopping, localisation, supervision and loss of communication?",
+        "How are charging, maintenance and route changes documented?"
+      ],
+      "evidence": [
+        "Operating environment and route maps",
+        "Load and stability assessment records",
+        "Stopping and obstacle-detection test records",
+        "Software versions, charging and interface documentation"
+      ],
+      "standards": [
+        "ISO 12100:2010",
+        "ISO 3691-4:2023",
+        "ISO 13849-1:2023",
+        "ISO 14118:2017",
+        "IEC 62443-3-2:2020"
+      ],
+      "context": "Mobile warehouse robot"
+    },
+    {
+      "slug": "humanoid-robots",
+      "title": "Humanoid Robots",
+      "intro": "Humanoid form spans many applications. Investigate the actual intended use, exposure to people, movement and manipulation rather than treating body shape as a legal category.",
+      "questions": [
+        "Is the intended environment industrial, public, domestic or experimental?",
+        "What evidence describes balance, falls, contact and unexpected movement?",
+        "Which perception, control and AI functions interact with physical safety?",
+        "How are hardware, software and learning-related changes recorded?"
+      ],
+      "evidence": [
+        "Intended use and human-exposure description",
+        "Balance, fall and contact investigation records",
+        "Control architecture and software configuration",
+        "Test conditions, limitations and change history"
+      ],
+      "standards": [
+        "ISO 12100:2010",
+        "ISO 13482:2014",
+        "ISO 10218-1:2025",
+        "ISO 13849-1:2023",
+        "ISO/IEC 23894:2023",
+        "EN 50742:2026"
+      ],
+      "context": "Humanoid in a public setting or Humanoid in an industrial setting"
+    },
+    {
+      "slug": "service-robots",
+      "title": "Service Robots",
+      "intro": "Robots delivering services in public, commercial or personal environments. Distinguish the service task and actual users from any assumed product category.",
+      "questions": [
+        "What service is delivered and who is exposed to the robot?",
+        "Are children, bystanders or other potentially vulnerable users foreseeable?",
+        "What movement, contact, cleaning and maintenance activities are expected?",
+        "Does the service involve a specialised use requiring separate regulatory review?"
+      ],
+      "evidence": [
+        "Service description and user/environment boundaries",
+        "Interaction and foreseeable-misuse records",
+        "Cleaning, maintenance and incident documentation",
+        "Software, privacy and security questions for specialist review"
+      ],
+      "standards": [
+        "ISO 12100:2010",
+        "ISO 13482:2014",
+        "ISO 13482 edition 2",
+        "ISO 13849-1:2023",
+        "ISO/IEC 23894:2023"
+      ],
+      "context": "Other / not sure (choose a more specific context if appropriate)"
+    },
+    {
+      "slug": "research-robots",
+      "title": "Research Robots",
+      "intro": "Experimental platforms, laboratory prototypes and research demonstrators. Record the experimental context and any transition towards operational use.",
+      "questions": [
+        "What research question and experiment define the current configuration?",
+        "Where and for how long is the prototype used, and who has access?",
+        "What evidence describes experimental limits, supervision and stopping functions?",
+        "Are demonstrations, transfers or operational deployment planned separately?"
+      ],
+      "evidence": [
+        "Experiment protocol and configuration manifest",
+        "Access and supervision arrangements",
+        "Test records and known limitations",
+        "Modification history and intended transition to operational use"
+      ],
+      "standards": [
+        "ISO 12100:2010",
+        "ISO/DIS 12100.3",
+        "ISO 13849-1:2023",
+        "ISO/IEC 23894:2023"
+      ],
+      "context": "Laboratory research"
+    }
+  ]
+}
