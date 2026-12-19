@@ -53,7 +53,7 @@ def main():
     ck("no source runtime fetch","connect-src 'none';" in m and "script-src 'self';" in m)
     ck("expected event preserved","Expected event — not confirmed" in m and "Passing the date does not establish publication." in m)
     cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
-    ck("exact release build",cfg["buildCommand"]=="python3 portal/RC-010A/build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public")
+    ck("exact release build",cfg["buildCommand"] in {"python3 portal/RC-010A/build.py --out rc-public --release","python3 portal/RC-011A/build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public")
     ck("noncanonical noindex preserved",cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu")
     ck("13 host redirects preserved",len(cfg["redirects"])==13 and all(x["permanent"] and x["destination"].startswith("https://robotcompliance.eu/") for x in cfg["redirects"]))
     ck("monitor release identity",('data-portal="monitor-v0.5"' if a.release else 'data-portal="monitor-preview"') in m and "Regulatory Monitor · v0.5" in m)

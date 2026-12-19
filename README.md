@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-011A.1 Robotics Profiles v0.6](portal/RC-011A/README.md#rc-011a1--public-profiles-v06-release-candidate) — five documentary profiles and hub, explicit release candidate.
+
 - [RC-011A Robotics Profiles](portal/RC-011A/README.md) — five documentary preparation paths; preview only.
 
 - [RC-010A.1 Regulatory Monitor v0.5](portal/RC-010A/README.md#rc-010a1--public-regulatory-monitor-v05-release-candidate) — explicit release of the dated documentary monitor and reviewed technical receipt.
