@@ -38,7 +38,7 @@ def main():
     for name in ("navigator.html","navigator-beta.js"):
         ck(name+" no research payload",all(x not in (root/name).read_text(encoding="utf-8") for x in ("RC-C-","RC-STD-","RC-OJ-","graph_sha256","RCWorkspace","RCNavigator","unreviewed_screens")))
     cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
-    ck("exact release build",cfg["buildCommand"]=="python3 portal/RC-009A/build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public")
+    ck("exact release build",cfg["buildCommand"] in {"python3 portal/RC-009A/build.py --out rc-public --release","python3 portal/RC-009B/build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public")
     ck("noncanonical noindex preserved",cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu")
     ck("13 host redirects preserved",len(cfg["redirects"])==13 and all(x["permanent"] and x["destination"].startswith("https://robotcompliance.eu/") for x in cfg["redirects"]))
     ck("beta version label","Public Beta · v0.3" in (root/"navigator.html").read_text(encoding="utf-8"))

@@ -11,12 +11,19 @@ function button(text,fn,secondary=false){const b=el("button",text,"btn"+(seconda
 function announce(t){status.textContent=t}
 function sourceLink(h){const a=el("a",m.links[h]);a.href=h;return a}
 function download(name,text,type){const u=URL.createObjectURL(new Blob([text],{type})),a=el("a");a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+const toolkit=globalThis.RCEvidenceToolkit?.create({m,logic,el,button,download});
 function change(k,v){if(answers[k]===v)return;const had=marks.size;answers={...answers,[k]:v};marks.clear();revision++;if(had)announce("Answers changed. Checklist marks cleared.")}
 function render(focus=false){
   revision++;error.textContent="";panel.replaceChildren();
   const review=step===m.steps.length;
   const h=el("h2",review?"Your preparation checklist":m.steps[step].title);h.id="prep-heading";h.tabIndex=-1;
   panel.append(h);
+  if(review&&toolkit?.isOpen()){
+    h.textContent="Documentation & evidence";
+    document.getElementById("prep-step").textContent="Documentation dossier";
+    toolkit.mount({panel,answers,marks:[...marks],onBack:()=>{toolkit.close();render(true)},onChange:()=>revision++});
+    if(focus)h.focus();return;
+  }
   document.getElementById("prep-step").textContent=review?"Step 4 of 4 · Checklist":"Step "+(step+1)+" of 4";
   if(!review){
     for(const key of m.steps[step].keys){
@@ -43,7 +50,9 @@ function render(focus=false){
       const links=el("div",null,"prep-links");for(const href of t.links)links.append(sourceLink(href));row.append(links);groups.get(t.group).append(row);
     }
     const actions=el("div",null,"prep-actions");
-    actions.append(button("Edit answers",()=>{step=0;render(true)},true),button("Download checklist",()=>download("robot-compliance-checklist.txt",logic.exportText(m,answers,[...marks]),"text/plain;charset=utf-8")),button("Save workspace",()=>download("robot-compliance-workspace.json",JSON.stringify(logic.record(m,answers,[...marks]),null,2),"application/json"),true),button("Print",()=>window.print(),true));panel.append(actions);
+    actions.append(button("Edit answers",()=>{step=0;render(true)},true),button("Download checklist",()=>download("robot-compliance-checklist.txt",logic.exportText(m,answers,[...marks]),"text/plain;charset=utf-8")),button(toolkit?"Save dossier":"Save workspace",()=>download(toolkit?"robot-compliance-dossier.json":"robot-compliance-workspace.json",JSON.stringify(toolkit?toolkit.record(answers,[...marks]):logic.record(m,answers,[...marks]),null,2),"application/json"),true),button("Print",()=>window.print(),true));
+    if(toolkit)actions.append(button("Documentation dossier",()=>{toolkit.open();render(true)}));
+    panel.append(actions);
   }
   if(focus)h.focus();
 }
@@ -53,14 +62,18 @@ input.addEventListener("change",async()=>{
   const f=input.files&&input.files[0];if(!f)return;
   const request=++revision;restore.disabled=true;error.textContent="";
   try{
-    if(f.size<1||f.size>32768)throw Error("Choose a workspace JSON file of at most 32 KiB.");
-    const r=logic.restore(m,JSON.parse(await f.text()));
+    const limit=toolkit?toolkit.maxBytes:32768;
+    if(f.size<1||f.size>limit)throw Error("Choose a workspace JSON file within the size limit ("+(limit/1024)+" KiB).");
+    const raw=JSON.parse(await f.text());
+    const r=toolkit?toolkit.parse(raw):logic.restore(m,raw);
     if(request!==revision)return;
-    answers=r.answers;marks=new Set(r.marked_task_ids);step=m.steps.length;render(true);announce("Workspace restored. Checklist marks are self-reported.");
+    if(toolkit?.hasEntries()&&!window.confirm("Replace the current dossier with this file? Save your current dossier first if needed.")){announce("Restore cancelled. Current dossier kept.");return;}
+    const w=toolkit?toolkit.apply(r):r;
+    answers=w.answers;marks=new Set(w.marked_task_ids);step=m.steps.length;render(true);announce("Workspace restored. Checklist marks are self-reported.");
   }catch(e){if(request===revision)error.textContent="Workspace not restored. "+e.message}
   finally{input.value="";restore.disabled=false}
 });
-document.getElementById("prep-reset").addEventListener("click",()=>{answers=logic.defaults(m);marks.clear();step=0;render(true);announce("Workspace reset.")});
+document.getElementById("prep-reset").addEventListener("click",()=>{if(toolkit&&!toolkit.reset())return;answers=logic.defaults(m);marks.clear();step=0;render(true);announce("Workspace reset.")});
 // Expand declarations for printing and restore the screen state afterwards.
 let printDetails=null;
 window.addEventListener("beforeprint",()=>{
