@@ -6,9 +6,11 @@ import importlib.util
 import json
 from pathlib import Path
 from datetime import date
-from projection import project,TOPICS,KINDS
-
 HERE=Path(__file__).resolve().parent
+# Isolate this projection from RC-008A's module named projection.
+pspec=importlib.util.spec_from_file_location("rc_public_monitor_projection",HERE/"projection.py")
+monitor_projection=importlib.util.module_from_spec(pspec);pspec.loader.exec_module(monitor_projection)
+project,TOPICS,KINDS=monitor_projection.project,monitor_projection.TOPICS,monitor_projection.KINDS
 prev=HERE.parent/"RC-009B"/"build.py"
 spec=importlib.util.spec_from_file_location("dossier_build",prev)
 dossier=importlib.util.module_from_spec(spec);spec.loader.exec_module(dossier)

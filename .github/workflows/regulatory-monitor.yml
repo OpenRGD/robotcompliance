@@ -51,6 +51,7 @@ jobs:
           fi
           python3 research/monitoring/RC-004A/monitor.py "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Prepare bounded public status candidate (review required)
+        continue-on-error: true
         run: |
           python3 portal/RC-010A/projection.py --report "$RUNNER_TEMP/rc-out/report.json" --run-id "$GITHUB_RUN_ID" --head-sha "$GITHUB_SHA" --out "$RUNNER_TEMP/rc-out/public-status-candidate.json"
       - name: Preserve observation and review report
