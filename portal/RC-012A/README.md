@@ -31,3 +31,7 @@ CI runs against the exact release output, checking sitemap coverage, unique titl
 2. Research English-language query clusters by actual market, with measured search demand and overlap.
 3. Add source-grounded structured data and strengthen contextual links; review GEO discovery without claims of AI citation guarantees.
 4. Read Search Console once data is available; distinguish verified properties, sitemap acceptance and indexed pages.
+
+## Keyword research
+
+See [RC-012A.2 — Keyword research](KEYWORD-RESEARCH.md) and [seed inventory](keyword-plan.json). Quantitative validation pending; no parallel CMS or public release.
