@@ -5,7 +5,7 @@ from http.server import ThreadingHTTPServer,SimpleHTTPRequestHandler
 from threading import Thread
 from urllib.parse import urlsplit
 from functools import partial
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 import json
 
 class Serve(SimpleHTTPRequestHandler):
@@ -71,10 +71,10 @@ def main():
                 pg.get_by_role("button",name="Continue").click();pg.get_by_role("button",name="Continue").click();pg.get_by_role("button",name="Create checklist").click()
                 ck(f"{width} changed answers clear marks",pg.locator("#prep-count").inner_text().startswith("0 of ") and pg.locator('[data-topic="lab"]').is_visible())
                 pg.locator("#prep-file").set_input_files({"name":"workspace.json","mimeType":"application/json","buffer":saved})
-                pg.wait_for_function("document.getElementById('prep-status').textContent.includes('restored')")
+                expect(pg.locator("#prep-status")).to_contain_text("restored")
                 ck(f"{width} restored marks",pg.locator('[data-topic="scope"] input').is_checked())
                 pg.locator("#prep-file").set_input_files({"name":"bad.json","mimeType":"application/json","buffer":b'{"version":"bad"}'})
-                pg.wait_for_function("document.getElementById('prep-error').textContent.includes('not restored')")
+                expect(pg.locator("#prep-error")).to_contain_text("not restored")
                 ck(f"{width} invalid file preserves session",pg.locator('[data-topic="scope"] input').is_checked())
                 pg.screenshot(path=str(a.evidence/f"navigator-{width}.png"),full_page=True)
                 pg.get_by_role("button",name="Reset",exact=True).click()
