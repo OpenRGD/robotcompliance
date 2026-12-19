@@ -8,6 +8,7 @@ from functools import partial
 from html.parser import HTMLParser
 from playwright.sync_api import sync_playwright
 import json
+import xml.etree.ElementTree as ET
 
 class Serve(SimpleHTTPRequestHandler):
     def do_GET(self):
@@ -17,7 +18,7 @@ class Serve(SimpleHTTPRequestHandler):
     def log_message(self,*a):pass
 
 def main():
-    p=ArgumentParser();p.add_argument("preview",type=Path);p.add_argument("--baseline",type=Path,required=True);p.add_argument("--evidence",type=Path,required=True);a=p.parse_args()
+    p=ArgumentParser();p.add_argument("preview",type=Path);p.add_argument("--baseline",type=Path,required=True);p.add_argument("--evidence",type=Path,required=True);p.add_argument("--release",action="store_true");a=p.parse_args()
     root=a.preview.resolve();old=a.baseline.resolve();checks=0
     def ck(name,v):
         nonlocal checks
@@ -25,11 +26,25 @@ def main():
         checks+=1;print("PASS",name)
     ck("only monitor added",set(x.name for x in root.iterdir())==set(x.name for x in old.iterdir())|{"monitor.html","monitor.js"})
     for f in old.iterdir():
-        if f.suffix!=".html":ck(f.name+" unchanged",f.read_bytes()==(root/f.name).read_bytes())
-    ck("no sitemap","Disallow: /" in (root/"robots.txt").read_text() and not (root/"sitemap.xml").exists())
+        if f.suffix!=".html" and f.name!="sitemap.xml":ck(f.name+" unchanged",f.read_bytes()==(root/f.name).read_bytes())
+    if a.release:
+        ck("public robots","Allow: /" in (root/"robots.txt").read_text())
+        paths={"/","/standards","/regulations","/humanoids","/research","/navigator","/about","/monitor"}
+        locs=[x.text for x in ET.parse(root/"sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+        ck("eight canonical sitemap entries",len(locs)==8 and set(locs)=={"https://robotcompliance.eu"+p for p in paths})
+    else:
+        ck("preview robots","Disallow: /" in (root/"robots.txt").read_text() and not (root/"sitemap.xml").exists())
     for f in root.glob("*.html"):
         body=f.read_text(encoding="utf-8")
-        ck(f.name+" noindex",'content="noindex,nofollow"' in body)
+        robots="index,follow" if a.release and f.name!="404.html" else "noindex,nofollow"
+        ck(f.name+" robots",f'content="{robots}"' in body)
+        if a.release and f.name!="404.html":
+            canonical="/" if f.name=="index.html" else "/"+f.stem
+            ck(f.name+" canonical",f'href="https://robotcompliance.eu{canonical}"' in body)
+        if f.name in {"index.html","navigator.html","about.html","humanoids.html","404.html"}:
+            previous=(old/f.name).read_text(encoding="utf-8")
+            # Header link is the only allowed change to these existing pages.
+            ck(f.name+" content preserved",body.replace('<a href="/monitor">Monitor</a>',"",1)==previous)
         ck(f.name+" monitor navigation",'href="/monitor"' in body)
         ck(f.name+" scoped script",('src="/monitor.js"' in body)==(f.name=="monitor.html"))
     m=(root/"monitor.html").read_text(encoding="utf-8")
@@ -37,7 +52,13 @@ def main():
     ck("no internal data",all(v not in m for v in ("RC-C-","RC-STD-","RC-OJ-","RC-MON-","review_queue","candidate_refs","graph_sha256")))
     ck("no source runtime fetch","connect-src 'none';" in m and "script-src 'self';" in m)
     ck("expected event preserved","Expected event — not confirmed" in m and "Passing the date does not establish publication." in m)
-    ck("production unchanged","RC-009B/build.py --out rc-public --release" in (Path(__file__).resolve().parents[2]/"vercel.json").read_text())
+    cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
+    ck("exact release build",cfg["buildCommand"]=="python3 portal/RC-010A/build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public")
+    ck("noncanonical noindex preserved",cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu")
+    ck("13 host redirects preserved",len(cfg["redirects"])==13 and all(x["permanent"] and x["destination"].startswith("https://robotcompliance.eu/") for x in cfg["redirects"]))
+    ck("monitor release identity",('data-portal="monitor-v0.5"' if a.release else 'data-portal="monitor-preview"') in m and "Regulatory Monitor · v0.5" in m)
+    ck("reviewed technical receipt dated","Last reviewed run: 2026-12-18 12:48:31 UTC" in m and "View the exact workflow run" in m)
+    ck("no automatic publication","The last reviewed technical receipt is displayed here; live monitoring runs separately." in m)
     a.evidence.mkdir(parents=True,exist_ok=False)
     server=ThreadingHTTPServer(("127.0.0.1",0),partial(Serve,directory=str(root)));Thread(target=server.serve_forever,daemon=True).start()
     url="http://127.0.0.1:"+str(server.server_port)
@@ -82,6 +103,6 @@ def main():
             ck("no-JS timeline and source status",pg.locator(".monitor-event:visible").count()==9 and pg.locator(".monitor-source:visible").count()==10 and pg.locator("#monitor-controls").is_hidden())
             ctx.close();browser.close()
     finally:server.shutdown();server.server_close()
-    (a.evidence/"report.json").write_text(json.dumps({"checks":checks,"status":"PASS","scope":"local candidate"})+"\n")
-    print("RC-010A-ACCEPTANCE",checks,"PASS")
+    (a.evidence/"report.json").write_text(json.dumps({"checks":checks,"status":"PASS","scope":"local release" if a.release else "local candidate"})+"\n")
+    print("RC-010A-RELEASE-ACCEPTANCE" if a.release else "RC-010A-ACCEPTANCE",checks,"PASS")
 if __name__=="__main__":main()

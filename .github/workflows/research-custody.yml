@@ -241,3 +241,18 @@ jobs:
             ${{ runner.temp }}/rc-monitor-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate exact Regulatory Monitor v0.5 release output
+        run: |
+          python3 portal/RC-010A/build.py --release --out "$RUNNER_TEMP/rc-monitor-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-010A/accept.py "$RUNNER_TEMP/rc-monitor-release" --release --baseline "$RUNNER_TEMP/rc-dossier-release" --evidence "$RUNNER_TEMP/rc-monitor-release-evidence"
+          cmp "$RUNNER_TEMP/rc-monitor-preview/monitor.js" "$RUNNER_TEMP/rc-monitor-release/monitor.js"
+          cmp "$RUNNER_TEMP/rc-dossier-release/navigator-beta.js" "$RUNNER_TEMP/rc-monitor-release/navigator-beta.js"
+      - name: Preserve Regulatory Monitor v0.5 release output and browser evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-010a1-release-v05
+          path: |
+            ${{ runner.temp }}/rc-monitor-release/
+            ${{ runner.temp }}/rc-monitor-release-evidence/
+          retention-days: 30
+          if-no-files-found: error

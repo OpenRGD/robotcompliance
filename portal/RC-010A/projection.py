@@ -163,3 +163,5 @@ if __name__=="__main__":
     c,_,_=read_inputs()
     result=from_report(c,owner.load(a.report),a.run_id,a.head_sha)
     with a.out.open("x",encoding="utf-8") as f:json.dump(result,f,ensure_ascii=False,indent=2);f.write("\n")
+
+    print("RC-PUBLIC-STATUS-CANDIDATE",result["review_state"],result["outcome"],"sources",str(result["successful_observations"])+"/"+str(result["source_count"]))

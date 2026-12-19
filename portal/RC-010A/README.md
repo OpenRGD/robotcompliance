@@ -22,3 +22,7 @@ python3 portal/RC-010A/accept.py rc-monitor-preview --baseline rc-dossier-previe
 ```
 
 All existing CI regressions are retained. The candidate is noindex, no sitemap, reserved production output rejected. New route, main navigation, canonical, filters, source status, links back to existing catalogue, mobile and no-JS behavior are tested. No production deployment or automatic legal updates; separate RC-010A.1 hosted release acceptance.
+
+## RC-010A.1 — Public Regulatory Monitor v0.5 release candidate
+
+Explicit `--release` builds eight canonical public pages, adding only `/monitor`, its isolated script, shared navigation links and contextual links from regulations, standards and research. The offline preview remains noindex without a sitemap. The previous Navigator and catalogue JS bundles must be byte-identical; the release adds exactly one sitemap URL. The public timeline and source status remain dated reviewed documentary data, not a live feed. The previous receipt is explicitly dated 18 December; new candidate observations remain PENDING_REVIEW. The monitor workflow preserves the original state/report and emits a bounded technical candidate in the same artifact without additional network requests. No automatic editorial publication, legal or operational determination. Existing Vercel routes, noncanonical noindex, DNS and protection unchanged. Exact CI and hosted checks before public cutover; retain v0.4 for rollback. The full source report archive and independent legal/specialist review remain outside this release.
