@@ -256,3 +256,13 @@ jobs:
             ${{ runner.temp }}/rc-monitor-release-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate robotics profiles candidate
+        run: |
+          python3 portal/RC-011A/build.py --out "$RUNNER_TEMP/rc-profiles-preview"
+          python3 portal/RC-011A/accept.py "$RUNNER_TEMP/rc-profiles-preview" "$RUNNER_TEMP/rc-monitor-preview"
+      - name: Preserve profiles candidate
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-011a-profiles-preview
+          path: ${{ runner.temp }}/rc-profiles-preview/
+          retention-days: 30
