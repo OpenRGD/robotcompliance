@@ -39,3 +39,7 @@ See [RC-012A.3 — semantic entities](SEMANTIC-ENTITIES.md). Candidate only; sha
 ## GEO discovery
 
 See [RC-012A.4 — GEO & AI Discovery](GEO-DISCOVERY.md). Candidate only, with source-bound public text index, existing crawler preference parity and an explicit measurement baseline.
+
+## Topical authority
+
+See [RC-012A.5 — Internal linking and ecosystem authority](TOPICAL-AUTHORITY.md). Static presentation candidate and owner handoff; no independent entity registry or publication changes.

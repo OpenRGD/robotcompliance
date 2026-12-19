@@ -39,7 +39,7 @@ def main():
         for path in [*ROUTES,"/llms.txt","/api","/auth"]:
             ck(before.can_fetch(bot,BASE+path)==after.can_fetch(bot,BASE+path)==a.release,"unchanged access "+bot+" "+path)
     cfg=json.loads((Path(__file__).resolve().parents[2]/"vercel.json").read_text())
-    ck(cfg["buildCommand"]=="python3 portal/RC-012A/geo_build.py --out rc-public --release" and cfg["outputDirectory"]=="rc-public","exact production entrypoint")
+    ck(cfg["buildCommand"] in {"python3 portal/RC-012A/geo_build.py --out rc-public --release","python3 portal/RC-012A/links_build.py --out rc-public --release"} and cfg["outputDirectory"]=="rc-public","exact production entrypoint")
     ck(cfg["headers"][1]["missing"][0]["value"]==r"robotcompliance\.eu" and len(cfg["redirects"])==13,"canonical host protection unchanged")
     ck(len(cfg["headers"])==3,"only one header rule added")
     ck(cfg["headers"][2]=={"source":"/llms.txt","has":[{"type":"host","value":r"robotcompliance\.eu"}],"headers":[{"key":"Content-Type","value":"text/plain; charset=utf-8"},{"key":"X-Robots-Tag","value":"noindex, follow"}]},"canonical text header scope")
