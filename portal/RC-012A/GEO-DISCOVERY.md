@@ -27,3 +27,7 @@ python3 -m unittest discover -s portal/RC-012A -p 'test_geo.py' -v
 python3 portal/RC-012A/geo_build.py --out rc-geo-preview
 python3 portal/RC-012A/geo_build.py --release-shape --out rc-geo-release
 ```
+
+## RC-012A.4A — Public GEO release v0.6.2
+
+The explicit `--release` entrypoint generates the production artifact; default preview retains noindex HTML, no sitemap and Disallow: /. The only added Vercel rule is host-scoped to canonical `/llms.txt`, setting `text/plain; charset=utf-8` and `X-Robots-Tag: noindex, follow`. Existing noncanonical `noindex, nofollow`, permanent redirects, deployment protection and security headers remain unchanged. The text index stays out of the sitemap; no full-text duplication. Prior semantic release remains independently reproducible and is the rollback baseline. Exact CI checks the release, original semantic page/asset parity, effective crawler rules, header configuration and SEO guard. Hosted response body checks and actual HTTP header evidence are separate from configuration validation. Provider crawler observations, citations, Google AI reports and Bing enrollment remain separate; no claim that publication grants discovery or ranking.

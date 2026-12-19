@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-012A.4A GEO release v0.6.2](portal/RC-012A/GEO-DISCOVERY.md#rc-012a4a--public-geo-release-v062) — source-bound discovery index and crawler policy parity.
+
 - [RC-012A.3A Semantic release v0.6.1](portal/RC-012A/SEMANTIC-ENTITIES.md#rc-012a3a--public-semantic-release-v061) — explicit release of the source-bound structured data adapter.
 
 - [RC-012A.1 SEO baseline](portal/RC-012A/README.md) — canonical property inventory and reproducible static SEO checks.
