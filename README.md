@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-009B Documentation & Evidence Toolkit](portal/RC-009B/README.md) — local dossier candidate with six registers and v0.3 workspace compatibility; production unchanged.
+
 - [RC-009A.1 Navigator v0.3](portal/RC-009A/README.md#rc-009a1--public-beta-v03-release-candidate) — bounded guided public preparation beta release candidate.
 
 - [RC-009A Navigator public beta](portal/RC-009A/README.md) — bounded preparation checklist preview, shared topic selection and local export; production unchanged.

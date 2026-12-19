@@ -82,6 +82,8 @@ jobs:
           node research/navigator/RC-006A/test_navigator.cjs "$RUNNER_TEMP/rc-nav/navigator-data.json"
       - name: Validate public Navigator topic parity and export
         run: node portal/RC-009A/test_public.cjs "$RUNNER_TEMP/rc-nav/navigator-data.json"
+      - name: Validate documentation dossier model and compatibility
+        run: node portal/RC-009B/test_dossier.cjs
       - name: Preserve offline navigator preview
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -193,5 +195,19 @@ jobs:
           path: |
             ${{ runner.temp }}/rc-navigator-release/
             ${{ runner.temp }}/rc-navigator-release-evidence/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Validate documentation toolkit candidate
+        run: |
+          python3 portal/RC-009B/build.py --out "$RUNNER_TEMP/rc-dossier-preview"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-009B/accept.py "$RUNNER_TEMP/rc-dossier-preview" --baseline "$RUNNER_TEMP/rc-navigator-beta" --evidence "$RUNNER_TEMP/rc-dossier-evidence"
+      - name: Preserve dossier preview and browser evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-009b-dossier-preview-v1
+          path: |
+            ${{ runner.temp }}/rc-dossier-preview/
+            ${{ runner.temp }}/rc-dossier-evidence/
           retention-days: 30
           if-no-files-found: error

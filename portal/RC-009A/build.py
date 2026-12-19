@@ -32,7 +32,7 @@ def model():
     require([k for s in d["steps"] for k in s["keys"]]==["context","product","exposure","role","event","mobility","ai"],"step order")
     return d
 
-def generate(out, release=False):
+def generate(out, release=False, extra_bundle=""):
     require(release or out.name!="rc-public","reserved production output")
     d=model()
     catalogue.generate(out,release=release)
@@ -55,7 +55,7 @@ def generate(out, release=False):
     before="This release contains no accounts, forms, application analytics or interactive workspace storage."
     require(old.count(before)==1,"privacy copy drift")
     about.write_text(old.replace(before,"The site contains no accounts, application analytics or persistent workspace storage. Navigator answers and checklist marks remain in browser memory; exports are local files."),encoding="utf-8")
-    bundle=(TOPICS/"review-topics.js").read_text(encoding="utf-8")+"\n"+(HERE/"public-logic.js").read_text(encoding="utf-8")+"\n"+"globalThis.RCPublicModel="+json.dumps(d,ensure_ascii=True,separators=(",",":"))+";\n"+(HERE/"ui.js").read_text(encoding="utf-8")
+    bundle=(TOPICS/"review-topics.js").read_text(encoding="utf-8")+"\n"+(HERE/"public-logic.js").read_text(encoding="utf-8")+"\n"+"globalThis.RCPublicModel="+json.dumps(d,ensure_ascii=True,separators=(",",":"))+";\n"+(extra_bundle+"\n" if extra_bundle else "")+(HERE/"ui.js").read_text(encoding="utf-8")
     for marker in ("RC-C-","RC-STD-","RC-OJ-","graph_sha256","RCWorkspace","RCNavigator","unreviewed_screens"):
         require(marker not in bundle and marker not in page,"research payload: "+marker)
     (out/"navigator-beta.js").write_text(bundle,encoding="utf-8")
