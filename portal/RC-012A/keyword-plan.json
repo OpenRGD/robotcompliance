@@ -1,0 +1,281 @@
+{
+  "version": "rc-012a2-seed-inventory-v1",
+  "date": "2026-12-19",
+  "status": "QUALITATIVE_COMPLETE_METRICS_PENDING",
+  "canonical": "https://robotcompliance.eu",
+  "method": "Public search-result and primary-source terminology review; terms and intent are editorial hypotheses, not observed query counts or measured rankings. UK/en seed market is not representative of the whole EU.",
+  "gsc": {
+    "start": "2026-11-19",
+    "end": "2026-12-16",
+    "dimensions": [
+      "query",
+      "page"
+    ],
+    "row_count": 0
+  },
+  "metrics": {
+    "volume": null,
+    "kd": null,
+    "cpc": null,
+    "reason": "OpenSEO credits exhausted; no paid call made"
+  },
+  "english": {
+    "market": "GB",
+    "language": "en",
+    "location_code": 2826,
+    "groups": [
+      {
+        "key": "machinery-transition",
+        "priority": "P0",
+        "route": "/regulations",
+        "intent": "informational",
+        "commissioning": [
+          "RC-P001"
+        ],
+        "sources": [
+          "https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/machinery_en",
+          "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+        ],
+        "terms": [
+          "eu machinery regulation 2027",
+          "machinery regulation 2023/1230",
+          "machinery directive vs machinery regulation",
+          "robot compliance eu",
+          "robot regulation europe",
+          "machinery regulation substantial modification"
+        ]
+      },
+      {
+        "key": "ce-marking",
+        "priority": "P0",
+        "route": "/regulations",
+        "intent": "informational / commercial investigation",
+        "commissioning": [],
+        "sources": [
+          "https://single-market-economy.ec.europa.eu/single-market/goods/ce-marking/manufacturers_en",
+          "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+        ],
+        "terms": [
+          "robot ce marking",
+          "robot certification europe",
+          "ce marking requirements for robots",
+          "partly completed machinery robots",
+          "robot declaration of conformity",
+          "robot declaration of incorporation"
+        ]
+      },
+      {
+        "key": "standards",
+        "priority": "P0",
+        "route": "/standards",
+        "intent": "informational / reference lookup",
+        "commissioning": [
+          "RC-P004"
+        ],
+        "sources": [
+          "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en",
+          "https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en",
+          "https://www.iso.org/standard/51528.html"
+        ],
+        "terms": [
+          "robot safety standards",
+          "robotics safety standards europe",
+          "machinery regulation harmonised standards",
+          "harmonised standards machinery regulation 2027",
+          "iso 12100 risk assessment",
+          "iso 13849 robot safety"
+        ]
+      },
+      {
+        "key": "industrial",
+        "priority": "P1",
+        "route": "/profiles/industrial-robots",
+        "intent": "informational / technical",
+        "commissioning": [],
+        "sources": [
+          "https://www.iso.org/standard/73933.html",
+          "https://www.iso.org/standard/73934.html",
+          "https://www.abb.com/global/en/areas/robotics/services/iso-hub"
+        ],
+        "terms": [
+          "industrial robot safety standards",
+          "iso 10218 2025",
+          "iso 10218-1 vs iso 10218-2",
+          "robot cell ce marking",
+          "industrial robot risk assessment",
+          "cobot safety standards"
+        ]
+      },
+      {
+        "key": "mobile",
+        "priority": "P1",
+        "route": "/profiles/autonomous-mobile-robots",
+        "intent": "informational / technical",
+        "commissioning": [],
+        "sources": [
+          "https://www.iso.org/standard/83545.html",
+          "https://www.iso.org/standard/88615.html",
+          "https://industrial.omron.eu/en/services-support/services/safety-service/machine-safety-services/amr-safety-assessment"
+        ],
+        "terms": [
+          "autonomous mobile robot safety standards",
+          "amr safety assessment",
+          "agv safety standards",
+          "iso 3691-4 2023",
+          "amr risk assessment",
+          "amr ce marking"
+        ]
+      },
+      {
+        "key": "humanoid",
+        "priority": "P1",
+        "route": "/profiles/humanoid-robots",
+        "intent": "informational / commercial investigation",
+        "commissioning": [],
+        "sources": [
+          "https://www.tuvsud.com/en/services/testing/humanoid-robotics",
+          "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+        ],
+        "terms": [
+          "humanoid robot regulation",
+          "humanoid robot safety standards",
+          "humanoid robot certification",
+          "humanoid robot ce marking",
+          "humanoid robot risk assessment",
+          "humanoid robot safety testing"
+        ]
+      },
+      {
+        "key": "service",
+        "priority": "P1",
+        "route": "/profiles/service-robots",
+        "intent": "informational / technical",
+        "commissioning": [],
+        "sources": [
+          "https://www.iso.org/standard/53820.html",
+          "https://www.iso.org/standard/83498.html"
+        ],
+        "terms": [
+          "service robot safety standards",
+          "iso 13482",
+          "iso 13482 new edition",
+          "personal care robot safety",
+          "service robot ce marking"
+        ]
+      },
+      {
+        "key": "research",
+        "priority": "P1",
+        "route": "/profiles/research-robots",
+        "intent": "informational / regulatory scope",
+        "commissioning": [],
+        "sources": [
+          "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+        ],
+        "terms": [
+          "research robot ce marking",
+          "prototype robot ce marking",
+          "machinery regulation research exemption",
+          "laboratory robot safety",
+          "research robot risk assessment"
+        ]
+      },
+      {
+        "key": "documentation",
+        "priority": "P0",
+        "route": "/navigator",
+        "intent": "informational / tool seeking",
+        "commissioning": [],
+        "sources": [
+          "https://europa.eu/youreurope/business/product-rules-compliance/general-product-compliance/preparing-technical-documentation/index_en.htm",
+          "https://eur-lex.europa.eu/eli/reg/2023/1230/en"
+        ],
+        "terms": [
+          "robot technical documentation",
+          "robot compliance checklist",
+          "robot risk assessment template",
+          "machinery technical file checklist",
+          "robot ce marking checklist",
+          "robot safety validation documentation"
+        ]
+      },
+      {
+        "key": "ai-cyber",
+        "priority": "P2",
+        "route": "/regulations",
+        "intent": "informational / regulatory scope",
+        "commissioning": [],
+        "sources": [
+          "https://eur-lex.europa.eu/eli/reg/2023/1230/en",
+          "https://www.osborneclarke.com/it/insights/pillole-di-regolamento-macchine-e-di-cyber-resilience-act-cra",
+          "https://www.tuvsud.com/en/services/testing/humanoid-robotics"
+        ],
+        "terms": [
+          "ai act robotics",
+          "robot cybersecurity compliance",
+          "cyber resilience act robotics",
+          "machinery regulation ai safety",
+          "en 50742 2026"
+        ]
+      }
+    ]
+  },
+  "localization_candidates": [
+    {
+      "market": "IT",
+      "language": "it",
+      "sources": [
+        "https://eur-lex.europa.eu/eli/reg/2023/1230/ita",
+        "https://www.osborneclarke.com/it/insights/pillole-di-regolamento-macchine-e-di-cyber-resilience-act-cra"
+      ],
+      "terms": [
+        "regolamento macchine 2027",
+        "marcatura ce robot",
+        "sicurezza robot industriali",
+        "valutazione rischi robot collaborativi",
+        "norme sicurezza robot mobili",
+        "sicurezza robot umanoidi",
+        "fascicolo tecnico robot",
+        "marcatura ce prototipi robot"
+      ]
+    },
+    {
+      "market": "DE",
+      "language": "de",
+      "sources": [
+        "https://dguv.de/fb-holzundmetall/sg/sg_maf/robotik/faq/index.jsp",
+        "https://www.ihk.de/schwaben/produktmarken/branchen-und-netzwerke/industrie/produktsicherheit/eu-maschinenverordnung-2027-7202208"
+      ],
+      "terms": [
+        "maschinenverordnung 2027",
+        "ce kennzeichnung roboter",
+        "sicherheit industrieroboter",
+        "risikobeurteilung roboter",
+        "sicherheit mobile roboter",
+        "sicherheit humanoide roboter",
+        "technische dokumentation roboter",
+        "ce kennzeichnung prototyp roboter"
+      ]
+    },
+    {
+      "market": "FR",
+      "language": "fr",
+      "sources": [
+        "https://www.inrs.fr/risques/robots-collaboratifs/de-quoi-parle-t-on.html",
+        "https://eur-lex.europa.eu/eli/reg/2023/1230/fra"
+      ],
+      "terms": [
+        "règlement machines 2027",
+        "marquage ce robot",
+        "sécurité robots industriels",
+        "évaluation des risques robot collaboratif",
+        "sécurité robots mobiles autonomes",
+        "sécurité robots humanoïdes",
+        "dossier technique robot",
+        "marquage ce prototype robot"
+      ]
+    }
+  ],
+  "publication": "HOLD",
+  "cms": "Reuse RC-007B and shared CMS, no new content system or article publication"
+}
