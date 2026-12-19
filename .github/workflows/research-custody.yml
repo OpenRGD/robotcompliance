@@ -181,3 +181,17 @@ jobs:
             ${{ runner.temp }}/rc-beta-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate exact Navigator v0.3 release output
+        run: |
+          python3 portal/RC-009A/build.py --release --out "$RUNNER_TEMP/rc-navigator-release"
+          "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-009A/accept.py "$RUNNER_TEMP/rc-navigator-release" --release --baseline "$RUNNER_TEMP/rc-release" --evidence "$RUNNER_TEMP/rc-navigator-release-evidence"
+          cmp "$RUNNER_TEMP/rc-navigator-beta/navigator-beta.js" "$RUNNER_TEMP/rc-navigator-release/navigator-beta.js"
+      - name: Preserve Navigator v0.3 release output and browser evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-009a1-release-v03
+          path: |
+            ${{ runner.temp }}/rc-navigator-release/
+            ${{ runner.temp }}/rc-navigator-release-evidence/
+          retention-days: 30
+          if-no-files-found: error

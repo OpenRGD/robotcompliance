@@ -61,5 +61,15 @@ input.addEventListener("change",async()=>{
   finally{input.value="";restore.disabled=false}
 });
 document.getElementById("prep-reset").addEventListener("click",()=>{answers=logic.defaults(m);marks.clear();step=0;render(true);announce("Workspace reset.")});
+// Expand declarations for printing and restore the screen state afterwards.
+let printDetails=null;
+window.addEventListener("beforeprint",()=>{
+  if(printDetails!==null)return;
+  printDetails=[...panel.querySelectorAll("details")].map(d=>[d,d.open]);
+  for(const [d] of printDetails)d.open=true;
+});
+window.addEventListener("afterprint",()=>{
+  if(printDetails!==null){for(const [d,wasOpen] of printDetails)d.open=wasOpen;printDetails=null}
+});
 render();shell.hidden=false;fallback.hidden=true;
 })();
