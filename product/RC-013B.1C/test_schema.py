@@ -1,7 +1,9 @@
 """Structural acceptance and independent SHA-256 vector reproduction."""
+import calendar
 import copy
 import hashlib
 import json
+import re
 import unittest
 from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
@@ -10,7 +12,22 @@ ROOT = Path(__file__).resolve().parent
 SCHEMA = json.loads((ROOT / "configuration.schema.json").read_text(encoding="utf-8"))
 FIXTURE = json.loads((ROOT / "fixture.json").read_text(encoding="utf-8"))
 IDENTITY_SCHEMA = json.loads((ROOT.parent / "RC-013B.1B" / "identity.schema.json").read_text(encoding="utf-8"))
-VALIDATOR = Draft202012Validator(SCHEMA, format_checker=FormatChecker())
+# jsonschema's date-time checker depends on optional packages. Explicitly
+# enforce the same canonical UTC millisecond Gregorian domain as the JS model.
+CHECKER = FormatChecker()
+
+@CHECKER.checks("date-time")
+def canonical_capture_time(value):
+    if not isinstance(value, str):
+        return True
+    match = re.fullmatch(r"([0-9]{4})-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9]{2})\.([0-9]{3})Z", value)
+    if not match:
+        return False
+    year, month, day, hour, minute, second, _millisecond = map(int, match.groups())
+    return (1 <= month <= 12 and 1 <= day <= calendar.monthrange(year, month)[1]
+            and 0 <= hour <= 23 and 0 <= minute <= 59 and 0 <= second <= 59)
+
+VALIDATOR = Draft202012Validator(SCHEMA, format_checker=CHECKER)
 
 class ConfigurationSchemaTest(unittest.TestCase):
     def test_schema(self):
@@ -60,6 +77,12 @@ class ConfigurationSchemaTest(unittest.TestCase):
 
     def test_invalid_date(self):
         self.invalid(lambda x: x["revisions"][0].update(captured_at="2026-02-30T00:00:00.000Z"))
+
+    def test_calendar_boundaries(self):
+        for value in ("2026-02-29T00:00:00.000Z", "2024-04-31T00:00:00.000Z", "2026-12-20T24:00:00.000Z", "2026-12-20T12:00:60.000Z"):
+            self.invalid(lambda x: x["revisions"][0].update(captured_at=value))
+        self.assertTrue(canonical_capture_time("2024-02-29T23:59:59.999Z"))
+        self.assertTrue(canonical_capture_time("0000-02-29T00:00:00.000Z"))
 
     def test_source_trust(self):
         self.invalid(lambda x: x["revisions"][0]["source_refs"][0].update(state="verified"))
