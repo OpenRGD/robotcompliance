@@ -23,7 +23,8 @@ For an identical defined robot configuration and reviewed documentary task set, 
 | Collection effort | Active person-minutes, including validation and correction | 50% reduction hypothesis |
 | Manual operations | Predeclared task-action counting rule | 50% reduction hypothesis |
 | Update effort | Person-minutes for identical change/re-review scenario | 70% reduction hypothesis |
-| Provenance coverage | Records with complete required provenance or an explicit unknown reason / selected expected inventory | 100% accounted-for target; unknowns reported separately |
+| Provenance coverage | Records with complete traceable required provenance / selected expected inventory | 100% traceability hypothesis; unknowns and missing records remain in denominator and do not count as complete |
+| Inventory accountability | Expected items explicitly recorded as received, missing or unknown / selected expected inventory | 100% accounted-for target, independent of provenance coverage |
 | Documentary quality | Independent rubric on identical scope, plus missing/incorrect records | Non-inferior by predeclared margin; margin not yet set |
 | Unauthorized approvals | Observed automatic or out-of-scope conformity/risk approvals | Zero tolerance |
 | Economic result | Labour + integration + support + storage + review + recurring update costs | Report measured values and assumptions; no fixed saving promised |
