@@ -1,0 +1,275 @@
+/* RC-013A.3A — local documentary workspace UI. No external requests. */
+(function workspaceApp(){
+ "use strict";
+ const $=id=>document.getElementById(id),I=globalThis.RCRobotIdentity,C=globalThis.RCRobotConfiguration,N=globalThis.RCPublicPreparation,D=globalThis.RCEvidenceDossier,M=globalThis.RCPublicModel;
+ const P=globalThis.RCPortableWorkspace.create(M);
+ const DEFAULT_SCOPE=Object.freeze({organization_id:"local-org",project_id:"local-project"}),DB_NAME="robotcompliance-offline-a3a-v1",STORE="workspace",SLOT="active";
+ const categoryNames={hardware:"Hardware",software:"Software",firmware:"Firmware",parameters:"Parameters",bindings_calibration:"Bindings & calibration",context_sources:"Context & sources"};
+ const classNames={declared_instance:"Declared configuration",reported_observation:"Reported observation",simulation:"Simulation"};
+ const kindNames={physical:"Physical (declared)",simulated:"Simulated",unknown:"Unknown"};
+ const messages={SOURCE_CONFLICT:"This source identifier is already linked to another subject.",SOURCE_ALREADY_LINKED:"This source is already linked.",SOURCE_GENERATION_REQUIRED:"Enter the source generation.",SOURCE_SUBJECT_MISMATCH:"The source type cannot describe that subject.",TARGET_SUBJECT_MISMATCH:"The source and selected subject are incompatible.",INSTANCE_SOURCE_REQUIRED:"Select an instance-level source for this observation or simulation.",COVERAGE_STATE_MISMATCH:"Check the category status and its entries.",PREDECESSOR_MISMATCH:"The revision predecessor changed. Review the current history.",STALE_OR_CHANGED_PREVIEW:"The preview is no longer current. Preview the file again.",SCOPE_MISMATCH:"This workspace belongs to a different local organisation or project. Create an empty workspace with its exact scope first.",IMPORT_CONFLICT:"The imported history diverges. No data has been replaced.",WORKSPACE_DIGEST_MISMATCH:"The workspace integrity check failed.",SNAPSHOT_DIGEST_MISMATCH:"A configuration revision failed its integrity check.",LEGACY_RECEIPT_MISMATCH:"An archived source failed its integrity check.",DUPLICATE_KEY:"The file contains duplicate JSON keys.",FORBIDDEN_KEY:"The file contains a forbidden JSON key.",RAW_SIZE_LIMIT:"The file exceeds the offline size limit.",ENCODE_SIZE_LIMIT:"The workspace exceeds the offline size limit.",INVALID_UTF8:"The file is not valid UTF-8.",BOM_UNSUPPORTED:"Save the JSON as UTF-8 without a byte-order mark.",LOCAL_STORAGE_CONFLICT:"The saved workspace changed in another tab. Export your work and reload the saved workspace.",LOCAL_STORAGE_UNAVAILABLE:"Local storage is unavailable. Export JSON to keep your work.",LOCAL_SLOT_INVALID:"The saved slot is invalid. No local data was overwritten.",NO_SAVED_WORKSPACE:"No saved workspace was found.",INVALID_ENTRY_FORMAT:"Enter entries as key = value, one per line.",INVALID_COMMITMENT_FORMAT:"Enter commitments as kind | reference | digest.",INVALID_CAPTURE_TIME:"Enter a valid capture date and time.",INVALID_TEXT:"Check required text fields.",INVALID_FIELDS:"The record contains unsupported fields.",INVALID_ENUM:"Choose a supported value.",TEXT_LIMIT:"A text field exceeds its allowed length."};
+ let state=null,db=null,savedSlot=null,baselineDigest=null,storageBlocked=false,busy=false,pending=null;
+ const need=(v,code)=>{if(!v)throw Error(code)};
+ function node(tag,textValue,className){const x=document.createElement(tag);if(textValue!==undefined&&textValue!==null)x.textContent=String(textValue);if(className)x.className=className;return x}
+ function button(label,fn,secondary=true){const x=node("button",label,secondary?"secondary":"");x.type="button";x.addEventListener("click",fn);return x}
+ function show(id,child){$(id).replaceChildren(...(Array.isArray(child)?child:[child]))}
+ function notice(text){$("status").textContent=text;$("error").textContent=""}
+ function error(e){$("status").textContent="";const code=e?.message||"UNEXPECTED_ERROR";$("error").textContent=messages[code]||("Operation rejected: "+String(code).slice(0,200))}
+ function clearMessages(){$("status").textContent="";$("error").textContent=""}
+ function isDirty(){return !!state&&state.snapshot_digest!==baselineDigest}
+ function tab(name,focus=true){
+  if(busy||!state)return;
+  for(const p of document.querySelectorAll("[data-panel]"))p.hidden=p.id!=="panel-"+name;
+  for(const b of document.querySelectorAll("[data-tab]")){if(b.dataset.tab===name)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")}
+  if(focus){$("heading-"+name).focus({preventScroll:true});$("main").scrollIntoView({block:"start"})}
+ }
+ function top(){
+  $("project-name").textContent=state?.scope.project_id||"Unavailable";$("org-name").textContent=state?.scope.organization_id||"";
+  $("save-state").textContent=busy?"Working…":isDirty()?"Unsaved changes":savedSlot&&savedSlot.digest===state?.snapshot_digest?"Saved locally":"Not saved locally";
+  $("save").disabled=busy||!state||!db||storageBlocked;$("export").disabled=busy||!state;$("reload").disabled=busy||!db;
+  $("storage-info").textContent=storageBlocked?"The saved slot could not be validated. Writes are blocked to preserve it.":db?"Local storage is available for this browser origin. Save explicitly; browser data can be cleared or evicted. Export backups.":"Local storage is unavailable. Use Export JSON. For reliable storage, serve the demo on a stable localhost origin.";
+ }
+ async function run(task){
+  if(busy||!state)return;
+  busy=true;clearMessages();
+  const controls=Array.from(document.querySelectorAll("button,input,select,textarea"),x=>[x,x.disabled]);for(const [x] of controls)x.disabled=true;
+  $("app").setAttribute("aria-busy","true");top();
+  try{await task()}catch(e){error(e)}
+  finally{busy=false;for(const [x,disabled] of controls)if(x.isConnected)x.disabled=disabled;$("app").removeAttribute("aria-busy");top();updatePreviewButtons()}
+ }
+ function select(id,options,placeholder="Choose…"){
+  const s=$(id),old=s.value;s.replaceChildren();
+  if(placeholder!==null)s.add(new Option(placeholder,""));
+  for(const [value,label] of options)s.add(new Option(label,value));
+  if(Array.from(s.options).some(o=>o.value===old))s.value=old;
+  return s;
+ }
+ function table(headers,rows,empty){
+  if(!rows.length)return node("p",empty,"empty");
+  const t=node("table"),thead=node("thead"),tr=node("tr");for(const h of headers){const th=node("th",h);th.scope="col";tr.append(th)}thead.append(tr);t.append(thead);
+  const tbody=node("tbody");for(const row of rows){const r=node("tr");for(const cell of row){const td=node("td");if(cell instanceof Node)td.append(cell);else td.textContent=cell===null||cell===""?"—":String(cell);r.append(td)}tbody.append(r)}t.append(tbody);return t;
+ }
+ function labeled(name,id){const x=node("div");x.append(node("strong",name),node("br"),node("small",id));return x}
+ const models=()=>state.identity.models,robots=()=>state.identity.instances,links=()=>state.identity.links,revisions=()=>state.configuration.revisions;
+ const modelName=id=>models().find(x=>x.id===id)?.name||"Unknown";
+ const robotName=id=>robots().find(x=>x.id===id)?.name||"Unknown";
+ const opts=items=>items.map(x=>[x.id,x.name+" · "+x.id.slice(0,14)]);
+ const revisionLabel=r=>r.capture_ref+" · "+classNames[r.observation_class]+" · "+r.id.slice(0,14);
+ function dateLabel(v){if(v===null)return "Unknown";return v.slice(8,10)+"/"+v.slice(5,7)+"/"+v.slice(0,4)+" "+v.slice(11,16)+" UTC"}
+ function renderOverview(){
+  $("metrics").replaceChildren(...[["Models",models().length],["Robot instances",robots().length],["Configuration revisions",revisions().length],["Archived files",state.legacy_imports.length]].map(([label,count])=>{const x=node("div",null,"metric");x.append(node("small",label),node("strong",count));return x}));
+  const recent=revisions().slice(-4).reverse();show("latest",table(["Robot","Revision"],recent.map(r=>[robotName(r.instance_id),r.capture_ref]),"No revisions yet."));
+ }
+ function renderModels(){
+  $("model-count").textContent=models().length;
+  show("model-list",table(["Model","Manufacturer","Code","Architecture","Previous names"],models().map(x=>[labeled(x.name,x.id),x.manufacturer,x.model_code,x.architecture,x.name_history.join(" · ")||"—"]),"No models registered."));
+  select("rename-model-target",opts(models()));select("robot-model",opts(models()),"Unknown / not assigned");
+ }
+ function sourceTargets(){
+  const targetKind=$("source-target-kind").value,items=targetKind==="model"?models():robots();
+  select("source-target",opts(items));sourceSubjects();
+ }
+ function sourceSubjects(){
+  const targetKind=$("source-target-kind").value,kind=$("source-kind").value,target=robots().find(x=>x.id===$("source-target").value);
+  let choices=targetKind==="model"?["model","model_artifact"]:target?[target.kind==="simulated"?"simulated_instance":"instance"]:[];
+  if(kind==="catalog")choices=choices.filter(x=>x==="model");
+  if(kind==="console")choices=choices.filter(x=>x!=="model");
+  if(kind==="simulator")choices=choices.filter(x=>x!=="instance");
+  const s=select("source-subject",choices.map(x=>[x,({model:"Design model",model_artifact:"Model artifact",instance:"Declared instance",simulated_instance:"Simulated instance"})[x]]),choices.length?null:"No compatible subject");
+  if(!s.value&&choices.length)s.value=choices[0];
+  $("source-form").elements.generation.required=["console","simulator"].includes(kind);
+ }
+ function renderRobots(){
+  $("robot-count").textContent=robots().length;
+  show("robot-list",table(["Robot","Model","Kind","Serial","Architecture","Previous names"],robots().map(x=>[labeled(x.name,x.id),modelName(x.model_id),kindNames[x.kind],x.serial_number,x.architecture,x.name_history.join(" · ")||"—"]),"No robots registered."));
+  select("rename-robot-target",opts(robots()));sourceTargets();
+  show("source-list",table(["Target","Source","Namespace / generation","Local identifier","State"],links().map(l=>[l.target_kind==="model"?modelName(l.target_id):robotName(l.target_id),l.source.kind,l.source.namespace+(l.source.generation?" / "+l.source.generation:""),l.source.local_id,node("span","Declared / unverified","chip")]),"No source references."));
+ }
+ function revisionInputs(){
+  const robot=robots().find(r=>r.id===$("revision-robot").value),cl=robot?["declared_instance",...(robot.kind==="physical"?["reported_observation"]:robot.kind==="simulated"?["simulation"]:[])]:[];
+  select("revision-class",cl.map(x=>[x,classNames[x]]),cl.length?null:"Choose a robot first");
+  const checked=new Set(Array.from($("revision-sources").querySelectorAll("input:checked"),x=>x.value));
+  const sources=robot?links().filter(l=>l.target_kind==="instance"?l.target_id===robot.id:robot.model_id!==null&&l.target_id===robot.model_id):[];
+  $("revision-sources").replaceChildren(...sources.map(l=>{const label=node("label"),box=node("input");box.type="checkbox";box.value=l.id;box.checked=checked.has(l.id);label.append(box,node("span",l.source.kind+" · "+l.source.local_id+" ("+l.target_kind+")"));return label}));
+  if(!sources.length)$("revision-sources").append(node("p","No source references. Declared configurations can still be recorded.","muted"));
+  predecessor();
+ }
+ function predecessor(){
+  const prev=revisions().filter(r=>r.instance_id===$("revision-robot").value&&r.observation_class===$("revision-class").value).at(-1);
+  $("predecessor").textContent=prev?"Predecessor: "+prev.capture_ref+" · "+prev.id:"First revision in this documentary stream.";
+ }
+ function detail(id){
+  const r=revisions().find(x=>x.id===id);if(!r)return;
+  const box=node("div",null,"details-box");box.append(node("h3",r.capture_ref),node("p",classNames[r.observation_class]+" · "+dateLabel(r.captured_at),"muted"));
+  box.append(table(["Category","Coverage","Reported entries"],C.CATEGORIES.map(k=>[categoryNames[k],r.coverage[k].state,r.coverage[k].entries.map(x=>x.key+" = "+(x.value??"Unknown")).join("\n")||"—"]),""));
+  const info=node("details");info.append(node("summary","Revision ID, source references and digest"),node("pre",JSON.stringify(r,null,2)));box.append(info);show("revision-detail",box);
+ }
+ function revisionList(){
+  const filter=$("revision-filter").value,list=revisions().filter(r=>!filter||r.instance_id===filter);
+  show("revision-list",table(["Robot / revision","Class","Capture time","Selected","Actions"],list.slice().reverse().map(r=>{
+   const selected=state.configuration.selections.some(s=>s.instance_id===r.instance_id&&s.revision_id===r.id),actions=node("div",null,"actions");
+   actions.append(button("View",()=>{if(!busy)detail(r.id)}));
+   if(!selected)actions.append(button("Select",()=>run(async()=>{const cfg=await C.selectRevision(state.configuration,state.identity,state.scope,r.instance_id,r.id);await adopt(state.identity,cfg);detail(r.id);notice("Documentary revision selected. No robot state changed.")})));
+   return [labeled(robotName(r.instance_id)+" / "+r.capture_ref,r.id),classNames[r.observation_class],dateLabel(r.captured_at),selected?"Selected":"—",actions];
+  }),"No revisions for this selection."));
+ }
+ function compareInputs(){
+  const list=revisions().filter(r=>r.instance_id===$("compare-robot").value),options=list.map(r=>[r.id,revisionLabel(r)]);
+  select("compare-left",options);select("compare-right",options);
+ }
+ function renderConfigurations(){
+  select("revision-filter",opts(robots()),"All robots");select("revision-robot",opts(robots()));
+  select("compare-robot",opts(robots()));revisionInputs();revisionList();compareInputs();
+ }
+ function renderLegacy(){
+  $("legacy-count").textContent=state.legacy_imports.length;
+  show("legacy-list",table(["Format","Records","Source digest","Actions"],state.legacy_imports.map((entry,i)=>{
+   const restored=D.restore(M,JSON.parse(entry.source_text)).dossier;
+   const actions=node("div",null,"actions");
+   actions.append(button("View",()=>{if(busy)return;const box=node("div",null,"details-box");box.append(node("h3","Archived file "+(i+1)),node("p","Original self-reported documentary content.","muted"),node("pre",D.report(M,restored)));show("legacy-detail",box)}),button("Download original",()=>{if(!busy)download("legacy-"+(i+1)+".json",entry.source_text)}));
+   return [entry.kind==="navigator"?"Navigator":"Evidence Toolkit",restored.records.length,entry.source_digest.slice(0,22)+"…",actions];
+  }),"No archived files."));
+ }
+ function resetPreview(){pending=null;$("import-preview").hidden=true;$("import-preview").replaceChildren()}
+ function updatePreviewButtons(){const b=$("confirm-import");if(b)b.disabled=busy||!pending||pending.preview.status==="conflict";const c=$("cancel-import");if(c)c.disabled=busy}
+ function renderAll(){
+  renderOverview();renderModels();renderRobots();renderConfigurations();renderLegacy();
+  $("revision-detail").replaceChildren();$("comparison").replaceChildren();$("legacy-detail").replaceChildren();
+  $("new-project-form").elements.organization_id.value=state.scope.organization_id;$("new-project-form").elements.project_id.value=state.scope.project_id;
+  $("new-project-form").elements.ack.checked=false;top();
+ }
+ async function adopt(identity,configuration,legacy=state.legacy_imports){
+  const next=await P.assemble(state.scope,identity,configuration,legacy);
+  state=next;resetPreview();renderAll();
+ }
+ function coverageFields(){
+  for(const k of C.CATEGORIES){
+   const box=node("div",null,"coverage-box"),h=node("h3",categoryNames[k]),stateLabel=node("label","Coverage"),s=node("select");
+   s.name=k+"_state";for(const [value,label] of [["unknown","Unknown"],["not_collected","Not collected"],["partial","Partial"],["known","Known"]])s.add(new Option(label,value));
+   stateLabel.append(s);const valueLabel=node("label","Entries (key = value)"),ta=node("textarea");ta.name=k+"_entries";ta.rows=2;ta.maxLength=12000;ta.placeholder="Version = 1.0";valueLabel.append(ta);
+   box.append(h,stateLabel,valueLabel);$("coverage-fields").append(box);
+  }
+ }
+ const field=(f,k)=>String(f.elements[k].value).trim();
+ const optional=(f,k)=>field(f,k)||null;
+ const fresh=prefix=>prefix+"-"+crypto.randomUUID();
+ function submit(id,fn){$(id).addEventListener("submit",e=>{e.preventDefault();const f=e.currentTarget;run(()=>fn(f))})}
+ function download(filename,text){
+  const url=URL.createObjectURL(new Blob([text],{type:"application/json;charset=utf-8"}));
+  const a=node("a");a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ }
+ function showPreview(){
+  const p=pending.preview,box=node("div",null,"details-box");
+  box.append(node("h3",p.status==="ready"?"Ready to import":p.status==="duplicate"?"Already present":"Conflicting workspace"),node("p",p.status==="conflict"?"The file contains divergent or removed history. Import is blocked.":p.status==="duplicate"?"Nothing will be added again.":"Review the counts. No local changes have been applied.",p.status==="conflict"?"warning":"muted"));
+  const labels={models:"Models",instances:"Robots",links:"Source references",revisions:"Revisions",selections:"Selected revisions",legacy_imports:"Archived files"};
+  box.append(table(["Record type","Before","After"],Object.keys(labels).map(k=>[labels[k],p.before[k],p.after[k]]),""));
+  if(p.legacy_records!==null)box.append(node("p","Original documentary records: "+p.legacy_records));
+  const actions=node("div",null,"actions"),confirm=button("Confirm import",()=>run(async()=>{
+   const snapshot=pending;need(snapshot,"STALE_OR_CHANGED_PREVIEW");
+   const result=await P.confirmImport(state,state.scope,snapshot.raw,snapshot.preview,"confirm");
+   state=result.workspace;$("import-form").reset();resetPreview();renderAll();notice(result.status==="duplicate"?"Duplicate — workspace unchanged.":"Import completed. Save locally or export to keep it.");
+  }),false);confirm.id="confirm-import";
+  const cancel=button("Cancel import",()=>run(async()=>{const result=await P.confirmImport(state,state.scope,pending.raw,pending.preview,"cancel");state=result.workspace;$("import-form").reset();resetPreview();notice("Import cancelled — workspace unchanged.")}));cancel.id="cancel-import";
+  actions.append(confirm,cancel);box.append(actions);show("import-preview",box);$("import-preview").hidden=false;updatePreviewButtons();
+ }
+ async function fileText(file){
+  need(file&&file.size<=P.LIMITS.bytes,"RAW_SIZE_LIMIT");const b=new Uint8Array(await file.arrayBuffer());need(b.length<=P.LIMITS.bytes,"RAW_SIZE_LIMIT");
+  need(!(b[0]===239&&b[1]===187&&b[2]===191),"BOM_UNSUPPORTED");
+  try{return new TextDecoder("utf-8",{fatal:true}).decode(b)}catch{throw Error("INVALID_UTF8")}
+ }
+ function openStorage(){
+  return new Promise((resolve,reject)=>{
+   let req;try{req=indexedDB.open(DB_NAME,1)}catch{reject(Error("LOCAL_STORAGE_UNAVAILABLE"));return}
+   let done=false;const fail=()=>{if(!done){done=true;reject(Error("LOCAL_STORAGE_UNAVAILABLE"))}};
+   req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains(STORE))req.result.createObjectStore(STORE)};
+   req.onerror=fail;req.onblocked=fail;
+   req.onsuccess=()=>{const connection=req.result;if(done){connection.close();return}done=true;connection.onversionchange=()=>{connection.close();db=null;top();error(Error("LOCAL_STORAGE_UNAVAILABLE"))};resolve(connection)};
+  });
+ }
+ function readSlot(){
+  return new Promise((resolve,reject)=>{
+   if(!db){reject(Error("LOCAL_STORAGE_UNAVAILABLE"));return}
+   let tx,req;try{tx=db.transaction(STORE,"readonly");req=tx.objectStore(STORE).get(SLOT)}catch{reject(Error("LOCAL_STORAGE_UNAVAILABLE"));return}
+   tx.oncomplete=()=>resolve(req.result===undefined?null:req.result);tx.onabort=()=>reject(Error("LOCAL_STORAGE_UNAVAILABLE"));tx.onerror=()=>{};
+  });
+ }
+ function slotShape(s){return s&&typeof s==="object"&&!Array.isArray(s)&&Object.keys(s).length===4&&typeof s.raw==="string"&&typeof s.organization_id==="string"&&typeof s.project_id==="string"&&typeof s.digest==="string"}
+ function sameSlot(a,b){return a===null&&b===null||slotShape(a)&&slotShape(b)&&["raw","organization_id","project_id","digest"].every(k=>a[k]===b[k])}
+ function writeSlot(expected,next){
+  return new Promise((resolve,reject)=>{
+   let tx,req,conflict=false;try{tx=db.transaction(STORE,"readwrite");req=tx.objectStore(STORE).get(SLOT)}catch{reject(Error("LOCAL_STORAGE_UNAVAILABLE"));return}
+   req.onsuccess=()=>{const actual=req.result===undefined?null:req.result;if(!sameSlot(actual,expected)){conflict=true;tx.abort();return}try{tx.objectStore(STORE).put(next,SLOT)}catch{tx.abort()}};
+   tx.oncomplete=()=>resolve();tx.onabort=()=>reject(Error(conflict?"LOCAL_STORAGE_CONFLICT":"LOCAL_STORAGE_UNAVAILABLE"));tx.onerror=()=>{};
+  });
+ }
+ async function decodeSlot(slot){
+  need(slotShape(slot)&&slot.raw.length<=P.LIMITS.bytes,"LOCAL_SLOT_INVALID");
+  const scope={organization_id:slot.organization_id,project_id:slot.project_id};
+  try{
+   const blank=await P.empty(scope),p=await P.previewImport(blank,scope,slot.raw),r=await P.confirmImport(blank,scope,slot.raw,p,"confirm");
+   need(r.workspace.snapshot_digest===slot.digest,"LOCAL_SLOT_INVALID");return r.workspace;
+  }catch{throw Error("LOCAL_SLOT_INVALID")}
+ }
+ function wire(){
+  document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
+  document.querySelectorAll("[data-jump]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.jump)));
+  $("source-target-kind").addEventListener("change",sourceTargets);$("source-target").addEventListener("change",sourceSubjects);$("source-kind").addEventListener("change",sourceSubjects);
+  $("revision-filter").addEventListener("change",()=>{revisionList();$("revision-detail").replaceChildren()});
+  $("revision-robot").addEventListener("change",revisionInputs);$("revision-class").addEventListener("change",predecessor);
+  $("compare-robot").addEventListener("change",()=>{compareInputs();$("comparison").replaceChildren()});
+  $("import-file").addEventListener("change",resetPreview);
+  submit("model-form",async f=>{const id=fresh("model"),ids=I.addModel(state.identity,state.scope,{id,name:field(f,"name"),manufacturer:optional(f,"manufacturer"),model_code:optional(f,"model_code"),architecture:optional(f,"architecture")});await adopt(ids,state.configuration);f.reset();$("robot-model").value=id;notice("Model added.")});
+  submit("robot-form",async f=>{const id=fresh("robot"),ids=I.addInstance(state.identity,state.scope,{id,name:field(f,"name"),model_id:optional(f,"model_id"),kind:field(f,"kind"),serial_number:optional(f,"serial_number"),architecture:optional(f,"architecture")});await adopt(ids,state.configuration);f.reset();$("source-target-kind").value="instance";sourceTargets();$("source-target").value=id;sourceSubjects();$("revision-robot").value=id;revisionInputs();notice("Robot added.")});
+  for(const [form,kind] of [["rename-model-form","model"],["rename-robot-form","instance"]])submit(form,async f=>{const ids=I.renameSubject(state.identity,state.scope,kind,field(f,"target"),field(f,"name"));await adopt(ids,state.configuration);f.elements.name.value="";notice("Name updated; identity preserved.")});
+  submit("source-form",async f=>{const ids=I.linkSource(state.identity,state.scope,{id:fresh("link"),target_kind:field(f,"target_kind"),target_id:field(f,"target"),source:{kind:field(f,"kind"),namespace:field(f,"namespace"),generation:optional(f,"generation"),local_id:field(f,"local_id"),subject_kind:field(f,"subject_kind"),source_revision:optional(f,"source_revision"),provenance_ref:field(f,"provenance_ref")}});await adopt(ids,state.configuration);for(const k of ["namespace","generation","local_id","source_revision","provenance_ref"])f.elements[k].value="";notice("Source reference added (declared, unverified).")});
+  submit("revision-form",async f=>{
+   const instance_id=field(f,"instance_id"),observation_class=field(f,"observation_class"),prev=revisions().filter(r=>r.instance_id===instance_id&&r.observation_class===observation_class).at(-1);
+   const coverage={};for(const k of C.CATEGORIES){
+    const entries=field(f,k+"_entries").split(/\r?\n/).filter(x=>x.trim()).map(line=>{const i=line.indexOf("=");need(i>0,"INVALID_ENTRY_FORMAT");return {key:line.slice(0,i).trim(),value:line.slice(i+1).trim()||null,source_link_id:null}});
+    coverage[k]={state:field(f,k+"_state"),entries};
+   }
+   const commitments=field(f,"commitments").split(/\r?\n/).filter(x=>x.trim()).map(line=>{const fields=line.split("|").map(x=>x.trim());need(fields.length===3&&fields[0]&&fields[1],"INVALID_COMMITMENT_FORMAT");return {kind:fields[0],reference:fields[1],digest:fields[2]||null,source_link_id:null}});
+   const source_link_ids=Array.from($("revision-sources").querySelectorAll("input:checked"),x=>x.value);
+   const when=optional(f,"captured_at");let captured_at=null;if(when){const d=new Date(when);need(Number.isFinite(d.getTime()),"INVALID_CAPTURE_TIME");captured_at=d.toISOString()}
+   const id=fresh("rev"),cfg=await C.appendRevision(state.configuration,state.identity,state.scope,{id,instance_id,observation_class,previous_revision_id:prev?.id??null,previous_digest:prev?.snapshot_digest??null,captured_at,capture_ref:field(f,"capture_ref"),coverage,commitments,source_link_ids});
+   await adopt(state.identity,cfg);f.reset();$("revision-robot").value=instance_id;revisionInputs();$("revision-class").value=observation_class;predecessor();$("revision-filter").value=instance_id;revisionList();detail(id);$("compare-robot").value=instance_id;compareInputs();notice("Revision appended. Previous revisions were preserved.");
+  });
+  submit("compare-form",async f=>{
+   const x=await C.compareRevisions(state.configuration,state.identity,state.scope,field(f,"left"),field(f,"right")),box=node("div",null,"details-box");
+   box.append(node("h3",x.review_candidate?"Differences to review":"No reported differences"),node("p","Documentary comparison only. No physical or conformity verdict.","muted"));
+   box.append(table(["Category","Entry","First value","Second value","Difference"],x.differences.map(d=>[categoryNames[d.category],d.key,d.left?.value??"Unknown / missing",d.right?.value??"Unknown / missing",d.kind.replaceAll("_"," ")]),"No entry differences."));
+   box.append(table(["Coverage category","First","Second"],x.coverage_changes.map(d=>[categoryNames[d.category],d.left,d.right]),"No coverage changes."));
+   if(x.source_context_changed)box.append(node("p","Source context or reported commitments differ.","warning"));show("comparison",box);notice("Comparison completed.");
+  });
+  submit("import-form",async()=>{resetPreview();const file=$("import-file").files[0],raw=await fileText(file);const preview=await P.previewImport(state,state.scope,raw);pending={raw,preview};showPreview();notice("Import preview ready. No data changed.")});
+  $("export").addEventListener("click",()=>run(async()=>{download("robotcompliance-workspace.json",await P.exportWorkspace(state,state.scope));notice("Workspace exported as unencrypted JSON.")}));
+  $("save").addEventListener("click",()=>run(async()=>{
+   need(db&&!storageBlocked,"LOCAL_STORAGE_UNAVAILABLE");
+   if(savedSlot&&(savedSlot.organization_id!==state.scope.organization_id||savedSlot.project_id!==state.scope.project_id)&&!window.confirm("Replace the single saved local workspace? Export the old workspace first.")){notice("Save cancelled.");return}
+   const raw=await P.exportWorkspace(state,state.scope),next={raw,organization_id:state.scope.organization_id,project_id:state.scope.project_id,digest:state.snapshot_digest};
+   await writeSlot(savedSlot,next);savedSlot=next;baselineDigest=state.snapshot_digest;notice("Workspace saved locally.");
+  }));
+  $("reload").addEventListener("click",()=>run(async()=>{
+   if(isDirty()&&!window.confirm("Discard unsaved in-memory changes and reload the saved workspace?")){notice("Reload cancelled.");return}
+   const slot=await readSlot();need(slot!==null,"NO_SAVED_WORKSPACE");
+   let restored;try{restored=await decodeSlot(slot)}catch(e){storageBlocked=true;throw e}
+   state=restored;savedSlot=slot;baselineDigest=state.snapshot_digest;storageBlocked=false;resetPreview();renderAll();notice("Saved workspace loaded.");
+  }));
+  submit("new-project-form",async f=>{
+   need(f.elements.ack.checked,"CONFIRMATION_REQUIRED");
+   const scope={organization_id:field(f,"organization_id"),project_id:field(f,"project_id")};
+   state=await P.empty(scope);resetPreview();for(const form of document.querySelectorAll("form"))form.reset();renderAll();notice("Empty workspace created in memory. Save explicitly when ready.");
+  });
+  window.addEventListener("beforeunload",e=>{if(isDirty()){e.preventDefault();e.returnValue=""}});
+ }
+ async function start(){
+  coverageFields();wire();
+  try{
+   need(isSecureContext&&crypto?.subtle&&typeof crypto.randomUUID==="function","SHA256_UNAVAILABLE");
+   state=await P.empty(DEFAULT_SCOPE);baselineDigest=state.snapshot_digest;
+   try{db=await openStorage();const slot=await readSlot();if(slot!==null){try{state=await decodeSlot(slot);savedSlot=slot;baselineDigest=state.snapshot_digest}catch(e){storageBlocked=true;error(e)}}}catch(e){db?.close();db=null;error(e)}
+   $("startup").hidden=true;$("panels").hidden=false;renderAll();
+  }catch(e){$("startup").textContent="Workspace unavailable. Open the demo from a secure localhost origin.";error(e);top()}
+ }
+ start();
+})();

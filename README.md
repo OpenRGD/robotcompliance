@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013A.3A Offline Compliance Workspace](product/RC-013A.3A/README.md) — standalone application candidate, local custody and controlled import; no public deployment or IAM admission.
+
 - [RC-013B.1E Integrated Offline Model Acceptance](product/RC-013B.1E/README.md) — synthetic Node/Chromium journey and public-output isolation; no live IAM or robot admission.
 
 - [RC-013B.1D Portable Workspace & Controlled Import/Export](product/RC-013B.1D/README.md) — offline candidate, explicit confirmation and legacy custody; no operational admission.

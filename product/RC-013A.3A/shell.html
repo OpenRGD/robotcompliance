@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-rc-workspace="offline-a3a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="@@CSP@@">
+<link rel="icon" href="data:,">
+<title>RobotCompliance | Offline workspace</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="brand-icon" aria-hidden="true">RC</span><div><strong>RobotCompliance<span class="brand-domain">.eu</span></strong><small>Compliance by Architecture</small></div></div>
+  <div class="top-actions"><span class="state" id="save-state">Starting…</span><button id="export" class="secondary" type="button" disabled>Export JSON</button><button id="save" type="button" disabled>Save locally</button></div>
+</header>
+<div class="layout" id="app">
+<aside class="sidebar">
+ <div class="scope"><span class="eyebrow">LOCAL WORKSPACE</span><strong id="project-name">Starting…</strong><small id="org-name"></small></div>
+ <nav id="navigation" aria-label="Workspace sections">
+  <button type="button" data-tab="overview" aria-current="page"><span aria-hidden="true">◫</span> Overview</button>
+  <button type="button" data-tab="models"><span aria-hidden="true">◇</span> Robot models</button>
+  <button type="button" data-tab="robots"><span aria-hidden="true">▣</span> Robots & sources</button>
+  <button type="button" data-tab="configurations"><span aria-hidden="true">≡</span> Configurations</button>
+  <button type="button" data-tab="documents"><span aria-hidden="true">▤</span> Documents & import</button>
+  <button type="button" data-tab="project"><span aria-hidden="true">⚙</span> Project settings</button>
+ </nav>
+ <div class="sidebar-note">Offline prototype · A.3A<br>Local data only</div>
+</aside>
+<main id="main">
+ <div class="notice"><strong>Offline documentary workspace.</strong> Use synthetic or intentionally non-sensitive local data. No account, upload, robot control or conformity assessment. Exports are unencrypted.</div>
+ <div id="status" role="status" aria-live="polite"></div><div id="error" role="alert"></div>
+ <div id="startup">Opening local workspace…</div>
+ <div id="panels" hidden>
+ <section id="panel-overview" data-panel aria-labelledby="heading-overview">
+  <div class="pagehead"><div><p class="eyebrow">PROJECT OVERVIEW</p><h1 id="heading-overview" tabindex="-1">Overview</h1><p>Manage the documentary history of your robots.</p></div><button type="button" data-jump="models">Add robot model</button></div>
+  <div class="metrics" id="metrics"></div>
+  <div class="grid-two"><article class="card"><h2>Get started</h2><p>Create a model, register a robot, then record its configuration.</p><div class="steps"><button type="button" class="secondary" data-jump="models">1. Models</button><button type="button" class="secondary" data-jump="robots">2. Robots & sources</button><button type="button" class="secondary" data-jump="configurations">3. Configurations</button></div></article><article class="card"><h2>Latest revisions</h2><div id="latest"></div></article></div>
+ </section>
+ <section id="panel-models" data-panel hidden aria-labelledby="heading-models">
+  <div class="pagehead"><div><p class="eyebrow">ROBOT REGISTER</p><h1 id="heading-models" tabindex="-1">Robot models</h1><p>Design identities can be shared by multiple robot instances.</p></div></div>
+  <article class="card"><h2>Models <span id="model-count" class="count"></span></h2><div class="table-wrap" id="model-list"></div></article>
+  <div class="grid-two"><article class="card"><h2>Add model</h2><form id="model-form"><label>Model name<input name="name" required maxlength="100" placeholder="Research arm"></label><label>Manufacturer (optional)<input name="manufacturer" maxlength="120"></label><label>Model code (optional)<input name="model_code" maxlength="120"></label><label>Architecture (optional)<input name="architecture" maxlength="120" placeholder="OpenRGD, ROS 2, proprietary…"></label><button type="submit">Add model</button></form></article>
+  <article class="card"><h2>Rename model</h2><form id="rename-model-form"><label>Model<select name="target" id="rename-model-target" required></select></label><label>New name<input name="name" required maxlength="100"></label><p class="muted">The ID, references and previous names remain unchanged.</p><button type="submit">Save model name</button></form></article></div>
+ </section>
+ <section id="panel-robots" data-panel hidden aria-labelledby="heading-robots">
+  <div class="pagehead"><div><p class="eyebrow">ROBOT REGISTER</p><h1 id="heading-robots" tabindex="-1">Robots & sources</h1><p>Keep individual physical, simulated and unknown units distinct.</p></div></div>
+  <article class="card"><h2>Robot instances <span id="robot-count" class="count"></span></h2><div class="table-wrap" id="robot-list"></div></article>
+  <div class="grid-two"><article class="card"><h2>Add robot</h2><form id="robot-form"><label>Robot name<input name="name" required maxlength="100"></label><label>Model<select name="model_id" id="robot-model"></select></label><label>Declared kind<select name="kind"><option value="physical">Physical</option><option value="simulated">Simulated</option><option value="unknown">Unknown</option></select></label><label>Serial number (optional)<input name="serial_number" maxlength="120"></label><label>Architecture (optional)<input name="architecture" maxlength="120"></label><button type="submit">Add robot</button></form></article>
+  <article class="card"><h2>Rename robot</h2><form id="rename-robot-form"><label>Robot<select name="target" id="rename-robot-target" required></select></label><label>New name<input name="name" required maxlength="100"></label><p class="muted">Rename only; physical identity is not verified.</p><button type="submit">Save robot name</button></form></article></div>
+  <article class="card"><h2>Declared source references</h2><p class="muted">Attach an explicit reference. No endpoint is contacted or verified.</p><div class="table-wrap" id="source-list"></div>
+  <form id="source-form" class="form-grid"><label>Target kind<select name="target_kind" id="source-target-kind"><option value="instance">Robot instance</option><option value="model">Model</option></select></label><label>Target<select name="target" id="source-target" required></select></label><label>Source type<select name="kind" id="source-kind"><option value="manual">Manual declaration</option><option value="console">OpenRGD Console</option><option value="openrgd">OpenRGD</option><option value="catalog">Catalogue</option><option value="simulator">Simulator</option><option value="external">Other architecture</option></select></label><label>Subject type<select name="subject_kind" id="source-subject" required></select></label><label>Source namespace<input name="namespace" required maxlength="160" placeholder="Local installation or source"></label><label>Generation (required for Console / simulator)<input name="generation" maxlength="120"></label><label>Source-local ID<input name="local_id" required maxlength="160"></label><label>Source revision (optional)<input name="source_revision" maxlength="160"></label><label class="wide">Provenance reference<input name="provenance_ref" required maxlength="240" placeholder="Report or document reference"></label><div class="wide"><button type="submit">Add source reference</button></div></form></article>
+ </section>
+ <section id="panel-configurations" data-panel hidden aria-labelledby="heading-configurations">
+  <div class="pagehead"><div><p class="eyebrow">DOCUMENTARY HISTORY</p><h1 id="heading-configurations" tabindex="-1">Configurations</h1><p>Append revisions and compare declared, reported or simulated values.</p></div></div>
+  <article class="card"><h2>Revision history</h2><label>Robot filter<select id="revision-filter"></select></label><div class="table-wrap" id="revision-list"></div><div id="revision-detail"></div></article>
+  <article class="card"><h2>Append configuration revision</h2><form id="revision-form">
+   <div class="form-grid"><label>Robot<select name="instance_id" id="revision-robot" required></select></label><label>Observation class<select name="observation_class" id="revision-class" required></select></label><label>Capture reference<input name="capture_ref" required maxlength="240" placeholder="Declared configuration or report"></label><label>Reported capture time (local, optional)<input name="captured_at" type="datetime-local" step="1"></label></div>
+   <p class="muted" id="predecessor"></p><fieldset><legend>Source references to include</legend><div class="checks" id="revision-sources"></div></fieldset>
+   <p class="muted">For each category enter one key = value per line. A blank value represents an unknown entry in Partial. Known means values provided, not verified or complete.</p><div id="coverage-fields" class="coverage-grid"></div>
+   <details><summary>Optional external digest commitments</summary><p class="muted">One commitment per line: kind | reference | sha256:… (or leave the last field blank). Values are reported, not verified.</p><p class="small">Kinds: archive_sha256, openrgd_source_tree_sha256_v1, artifact_sha256, source_receipt_sha256.</p><label>Commitments<textarea name="commitments" rows="3" maxlength="24000"></textarea></label></details>
+   <button type="submit">Append revision</button>
+  </form></article>
+  <article class="card"><h2>Compare revisions</h2><form id="compare-form" class="form-grid"><label>Robot<select name="robot" id="compare-robot" required></select></label><div></div><label>First revision<select name="left" id="compare-left" required></select></label><label>Second revision<select name="right" id="compare-right" required></select></label><div class="wide"><button type="submit">Compare revisions</button></div></form><div id="comparison" aria-live="polite"></div></article>
+ </section>
+ <section id="panel-documents" data-panel hidden aria-labelledby="heading-documents">
+  <div class="pagehead"><div><p class="eyebrow">PORTABLE DOCUMENTATION</p><h1 id="heading-documents" tabindex="-1">Documents & import</h1><p>Restore a compatible workspace or archive original Navigator and dossier files.</p></div></div>
+  <article class="card"><h2>Import JSON</h2><p>Choose a workspace for the same project, a Navigator export or an Evidence Toolkit dossier. Review changes before applying them.</p><form id="import-form"><label>JSON file<input id="import-file" type="file" accept=".json,application/json" required></label><button type="submit">Preview import</button></form><div id="import-preview" hidden></div></article>
+  <article class="card"><h2>Archived documentary files <span id="legacy-count" class="count"></span></h2><p class="muted">Original self-reported declarations and register records are kept in their source form. No automatic evidence approval or robot association.</p><div class="table-wrap" id="legacy-list"></div><div id="legacy-detail"></div></article>
+ </section>
+ <section id="panel-project" data-panel hidden aria-labelledby="heading-project">
+  <div class="pagehead"><div><p class="eyebrow">LOCAL PROJECT</p><h1 id="heading-project" tabindex="-1">Project settings</h1><p>A single saved workspace slot in this browser origin. Export before replacing it.</p></div></div>
+  <article class="card"><h2>Local storage</h2><p id="storage-info"></p><button type="button" class="secondary" id="reload">Reload saved workspace</button></article>
+  <article class="card"><h2>New empty workspace</h2><p>Use a different local scope or the exact organisation and project codes in an exported workspace. This creates a blank workspace in memory.</p><form id="new-project-form"><label>Organisation code<input name="organization_id" required maxlength="64" pattern="[a-z0-9][a-z0-9_-]{0,63}"></label><label>Project code<input name="project_id" required maxlength="64" pattern="[a-z0-9][a-z0-9_-]{0,63}"></label><label class="check"><input type="checkbox" name="ack" required> I have exported any data I want to keep. I understand the current in-memory workspace will be replaced.</label><button type="submit" class="secondary">Create empty workspace</button></form></article>
+ </section>
+ </div>
+</main>
+</div>
+<footer>RobotCompliance.eu · Offline candidate · Documentary preparation only</footer>
+<script>@@JS@@</script>
+</body></html>
