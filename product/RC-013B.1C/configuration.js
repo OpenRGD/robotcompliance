@@ -71,11 +71,12 @@
     need(l&&((l.target_kind==="instance"&&l.target_id===unit.id)||(l.target_kind==="model"&&unit.model_id!==null&&l.target_id===unit.model_id)),"SOURCE_SCOPE_MISMATCH");
     return l;
   }
+  function copyLink(link){return {...link,source:{...link.source}}}
   function sameLink(raw,expected){
     exact(raw,["id","target_kind","target_id","source","state"]);
     exact(raw.source,["kind","namespace","generation","local_id","subject_kind","source_revision","provenance_ref"]);
     need(["id","target_kind","target_id","state"].every(k=>raw[k]===expected[k])&&Object.keys(expected.source).every(k=>raw.source[k]===expected.source[k]),"SOURCE_REFERENCE_CHANGED");
-    return expected;
+    return copyLink(expected);
   }
   function unique(v,key,code){const seen=new Set();for(const x of v){const k=key(x);need(!seen.has(k),code);seen.add(k)}return v}
   function readBody(raw,ctx,stored){
@@ -87,7 +88,7 @@
     need(observation_class==="declared_instance"||(observation_class==="simulation"&&unit.kind==="simulated")||(observation_class==="reported_observation"&&unit.kind==="physical"),"OBSERVATION_CLASS_MISMATCH");
     const refs=unique(stored?rows(raw.source_refs,LIMITS.sources,l=>{
       exact(l,["id","target_kind","target_id","source","state"]);return sameLink(l,linked(ctx,unit,l.id));
-    }):rows(raw.source_link_ids,LIMITS.sources,l=>linked(ctx,unit,l)),l=>l.id,"DUPLICATE_SOURCE");
+    }):rows(raw.source_link_ids,LIMITS.sources,l=>copyLink(linked(ctx,unit,l))),l=>l.id,"DUPLICATE_SOURCE");
     const refIds=new Set(refs.map(l=>l.id));
     const sourceLink=v=>{if(v===null)return null;need(refIds.has(id(v)),"SOURCE_NOT_CAPTURED");return v};
     // A reported observation requires an explicit instance-level reference but remains an unverified report.
@@ -155,9 +156,12 @@
     need(p.state.revisions.length<LIMITS.revisions,"ARRAY_LIMIT");
     const prev=p.heads.get(streamKey(body));
     need(body.previous_revision_id===(prev?.id??null)&&body.previous_digest===(prev?.snapshot_digest??null),"PREDECESSOR_MISMATCH");
+    // Check candidate aggregate size with an equal-length placeholder before hashing.
+    const candidate=parse({...p.state,revisions:[...p.state.revisions,{...body,snapshot_digest:"sha256:"+"0".repeat(64)}]},ctx).state;
     await verify(p);
     const snapshot_digest=await hash(ctx.scope,body);
-    return parse({...p.state,revisions:[...p.state.revisions,{...body,snapshot_digest}]},ctx).state;
+    candidate.revisions[candidate.revisions.length-1].snapshot_digest=snapshot_digest;
+    return candidate;
   }
   async function selectRevision(raw,rawIdentity,scope,instanceId,revisionId){
     const ctx=context(rawIdentity,scope),p=parse(raw,ctx),instance_id=id(instanceId),revision_id=id(revisionId);
