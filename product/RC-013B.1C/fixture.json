@@ -1,0 +1,354 @@
+{
+  "version": "rc-configuration-revisions-v1",
+  "meaning": "OFFLINE_DOCUMENTARY_CONFIGURATION_ONLY",
+  "scope": {
+    "organization_id": "fixture-org-a",
+    "project_id": "fixture-project-a"
+  },
+  "revisions": [
+    {
+      "id": "rev-001",
+      "instance_id": "unit-001",
+      "model_id": "model-001",
+      "instance_kind": "physical",
+      "observation_class": "declared_instance",
+      "previous_revision_id": null,
+      "previous_digest": null,
+      "captured_at": "2026-12-20T12:00:00.000Z",
+      "capture_ref": "synthetic-declaration",
+      "coverage": {
+        "hardware": {
+          "state": "partial",
+          "entries": [
+            {
+              "key": "Controller",
+              "value": "Declared module A",
+              "source_link_id": "link-001"
+            },
+            {
+              "key": "Mass",
+              "value": null,
+              "source_link_id": null
+            }
+          ]
+        },
+        "software": {
+          "state": "unknown",
+          "entries": []
+        },
+        "firmware": {
+          "state": "known",
+          "entries": [
+            {
+              "key": "Version",
+              "value": "1.0",
+              "source_link_id": null
+            }
+          ]
+        },
+        "parameters": {
+          "state": "unknown",
+          "entries": []
+        },
+        "bindings_calibration": {
+          "state": "unknown",
+          "entries": []
+        },
+        "context_sources": {
+          "state": "unknown",
+          "entries": []
+        }
+      },
+      "commitments": [
+        {
+          "kind": "archive_sha256",
+          "reference": "synthetic-archive-a",
+          "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "source_link_id": "link-001"
+        },
+        {
+          "kind": "openrgd_source_tree_sha256_v1",
+          "reference": "synthetic-profile-tree",
+          "digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "source_link_id": "link-001"
+        },
+        {
+          "kind": "artifact_sha256",
+          "reference": "firmware image",
+          "digest": null,
+          "source_link_id": null
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "link-001",
+          "target_kind": "model",
+          "target_id": "model-001",
+          "source": {
+            "kind": "console",
+            "namespace": "fixture-console-a",
+            "generation": "generation-1",
+            "local_id": "rgd-0123456789abcdef0123",
+            "subject_kind": "model_artifact",
+            "source_revision": null,
+            "provenance_ref": "synthetic-receipt"
+          },
+          "state": "declared_unverified"
+        },
+        {
+          "id": "link-002",
+          "target_kind": "instance",
+          "target_id": "unit-001",
+          "source": {
+            "kind": "console",
+            "namespace": "fixture-console-a",
+            "generation": "generation-1",
+            "local_id": "instance-0001",
+            "subject_kind": "instance",
+            "source_revision": null,
+            "provenance_ref": "synthetic-receipt"
+          },
+          "state": "declared_unverified"
+        }
+      ],
+      "snapshot_digest": "sha256:bc99254b848a1dfea559fbf8da20d6ab2e7af7e4ce3d00f88ce7ebfdf0d67a71"
+    },
+    {
+      "id": "rev-002",
+      "instance_id": "unit-001",
+      "model_id": "model-001",
+      "instance_kind": "physical",
+      "observation_class": "declared_instance",
+      "previous_revision_id": "rev-001",
+      "previous_digest": "sha256:bc99254b848a1dfea559fbf8da20d6ab2e7af7e4ce3d00f88ce7ebfdf0d67a71",
+      "captured_at": null,
+      "capture_ref": "synthetic-firmware-change",
+      "coverage": {
+        "hardware": {
+          "state": "partial",
+          "entries": [
+            {
+              "key": "Controller",
+              "value": "Declared module A",
+              "source_link_id": "link-001"
+            },
+            {
+              "key": "Mass",
+              "value": null,
+              "source_link_id": null
+            }
+          ]
+        },
+        "software": {
+          "state": "unknown",
+          "entries": []
+        },
+        "firmware": {
+          "state": "known",
+          "entries": [
+            {
+              "key": "Version",
+              "value": "1.1",
+              "source_link_id": null
+            }
+          ]
+        },
+        "parameters": {
+          "state": "unknown",
+          "entries": []
+        },
+        "bindings_calibration": {
+          "state": "unknown",
+          "entries": []
+        },
+        "context_sources": {
+          "state": "unknown",
+          "entries": []
+        }
+      },
+      "commitments": [
+        {
+          "kind": "archive_sha256",
+          "reference": "synthetic-archive-a",
+          "digest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "source_link_id": "link-001"
+        },
+        {
+          "kind": "openrgd_source_tree_sha256_v1",
+          "reference": "synthetic-profile-tree",
+          "digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "source_link_id": "link-001"
+        },
+        {
+          "kind": "artifact_sha256",
+          "reference": "firmware image",
+          "digest": null,
+          "source_link_id": null
+        }
+      ],
+      "source_refs": [
+        {
+          "id": "link-001",
+          "target_kind": "model",
+          "target_id": "model-001",
+          "source": {
+            "kind": "console",
+            "namespace": "fixture-console-a",
+            "generation": "generation-1",
+            "local_id": "rgd-0123456789abcdef0123",
+            "subject_kind": "model_artifact",
+            "source_revision": null,
+            "provenance_ref": "synthetic-receipt"
+          },
+          "state": "declared_unverified"
+        },
+        {
+          "id": "link-002",
+          "target_kind": "instance",
+          "target_id": "unit-001",
+          "source": {
+            "kind": "console",
+            "namespace": "fixture-console-a",
+            "generation": "generation-1",
+            "local_id": "instance-0001",
+            "subject_kind": "instance",
+            "source_revision": null,
+            "provenance_ref": "synthetic-receipt"
+          },
+          "state": "declared_unverified"
+        }
+      ],
+      "snapshot_digest": "sha256:f4f1cd9fdf3a7933b7a1aea8a7a7fb9de39ac3efa23078021c0f9455729c5d23"
+    },
+    {
+      "id": "rev-003",
+      "instance_id": "unit-001",
+      "model_id": "model-001",
+      "instance_kind": "physical",
+      "observation_class": "reported_observation",
+      "previous_revision_id": null,
+      "previous_digest": null,
+      "captured_at": null,
+      "capture_ref": "synthetic-observation-report",
+      "coverage": {
+        "hardware": {
+          "state": "unknown",
+          "entries": []
+        },
+        "software": {
+          "state": "unknown",
+          "entries": []
+        },
+        "firmware": {
+          "state": "known",
+          "entries": [
+            {
+              "key": "Version",
+              "value": "1.0",
+              "source_link_id": "link-002"
+            }
+          ]
+        },
+        "parameters": {
+          "state": "unknown",
+          "entries": []
+        },
+        "bindings_calibration": {
+          "state": "unknown",
+          "entries": []
+        },
+        "context_sources": {
+          "state": "unknown",
+          "entries": []
+        }
+      },
+      "commitments": [],
+      "source_refs": [
+        {
+          "id": "link-002",
+          "target_kind": "instance",
+          "target_id": "unit-001",
+          "source": {
+            "kind": "console",
+            "namespace": "fixture-console-a",
+            "generation": "generation-1",
+            "local_id": "instance-0001",
+            "subject_kind": "instance",
+            "source_revision": null,
+            "provenance_ref": "synthetic-receipt"
+          },
+          "state": "declared_unverified"
+        }
+      ],
+      "snapshot_digest": "sha256:f6f1c468fc07af7a8204651b03a5a5281cf6cc119e8216f38147a285d0e29438"
+    },
+    {
+      "id": "rev-004",
+      "instance_id": "sim-001",
+      "model_id": "model-001",
+      "instance_kind": "simulated",
+      "observation_class": "simulation",
+      "previous_revision_id": null,
+      "previous_digest": null,
+      "captured_at": null,
+      "capture_ref": "synthetic-run",
+      "coverage": {
+        "hardware": {
+          "state": "unknown",
+          "entries": []
+        },
+        "software": {
+          "state": "known",
+          "entries": [
+            {
+              "key": "Simulator",
+              "value": "Synthetic façade",
+              "source_link_id": "link-004"
+            }
+          ]
+        },
+        "firmware": {
+          "state": "unknown",
+          "entries": []
+        },
+        "parameters": {
+          "state": "unknown",
+          "entries": []
+        },
+        "bindings_calibration": {
+          "state": "unknown",
+          "entries": []
+        },
+        "context_sources": {
+          "state": "unknown",
+          "entries": []
+        }
+      },
+      "commitments": [],
+      "source_refs": [
+        {
+          "id": "link-004",
+          "target_kind": "instance",
+          "target_id": "sim-001",
+          "source": {
+            "kind": "simulator",
+            "namespace": "fixture-simulator",
+            "generation": "run-1",
+            "local_id": "entity-1",
+            "subject_kind": "simulated_instance",
+            "source_revision": null,
+            "provenance_ref": "synthetic-receipt"
+          },
+          "state": "declared_unverified"
+        }
+      ],
+      "snapshot_digest": "sha256:c55606b78586c396b4f3ed779acf1a73f697e55fe63302b5f357eda879a7ca9e"
+    }
+  ],
+  "selections": [
+    {
+      "instance_id": "unit-001",
+      "revision_id": "rev-002"
+    }
+  ]
+}
