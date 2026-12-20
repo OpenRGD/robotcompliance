@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.1C Offline Configuration Revisions & Integrity](product/RC-013B.1C/README.md) — candidate, append-only documentary revisions and typed SHA-256 commitments; no live robot authority.
+
 - [RC-013B.1B Offline Robot Identity Model](product/RC-013B.1B/README.md) — candidate, closed schema and executable tests; no operational identity admission.
 
 - [RC-013B.1A Identity & Configuration Authority Reconciliation](product/RC-013B.1A/README.md) — source-owner boundaries and candidate offline model, no integration admission.
