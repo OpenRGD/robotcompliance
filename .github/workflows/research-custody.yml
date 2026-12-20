@@ -86,6 +86,10 @@ jobs:
         run: node portal/RC-009A/test_public.cjs "$RUNNER_TEMP/rc-nav/navigator-data.json"
       - name: Validate documentation dossier model and compatibility
         run: node portal/RC-009B/test_dossier.cjs
+      - name: Validate offline robot identity model and schema
+        run: |
+          node product/RC-013B.1B/test_identity.cjs
+          "$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s product/RC-013B.1B -p 'test_schema.py' -v
       - name: Preserve offline navigator preview
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

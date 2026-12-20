@@ -1,0 +1,141 @@
+{
+  "version": "rc-robot-identity-v1",
+  "meaning": "OFFLINE_DOCUMENTARY_IDENTITY_ONLY",
+  "scope": {
+    "organization_id": "fixture-org-a",
+    "project_id": "fixture-project-a"
+  },
+  "models": [
+    {
+      "id": "model-001",
+      "name": "Reference arm",
+      "manufacturer": null,
+      "model_code": null,
+      "architecture": null,
+      "name_history": []
+    },
+    {
+      "id": "model-002",
+      "name": "Proprietary mobile robot",
+      "manufacturer": null,
+      "model_code": null,
+      "architecture": "Vendor-specific stack",
+      "name_history": []
+    }
+  ],
+  "instances": [
+    {
+      "id": "unit-001",
+      "name": "Reference unit",
+      "model_id": "model-001",
+      "kind": "physical",
+      "serial_number": null,
+      "architecture": null,
+      "name_history": []
+    },
+    {
+      "id": "unit-002",
+      "name": "Reference unit",
+      "model_id": "model-001",
+      "kind": "physical",
+      "serial_number": null,
+      "architecture": null,
+      "name_history": []
+    },
+    {
+      "id": "sim-001",
+      "name": "Reference unit",
+      "model_id": "model-001",
+      "kind": "simulated",
+      "serial_number": null,
+      "architecture": null,
+      "name_history": []
+    },
+    {
+      "id": "unit-unknown",
+      "name": "Reference unit",
+      "model_id": null,
+      "kind": "unknown",
+      "serial_number": null,
+      "architecture": null,
+      "name_history": []
+    }
+  ],
+  "links": [
+    {
+      "id": "link-001",
+      "target_kind": "model",
+      "target_id": "model-001",
+      "source": {
+        "kind": "console",
+        "namespace": "fixture-console-a",
+        "generation": "generation-1",
+        "local_id": "rgd-0123456789abcdef0123",
+        "subject_kind": "model_artifact",
+        "source_revision": null,
+        "provenance_ref": "synthetic-receipt"
+      },
+      "state": "declared_unverified"
+    },
+    {
+      "id": "link-002",
+      "target_kind": "instance",
+      "target_id": "unit-001",
+      "source": {
+        "kind": "console",
+        "namespace": "fixture-console-a",
+        "generation": "generation-1",
+        "local_id": "instance-0001",
+        "subject_kind": "instance",
+        "source_revision": null,
+        "provenance_ref": "synthetic-receipt"
+      },
+      "state": "declared_unverified"
+    },
+    {
+      "id": "link-003",
+      "target_kind": "instance",
+      "target_id": "unit-002",
+      "source": {
+        "kind": "console",
+        "namespace": "fixture-console-b",
+        "generation": "generation-1",
+        "local_id": "instance-0001",
+        "subject_kind": "instance",
+        "source_revision": null,
+        "provenance_ref": "synthetic-receipt"
+      },
+      "state": "declared_unverified"
+    },
+    {
+      "id": "link-004",
+      "target_kind": "instance",
+      "target_id": "sim-001",
+      "source": {
+        "kind": "simulator",
+        "namespace": "fixture-simulator",
+        "generation": "run-1",
+        "local_id": "entity-1",
+        "subject_kind": "simulated_instance",
+        "source_revision": null,
+        "provenance_ref": "synthetic-receipt"
+      },
+      "state": "declared_unverified"
+    },
+    {
+      "id": "link-005",
+      "target_kind": "model",
+      "target_id": "model-002",
+      "source": {
+        "kind": "catalog",
+        "namespace": "fixture-catalog",
+        "generation": null,
+        "local_id": "model-1",
+        "subject_kind": "model",
+        "source_revision": null,
+        "provenance_ref": "synthetic-receipt"
+      },
+      "state": "declared_unverified"
+    }
+  ]
+}
