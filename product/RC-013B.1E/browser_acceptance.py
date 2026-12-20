@@ -34,7 +34,7 @@ def main():
         page.on("request", lambda r: requests.append(r.url))
         def route(r):
             if r.request.url == ORIGIN and r.request.is_navigation_request():
-                r.fulfill(status=200, content_type="text/html", body="<!doctype html><html><title>Offline acceptance</title><body>Synthetic test only</body></html>")
+                r.fulfill(status=200, content_type="text/html", body="<!doctype html><html><title>Offline acceptance</title><link rel='icon' href='data:,'><body>Synthetic test only</body></html>")
             else:
                 unexpected.append(r.request.url)
                 r.abort()
@@ -59,7 +59,8 @@ def main():
     files = sorted(p for p in args.public_output.rglob("*") if p.is_file())
     assert files and (args.public_output / "sitemap.xml").is_file()
     for path in files:
-        assert not any(m in path.read_bytes() for m in MARKERS), f"private candidate marker in public output: {path.name}"
+        raw = path.read_bytes()
+        assert not any(m in raw for m in MARKERS), f"private candidate marker in public output: {path.name}"
         assert not path.name.startswith(("portable.", "configuration.", "identity.", "integrated.")), f"private library in public output: {path.name}"
     receipt["browser_checks"] = ["secure_webcrypto", "no_page_errors", "no_external_requests", "SAFE-03 public build isolation"]
     receipt["public_files_checked"] = len(files)
