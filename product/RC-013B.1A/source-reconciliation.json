@@ -1,0 +1,148 @@
+{
+  "version": "rc-identity-source-reconciliation-v0",
+  "observed_on": "2026-12-20",
+  "status": "DESIGN_CANDIDATE",
+  "scope": "Public pinned source content only; no deployed contract or owner admission. Private catalog observations retained separately.",
+  "sources": [
+    {
+      "id": "CORE-01",
+      "repository": "OpenRGD/openrgd",
+      "commit": "e47c4818df4bf4e70ea3c64afe3b445f3f007f10",
+      "path": "spec/01_foundation/description.jsonc",
+      "subject": "design model",
+      "observed": [
+        "meta_group.model_id_str",
+        "meta_group.version_semver_str",
+        "ideal embodiment description"
+      ],
+      "disposition": "REFERENCE_ONLY",
+      "limits": "Design description, not unique unit or as-built observation."
+    },
+    {
+      "id": "CORE-02",
+      "repository": "OpenRGD/openrgd",
+      "commit": "e47c4818df4bf4e70ea3c64afe3b445f3f007f10",
+      "path": "spec/00_core/kernel.jsonc",
+      "subject": "kernel/profile identity",
+      "observed": [
+        "meta_group.id",
+        "meta_group.kernel_profile_id_str",
+        "meta_group.version_semver_str"
+      ],
+      "disposition": "REFERENCE_ONLY",
+      "limits": "Kernel/source identity; not physical identity or proof of DID resolution."
+    },
+    {
+      "id": "CORE-03",
+      "repository": "OpenRGD/openrgd",
+      "commit": "e47c4818df4bf4e70ea3c64afe3b445f3f007f10",
+      "path": "docs/reconciliation/CANONICAL_HASHING.md",
+      "subject": "source-tree integrity",
+      "observed": [
+        "OPENRGD_SOURCE_TREE_SHA256_V1",
+        "SHA-256",
+        "manifest self-value normalization"
+      ],
+      "disposition": "PRESERVE_DIGEST_SCOPE",
+      "limits": "Selected spec source bytes only; not installed runtime, signatures or physical configuration."
+    },
+    {
+      "id": "CORE-04",
+      "repository": "OpenRGD/openrgd",
+      "commit": "e47c4818df4bf4e70ea3c64afe3b445f3f007f10",
+      "path": "docs/reconciliation/PROFILE_INSPECTION.md",
+      "subject": "profile validation and grounding",
+      "observed": [
+        "OPENRGD_PROFILE_VALIDATION",
+        "OPENRGD_NON_ACTUATING_GROUNDING_CONTEXT",
+        "physical execution not authorized"
+      ],
+      "disposition": "EVIDENCE_CANDIDATE",
+      "limits": "Static profile inspection; not physical readiness."
+    },
+    {
+      "id": "CONSOLE-01",
+      "repository": "OpenRGD/rgd-console",
+      "commit": "b331dd32415eeda0d107676920a6dea91170cc4f",
+      "path": "services/api/src/model_import.rs",
+      "subject": "imported archive identity",
+      "observed": [
+        "model_id derived from first 20 hex characters of archive SHA-256",
+        "source_sha256 full archive digest",
+        "canonical_not_verified"
+      ],
+      "disposition": "SCOPED_ARTIFACT_REFERENCE",
+      "limits": "Archive is not canonical source tree or unique physical unit."
+    },
+    {
+      "id": "CONSOLE-02",
+      "repository": "OpenRGD/rgd-console",
+      "commit": "b331dd32415eeda0d107676920a6dea91170cc4f",
+      "path": "services/api/src/state.rs",
+      "subject": "local registry instance",
+      "observed": [
+        "create_instance local instance-NNNN identifier",
+        "rgd_model_id reference",
+        "new instance uses unbound adapter"
+      ],
+      "disposition": "SCOPED_INSTANCE_REFERENCE",
+      "limits": "Requires originating installation/workspace lineage; declared physical kind does not prove connected hardware."
+    },
+    {
+      "id": "CONSOLE-03",
+      "repository": "OpenRGD/rgd-console",
+      "commit": "b331dd32415eeda0d107676920a6dea91170cc4f",
+      "path": "contracts/console/v1/model.schema.json",
+      "subject": "source-derived model preview",
+      "observed": [
+        "source_sha256",
+        "profile_state",
+        "canonical_not_verified",
+        "declared_joint_topology_only"
+      ],
+      "disposition": "REFERENCE_ONLY",
+      "limits": "Non-normative source-derived preview, not measured physical configuration."
+    },
+    {
+      "id": "CONSOLE-04",
+      "repository": "OpenRGD/rgd-console",
+      "commit": "b331dd32415eeda0d107676920a6dea91170cc4f",
+      "path": "contracts/console/v1/binding.schema.json",
+      "subject": "local binding proposal",
+      "observed": [
+        "robot_id",
+        "component_id",
+        "proposed_unverified"
+      ],
+      "disposition": "EVIDENCE_CANDIDATE",
+      "limits": "Never an authorized or verified HAL binding."
+    },
+    {
+      "id": "CONSOLE-05",
+      "repository": "OpenRGD/rgd-console",
+      "commit": "b331dd32415eeda0d107676920a6dea91170cc4f",
+      "path": "contracts/console/v1/host-inventory.schema.json",
+      "subject": "passive host inventory",
+      "observed": [
+        "operator_supplied_unverified",
+        "passive_file_metadata_v1"
+      ],
+      "disposition": "EVIDENCE_CANDIDATE",
+      "limits": "Not verified device identity; sensitive endpoints excluded from public artifacts."
+    },
+    {
+      "id": "CONSOLE-06",
+      "repository": "OpenRGD/rgd-console",
+      "commit": "b331dd32415eeda0d107676920a6dea91170cc4f",
+      "path": "contracts/console/v1/boot-report.v0.1.schema.json",
+      "subject": "boot diagnostic",
+      "observed": [
+        "instance_id and model_id selection",
+        "ready_non_actuating",
+        "NOT_AUTHORIZED_BY_BOOT"
+      ],
+      "disposition": "EVIDENCE_CANDIDATE",
+      "limits": "Never physical readiness or execution authority."
+    }
+  ]
+}

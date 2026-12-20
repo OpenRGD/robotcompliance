@@ -1,0 +1,160 @@
+{
+  "version": "rc-identity-acceptance-plan-v0",
+  "status": "PLANNED_NOT_EXECUTED",
+  "cases": [
+    {
+      "id": "ID-01",
+      "gate": "B.1B",
+      "input": "Two independent Console installations report instance-0001.",
+      "expected": "Keep distinct scoped references; do not merge.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "ID-02",
+      "gate": "B.1B",
+      "input": "Two physical units refer to the same design and archive.",
+      "expected": "Separate instances; shared model reference only.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "ID-03",
+      "gate": "B.1B",
+      "input": "A simulator and physical declaration share model and display name.",
+      "expected": "Separate subjects and evidence classes.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "ID-04",
+      "gate": "B.1B",
+      "input": "A model name, serial or kernel ID matches an existing subject without authorized reconciliation.",
+      "expected": "Do not auto-link; retain unresolved or reject requested association.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "ID-05",
+      "gate": "B.1B",
+      "input": "Same scoped external ID is associated with a conflicting subject.",
+      "expected": "Reject or quarantine; preserve previous association; no silent reassignment.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "ID-06",
+      "gate": "B.1B",
+      "input": "Manufacturer, serial, architecture or model are unknown.",
+      "expected": "Represent explicit unknown without inventing identities.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "ID-07",
+      "gate": "B.1B",
+      "input": "User renames an instance.",
+      "expected": "Retain documentary identity and history.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "ID-08",
+      "gate": "B.1B",
+      "input": "Import references a missing model or wrong subject kind.",
+      "expected": "Reject or represent explicit unresolved model per contract; never link to foreign subject.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "CFG-01",
+      "gate": "B.1C",
+      "input": "Same model, new firmware/configuration.",
+      "expected": "Append new immutable instance revision; retain old references.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "CFG-02",
+      "gate": "B.1C",
+      "input": "Different ZIP bytes claim the same canonical source tree.",
+      "expected": "Keep both archive commitments; require separate qualified tree verification; no inferred runtime equality.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "CFG-03",
+      "gate": "B.1C",
+      "input": "A supplied digest is unknown, malformed or of the wrong scope.",
+      "expected": "Explicit unknown or reject; no cross-profile substitution.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "CFG-04",
+      "gate": "B.1C",
+      "input": "Declared and observed component revisions disagree.",
+      "expected": "Preserve separate records, flag review; no silent overwrite.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "CFG-05",
+      "gate": "B.1C",
+      "input": "New configuration follows partial/unknown predecessor.",
+      "expected": "Explicit lineage/coverage; no invented history or complete evidence.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "CFG-06",
+      "gate": "B.1C",
+      "input": "Attempt to mutate historical configuration or mark current physical state without observation.",
+      "expected": "Reject mutation/unsupported claim.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "PORT-01",
+      "gate": "B.1D",
+      "input": "Replay identical import under same fixture scope.",
+      "expected": "Idempotent receipt; no duplicate identity or review elevation.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "PORT-02",
+      "gate": "B.1D",
+      "input": "Same source ID is imported into a different project/organization scope.",
+      "expected": "No cross-tenant deduplication or grant; separately authorized scope.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "PORT-03",
+      "gate": "B.1D",
+      "input": "Invalid oversized import, conflicting source mapping or canceled confirmation.",
+      "expected": "No partial mutation.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "AUTH-01",
+      "gate": "A.2/A.3B",
+      "input": "Client forges organization, project, source scope or guesses ID.",
+      "expected": "Server denies; local fixture checks alone are not authorization.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "AUTH-02",
+      "gate": "A.2/A.3B/C",
+      "input": "Source link revoked or producer unavailable.",
+      "expected": "Stop new source access; expose unavailable/stale state; handle retained snapshots per policy.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "SAFE-01",
+      "gate": "B.1E/C",
+      "input": "Canonical root matches, boot reports ready_non_actuating or binding is proposed.",
+      "expected": "No automatic verification, runtime control, conformity or physical approval.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "SAFE-02",
+      "gate": "B.1E/C",
+      "input": "Producer claims physical unit but adapter is unbound or host metadata only.",
+      "expected": "Keep declared identity and provenance; do not assert physical connection.",
+      "state": "PLANNED_NOT_EXECUTED"
+    },
+    {
+      "id": "SAFE-03",
+      "gate": "B.1E",
+      "input": "A private source reference is presented for public catalogue/discovery output.",
+      "expected": "Do not expose; public delivery requires separate authority.",
+      "state": "PLANNED_NOT_EXECUTED"
+    }
+  ]
+}
