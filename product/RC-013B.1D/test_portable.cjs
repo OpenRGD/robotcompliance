@@ -1,0 +1,65 @@
+'use strict';
+const api=require('./portable.js');
+const identityApi=require('../RC-013B.1B/identity.js');
+const configApi=require('../RC-013B.1C/configuration.js');
+const identity=require('../RC-013B.1B/fixture.json');
+const config=require('../RC-013B.1C/fixture.json');
+const prep=require('../../portal/RC-009A/public-logic.js');
+const dossier=require('../../portal/RC-009B/dossier.js');
+const model=require('../../portal/RC-009A/model.json');
+const {createHash}=require('node:crypto');
+async function testSuite(api,identity,config,legacyNavigator,legacyDossier,otherIdentity,otherConfig){
+ const scope=identity.scope,copy=x=>JSON.parse(JSON.stringify(x));
+ const canon=v=>v===null||typeof v!=="object"?JSON.stringify(v):Array.isArray(v)?"["+v.map(canon).join(",")+"]":"{"+Object.keys(v).sort().map(k=>JSON.stringify(k)+":"+canon(v[k])).join(",")+"}";
+ const eq=(a,b)=>{if(canon(a)!==canon(b))throw Error("values differ")},ok=v=>{if(!v)throw Error("assertion failed")};
+ async function rejects(fn,code){let actual;try{await fn()}catch(e){actual=e.message}if(!actual||(code&&actual!==code))throw Error("expected "+(code||"rejection")+" got "+actual)}
+ const passed=[];async function test(name,fn){try{await fn();passed.push(name)}catch(e){throw Error(name+": "+e.message)}}
+ const empty=await api.empty(scope),full=await api.assemble(scope,identity,config,[]),raw=await api.exportWorkspace(full,scope),emptyRaw=await api.exportWorkspace(empty,scope);
+ const oldNav=JSON.stringify(legacyNavigator,null,2),oldDossier=JSON.stringify(legacyDossier,null,2);
+ const run=async (state,source)=>api.confirmImport(state,scope,source,await api.previewImport(state,scope,source),"confirm");
+ await test("native export restore exact",async()=>{const p=await api.previewImport(empty,scope,raw);eq(p.status,"ready");eq(p.before.models,0);eq(p.after.revisions,config.revisions.length);const x=await api.confirmImport(empty,scope,raw,p,"confirm");eq(x.status,"imported");eq(x.workspace,full)});
+ await test("native replay is no-op",async()=>{const x=await run(full,raw);eq(x.status,"duplicate");eq(x.workspace,full)});
+ await test("native reordered JSON replay",async()=>{const reordered=Object.fromEntries(Object.entries(JSON.parse(raw)).reverse());eq((await api.previewImport(full,scope,JSON.stringify(reordered,null,1))).status,"duplicate")});
+ await test("compatible extension retains earlier records",async()=>{const partialIdentity={...identity,links:[],instances:[]},partialConfig={...config,revisions:[],selections:[]};const partial=await api.assemble(scope,partialIdentity,partialConfig,[]);const x=await run(partial,raw);eq(x.workspace,full);eq(partial.identity.models,identity.models)});
+ await test("reject missing prior history",async()=>{const p=await api.previewImport(full,scope,emptyRaw);eq(p.status,"conflict");await rejects(()=>api.confirmImport(full,scope,emptyRaw+" ",p,"confirm"),"STALE_OR_CHANGED_PREVIEW");await rejects(()=>api.confirmImport(full,scope,emptyRaw,p,"confirm"),"IMPORT_CONFLICT")});
+ await test("reject divergent same ID",async()=>{const renamed=copy(identity);renamed.models[0].name_history=[renamed.models[0].name];renamed.models[0].name="Other declared name";const different=await api.assemble(scope,renamed,config,[]);eq((await api.previewImport(full,scope,await api.exportWorkspace(different,scope))).status,"conflict")});
+ await test("reject cross-scope restore",async()=>{const other=await api.assemble(otherIdentity.scope,otherIdentity,otherConfig,[]);await rejects(async()=>api.previewImport(full,scope,await api.exportWorkspace(other,otherIdentity.scope)),"SCOPE_MISMATCH")});
+ await test("legacy Navigator retained without robot creation",async()=>{const x=await run(empty,oldNav);eq(x.status,"imported");eq(x.workspace.identity,empty.identity);eq(x.workspace.configuration,empty.configuration);eq(x.workspace.legacy_imports[0].kind,"navigator");eq(x.workspace.legacy_imports[0].source_text,oldNav);eq((await api.previewImport(x.workspace,scope,oldNav)).status,"duplicate")});
+ await test("legacy dossier archived losslessly",async()=>{const x=await run(full,oldDossier);eq(x.workspace.identity,full.identity);eq(x.workspace.configuration,full.configuration);const receipt=x.workspace.legacy_imports[0];eq(receipt.kind,"dossier");eq(receipt.source_text,oldDossier);eq(JSON.parse(receipt.source_text),legacyDossier);eq((await api.previewImport(full,scope,oldDossier)).legacy_records,legacyDossier.records.length)});
+ await test("legacy replay independent of formatting",async()=>{const x=await run(full,oldDossier),y=await run(x.workspace,JSON.stringify(Object.fromEntries(Object.entries(legacyDossier).reverse())));eq(y.status,"duplicate");eq(y.workspace,x.workspace)});
+ await test("legacy receipts portable and revalidated",async()=>{const x=await run(full,oldDossier),y=await run(empty,await api.exportWorkspace(x.workspace,scope));eq(y.workspace,x.workspace)});
+ await test("tampered legacy receipt rejected",async()=>{const x=await run(full,oldDossier),t=copy(x.workspace);t.legacy_imports[0].source_digest="sha256:"+"0".repeat(64);await rejects(()=>api.validate(t,scope),"LEGACY_RECEIPT_MISMATCH")});
+ await test("reject invalid legacy status",async()=>{const x=copy(legacyDossier);x.records[0].status="verified";await rejects(()=>api.previewImport(full,scope,JSON.stringify(x)))});
+ await test("reject forged workspace digest",async()=>{const x=copy(full);x.snapshot_digest="sha256:"+"0".repeat(64);await rejects(()=>api.previewImport(empty,scope,JSON.stringify(x)),"WORKSPACE_DIGEST_MISMATCH")});
+ await test("reject legacy model drift",async()=>{const x=copy(full);x.legacy_model_digest="sha256:"+"0".repeat(64);await rejects(()=>api.previewImport(empty,scope,JSON.stringify(x)),"LEGACY_MODEL_DRIFT")});
+ await test("cancel leaves state unchanged",async()=>{const p=await api.previewImport(empty,scope,raw),x=await api.confirmImport(empty,scope,raw,p,"cancel");eq(x.status,"cancelled");eq(x.workspace,empty)});
+ await test("explicit confirmation required",async()=>rejects(()=>api.confirmImport(empty,scope,raw,{},"maybe"),"CONFIRMATION_REQUIRED"));
+ await test("changed input invalidates preview",async()=>{const p=await api.previewImport(empty,scope,raw);await rejects(()=>api.confirmImport(empty,scope,raw+" ",p,"confirm"),"STALE_OR_CHANGED_PREVIEW")});
+ await test("changed current workspace invalidates preview",async()=>{const p=await api.previewImport(empty,scope,raw);await rejects(()=>api.confirmImport(full,scope,raw,p,"confirm"),"STALE_OR_CHANGED_PREVIEW")});
+ await test("altered preview invalidates confirmation",async()=>{const p=await api.previewImport(empty,scope,raw);p.after.models=999;await rejects(()=>api.confirmImport(empty,scope,raw,p,"confirm"),"STALE_OR_CHANGED_PREVIEW")});
+ await test("duplicate decoded keys rejected",async()=>{for(const t of ['{"a":1,"a":2}','{"a":1,"\\u0061":2}','{"nested":{"x":1,"x":2}}'])await rejects(()=>api.previewImport(empty,scope,t),"DUPLICATE_KEY")});
+ await test("prototype keys rejected",async()=>{for(const t of ['{"__proto__":{}}','{"constructor":{}}','{"x":{"\\u0070rototype":1}}'])await rejects(()=>api.previewImport(empty,scope,t),"FORBIDDEN_KEY")});
+ await test("malformed JSON and trailing content rejected",async()=>{for(const t of ['{"a":1,}','[1,]','{"a":','{}{}','{"a":"\\q"}'])await rejects(()=>api.previewImport(empty,scope,t),"INVALID_JSON")});
+ await test("invalid Unicode rejected",async()=>{await rejects(()=>api.previewImport(empty,scope,'{"a":"\\ud800"}'),"INVALID_UNICODE");await rejects(()=>api.previewImport(empty,scope,'\ud800'),"INVALID_UNICODE")});
+ await test("unsupported number forms rejected",async()=>{for(const t of ['1.5','1e2','-0','9007199254740992','01'])await rejects(()=>api.previewImport(empty,scope,t),"UNSUPPORTED_NUMBER")});
+ await test("raw byte and nesting limits",async()=>{await rejects(()=>api.previewImport(empty,scope,"é".repeat(api.LIMITS.bytes/2+1)),"RAW_SIZE_LIMIT");await rejects(()=>api.previewImport(empty,scope,"[".repeat(34)+"0"+"]".repeat(34)),"JSON_COMPLEXITY_LIMIT")});
+ await test("unsupported format and unauthorized extra fields",async()=>{await rejects(()=>api.previewImport(empty,scope,'{"version":"future"}'),"UNSUPPORTED_IMPORT_FORMAT");const x=copy(full);x.approved=true;await rejects(()=>api.validate(x,scope),"INVALID_FIELDS")});
+ await test("programmatic accessors refused without invocation",async()=>{const x=copy(full);let called=false;Object.defineProperty(x,"scope",{get(){called=true;return scope},enumerable:true});await rejects(()=>api.validate(x,scope),"INVALID_FIELDS");eq(called,false)});
+ await test("failed operation preserves original",async()=>{const before=copy(full);await rejects(()=>api.previewImport(full,scope,'{"a":1,"a":2}'));eq(full,before)});
+ await test("returned states detached from caller",async()=>{const x=await api.validate(full,scope);x.identity.models[0].name="mutated";ok(full.identity.models[0].name!=="mutated")});
+ await test("legacy source limit enforced",async()=>rejects(()=>api.previewImport(empty,scope,oldNav+" ".repeat(api.LIMITS.legacyBytes)),"RAW_SIZE_LIMIT"));
+ return passed;
+}
+(async()=>{
+ const navigator=prep.record(model,prep.defaults(model),[]);
+ const doc=dossier.upsert(model,dossier.restore(model,navigator).dossier,{register:'evidence',title:'Synthetic evidence',reference:'fixture-report',revision:'',date:'',status:'collected',task_id:'',notes:'Self-reported\nonly'});
+ const otherScope={organization_id:'fixture-org-b',project_id:'fixture-project-b'},otherIdentity=identityApi.empty(otherScope),otherConfig=configApi.empty(otherIdentity,otherScope);
+ const passed=await testSuite(api,identity,config,navigator,doc,otherIdentity,otherConfig);
+ const state=await api.assemble(identity.scope,identity,config,[]),raw=await api.exportWorkspace(state,identity.scope);
+ const canon=v=>v===null||typeof v!=='object'?JSON.stringify(v):Array.isArray(v)?'['+v.map(canon).join(',')+']':'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canon(v[k])).join(',')+'}';
+ const {snapshot_digest,...workspace}=JSON.parse(raw);
+ const expected='sha256:'+createHash('sha256').update(canon({profile:api.PROFILE,workspace}),'utf8').digest('hex');
+ if(snapshot_digest!==expected)throw Error('independent workspace digest mismatch');
+ for(const name of passed)console.log('PASS '+name);
+ console.log('RC-013B.1D '+passed.length+' portable behavior checks PASS; independent workspace digest PASS');
+})().catch(e=>{console.error(e);process.exitCode=1});
