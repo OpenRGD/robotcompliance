@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.1D Portable Workspace & Controlled Import/Export](product/RC-013B.1D/README.md) — offline candidate, explicit confirmation and legacy custody; no operational admission.
+
 - [RC-013B.1C Offline Configuration Revisions & Integrity](product/RC-013B.1C/README.md) — candidate, append-only documentary revisions and typed SHA-256 commitments; no live robot authority.
 
 - [RC-013B.1B Offline Robot Identity Model](product/RC-013B.1B/README.md) — candidate, closed schema and executable tests; no operational identity admission.

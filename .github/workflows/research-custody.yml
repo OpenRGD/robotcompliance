@@ -94,6 +94,8 @@ jobs:
         run: |
           node product/RC-013B.1C/test_configuration.cjs
           "$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s product/RC-013B.1C -p 'test_schema.py' -v
+      - name: Validate portable workspace and controlled import
+        run: node product/RC-013B.1D/test_portable.cjs
       - name: Preserve offline navigator preview
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
