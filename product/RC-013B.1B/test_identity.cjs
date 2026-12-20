@@ -1,0 +1,76 @@
+/* Executable offline identity acceptance. */
+'use strict';
+const api=require('./identity.js');
+const fixture=require('./fixture.json');
+function fixtureFactory(api){
+  const scope={organization_id:"fixture-org-a",project_id:"fixture-project-a"};
+  const model={id:"model-001",name:"Reference arm",manufacturer:null,model_code:null,architecture:null};
+  const inst=(id,kind,model_id="model-001")=>({id,name:"Reference unit",model_id,kind,serial_number:null,architecture:null});
+  const source=(kind,namespace,generation,local_id,subject_kind)=>({kind,namespace,generation,local_id,subject_kind,source_revision:null,provenance_ref:"synthetic-receipt"});
+  let s=api.empty(scope);s=api.addModel(s,scope,model);
+  s=api.addModel(s,scope,{...model,id:"model-002",name:"Proprietary mobile robot",architecture:"Vendor-specific stack"});
+  s=api.addInstance(s,scope,inst("unit-001","physical"));
+  s=api.addInstance(s,scope,inst("unit-002","physical"));
+  s=api.addInstance(s,scope,inst("sim-001","simulated"));
+  s=api.addInstance(s,scope,inst("unit-unknown","unknown",null));
+  s=api.linkSource(s,scope,{id:"link-001",target_kind:"model",target_id:"model-001",source:source("console","fixture-console-a","generation-1","rgd-0123456789abcdef0123","model_artifact")});
+  s=api.linkSource(s,scope,{id:"link-002",target_kind:"instance",target_id:"unit-001",source:source("console","fixture-console-a","generation-1","instance-0001","instance")});
+  s=api.linkSource(s,scope,{id:"link-003",target_kind:"instance",target_id:"unit-002",source:source("console","fixture-console-b","generation-1","instance-0001","instance")});
+  s=api.linkSource(s,scope,{id:"link-004",target_kind:"instance",target_id:"sim-001",source:source("simulator","fixture-simulator","run-1","entity-1","simulated_instance")});
+  s=api.linkSource(s,scope,{id:"link-005",target_kind:"model",target_id:"model-002",source:source("catalog","fixture-catalog",null,"model-1","model")});
+  return s;
+}
+function testSuite(api,fixture){
+  const scope=fixture.scope,other={organization_id:"fixture-org-b",project_id:"fixture-project-b"};
+  const clone=x=>JSON.parse(JSON.stringify(x));
+  const eq=(a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error("values differ")};
+  const ok=(v)=>{if(!v)throw Error("assertion failed")};
+  const rejects=(fn,code)=>{let actual=null;try{fn()}catch(e){actual=e.message}if(actual!==code)throw Error("expected "+code+" got "+actual)};
+  const m={id:"model-new",name:"New model",manufacturer:null,model_code:null,architecture:null};
+  const i={id:"unit-new",name:"New unit",model_id:"model-001",kind:"physical",serial_number:null,architecture:"ROS 2"};
+  const link={id:"link-new",target_kind:"instance",target_id:"unit-002",source:{...fixture.links[1].source}};
+  const passed=[];
+  function test(name,fn){try{fn();passed.push(name)}catch(e){throw Error(name+": "+e.message)}}
+  test("fixture roundtrip",()=>eq(api.validate(clone(fixture),scope),fixture));
+  test("ID-01 scoped local identifiers",()=>{const a=fixture.links[1],b=fixture.links[2];eq(a.source.local_id,b.source.local_id);ok(a.source.namespace!==b.source.namespace&&a.target_id!==b.target_id)});
+  test("ID-02 shared design distinct units",()=>{eq(fixture.instances[0].model_id,fixture.instances[1].model_id);ok(fixture.instances[0].id!==fixture.instances[1].id)});
+  test("ID-03 simulation distinct from physical",()=>{eq(fixture.instances[0].name,fixture.instances[2].name);eq(fixture.instances[0].model_id,fixture.instances[2].model_id);eq(fixture.instances[2].kind,"simulated");ok(fixture.instances[0].id!==fixture.instances[2].id)});
+  test("ID-04 equal labels and serial do not merge",()=>{let a=api.addInstance(fixture,scope,{...i,name:fixture.instances[0].name,serial_number:"same-serial"});a=api.addInstance(a,scope,{...i,id:"unit-extra",name:fixture.instances[0].name,serial_number:"same-serial"});eq(a.instances.length,6);eq(a.links,fixture.links)});
+  test("ID-05 conflicting scoped reference",()=>{const snapshot=clone(fixture);rejects(()=>api.linkSource(fixture,scope,link),"SOURCE_CONFLICT");eq(fixture,snapshot)});
+  test("ID-06 explicit unknowns",()=>{const x=fixture.instances.find(x=>x.kind==="unknown");eq([x.model_id,x.serial_number,x.architecture,fixture.models[0].manufacturer],[null,null,null,null])});
+  test("ID-07 rename keeps ID links and label history",()=>{const x=api.renameSubject(fixture,scope,"instance","unit-001","Renamed");eq(x.instances[0].id,"unit-001");eq(x.instances[0].name_history,["Reference unit"]);eq(x.links,fixture.links);eq(fixture.instances[0].name,"Reference unit");eq(api.renameSubject(x,scope,"instance","unit-001","Renamed"),x)});
+  test("ID-08 missing model",()=>rejects(()=>api.addInstance(fixture,scope,{...i,model_id:"missing"}),"MODEL_REFERENCE_INVALID"));
+  test("ID-08 instance is not a model",()=>rejects(()=>api.addInstance(fixture,scope,{...i,model_id:"unit-001"}),"MODEL_REFERENCE_INVALID"));
+  test("wrong target kind",()=>rejects(()=>api.linkSource(fixture,scope,{...link,target_kind:"model"}),"TARGET_REFERENCE_INVALID"));
+  test("same key same target duplicate",()=>rejects(()=>api.linkSource(fixture,scope,{...link,target_id:"unit-001"}),"SOURCE_ALREADY_LINKED"));
+  test("revision does not bypass key conflict",()=>rejects(()=>api.linkSource(fixture,scope,{...link,source:{...link.source,source_revision:"new"}}),"SOURCE_CONFLICT"));
+  test("separate generation may reuse local ID",()=>{const x=api.linkSource(fixture,scope,{...link,source:{...link.source,generation:"generation-2"}});eq(x.links.length,6)});
+  test("source lineage required",()=>rejects(()=>api.linkSource(fixture,scope,{...link,source:{...link.source,generation:null}}),"SOURCE_GENERATION_REQUIRED"));
+  test("catalog model cannot identify unit",()=>rejects(()=>api.linkSource(fixture,scope,{...link,source:{...link.source,kind:"catalog"}}),"SOURCE_SUBJECT_MISMATCH"));
+  test("simulation cannot bind physical unit",()=>rejects(()=>api.linkSource(fixture,scope,{...link,source:{...fixture.links[3].source,local_id:"other-entity"}}),"TARGET_SUBJECT_MISMATCH"));
+  test("physical source cannot bind simulation",()=>rejects(()=>api.linkSource(fixture,scope,{...link,target_id:"sim-001"}),"TARGET_SUBJECT_MISMATCH"));
+  test("model artifact cannot bind instance",()=>rejects(()=>api.linkSource(fixture,scope,{...link,source:{...fixture.links[0].source}}),"TARGET_SUBJECT_MISMATCH"));
+  test("duplicate subject across types",()=>rejects(()=>api.addInstance(fixture,scope,{...i,id:"model-001"}),"DUPLICATE_SUBJECT_ID"));
+  test("link ID cannot collide with subject",()=>rejects(()=>api.linkSource(fixture,scope,{...link,id:"unit-001"}),"DUPLICATE_LINK_ID"));
+  test("foreign organization or project scope",()=>{rejects(()=>api.validate(fixture,other),"SCOPE_MISMATCH");rejects(()=>api.addModel(fixture,{...scope,project_id:"foreign"},m),"SCOPE_MISMATCH")});
+  test("independent local fixtures do not deduplicate",()=>{let x=api.empty(other);x=api.addModel(x,other,{...m,id:"model-001"});eq(x.models.length,1);eq(fixture.models.length,2)});
+  test("unknown top-level field refused",()=>rejects(()=>api.validate({...fixture,approved:true},scope),"INVALID_FIELDS"));
+  test("untrusted approval field refused",()=>rejects(()=>api.linkSource(fixture,scope,{...link,state:"verified"}),"INVALID_FIELDS"));
+  test("untrusted trust state refused",()=>{let x=clone(fixture);x.links[0].state="verified";rejects(()=>api.validate(x,scope),"UNSUPPORTED_TRUST_STATE")});
+  test("bad ID and control text refused",()=>{rejects(()=>api.addModel(fixture,scope,{...m,id:"../escape"}),"INVALID_ID");rejects(()=>api.addModel(fixture,scope,{...m,name:"a\nb"}),"INVALID_TEXT")});
+  test("empty or whitespace text refused",()=>{rejects(()=>api.addModel(fixture,scope,{...m,name:""}),"INVALID_TEXT");rejects(()=>api.addModel(fixture,scope,{...m,name:" name "}),"INVALID_TEXT")});
+  test("invalid Unicode refused",()=>rejects(()=>api.addModel(fixture,scope,{...m,name:"\ud800"}),"INVALID_UNICODE"));
+  test("unknown enum refused",()=>rejects(()=>api.addInstance(fixture,scope,{...i,kind:"certified"}),"INVALID_ENUM"));
+  test("name length limit",()=>rejects(()=>api.addModel(fixture,scope,{...m,name:"a".repeat(101)}),"TEXT_LIMIT"));
+  test("sparse array refused",()=>{let x=clone(fixture);x.models=new Array(1);rejects(()=>api.validate(x,scope),"INVALID_ARRAY")});
+  test("record limit",()=>{let x=clone(fixture);x.models=Array.from({length:101},(_,j)=>({...x.models[0],id:"m-"+j}));rejects(()=>api.validate(x,scope),"INVALID_ARRAY_OR_LIMIT")});
+  test("aggregate byte budget",()=>{let x=api.empty(scope);x.models=Array.from({length:100},(_,j)=>({...fixture.models[0],id:"m-"+j,name:"a".repeat(100),manufacturer:"b".repeat(120),model_code:"c".repeat(120),architecture:"d".repeat(120),name_history:Array.from({length:32},(_,k)=>String(k)+"é".repeat(90))}));rejects(()=>api.validate(x,scope),"IDENTITY_SIZE_LIMIT")});
+  test("inherited and accessor fields refused",()=>{const x=Object.create({id:m.id});Object.assign(x,{name:m.name,manufacturer:null,model_code:null,architecture:null});rejects(()=>api.addModel(fixture,scope,x),"INVALID_OBJECT");let y={...m};Object.defineProperty(y,"name",{get:()=>m.name,enumerable:true});rejects(()=>api.addModel(fixture,scope,y),"INVALID_FIELDS")});
+  test("copy isolation",()=>{let x=api.validate(fixture,scope);x.models[0].name="mutated";eq(fixture.models[0].name,"Reference arm")});
+  test("version and meaning fail closed",()=>{rejects(()=>api.validate({...fixture,version:"future"},scope),"UNSUPPORTED_IDENTITY_FORMAT");rejects(()=>api.validate({...fixture,meaning:"CERTIFIED"},scope),"UNSUPPORTED_IDENTITY_FORMAT")});
+  return passed;
+}
+if(JSON.stringify(fixtureFactory(api))!==JSON.stringify(fixture))throw Error('fixture generation drift');
+const passed=testSuite(api,fixture);
+for(const name of passed)console.log('PASS '+name);
+console.log('RC-013B.1B '+passed.length+' model checks PASS; fixture regeneration PASS');

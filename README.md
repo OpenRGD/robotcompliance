@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.1B Offline Robot Identity Model](product/RC-013B.1B/README.md) — candidate, closed schema and executable tests; no operational identity admission.
+
 - [RC-013B.1A Identity & Configuration Authority Reconciliation](product/RC-013B.1A/README.md) — source-owner boundaries and candidate offline model, no integration admission.
 
 - [RC-013A.1 Product Charter & Evidence Architecture](product/RC-013A.1/README.md) — owner-approved strategic direction, design candidate, no operational admission.
