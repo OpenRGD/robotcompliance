@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013A.1 Product Charter & Evidence Architecture](product/RC-013A.1/README.md) — owner-approved strategic direction, design candidate, no operational admission.
+
 - [RC-012A.5A Topical release v0.6.3](portal/RC-012A/TOPICAL-AUTHORITY.md#rc-012a5a--public-topical-release-v063) — contextual navigation and scoped ecosystem resources.
 
 - [RC-012A.4A GEO release v0.6.2](portal/RC-012A/GEO-DISCOVERY.md#rc-012a4a--public-geo-release-v062) — source-bound discovery index and crawler policy parity.
