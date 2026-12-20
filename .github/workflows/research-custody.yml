@@ -96,6 +96,15 @@ jobs:
           "$RUNNER_TEMP/rc-venv/bin/python" -m unittest discover -s product/RC-013B.1C -p 'test_schema.py' -v
       - name: Validate portable workspace and controlled import
         run: node product/RC-013B.1D/test_portable.cjs
+      - name: Exercise integrated offline workspace in Node
+        run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
+      - name: Preserve integrated Node receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013b1e-node-receipt
+          path: ${{ runner.temp }}/rc-b1e-node.json
+          retention-days: 30
+          if-no-files-found: error
       - name: Preserve offline navigator preview
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -354,6 +363,15 @@ jobs:
         run: |
           python3 portal/RC-012A/links_build.py --release --out "$RUNNER_TEMP/rc-links-release"
           "$RUNNER_TEMP/rc-browser-venv/bin/python" portal/RC-012A/accept_topical_links.py "$RUNNER_TEMP/rc-links-release" "$RUNNER_TEMP/rc-geo-release" --release --evidence "$RUNNER_TEMP/rc-links-release-evidence"
+      - name: Exercise integrated offline workspace in Chromium and public isolation
+        run: '"$RUNNER_TEMP/rc-browser-venv/bin/python" product/RC-013B.1E/browser_acceptance.py --out "$RUNNER_TEMP/rc-b1e-browser" --public-output "$RUNNER_TEMP/rc-links-release"'
+      - name: Preserve integrated Chromium receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013b1e-chromium-receipt
+          path: ${{ runner.temp }}/rc-b1e-browser/browser-receipt.json
+          retention-days: 30
+          if-no-files-found: error
       - name: Preserve topical linking candidate and validation evidence
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

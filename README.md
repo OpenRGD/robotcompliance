@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.1E Integrated Offline Model Acceptance](product/RC-013B.1E/README.md) — synthetic Node/Chromium journey and public-output isolation; no live IAM or robot admission.
+
 - [RC-013B.1D Portable Workspace & Controlled Import/Export](product/RC-013B.1D/README.md) — offline candidate, explicit confirmation and legacy custody; no operational admission.
 
 - [RC-013B.1C Offline Configuration Revisions & Integrity](product/RC-013B.1C/README.md) — candidate, append-only documentary revisions and typed SHA-256 commitments; no live robot authority.
