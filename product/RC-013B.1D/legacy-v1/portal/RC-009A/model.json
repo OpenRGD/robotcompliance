@@ -1,0 +1,414 @@
+{
+  "version": "rc-public-preparation-v1",
+  "fields": [
+    {
+      "key": "context",
+      "label": "Robot application",
+      "options": [
+        [
+          "other",
+          "Other / not sure"
+        ],
+        [
+          "F01",
+          "Industrial arm or cell"
+        ],
+        [
+          "F02",
+          "Mobile warehouse robot"
+        ],
+        [
+          "F03",
+          "Humanoid in a public setting"
+        ],
+        [
+          "F04",
+          "Humanoid in an industrial setting"
+        ],
+        [
+          "F05",
+          "Laboratory research"
+        ],
+        [
+          "F06",
+          "Existing robot being changed"
+        ]
+      ]
+    },
+    {
+      "key": "product",
+      "label": "Supply description (self-declared)",
+      "options": [
+        [
+          "unknown",
+          "Not sure"
+        ],
+        [
+          "machinery",
+          "Complete machine"
+        ],
+        [
+          "related_product",
+          "Related product"
+        ],
+        [
+          "partly_completed",
+          "Assembly to be completed"
+        ]
+      ]
+    },
+    {
+      "key": "exposure",
+      "label": "People in the intended environment",
+      "options": [
+        [
+          "unknown",
+          "Not sure"
+        ],
+        [
+          "controlled",
+          "Controlled access"
+        ],
+        [
+          "public",
+          "Public access"
+        ],
+        [
+          "mixed",
+          "Mixed access"
+        ]
+      ]
+    },
+    {
+      "key": "role",
+      "label": "Your involvement",
+      "options": [
+        [
+          "unknown",
+          "Not sure"
+        ],
+        [
+          "manufacturer",
+          "Manufacturer"
+        ],
+        [
+          "own_use_builder",
+          "Own-use builder"
+        ],
+        [
+          "integrator",
+          "Integrator"
+        ],
+        [
+          "importer",
+          "Importer"
+        ],
+        [
+          "distributor",
+          "Distributor"
+        ],
+        [
+          "authorised_representative",
+          "Authorised representative"
+        ],
+        [
+          "user",
+          "User / operator"
+        ],
+        [
+          "modifier",
+          "Making changes"
+        ]
+      ]
+    },
+    {
+      "key": "event",
+      "label": "Lifecycle event",
+      "options": [
+        [
+          "unknown",
+          "Not sure"
+        ],
+        [
+          "first_placing",
+          "First supply"
+        ],
+        [
+          "first_service",
+          "First use"
+        ],
+        [
+          "later_supply",
+          "Later supply"
+        ],
+        [
+          "post_market_change",
+          "Change to an existing robot"
+        ],
+        [
+          "research_only",
+          "Research activity"
+        ]
+      ]
+    },
+    {
+      "key": "mobility",
+      "label": "Movement",
+      "options": [
+        [
+          "unknown",
+          "Not sure"
+        ],
+        [
+          "fixed",
+          "Fixed"
+        ],
+        [
+          "mobile",
+          "Mobile"
+        ],
+        [
+          "dynamic_balance",
+          "Dynamic balance"
+        ]
+      ]
+    },
+    {
+      "key": "ai",
+      "label": "AI functions (self-declared)",
+      "options": [
+        [
+          "unknown",
+          "Not sure"
+        ],
+        [
+          "none_declared",
+          "None declared"
+        ],
+        [
+          "non_safety",
+          "Other functions"
+        ],
+        [
+          "safety",
+          "Safety-related use"
+        ],
+        [
+          "self_evolving_safety",
+          "Adaptive safety-related use"
+        ]
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Your robot",
+      "keys": [
+        "context",
+        "product",
+        "exposure"
+      ]
+    },
+    {
+      "title": "Your involvement",
+      "keys": [
+        "role",
+        "event"
+      ]
+    },
+    {
+      "title": "Technology",
+      "keys": [
+        "mobility",
+        "ai"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "scope",
+      "group": "Product and people",
+      "title": "Define the product and intended use",
+      "question": "Describe the supplied configuration, planned tasks, surroundings and foreseeable misuse.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "actor",
+      "group": "Product and people",
+      "title": "Identify the parties involved",
+      "question": "List the organisations and people responsible for design, supply, integration and use.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "integration",
+      "group": "Product and people",
+      "title": "Document integration and own use",
+      "question": "Gather assembly descriptions, system interfaces and responsibility records.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "mandate",
+      "group": "Product and people",
+      "title": "Document representation",
+      "question": "Gather any written mandate and its scope for specialist review.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "pcm",
+      "group": "Product and people",
+      "title": "Clarify the supply boundary",
+      "question": "Document what is supplied and what work is needed to complete the application.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "lab",
+      "group": "Product and people",
+      "title": "Describe the research context",
+      "question": "Record the research activity, experimental environment and any intended operational use.",
+      "links": [
+        "/research",
+        "/regulations"
+      ]
+    },
+    {
+      "id": "other",
+      "group": "Product and people",
+      "title": "Clarify the application",
+      "question": "Describe the actual application and bring open questions to a qualified reviewer.",
+      "links": [
+        "/research"
+      ]
+    },
+    {
+      "id": "event",
+      "group": "Lifecycle",
+      "title": "Record the lifecycle event",
+      "question": "Record relevant supply or service events and dates for review.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "annex",
+      "group": "Lifecycle",
+      "title": "Prepare regulatory questions",
+      "question": "Ask a qualified reviewer to identify applicable instruments, requirements and assessment procedures.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "current",
+      "group": "Lifecycle",
+      "title": "Check current primary sources",
+      "question": "Collect exact editions and official references, including amendments and dates.",
+      "links": [
+        "/regulations",
+        "/standards"
+      ]
+    },
+    {
+      "id": "role17",
+      "group": "Lifecycle",
+      "title": "Document supply and changes",
+      "question": "Gather supply, branding and modification records for review.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "change",
+      "group": "Lifecycle",
+      "title": "Describe changes",
+      "question": "Record original and changed configurations, dates, responsible parties and existing evidence.",
+      "links": [
+        "/regulations",
+        "/standards"
+      ]
+    },
+    {
+      "id": "chronology",
+      "group": "Lifecycle",
+      "title": "Clarify your declarations",
+      "question": "Check event descriptions, supply boundaries and dates with the reviewer.",
+      "links": [
+        "/regulations"
+      ]
+    },
+    {
+      "id": "risk",
+      "group": "Safety and technology",
+      "title": "Gather risk and safety documentation",
+      "question": "Collect existing hazard assessments, protective-function descriptions and validation records for review.",
+      "links": [
+        "/standards"
+      ]
+    },
+    {
+      "id": "ai",
+      "group": "Safety and technology",
+      "title": "Describe software and AI functions",
+      "question": "Document intended functions, dependencies, updates and any declared safety-related use.",
+      "links": [
+        "/regulations",
+        "/standards"
+      ]
+    },
+    {
+      "id": "mobility",
+      "group": "Safety and technology",
+      "title": "Document mobility and stability",
+      "question": "Describe movement, loads, surroundings and existing stability-related documentation.",
+      "links": [
+        "/standards"
+      ]
+    },
+    {
+      "id": "public",
+      "group": "Safety and technology",
+      "title": "Describe human exposure",
+      "question": "Record intended users, bystanders, interaction contexts and existing safety documentation.",
+      "links": [
+        "/standards",
+        "/humanoids"
+      ]
+    },
+    {
+      "id": "integrity",
+      "group": "Safety and technology",
+      "title": "Gather configuration and change records",
+      "question": "Collect software versions, interfaces and evidence about changes.",
+      "links": [
+        "/standards",
+        "/regulations"
+      ]
+    },
+    {
+      "id": "docs",
+      "group": "Documentation",
+      "title": "Organise available documents",
+      "question": "List available technical records, instructions, declarations and open evidence requests for review.",
+      "links": [
+        "/regulations",
+        "/standards"
+      ]
+    }
+  ],
+  "links": {
+    "/regulations": "Regulatory catalogue",
+    "/standards": "Standards explorer",
+    "/research": "Research programme",
+    "/humanoids": "Humanoid research"
+  },
+  "notice": "Preparation checklist · self-declared information. A qualified review must determine applicable requirements, conformity and permission to operate."
+}

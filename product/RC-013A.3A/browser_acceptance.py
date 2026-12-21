@@ -54,12 +54,14 @@ def main():
         result = ev.value
         return Path(result.path()).read_bytes()
     def export(p):
-        return download(p, p.locator("#export"))
+        raw=download(p, p.locator("#export"))
+        expect(p.locator("#app")).not_to_have_attribute("aria-busy","true",timeout=30000)
+        return raw
     def import_file(p, data, name="test.json"):
         navigate(p, "documents")
         p.locator("#import-file").set_input_files({"name": name, "mimeType": "application/json", "buffer": data})
         p.locator("#import-form button[type=submit]").click()
-        expect(p.locator("#app")).not_to_have_attribute("aria-busy", "true")
+        expect(p.locator("#app")).not_to_have_attribute("aria-busy", "true", timeout=30000)
     def confirm_import(p, message):
         p.locator("#confirm-import").click()
         expect(p.locator("#status")).to_contain_text(message)
@@ -160,7 +162,7 @@ def main():
               len(native_data["configuration"]["revisions"]) == 3 and len(native_data["configuration"]["selections"]) == 1 and
               any(r["id"] == native_id and r["name_history"] == ["Physical unit A"] for r in native_data["identity"]["instances"]))
         # Use the original public Navigator/dossier format, including literal hostile-looking text.
-        model = json.loads((ROOT / "portal/RC-009A/model.json").read_text(encoding="utf-8"))
+        model = json.loads((ROOT / "product/RC-013B.1D/legacy-v1/portal/RC-009A/model.json").read_text(encoding="utf-8"))
         answers = {f["key"]: f["options"][0][0] for f in model["fields"]}
         nav = {"version":"rc-public-preparation-v1","meaning":"SELF_REPORTED_PREPARATION_ONLY","answers":answers,"marked_task_ids":["scope"]}
         old = {"version":"rc-evidence-dossier-v1","meaning":"SELF_REPORTED_DOCUMENTARY_PREPARATION_ONLY","workspace":nav,
@@ -337,7 +339,7 @@ def main():
         p.locator("#technical-index-revision").select_option(a)
         idx=json.loads(download(p,p.locator("#technical-export-index")))
         check("A.6 index scopes exact revision and metadata",
-              idx["meaning"]=="DOCUMENTARY_INDEX_ONLY_NOT_CONFORMITY" and idx["revision_id"]==a and
+              idx["version"]=="rc-technical-index-v2" and idx["revision_status"]["position"]=="head_of_stream" and idx["meaning"]=="DOCUMENTARY_INDEX_ONLY_NOT_CONFORMITY" and idx["revision_id"]==a and
               len(idx["documents"])==1 and idx["documents"][0]["id"]==doc_id and idx["category_counts"]["test_validation"]==1 and
               idx["category_counts"]["drawings_schematics"]==0 and len(idx["index_digest"])==71)
         docs_before=json.loads(export(p))
@@ -364,6 +366,21 @@ def main():
               len(final_docs["documentation"]["documents"])==3 and final_docs["documentation"]["documents"][-1]["previous_id"]==doc_id and
               final_docs["documentation"]["documents"][0]["targets"]==docs_before["documentation"]["documents"][0]["targets"] and
               not any(t["id"]==old_evidence for t in final_docs["documentation"]["documents"][-1]["targets"]))
+        # A.7.1: index state is derived from the exact observation stream.
+        old_revision=native_data["configuration"]["revisions"][0]["id"]
+        p.locator("#technical-index-revision").select_option(old_revision)
+        expect(p.locator("#technical-revision-status")).to_contain_text("Historical configuration")
+        dialog_policy[p]=False
+        p.locator("#technical-export-index").click()
+        expect(p.locator("#status")).to_contain_text("Index export cancelled")
+        dialog_policy[p]=True
+        historical=json.loads(download(p,p.locator("#technical-export-index")))
+        expect(p.locator("#app")).not_to_have_attribute("aria-busy","true")
+        check("A.7.1 historical index requires confirmation and exports supersession",
+              historical["revision_status"]["position"]=="superseded" and historical["revision_status"]["superseded_by_revision_id"]==a and
+              historical["revision_status"]["head_revision_id"]==a and historical["revision_status"]["selected"] is False)
+        p.locator("#technical-index-revision").select_option(a)
+        expect(p.locator("#technical-revision-status")).to_contain_text("Head of its documentary stream.")
         p.screenshot(path=str(args.out/"technical-file.png"),full_page=True)
         saved = export(p)
         p.locator("#technical-index-revision").select_option(a)
@@ -374,7 +391,18 @@ def main():
         (args.out/"technical-index-synthetic.json").write_bytes(index_bytes)
         check("A.7 custody captures exact browser workspace and matching derived index")
         save(p);expect(p.locator("#save-state")).to_have_text("Saved locally")
+        navigate(p,"project")
+        actual_persistent=p.evaluate("navigator.storage.persisted()")
+        expect(p.locator("#persistence-info")).to_contain_text("Persistent storage granted" if actual_persistent else "Best-effort storage")
+        expect(p.locator("#persistence-info")).to_contain_text("Origin: "+ORIGIN.rstrip("/"))
+        expect(p.locator("#backup-info")).to_contain_text("Export requested for this version")
+        expect(p.locator("#capacity-table tbody tr")).to_have_count(8)
+        check("A.7.1 native StorageManager status and registry capacity visible")
         p.reload(wait_until="load");ready(p)
+        expect(p.locator("#backup-info")).to_contain_text("Export requested for this version")
+        navigate(p,"project")
+        expect(p.locator("#backup-detail")).to_contain_text(json.loads(saved)["snapshot_digest"])
+        check("A.7.1 backup request receipt survives local reload")
         check("real IndexedDB reload preserves exact portable export",export(p)==saved)
         # Fresh same-scope restore, preserving bytes.
         fresh_project(p,"local-org","local-project")
@@ -406,10 +434,13 @@ def main():
         # Preview must not survive a local change.
         import_file(p,saved);expect(p.locator("#import-preview")).to_contain_text("Already present")
         add_model(p,"After preview")
+        expect(p.locator("#backup-info")).to_contain_text("Backup recommended")
         navigate(p,"documents")
         expect(p.locator("#import-preview")).to_be_hidden()
         check("local mutation invalidates pending import preview")
         save(p)
+        expect(p.locator("#backup-info")).to_contain_text("Backup recommended")
+        check("A.7.1 saved newer version warns until matching full backup request")
         # Two tabs start from same committed record, then conflict in real IDB readwrite transaction.
         q = newpage(ctx)
         add_model(p,"Concurrent winner");save(p)
@@ -523,6 +554,44 @@ def main():
         expect(corrupt.locator("#save")).to_be_disabled();expect(corrupt.locator("#error")).to_contain_text("invalid")
         check("corrupt local slot blocks overwrite")
         corrupt_ctx.close()
+        # Deterministic API branch tests; actual IndexedDB saves remain real.
+        for mode,expected in [("grant","Persistent storage granted"),("deny","Best-effort storage"),("error","could not be determined"),("unavailable","API unavailable")]:
+            storage_ctx=browser.new_context(service_workers="block",accept_downloads=True)
+            storage_ctx.route("**/*",route)
+            storage_ctx.add_init_script("""(() => {
+              const mode=MODE;let granted=false;
+              globalThis.fixturePersistCalls=0;
+              const fake=mode==="unavailable"?{}:{
+                persisted:async()=>granted,
+                persist:async()=>{globalThis.fixturePersistCalls++;if(mode==="error")throw Error("fixture rejection");granted=mode==="grant";return granted}
+              };
+              Object.defineProperty(navigator,"storage",{configurable:true,value:fake});
+            })()""".replace("MODE",json.dumps(mode)))
+            sp=newpage(storage_ctx);add_model(sp,"Storage fixture");save(sp)
+            navigate(sp,"project")
+            expect(sp.locator("#persistence-info")).to_contain_text(expected)
+            assert sp.evaluate("fixturePersistCalls")== (0 if mode=="unavailable" else 1)
+            expect(sp.locator("#save-state")).to_have_text("Saved locally")
+            storage_ctx.close()
+        check("A.7.1 storage grant denial failure and unsupported API do not invalidate real saves")
+        # Populate a bounded history near its limit; render the capacity warning.
+        capacity_ctx=browser.new_context(service_workers="block",accept_downloads=True)
+        capacity_ctx.route("**/*",route)
+        cp=newpage(capacity_ctx)
+        large_raw=cp.evaluate("""async raw=>{
+          const T=RCTechnicalWorkspace.create(RCPublicModel),R=RCRiskWorkspace.create(RCPublicModel),A=RCRequirementsWorkspace.create(RCPublicModel);
+          const s=JSON.parse(raw),risk=R.emptyRisk(),revision_id=s.configuration.revisions[0].id;
+          for(let i=0;i<810;i++)risk.hazards.push({id:"capacity-h-"+i,previous_id:i?"capacity-h-"+(i-1):null,revision_id,title:"Capacity fixture",category:"unknown",scenario:"Synthetic",persons:null,harm:"Unknown",legacy_ref:null,notes:null});
+          const full=await T.assemble(s.scope,s.identity,s.configuration,[],A.emptyLedger(),risk);
+          return T.exportWorkspace(full,s.scope);
+        }""",saved.decode("utf-8"))
+        import_file(cp,large_raw.encode("utf-8"));expect(cp.locator("#import-preview")).to_contain_text("Ready to import",timeout=30000)
+        cp.locator("#confirm-import").click();expect(cp.locator("#status")).to_contain_text("Import completed",timeout=30000)
+        navigate(cp,"project");expect(cp.locator("#capacity-warning")).to_contain_text("Hazards")
+        row=cp.locator("#capacity-table tbody tr").filter(has_text="Hazards")
+        expect(row).to_contain_text("1 / 400");expect(row).to_contain_text("810 / 1000")
+        check("A.7.1 capacity warning shows heads separately from retained history")
+        capacity_ctx.close()
         mobile = browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,device_scale_factor=1,service_workers="block",accept_downloads=True)
         mobile.route("**/*",route)
         mp = newpage(mobile)

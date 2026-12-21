@@ -4,14 +4,15 @@ import argparse
 import base64
 import hashlib
 import json
+import runpy
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SCRIPTS = (
-    "research/navigator/RC-006A/review-topics.js",
-    "portal/RC-009A/public-logic.js",
-    "portal/RC-009B/dossier.js",
+    "product/RC-013B.1D/legacy-v1/research/navigator/RC-006A/review-topics.js",
+    "product/RC-013B.1D/legacy-v1/portal/RC-009A/public-logic.js",
+    "product/RC-013B.1D/legacy-v1/portal/RC-009B/dossier.js",
     "product/RC-013B.1B/identity.js",
     "product/RC-013B.1C/configuration.js",
     "product/RC-013B.1D/portable.js",
@@ -30,7 +31,8 @@ def build(out):
     out = out.resolve()
     if out == ROOT or ROOT in out.parents or out.name == "rc-public":
         raise ValueError("offline output must be a fresh directory outside the repository")
-    model = json.loads((ROOT / "portal/RC-009A/model.json").read_text(encoding="utf-8"))
+    runpy.run_path(str(ROOT / "product/RC-013A.7.1/verify_legacy.py"))["verify"]()
+    model = json.loads((ROOT / "product/RC-013B.1D/legacy-v1/portal/RC-009A/model.json").read_text(encoding="utf-8"))
     model_js = json.dumps(model, ensure_ascii=True, separators=(",", ":")).replace("<", "\\u003c")
     script = "\n".join((ROOT / p).read_text(encoding="utf-8") for p in SCRIPTS)
     script += "\nglobalThis.RCPublicModel=" + model_js + ";\n" + (HERE / "workspace.js").read_text(encoding="utf-8")

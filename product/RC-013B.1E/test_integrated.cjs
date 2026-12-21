@@ -2,7 +2,7 @@
 const {createHash}=require("node:crypto"),fs=require("node:fs");
 const integrated=require("./integrated.js");
 const I=require("../RC-013B.1B/identity.js"),C=require("../RC-013B.1C/configuration.js"),P=require("../RC-013B.1D/portable.js");
-const N=require("../../portal/RC-009A/public-logic.js"),D=require("../../portal/RC-009B/dossier.js"),model=require("../../portal/RC-009A/model.json");
+const N=require("../RC-013B.1D/legacy-v1/portal/RC-009A/public-logic.js"),D=require("../RC-013B.1D/legacy-v1/portal/RC-009B/dossier.js"),model=require("../RC-013B.1D/legacy-v1/portal/RC-009A/model.json");
 (async()=>{
  const receipt=await integrated(I,C,P,N,D,model,async value=>"sha256:"+createHash("sha256").update(value,"utf8").digest("hex"));
  for(const check of receipt.checks)console.log("PASS",check);

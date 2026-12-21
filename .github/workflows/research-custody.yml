@@ -102,6 +102,10 @@ jobs:
         run: node product/RC-013A.5/test_risk.cjs
       - name: Validate technical documentation manager
         run: node product/RC-013A.6/test_documentation.cjs
+      - name: Validate frozen legacy compatibility and local custody contracts
+        run: |
+          python3 product/RC-013A.7.1/verify_legacy.py
+          node product/RC-013A.7.1/test_custody.cjs
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt

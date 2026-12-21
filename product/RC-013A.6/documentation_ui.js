@@ -50,8 +50,11 @@ globalThis.RCTechnicalUI=function documentationUI(api){
  }
  function renderIndex(){
   const revision_id=$("technical-index-revision").value,docs=current().filter(d=>d.revision_id===revision_id);
-  $("technical-index-summary").textContent=revision_id?docs.length+" current document versions · "+docs.filter(d=>d.needs_target_review).length+" with historical targets":"Select a configuration revision to view its index.";
-  show("technical-index-list",table(["Category","Current document versions"],P.CATEGORIES.map(c=>[categories[c],docs.filter(d=>d.category===c).length]),"No categories."));
+  $("technical-index-summary").textContent=revision_id?docs.length+" latest document versions for this revision · "+docs.filter(d=>d.needs_target_review).length+" with historical targets":"Select a configuration revision to view its index.";
+  const status=revision_id?P.revisionStatus(state(),revision_id):null;
+  $("technical-revision-status").textContent=status?(status.position==="superseded"?"Historical configuration: superseded within its documentary stream. Head: "+status.head_revision_id:"Head of its documentary stream.")+(status.selected?" Selected documentary revision.":" Not the selected documentary revision.")+" No physical-state or conformity claim.":"";
+  $("technical-revision-status").className=status?.position==="superseded"?"warning":"muted";
+  show("technical-index-list",table(["Category","Latest versions for this revision"],P.CATEGORIES.map(c=>[categories[c],docs.filter(d=>d.category===c).length]),"No categories."));
   show("technical-document-list",table(["Document","Category","Reference / edition","Reported collection","Review","Linked records"],docs.map(d=>[label(d),categories[d.category],d.reference+" / "+(d.document_revision||"Unknown"),labelState(d.collection_state),labelState(d.review_state),d.target_status.length?d.target_status.map(t=>targetLabel(t)+(t.historical?" (Historical / review)":"")).join(" · "):"No links"]),"No documents for this configuration revision."));
  }
  function render(){
@@ -80,6 +83,8 @@ globalThis.RCTechnicalUI=function documentationUI(api){
   $("technical-export-index").addEventListener("click",()=>run(async()=>{
    const s=state(),revision_id=$("technical-index-revision").value;
    if(!revision_id)throw Error("CONFIGURATION_REFERENCE_INVALID");
+   const status=P.revisionStatus(s,revision_id);
+   if(status.position==="superseded"&&!window.confirm("Export the index of a superseded documentary configuration? The index will explicitly identify the historical revision.")){notice("Index export cancelled.");return}
    const raw=await P.exportIndex(s,s.scope,revision_id);
    download("robotcompliance-technical-index.json",raw);notice("Technical index exported. Metadata only, not a conformity assessment.");
   }));
