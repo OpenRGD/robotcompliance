@@ -32,17 +32,24 @@ async function restoreVectors(){
  const {scope,raws}=await restoreVectors();
  if(process.argv.includes("--drift-child")){console.log("RC-013A.7.1 DRIFT_CHILD PASS");return}
  await check("public model and normalizer changes isolated from historical workspace",async()=>{
-  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),"rc-legacy-drift-"));
+  const temp=fs.mkdtempSync(path.join(os.tmpdir(),"rc-legacy-drift-")),tmp=path.join(temp,"checkout");
   try{
-   for(const rel of ["product/RC-013B.1B","product/RC-013B.1C","product/RC-013B.1D","product/RC-013A.4","product/RC-013A.5","product/RC-013A.6","product/RC-013A.7.1","portal/RC-009A","portal/RC-009B","research/navigator/RC-006A"]){
+   for(const rel of ["product/RC-013B.1B","product/RC-013B.1C","product/RC-013B.1D","product/RC-013A.4","product/RC-013A.5","product/RC-013A.6","product/RC-013A.7.1","product/RC-013A.3A","portal/RC-009A","portal/RC-009B","research/navigator/RC-006A"]){
     fs.mkdirSync(path.dirname(path.join(tmp,rel)),{recursive:true});fs.cpSync(path.join(ROOT,rel),path.join(tmp,rel),{recursive:true});
    }
+   const builder=path.join(tmp,"product/RC-013A.3A/build.py");
+   const build=name=>spawnSync("python3",[builder,"--out",path.join(temp,name)],{encoding:"utf8",timeout:60000});
+   const before=build("before");assert.equal(before.status,0,before.stdout+"\n"+before.stderr);
    const modelPath=path.join(tmp,"portal/RC-009A/model.json"),changed=JSON.parse(fs.readFileSync(modelPath,"utf8"));
    changed.tasks[0].title+=" changed public copy";fs.writeFileSync(modelPath,JSON.stringify(changed));
    for(const rel of ["portal/RC-009A/public-logic.js","portal/RC-009B/dossier.js","research/navigator/RC-006A/review-topics.js"])fs.writeFileSync(path.join(tmp,rel),"throw new Error('Public copy is not part of the frozen contract');\n");
    const child=spawnSync(process.execPath,[path.join(tmp,"product/RC-013A.7.1/test_custody.cjs"),"--drift-child"],{encoding:"utf8",timeout:60000});
    assert.equal(child.status,0,child.stdout+"\n"+child.stderr);assert(child.stdout.includes("DRIFT_CHILD PASS"));
-  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
+   const after=build("after");assert.equal(after.status,0,after.stdout+"\n"+after.stderr);
+   assert(fs.readFileSync(path.join(temp,"before","robotcompliance-workspace.html")).equals(fs.readFileSync(path.join(temp,"after","robotcompliance-workspace.html"))));
+   fs.appendFileSync(path.join(tmp,"product/RC-013B.1D/legacy-v1/portal/RC-009A/model.json")," ");
+   const invalid=build("tampered");assert.notEqual(invalid.status,0);assert(!fs.existsSync(path.join(temp,"tampered","robotcompliance-workspace.html")));
+  }finally{fs.rmSync(temp,{recursive:true,force:true})}
  });
  const start=await T.validate(P.codec.parse(raws[3]),scope),ids=start.identity;
  let cfg=start.configuration;
@@ -66,6 +73,11 @@ async function restoreVectors(){
   const value=await T.assemble(scope,simIds,x,[],A.emptyLedger(),R.emptyRisk());
   assert.equal(T.revisionStatus(value,"physical-first").position,"head_of_stream");
   assert.equal(T.revisionStatus(value,"sim-first").position,"head_of_stream");
+  const fixtureIds=require("../RC-013B.1B/fixture.json"),fixtureCfg=require("../RC-013B.1C/fixture.json");
+  const fixture=await T.assemble(fixtureIds.scope,fixtureIds,fixtureCfg,[],A.emptyLedger(),R.emptyRisk());
+  assert.equal(T.revisionStatus(fixture,"rev-001").superseded_by_revision_id,"rev-002");
+  assert.equal(T.revisionStatus(fixture,"rev-003").position,"head_of_stream");
+  assert.equal(T.revisionStatus(fixture,"rev-003").observation_class,"reported_observation");
  });
  const hazard=(id,revision_id,previous_id=null)=>({id,previous_id,revision_id,title:"Fixture hazard",category:"unknown",scenario:"Fixture scenario",persons:null,harm:"Unknown potential harm",legacy_ref:null,notes:null});
  const risk=R.emptyRisk();
