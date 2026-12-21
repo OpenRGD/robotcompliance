@@ -382,6 +382,10 @@ jobs:
         run: python3 product/RC-013A.3A/build.py --out "$RUNNER_TEMP/rc-a3a-demo"
       - name: Exercise offline workspace UI, storage and public isolation
         run: '"$RUNNER_TEMP/rc-browser-venv/bin/python" product/RC-013A.3A/browser_acceptance.py --demo "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html" --out "$RUNNER_TEMP/rc-a3a-evidence" --public-output "$RUNNER_TEMP/rc-links-release"'
+      - name: Cross-check actual Chromium export in Node
+        run: node product/RC-013A.7/cross_runtime.cjs "$RUNNER_TEMP/rc-a3a-evidence"
+      - name: Verify reproducible offline candidate and artifact custody
+        run: python3 product/RC-013A.7/artifact_acceptance.py --demo-dir "$RUNNER_TEMP/rc-a3a-demo" --evidence "$RUNNER_TEMP/rc-a3a-evidence"
       - name: Preserve offline workspace and Chromium evidence
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
