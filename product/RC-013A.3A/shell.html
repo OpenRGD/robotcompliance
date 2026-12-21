@@ -23,6 +23,8 @@
   <button type="button" data-tab="models"><span aria-hidden="true">◇</span> Robot models</button>
   <button type="button" data-tab="robots"><span aria-hidden="true">▣</span> Robots & sources</button>
   <button type="button" data-tab="configurations"><span aria-hidden="true">≡</span> Configurations</button>
+  <button type="button" data-tab="requirements"><span aria-hidden="true">✓</span> Requirements</button>
+  <button type="button" data-tab="evidence"><span aria-hidden="true">◇</span> Evidence & links</button>
   <button type="button" data-tab="documents"><span aria-hidden="true">▤</span> Documents & import</button>
   <button type="button" data-tab="project"><span aria-hidden="true">⚙</span> Project settings</button>
  </nav>
@@ -63,6 +65,35 @@
    <button type="submit">Append revision</button>
   </form></article>
   <article class="card"><h2>Compare revisions</h2><form id="compare-form" class="form-grid"><label>Robot<select name="robot" id="compare-robot" required></select></label><div></div><label>First revision<select name="left" id="compare-left" required></select></label><label>Second revision<select name="right" id="compare-right" required></select></label><div class="wide"><button type="submit">Compare revisions</button></div></form><div id="comparison" aria-live="polite"></div></article>
+ </section>
+ <section id="panel-requirements" data-panel hidden aria-labelledby="heading-requirements">
+  <div class="pagehead"><div><p class="eyebrow">REQUIREMENTS REGISTER</p><h1 id="heading-requirements" tabindex="-1">Requirements</h1><p>Document candidate requirements for a specific configuration revision.</p></div></div>
+  <article class="card"><h2>Documentary overview</h2><p id="manager-summary"></p><p class="muted">Navigator topics are review prompts, not confirmed legal requirements. Associations do not establish conformity.</p></article>
+  <article class="card"><h2>Current requirement versions</h2><div class="table-wrap" id="requirement-list"></div><div id="requirement-history" class="details-box"></div></article>
+  <article class="card"><h2>Add or revise a requirement</h2><p class="muted">Select a previous version to append a correction within the same revision and source basis. Historical links are not transferred automatically.</p>
+   <form id="requirement-form"><div class="form-grid"><label>Previous version<select name="previous_id" id="req-previous"></select></label><label>Configuration revision<select name="revision_id" id="req-revision" required></select></label><label>Source basis<select name="basis"><option value="navigator_topic">Navigator review topic</option><option value="user_reference">User-supplied reference</option></select></label><label>Applicability review<select name="applicability"><option value="unassessed">Unassessed</option><option value="candidate_for_review">Candidate for review</option><option value="needs_scope_review">Needs scope review</option></select></label></div>
+    <div id="req-topic-fields"><label>Navigator topic<select name="topic_id" id="req-topic" required></select></label></div>
+    <div id="req-manual-fields" class="form-grid" hidden><label>Requirement title<input name="title" maxlength="160"></label><label>Source reference<input name="reference" maxlength="240" placeholder="Regulation, standard or internal specification"></label><label>Edition / version (optional)<input name="edition" maxlength="120"></label><label>Clause / locator (optional)<input name="locator" maxlength="120"></label></div>
+    <label>Review note (optional)<input name="notes" maxlength="600"></label><button type="submit">Save requirement version</button>
+   </form>
+  </article>
+ </section>
+ <section id="panel-evidence" data-panel hidden aria-labelledby="heading-evidence">
+  <div class="pagehead"><div><p class="eyebrow">DOCUMENTARY EVIDENCE</p><h1 id="heading-evidence" tabindex="-1">Evidence & links</h1><p>Record references, collection status and proposed links to requirements.</p></div></div>
+  <article class="card"><h2>Current evidence versions</h2><p class="muted">Metadata only. No documents are uploaded or verified. Collection and review remain separate.</p><div class="table-wrap" id="evidence-list"></div><div id="evidence-history" class="details-box"></div></article>
+  <article class="card"><h2>Add or revise evidence</h2><form id="evidence-form"><div class="form-grid">
+   <label>Previous version<select name="previous_id" id="ev-previous"></select></label><label>Configuration revision<select name="revision_id" id="ev-revision" required></select></label>
+   <label>Evidence kind<select name="kind"><option value="document_reference">Document reference</option><option value="reported_test">Reported test</option><option value="manual_note">Manual note</option><option value="legacy_record">Archived dossier record</option></select></label>
+   <label>Collection status<select name="collection_state"><option value="to_collect">To collect</option><option value="reported_collected">Reported collected</option><option value="unknown">Unknown</option><option value="unavailable">Unavailable</option></select></label>
+   <label>Review status<select name="review_state"><option value="unreviewed">Unreviewed</option><option value="needs_review">Needs review</option></select></label><label>Title<input name="title" required maxlength="160"></label>
+   <label class="wide">Reference<input name="reference" required maxlength="240"></label><label class="wide">Reported SHA-256 (optional)<input name="reported_digest" maxlength="71" placeholder="sha256:…"></label></div>
+   <div id="ev-legacy-fields" hidden><label>Archived technical / evidence record<select name="legacy_ref" id="ev-legacy-ref"></select></label><p class="muted">Original context and status remain in the archived file. This is a declared documentary reference only.</p></div>
+   <label>Review note (optional)<input name="notes" maxlength="600"></label><button type="submit">Save evidence version</button>
+  </form></article>
+  <article class="card"><h2>Requirement–evidence associations</h2><p class="muted">Proposed links must reference the same exact configuration revision. Corrected records leave earlier links historical; re-link explicitly if appropriate.</p><div class="table-wrap" id="association-list"></div><div id="association-history" class="details-box"></div>
+   <div class="grid-two"><div><h3>Propose a link</h3><form id="association-form"><label>Requirement<select name="requirement_id" id="association-requirement" required></select></label><label>Evidence for this revision<select name="evidence_id" id="association-evidence" required></select></label><label>Reason<input name="reason" required maxlength="600"></label><button type="submit">Propose association</button></form></div>
+   <div><h3>Withdraw a link</h3><form id="withdraw-form"><label>Proposed association<select name="target" id="withdraw-association" required></select></label><label>Reason<input name="reason" required maxlength="600"></label><button type="submit" class="secondary">Withdraw association</button></form></div></div>
+  </article>
  </section>
  <section id="panel-documents" data-panel hidden aria-labelledby="heading-documents">
   <div class="pagehead"><div><p class="eyebrow">PORTABLE DOCUMENTATION</p><h1 id="heading-documents" tabindex="-1">Documents & import</h1><p>Restore a compatible workspace or archive original Navigator and dossier files.</p></div></div>

@@ -19,6 +19,7 @@
  const reqFields=["id","previous_id","revision_id","basis","topic_id","title","reference","edition","locator","applicability","notes"];
  const evidenceFields=["id","previous_id","revision_id","title","reference","kind","collection_state","review_state","reported_digest","legacy_ref","notes"];
  const assocFields=["id","previous_id","requirement_id","evidence_id","state","reason"];
+ model=copy(model);
  const topicMap=new Map(model.tasks.map(t=>[t.id,t]));
  function emptyLedger(){return {version:LEDGER,meaning:"DOCUMENTARY_CANDIDATES_ONLY",requirements:[],evidence:[],associations:[]}}
  function coreOf(state){
