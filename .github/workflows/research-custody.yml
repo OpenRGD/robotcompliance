@@ -98,6 +98,8 @@ jobs:
         run: node product/RC-013B.1D/test_portable.cjs
       - name: Validate requirements and evidence manager
         run: node product/RC-013A.4/test_manager.cjs
+      - name: Validate risk assessment workspace
+        run: node product/RC-013A.5/test_risk.cjs
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
