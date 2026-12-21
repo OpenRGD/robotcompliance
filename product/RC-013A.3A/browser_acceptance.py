@@ -19,7 +19,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=False)
     html = args.demo.read_bytes()
     checks, errors, unexpected, requests = [], [], [], []
-    dialog_policy, dialog_messages = {}, []
+    dialog_policy, dialog_messages, download_names = {}, [], []
     tabs = ('overview','models','robots','configurations','requirements','evidence','risk','technical','documents','project')
     def check(name, condition=True):
         assert condition, name
@@ -29,11 +29,23 @@ def main():
         p.locator('[data-tab="' + tab + '"]').click()
         expect(p.locator("#panel-" + tab)).to_be_visible()
         expect(p.locator("#heading-" + tab)).to_be_focused()
+    def subnav(p, group, key):
+        panel=p.locator("#panel-"+group)
+        panel.locator('[data-subtab="'+key+'"]').click()
+        expect(panel.locator("[data-subpanel]:visible")).to_have_count(1)
+        expect(panel.locator('[data-subpanel="'+key+'"]')).to_be_visible()
+        expect(panel.locator('[data-subtab="'+key+'"]')).to_have_attribute("aria-pressed","true")
+    def ensure_form(p, form):
+        mapping={"hazard-form":("risk","hazards"),"assessment-form":("risk","estimates"),"mitigation-form":("risk","measures"),"risk-link-form":("risk","links"),"risk-withdraw-form":("risk","links"),"technical-document-form":("technical","editor")}
+        if form in mapping and not p.locator("#"+form).is_visible():subnav(p,*mapping[form])
     def fill(p, form, field, value):
+        ensure_form(p,form)
         p.locator("#" + form + " [name='" + field + "']").fill(value)
     def choose(p, form, field, value):
+        ensure_form(p,form)
         p.locator("#" + form + " [name='" + field + "']").select_option(value)
     def submitted(p, form, message):
+        ensure_form(p,form)
         p.locator("#" + form + " button[type=submit]").click()
         expect(p.locator("#status")).to_contain_text(message)
         expect(p.locator("#app")).not_to_have_attribute("aria-busy", "true")
@@ -52,6 +64,7 @@ def main():
         with p.expect_download() as ev:
             locator.click()
         result = ev.value
+        download_names.append(result.suggested_filename)
         return Path(result.path()).read_bytes()
     def export(p):
         raw=download(p, p.locator("#export"))
@@ -102,8 +115,13 @@ def main():
             return p
         p = newpage(ctx)
         check("secure Web Crypto and empty project", p.evaluate("isSecureContext && !!crypto.subtle"))
-        expect(p.locator("#metrics .metric strong")).to_have_text(["0", "0", "0", "0"])
+        expect(p.locator("#metrics .metric strong")).to_have_text(["0"]*8)
+        expect(p.locator("#coordination-info")).to_contain_text("single editing tab")
         expect(p.locator("#save")).to_be_enabled()
+        expect(p.locator(".guide button")).to_have_count(10)
+        expect(p.locator("#next-action")).to_contain_text("Register a model")
+        p.locator("#next-action button").click();expect(p.locator("#heading-models")).to_be_focused()
+        check("A.7.2 empty dashboard and ten-area operator guide")
         add_model(p, "Research arm")
         model_id = p.locator("#rename-model-target option").nth(1).get_attribute("value")
         add_model(p, "Vendor model", "ROS 2")
@@ -254,6 +272,10 @@ def main():
         p.locator("#hazard-legacy").select_option(index=1)
         fill(p,"hazard-form","scenario","Synthetic reported task")
         fill(p,"hazard-form","harm","Illustrative possible harm")
+        subnav(p,"risk","estimates");subnav(p,"risk","hazards")
+        expect(p.locator("#hazard-form [name=harm]")).to_have_value("Illustrative possible harm")
+        expect(p.locator("#draft-info")).to_contain_text("Unsubmitted form entries")
+        check("A.7.2 risk subnavigation preserves unfinished form entries")
         choose(p,"hazard-form","category","mechanical")
         submitted(p,"hazard-form","Hazard version saved")
         hazard_id=p.locator("#hazard-previous option").nth(1).get_attribute("value")
@@ -295,8 +317,8 @@ def main():
         expect(p.locator("#mitigation-previous")).to_have_value(measure_id)
         choose(p,"mitigation-form","implementation_state","reported_implemented")
         submitted(p,"mitigation-form","Mitigation version saved")
-        expect(p.locator("#assessment-list")).to_contain_text("Historical / reassess")
-        expect(p.locator("#risk-link-list")).to_contain_text("Historical")
+        subnav(p,"risk","estimates");expect(p.locator("#assessment-list")).to_contain_text("Historical / reassess")
+        subnav(p,"risk","links");expect(p.locator("#risk-link-list")).to_contain_text("Historical")
         check("A.5 measure correction leaves old estimate and links historical")
         p.locator("#risk-withdraw-target").select_option(index=1)
         fill(p,"risk-withdraw-form","reason","Prior measure superseded")
@@ -307,6 +329,10 @@ def main():
         submitted(p,"risk-link-form","Mitigation evidence link proposed")
         check("A.5 historical withdrawal and explicit re-link")
         p.screenshot(path=str(args.out/"risk.png"),full_page=True)
+        for area in ("hazards","estimates","measures","links"):
+            subnav(p,"risk",area)
+            assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        check("A.7.2 all risk subpanels use compact single-panel navigation")
         risk_data=json.loads(export(p))
         check("A.5 v4 preserves both ledgers and exact risk history",
               risk_data["ledger"]==combined["ledger"] and len(risk_data["risk"]["hazards"])==2 and
@@ -327,6 +353,7 @@ def main():
         expect(p.locator("#technical-targets input:checked")).to_have_count(5)
         submitted(p,"technical-document-form","Document version saved")
         doc_id=p.locator("#technical-previous option").nth(1).get_attribute("value")
+        expect(p.locator("#panel-technical [data-subpanel=index]")).to_be_visible()
         expect(p.locator("#technical-document-list")).to_contain_text("Candidate technical report")
         check("A.6 document references exactly five current record types")
         choose(p,"technical-document-form","revision_id",b)
@@ -376,6 +403,7 @@ def main():
         dialog_policy[p]=True
         historical=json.loads(download(p,p.locator("#technical-export-index")))
         expect(p.locator("#app")).not_to_have_attribute("aria-busy","true")
+        assert download_names[-1].startswith("robotcompliance-technical-index-local-org-local-project-")
         check("A.7.1 historical index requires confirmation and exports supersession",
               historical["revision_status"]["position"]=="superseded" and historical["revision_status"]["superseded_by_revision_id"]==a and
               historical["revision_status"]["head_revision_id"]==a and historical["revision_status"]["selected"] is False)
@@ -383,6 +411,8 @@ def main():
         expect(p.locator("#technical-revision-status")).to_contain_text("Head of its documentary stream.")
         p.screenshot(path=str(args.out/"technical-file.png"),full_page=True)
         saved = export(p)
+        assert download_names[-1].startswith("robotcompliance-workspace-local-org-local-project-")
+        check("A.7.2 exports use scope and version-qualified filenames")
         p.locator("#technical-index-revision").select_option(a)
         index_bytes = download(p,p.locator("#technical-export-index"))
         expect(p.locator("#app")).not_to_have_attribute("aria-busy","true")
@@ -441,9 +471,39 @@ def main():
         save(p)
         expect(p.locator("#backup-info")).to_contain_text("Backup recommended")
         check("A.7.1 saved newer version warns until matching full backup request")
-        # Two tabs start from same committed record, then conflict in real IDB readwrite transaction.
-        q = newpage(ctx)
-        add_model(p,"Concurrent winner");save(p)
+        # Real Web Locks: one editor, other tab reads the same saved slot.
+        committed_writer=export(p)
+        viewer=newpage(ctx)
+        expect(viewer.locator("#coordination-info")).to_contain_text("Read-only")
+        expect(viewer.locator("#save")).to_be_disabled()
+        navigate(viewer,"models");expect(viewer.locator("#model-form button[type=submit]")).to_be_disabled()
+        navigate(viewer,"configurations");expect(viewer.locator("#revision-form button[type=submit]")).to_be_disabled()
+        expect(viewer.locator("#revision-list [data-write]")).not_to_have_count(0)
+        assert viewer.locator("#revision-list [data-write]").first.is_disabled()
+        navigate(viewer,"documents");expect(viewer.locator("#import-file")).to_be_disabled()
+        navigate(viewer,"project");expect(viewer.locator("#new-project-form button[type=submit]")).to_be_disabled()
+        assert export(viewer)==committed_writer
+        # A forced submit event must still be rejected by the mutation guard.
+        viewer.evaluate("""() => document.querySelector('#model-form').dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}))""")
+        expect(viewer.locator("#error")).to_contain_text("read-only")
+        assert export(viewer)==committed_writer
+        check("A.7.2 second same-origin tab is read-only and can export")
+        add_model(p,"Locked writer update");save(p)
+        expect(viewer.locator("#external-change")).to_contain_text("changed in another tab",timeout=15000)
+        assert export(viewer)==committed_writer
+        navigate(viewer,"project");viewer.locator("#reload").click();expect(viewer.locator("#status")).to_contain_text("Saved workspace loaded")
+        expect(viewer.locator("#external-change")).to_be_hidden()
+        expect(viewer.locator("#save")).to_be_disabled()
+        updated_writer=export(p);assert export(viewer)==updated_writer
+        check("A.7.2 cross-tab update notification preserves snapshot until explicit reload")
+        # Older/unsupported browsers retain the actual transactional CAS regression.
+        fallback_ctx=browser.new_context(viewport={"width":1440,"height":1000},accept_downloads=True,service_workers="block")
+        fallback_ctx.route("**/*",route)
+        fallback_ctx.add_init_script("Object.defineProperty(navigator, 'locks', {configurable:true,value:undefined})")
+        w=newpage(fallback_ctx);expect(w.locator("#coordination-info")).to_contain_text("Web Locks unavailable")
+        import_file(w,saved);confirm_import(w,"Import completed");save(w)
+        q=newpage(fallback_ctx)
+        add_model(w,"Concurrent winner");save(w)
         add_model(q,"Concurrent stale tab")
         q.locator("#save").click()
         expect(q.locator("#error")).to_contain_text("changed in another tab")
@@ -477,10 +537,30 @@ def main():
         fresh_project(q,"other-org","other-project")
         expect(q.locator("#model-form [name=name]")).to_have_value("")
         import_file(q,saved);expect(q.locator("#error")).to_contain_text("different local organisation or project")
+        expect(q.locator("#import-scope-hint")).to_contain_text("organisation local-org and project local-project")
+        assert json.loads(export(q))["scope"]["project_id"]=="other-project"
         check("A.7 different scope refuses restore and clears old drafts")
+        check("A.7.2 restore guidance shows declared scope without changing it")
+        fallback_ctx.close()
         navigate(p,"overview")
+        expect(p.locator("#metrics .metric strong")).to_have_count(8)
+        expect(p.locator("#review-queue")).to_contain_text("Documents needing review or historical targets")
+        check("A.7.2 populated dashboard displays documentary counts and review queue")
         p.screenshot(path=str(args.out / "overview.png"),full_page=True)
         check("desktop layout fits viewport",p.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        p.close();viewer.locator("#retry-editor").click();ready(viewer)
+        expect(viewer.locator("#coordination-info")).to_contain_text("single editing tab")
+        expect(viewer.locator("#save")).to_be_enabled()
+        assert export(viewer)==updated_writer
+        add_model(viewer,"Explicit takeover fixture");save(viewer)
+        check("A.7.2 closing editor and reloading viewer permits explicit takeover")
+        viewer.close()
+        failed_ctx=browser.new_context(service_workers="block",accept_downloads=True);failed_ctx.route("**/*",route)
+        failed_ctx.add_init_script("Object.defineProperty(navigator, 'locks', {configurable:true,value:{request:()=>Promise.reject(Error('fixture lock failure'))}})")
+        failed=newpage(failed_ctx);expect(failed.locator("#coordination-info")).to_contain_text("Read-only")
+        expect(failed.locator("#save")).to_be_disabled();export(failed)
+        check("A.7.2 supported lock API failure fails closed without blocking export")
+        failed_ctx.close()
         # Old A.3A v1 saved slot migrates in memory, then saves only explicitly.
         old_ctx = browser.new_context(service_workers="block",accept_downloads=True)
         old_ctx.route("**/*",route)
@@ -602,6 +682,13 @@ def main():
             expect(mp.locator("[data-panel]:visible")).to_have_count(1)
             assert mp.evaluate("document.documentElement.scrollWidth <= innerWidth"),tab
         check("A.7 all ten populated mobile sections fit viewport")
+        navigate(mp,"risk")
+        for area in ("hazards","estimates","measures","links"):
+            subnav(mp,"risk",area);assert mp.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        navigate(mp,"technical")
+        for area in ("index","editor"):
+            subnav(mp,"technical",area);assert mp.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        check("A.7.2 populated mobile subpanels fit viewport")
         navigate(mp,"models");expect(mp.locator("#model-form")).to_be_visible()
         check("mobile layout fits viewport",mp.evaluate("document.documentElement.scrollWidth <= innerWidth"))
         mp.screenshot(path=str(args.out / "mobile.png"),full_page=True)
@@ -617,7 +704,7 @@ def main():
         assert f.name not in ("robotcompliance-workspace.html","workspace.js","workspace.css"),f.name
     check("offline candidate excluded from public release output")
     receipt={"status":"PASS","meaning":"SYNTHETIC_OFFLINE_UI_ACCEPTANCE_ONLY","checks":checks,"html_sha256":hashlib.sha256(html).hexdigest(),
-             "public_files_checked":len(public_files),"local_storage":"IndexedDB one-slot CAS on stable loopback origin",
+             "public_files_checked":len(public_files),"local_storage":"IndexedDB one-slot CAS; cooperative same-origin Web Locks and advisory BroadcastChannel",
              "unqualified":["LIVE_IAM","AUTHENTICATED_TENANT_STORAGE","SOURCE_OWNER_ADMISSION","PHYSICAL_IDENTITY","LEGAL_REVIEW","PUBLIC_RELEASE"]}
     (args.out/"receipt.json").write_text(json.dumps(receipt,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     print("RC-013A.3A BROWSER",json.dumps(receipt,sort_keys=True),flush=True)
