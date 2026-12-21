@@ -19,6 +19,8 @@ def main():
     args.out.mkdir(parents=True, exist_ok=False)
     html = args.demo.read_bytes()
     checks, errors, unexpected, requests = [], [], [], []
+    dialog_policy, dialog_messages = {}, []
+    tabs = ('overview','models','robots','configurations','requirements','evidence','risk','technical','documents','project')
     def check(name, condition=True):
         assert condition, name
         checks.append(name)
@@ -88,7 +90,11 @@ def main():
             p = context.new_page()
             p.on("pageerror", lambda e: errors.append(str(e)))
             p.on("request", lambda r: requests.append(r.url) if r.url.startswith(("http:", "https:")) else None)
-            p.on("dialog", lambda d: d.accept())
+            def dialog(d):
+                dialog_messages.append(d.message)
+                if dialog_policy.get(p, True): d.accept()
+                else: d.dismiss()
+            p.on("dialog", dialog)
             p.goto(PAGE, wait_until="load")
             ready(p)
             return p
@@ -360,6 +366,13 @@ def main():
               not any(t["id"]==old_evidence for t in final_docs["documentation"]["documents"][-1]["targets"]))
         p.screenshot(path=str(args.out/"technical-file.png"),full_page=True)
         saved = export(p)
+        p.locator("#technical-index-revision").select_option(a)
+        index_bytes = download(p,p.locator("#technical-export-index"))
+        expect(p.locator("#app")).not_to_have_attribute("aria-busy","true")
+        assert json.loads(index_bytes)["workspace_digest"] == json.loads(saved)["snapshot_digest"]
+        (args.out/"workspace-synthetic.json").write_bytes(saved)
+        (args.out/"technical-index-synthetic.json").write_bytes(index_bytes)
+        check("A.7 custody captures exact browser workspace and matching derived index")
         save(p);expect(p.locator("#save-state")).to_have_text("Saved locally")
         p.reload(wait_until="load");ready(p)
         check("real IndexedDB reload preserves exact portable export",export(p)==saved)
@@ -368,6 +381,28 @@ def main():
         import_file(p,saved);expect(p.locator("#import-preview")).to_contain_text("Ready to import")
         confirm_import(p,"Import completed")
         check("fresh project restore and byte-identical re-export",export(p)==saved)
+        # Entire populated application; native keyboard navigation and a single active panel.
+        for tab in tabs:
+            nav = p.locator('[data-tab="' + tab + '"]')
+            nav.focus()
+            nav.press("Enter")
+            expect(p.locator("#heading-"+tab)).to_be_focused()
+            expect(p.locator("[data-panel]:visible")).to_have_count(1)
+            expect(nav).to_have_attribute("aria-current","page")
+            assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"),tab
+        check("A.7 all ten populated desktop sections keyboard navigation and layout")
+        navigate(p,"models");fill(p,"model-form","name","UNSENT_DRAFT_SYNTHETIC")
+        import_file(p,saved);expect(p.locator("#import-preview")).to_contain_text("Already present")
+        confirm_import(p,"Duplicate")
+        expect(p.locator("#model-form [name=name]")).to_have_value("UNSENT_DRAFT_SYNTHETIC")
+        check("A.7 duplicate import retains unfinished forms")
+        fresh_project(p,"local-org","local-project")
+        expect(p.locator("#model-form [name=name]")).to_have_value("")
+        navigate(p,"models");fill(p,"model-form","name","NEW_EMPTY_DRAFT")
+        import_file(p,saved);expect(p.locator("#import-preview")).to_contain_text("Ready to import")
+        confirm_import(p,"Import completed")
+        expect(p.locator("#model-form [name=name]")).to_have_value("")
+        check("A.7 whole workspace restore clears unfinished forms",export(p)==saved)
         # Preview must not survive a local change.
         import_file(p,saved);expect(p.locator("#import-preview")).to_contain_text("Already present")
         add_model(p,"After preview")
@@ -388,6 +423,30 @@ def main():
         check("atomic local CAS preserves winner and explicit reload",
               any(x["name"]=="Concurrent winner" for x in current["identity"]["models"]) and
               not any(x["name"]=="Concurrent stale tab" for x in current["identity"]["models"]))
+        # No destructive save without a fresh explicit confirmation, even for the same scope.
+        committed=export(q)
+        navigate(q,"models");fill(q,"model-form","name","RELOAD_DRAFT_SYNTHETIC")
+        navigate(q,"project")
+        dialog_policy[q]=False
+        q.locator("#reload").click();expect(q.locator("#status")).to_contain_text("Reload cancelled")
+        expect(q.locator("#model-form [name=name]")).to_have_value("RELOAD_DRAFT_SYNTHETIC")
+        dialog_policy[q]=True
+        q.locator("#reload").click();expect(q.locator("#status")).to_contain_text("Saved workspace loaded")
+        expect(q.locator("#model-form [name=name]")).to_have_value("")
+        check("A.7 reload confirmation preserves drafts on cancellation",export(q)==committed)
+        fresh_project(q,"local-org","local-project")
+        dialog_policy[q]=False
+        q.locator("#save").click();expect(q.locator("#status")).to_contain_text("Save cancelled")
+        assert any("including its previous history" in m for m in dialog_messages)
+        dialog_policy[q]=True
+        navigate(q,"project");q.locator("#reload").click();expect(q.locator("#status")).to_contain_text("Saved workspace loaded")
+        check("A.7 same-scope replacement cancellation preserves committed history",export(q)==committed)
+        # New local scope must not inherit any pending form values.
+        navigate(q,"models");fill(q,"model-form","name","PREVIOUS_SCOPE_DRAFT")
+        fresh_project(q,"other-org","other-project")
+        expect(q.locator("#model-form [name=name]")).to_have_value("")
+        import_file(q,saved);expect(q.locator("#error")).to_contain_text("different local organisation or project")
+        check("A.7 different scope refuses restore and clears old drafts")
         navigate(p,"overview")
         p.screenshot(path=str(args.out / "overview.png"),full_page=True)
         check("desktop layout fits viewport",p.evaluate("document.documentElement.scrollWidth <= innerWidth"))
@@ -467,6 +526,13 @@ def main():
         mobile = browser.new_context(viewport={"width":390,"height":844},is_mobile=True,has_touch=True,device_scale_factor=1,service_workers="block",accept_downloads=True)
         mobile.route("**/*",route)
         mp = newpage(mobile)
+        import_file(mp,saved);expect(mp.locator("#import-preview")).to_contain_text("Ready to import")
+        confirm_import(mp,"Import completed")
+        for tab in tabs:
+            navigate(mp,tab)
+            expect(mp.locator("[data-panel]:visible")).to_have_count(1)
+            assert mp.evaluate("document.documentElement.scrollWidth <= innerWidth"),tab
+        check("A.7 all ten populated mobile sections fit viewport")
         navigate(mp,"models");expect(mp.locator("#model-form")).to_be_visible()
         check("mobile layout fits viewport",mp.evaluate("document.documentElement.scrollWidth <= innerWidth"))
         mp.screenshot(path=str(args.out / "mobile.png"),full_page=True)
