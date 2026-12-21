@@ -23,7 +23,7 @@
  }
  function reqPrevious(){
   const f=$("requirement-form"),r=find("requirements",f.elements.previous_id.value);
-  if(r)fill(f,r);
+  if(r){fill(f,r);f.elements.previous_id.value=r.id}
   reqBasis();
  }
  function legacyChoices(){
@@ -41,7 +41,7 @@
  }
  function evidencePrevious(){
   const f=$("evidence-form"),r=find("evidence",f.elements.previous_id.value);
-  if(r){fill(f,r);f.elements.legacy_ref.value=r.legacy_ref?r.legacy_ref.content_digest+"|"+r.legacy_ref.record_id:""}
+  if(r){fill(f,r);f.elements.previous_id.value=r.id;f.elements.legacy_ref.value=r.legacy_ref?r.legacy_ref.content_digest+"|"+r.legacy_ref.record_id:""}
   evidenceKind();
  }
  function legacyChanged(){
