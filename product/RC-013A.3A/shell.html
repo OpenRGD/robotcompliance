@@ -26,6 +26,7 @@
   <button type="button" data-tab="requirements"><span aria-hidden="true">✓</span> Requirements</button>
   <button type="button" data-tab="evidence"><span aria-hidden="true">◇</span> Evidence & links</button>
   <button type="button" data-tab="risk"><span aria-hidden="true">△</span> Risk assessment</button>
+  <button type="button" data-tab="technical"><span aria-hidden="true">▤</span> Technical file</button>
   <button type="button" data-tab="documents"><span aria-hidden="true">▤</span> Documents & import</button>
   <button type="button" data-tab="project"><span aria-hidden="true">⚙</span> Project settings</button>
  </nav>
@@ -117,6 +118,23 @@
   <article class="card"><h2>Mitigation–evidence links</h2><p class="muted">Use evidence already registered for the same configuration. A proposed link is not verification. Older versions remain historical after corrections.</p><div class="table-wrap" id="risk-link-list"></div><div id="risk-link-history" class="details-box"></div>
    <div class="grid-two"><div><h3>Propose a link</h3><form id="risk-link-form"><label>Mitigation<select name="mitigation_id" id="risk-link-mitigation" required></select></label><label>Evidence for this configuration<select name="evidence_id" id="risk-link-evidence" required></select></label><label>Reason<input name="reason" required maxlength="600"></label><button type="submit">Propose evidence link</button></form></div><div><h3>Withdraw a link</h3><form id="risk-withdraw-form"><label>Proposed link<select name="target" id="risk-withdraw-target" required></select></label><label>Reason<input name="reason" required maxlength="600"></label><button type="submit" class="secondary">Withdraw evidence link</button></form></div></div>
   </article>
+ </section>
+ <section id="panel-technical" data-panel hidden aria-labelledby="heading-technical">
+  <div class="pagehead"><div><p class="eyebrow">TECHNICAL DOCUMENTATION</p><h1 id="heading-technical" tabindex="-1">Technical file</h1><p>Organise document references, their versions and links to the existing compliance records.</p></div></div>
+  <article class="card"><h2>Document register</h2><p id="technical-summary"></p><p class="muted">Metadata and references only. Original files are not uploaded or verified. The categories are organisational aids, not a legally complete technical file checklist.</p></article>
+  <article class="card"><h2>Configuration-specific index</h2><label>Configuration revision<select id="technical-index-revision"></select></label><p id="technical-index-summary"></p><div class="table-wrap" id="technical-index-list"></div><div class="actions"><button type="button" class="secondary" id="technical-export-index">Export technical index JSON</button></div><p class="muted">The export is a deterministic metadata index linked to the exact workspace and configuration digests. It is not a certificate and does not contain original document bytes. Use Export JSON in the header to back up the complete workspace.</p><div class="table-wrap" id="technical-document-list"></div><div class="details-box" id="technical-history"></div></article>
+  <article class="card"><h2>Add or revise a document reference</h2><p id="technical-correction-note" class="muted">New document reference.</p>
+   <form id="technical-document-form" class="form-grid">
+    <label>Previous version<select name="previous_id" id="technical-previous"></select></label><label>Configuration revision<select name="revision_id" id="technical-revision" required></select></label>
+    <label>Document title<input name="title" maxlength="160" required></label><label>Category<select name="category" id="technical-category" required></select></label>
+    <label class="wide">Reference<input name="reference" maxlength="240" required placeholder="Document number or local reference"></label>
+    <label>Document revision / edition (optional)<input name="document_revision" maxlength="120"></label><label>Document date (optional)<input name="document_date" type="date" min="1900-01-01" max="9999-12-31"></label>
+    <label>Collection status<select name="collection_state"><option value="to_collect">To collect</option><option value="reported_collected">Reported collected</option><option value="unknown">Unknown</option><option value="unavailable">Unavailable</option></select></label><label>Review status<select name="review_state"><option value="unreviewed">Unreviewed</option><option value="needs_review">Needs review</option></select></label>
+    <label class="wide">Reported SHA-256 (optional)<input name="reported_digest" maxlength="71" placeholder="sha256:…"></label>
+    <label class="wide">Original archived document reference (optional)<select name="legacy_ref" id="technical-legacy"></select></label>
+    <fieldset class="wide"><legend>Explicit links to current records on this configuration</legend><p class="muted">Select requirements, evidence, hazards, assessments or mitigation measures. Links do not establish completeness or conformity.</p><div class="checks" id="technical-targets"></div></fieldset>
+    <label class="wide">Notes (optional)<input name="notes" maxlength="600"></label><div class="wide"><button type="submit">Save document version</button></div>
+   </form></article>
  </section>
  <section id="panel-documents" data-panel hidden aria-labelledby="heading-documents">
   <div class="pagehead"><div><p class="eyebrow">PORTABLE DOCUMENTATION</p><h1 id="heading-documents" tabindex="-1">Documents & import</h1><p>Restore a compatible workspace or archive original Navigator and dossier files.</p></div></div>
