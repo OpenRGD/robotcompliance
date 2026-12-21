@@ -2,12 +2,12 @@
 (function workspaceApp(){
  "use strict";
  const $=id=>document.getElementById(id),I=globalThis.RCRobotIdentity,C=globalThis.RCRobotConfiguration,N=globalThis.RCPublicPreparation,D=globalThis.RCEvidenceDossier,M=globalThis.RCPublicModel;
- const P=globalThis.RCPortableWorkspace.create(M);
+ const P=globalThis.RCRequirementsWorkspace.create(M);
  const DEFAULT_SCOPE=Object.freeze({organization_id:"local-org",project_id:"local-project"}),DB_NAME="robotcompliance-offline-a3a-v1",STORE="workspace",SLOT="active";
  const categoryNames={hardware:"Hardware",software:"Software",firmware:"Firmware",parameters:"Parameters",bindings_calibration:"Bindings & calibration",context_sources:"Context & sources"};
  const classNames={declared_instance:"Declared configuration",reported_observation:"Reported observation",simulation:"Simulation"};
  const kindNames={physical:"Physical (declared)",simulated:"Simulated",unknown:"Unknown"};
- const messages={SOURCE_CONFLICT:"This source identifier is already linked to another subject.",SOURCE_ALREADY_LINKED:"This source is already linked.",SOURCE_GENERATION_REQUIRED:"Enter the source generation.",SOURCE_SUBJECT_MISMATCH:"The source type cannot describe that subject.",TARGET_SUBJECT_MISMATCH:"The source and selected subject are incompatible.",INSTANCE_SOURCE_REQUIRED:"Select an instance-level source for this observation or simulation.",COVERAGE_STATE_MISMATCH:"Check the category status and its entries.",PREDECESSOR_MISMATCH:"The revision predecessor changed. Review the current history.",STALE_OR_CHANGED_PREVIEW:"The preview is no longer current. Preview the file again.",SCOPE_MISMATCH:"This workspace belongs to a different local organisation or project. Create an empty workspace with its exact scope first.",IMPORT_CONFLICT:"The imported history diverges. No data has been replaced.",WORKSPACE_DIGEST_MISMATCH:"The workspace integrity check failed.",SNAPSHOT_DIGEST_MISMATCH:"A configuration revision failed its integrity check.",LEGACY_RECEIPT_MISMATCH:"An archived source failed its integrity check.",DUPLICATE_KEY:"The file contains duplicate JSON keys.",FORBIDDEN_KEY:"The file contains a forbidden JSON key.",RAW_SIZE_LIMIT:"The file exceeds the offline size limit.",ENCODE_SIZE_LIMIT:"The workspace exceeds the offline size limit.",INVALID_UTF8:"The file is not valid UTF-8.",BOM_UNSUPPORTED:"Save the JSON as UTF-8 without a byte-order mark.",LOCAL_STORAGE_CONFLICT:"The saved workspace changed in another tab. Export your work and reload the saved workspace.",LOCAL_STORAGE_UNAVAILABLE:"Local storage is unavailable. Export JSON to keep your work.",LOCAL_SLOT_INVALID:"The saved slot is invalid. No local data was overwritten.",NO_SAVED_WORKSPACE:"No saved workspace was found.",INVALID_ENTRY_FORMAT:"Enter entries as key = value, one per line.",INVALID_COMMITMENT_FORMAT:"Enter commitments as kind | reference | digest.",INVALID_CAPTURE_TIME:"Enter a valid capture date and time.",INVALID_TEXT:"Check required text fields.",INVALID_FIELDS:"The record contains unsupported fields.",INVALID_ENUM:"Choose a supported value.",TEXT_LIMIT:"A text field exceeds its allowed length."};
+ const messages={CONFIGURATION_REFERENCE_INVALID:"Select an existing configuration revision.",MANAGER_PREDECESSOR_MISMATCH:"Select the latest version with the same configuration and source basis.",EVIDENCE_ASSOCIATION_SCOPE:"Requirement and evidence must refer to the same exact revision.",ASSOCIATION_TRANSITION_INVALID:"The association is already in this state or its previous version changed.",HISTORICAL_ASSOCIATION_TARGET:"Select current record versions.",LEGACY_RECORD_INVALID:"Select an existing archived evidence or technical record.",NAVIGATOR_TOPIC_MISMATCH:"Select a valid Navigator topic.",DUPLICATE_MANAGER_ID:"Duplicate documentary record identifier.",MANAGER_LIMIT:"The offline documentary registry has reached its limit.",SOURCE_CONFLICT:"This source identifier is already linked to another subject.",SOURCE_ALREADY_LINKED:"This source is already linked.",SOURCE_GENERATION_REQUIRED:"Enter the source generation.",SOURCE_SUBJECT_MISMATCH:"The source type cannot describe that subject.",TARGET_SUBJECT_MISMATCH:"The source and selected subject are incompatible.",INSTANCE_SOURCE_REQUIRED:"Select an instance-level source for this observation or simulation.",COVERAGE_STATE_MISMATCH:"Check the category status and its entries.",PREDECESSOR_MISMATCH:"The revision predecessor changed. Review the current history.",STALE_OR_CHANGED_PREVIEW:"The preview is no longer current. Preview the file again.",SCOPE_MISMATCH:"This workspace belongs to a different local organisation or project. Create an empty workspace with its exact scope first.",IMPORT_CONFLICT:"The imported history diverges. No data has been replaced.",WORKSPACE_DIGEST_MISMATCH:"The workspace integrity check failed.",SNAPSHOT_DIGEST_MISMATCH:"A configuration revision failed its integrity check.",LEGACY_RECEIPT_MISMATCH:"An archived source failed its integrity check.",DUPLICATE_KEY:"The file contains duplicate JSON keys.",FORBIDDEN_KEY:"The file contains a forbidden JSON key.",RAW_SIZE_LIMIT:"The file exceeds the offline size limit.",ENCODE_SIZE_LIMIT:"The workspace exceeds the offline size limit.",INVALID_UTF8:"The file is not valid UTF-8.",BOM_UNSUPPORTED:"Save the JSON as UTF-8 without a byte-order mark.",LOCAL_STORAGE_CONFLICT:"The saved workspace changed in another tab. Export your work and reload the saved workspace.",LOCAL_STORAGE_UNAVAILABLE:"Local storage is unavailable. Export JSON to keep your work.",LOCAL_SLOT_INVALID:"The saved slot is invalid. No local data was overwritten.",NO_SAVED_WORKSPACE:"No saved workspace was found.",INVALID_ENTRY_FORMAT:"Enter entries as key = value, one per line.",INVALID_COMMITMENT_FORMAT:"Enter commitments as kind | reference | digest.",INVALID_CAPTURE_TIME:"Enter a valid capture date and time.",INVALID_TEXT:"Check required text fields.",INVALID_FIELDS:"The record contains unsupported fields.",INVALID_ENUM:"Choose a supported value.",TEXT_LIMIT:"A text field exceeds its allowed length."};
  let state=null,db=null,savedSlot=null,baselineDigest=null,storageBlocked=false,busy=false,pending=null;
  const need=(v,code)=>{if(!v)throw Error(code)};
  function node(tag,textValue,className){const x=document.createElement(tag);if(textValue!==undefined&&textValue!==null)x.textContent=String(textValue);if(className)x.className=className;return x}
@@ -133,13 +133,13 @@
  function resetPreview(){pending=null;$("import-preview").hidden=true;$("import-preview").replaceChildren()}
  function updatePreviewButtons(){const b=$("confirm-import");if(b)b.disabled=busy||!pending||pending.preview.status==="conflict";const c=$("cancel-import");if(c)c.disabled=busy}
  function renderAll(){
-  renderOverview();renderModels();renderRobots();renderConfigurations();renderLegacy();
+  renderOverview();renderModels();renderRobots();renderConfigurations();renderLegacy();manager.render();
   $("revision-detail").replaceChildren();$("comparison").replaceChildren();$("legacy-detail").replaceChildren();
   $("new-project-form").elements.organization_id.value=state.scope.organization_id;$("new-project-form").elements.project_id.value=state.scope.project_id;
   $("new-project-form").elements.ack.checked=false;top();
  }
  async function adopt(identity,configuration,legacy=state.legacy_imports){
-  const next=await P.assemble(state.scope,identity,configuration,legacy);
+  const next=await P.assemble(state.scope,identity,configuration,legacy,state.ledger);
   state=next;resetPreview();renderAll();
  }
  function coverageFields(){
@@ -161,7 +161,7 @@
  function showPreview(){
   const p=pending.preview,box=node("div",null,"details-box");
   box.append(node("h3",p.status==="ready"?"Ready to import":p.status==="duplicate"?"Already present":"Conflicting workspace"),node("p",p.status==="conflict"?"The file contains divergent or removed history. Import is blocked.":p.status==="duplicate"?"Nothing will be added again.":"Review the counts. No local changes have been applied.",p.status==="conflict"?"warning":"muted"));
-  const labels={models:"Models",instances:"Robots",links:"Source references",revisions:"Revisions",selections:"Selected revisions",legacy_imports:"Archived files"};
+  const labels={models:"Models",instances:"Robots",links:"Source references",revisions:"Revisions",selections:"Selected revisions",legacy_imports:"Archived files",requirements:"Requirement versions (current)",evidence:"Evidence versions (current)",associations:"Proposed links"};
   box.append(table(["Record type","Before","After"],Object.keys(labels).map(k=>[labels[k],p.before[k],p.after[k]]),""));
   if(p.legacy_records!==null)box.append(node("p","Original documentary records: "+p.legacy_records));
   const actions=node("div",null,"actions"),confirm=button("Confirm import",()=>run(async()=>{
@@ -206,11 +206,11 @@
   need(slotShape(slot)&&slot.raw.length<=P.LIMITS.bytes,"LOCAL_SLOT_INVALID");
   const scope={organization_id:slot.organization_id,project_id:slot.project_id};
   try{
-   const blank=await P.empty(scope),p=await P.previewImport(blank,scope,slot.raw),r=await P.confirmImport(blank,scope,slot.raw,p,"confirm");
-   need(r.workspace.snapshot_digest===slot.digest,"LOCAL_SLOT_INVALID");return r.workspace;
+   return await P.restoreSaved(slot.raw,scope,slot.digest);
   }catch{throw Error("LOCAL_SLOT_INVALID")}
  }
  function wire(){
+  manager.wire();
   document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.tab)));
   document.querySelectorAll("[data-jump]").forEach(b=>b.addEventListener("click",()=>tab(b.dataset.jump)));
   $("source-target-kind").addEventListener("change",sourceTargets);$("source-target").addEventListener("change",sourceSubjects);$("source-kind").addEventListener("change",sourceSubjects);
@@ -253,7 +253,7 @@
    if(isDirty()&&!window.confirm("Discard unsaved in-memory changes and reload the saved workspace?")){notice("Reload cancelled.");return}
    const slot=await readSlot();need(slot!==null,"NO_SAVED_WORKSPACE");
    let restored;try{restored=await decodeSlot(slot)}catch(e){storageBlocked=true;throw e}
-   state=restored;savedSlot=slot;baselineDigest=state.snapshot_digest;storageBlocked=false;resetPreview();renderAll();notice("Saved workspace loaded.");
+   state=restored;savedSlot=slot;baselineDigest=slot.digest;storageBlocked=false;resetPreview();renderAll();notice("Saved workspace loaded.");
   }));
   submit("new-project-form",async f=>{
    need(f.elements.ack.checked,"CONFIRMATION_REQUIRED");
@@ -267,9 +267,10 @@
   try{
    need(isSecureContext&&crypto?.subtle&&typeof crypto.randomUUID==="function","SHA256_UNAVAILABLE");
    state=await P.empty(DEFAULT_SCOPE);baselineDigest=state.snapshot_digest;
-   try{db=await openStorage();const slot=await readSlot();if(slot!==null){try{state=await decodeSlot(slot);savedSlot=slot;baselineDigest=state.snapshot_digest}catch(e){storageBlocked=true;error(e)}}}catch(e){db?.close();db=null;error(e)}
+   try{db=await openStorage();const slot=await readSlot();if(slot!==null){try{state=await decodeSlot(slot);savedSlot=slot;baselineDigest=slot.digest}catch(e){storageBlocked=true;error(e)}}}catch(e){db?.close();db=null;error(e)}
    $("startup").hidden=true;$("panels").hidden=false;renderAll();
   }catch(e){$("startup").textContent="Workspace unavailable. Open the demo from a secure localhost origin.";error(e);top()}
  }
+ const manager=globalThis.RCRequirementsUI({$,P,M,D,node,button,show,table,select,submit,field,optional,fresh,notice,run,getState:()=>state,replaceState:async next=>{state=next;resetPreview();renderAll()},robotName});
  start();
 })();

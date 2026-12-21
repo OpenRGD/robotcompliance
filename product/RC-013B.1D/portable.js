@@ -151,5 +151,7 @@
   return {status:p.preview.status==="duplicate"?"duplicate":"imported",workspace:p.result};
  }
  async function exportWorkspace(state,scope){return encode(await validate(state,scope))}
- return Object.freeze({VERSION,MEANING,PROFILE,LIMITS,empty,assemble,validate,exportWorkspace,previewImport,confirmImport});
+ // Additive shared bounded codec; v1 wire format and operations unchanged.
+ const codec=Object.freeze({parse:raw=>parse(raw),encode:value=>encode(value),hashText:async raw=>{rawSize(raw,LIMITS.bytes);return hash(raw)}});
+ return Object.freeze({VERSION,MEANING,PROFILE,LIMITS,empty,assemble,validate,exportWorkspace,previewImport,confirmImport,codec});
 });
