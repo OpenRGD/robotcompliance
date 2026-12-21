@@ -1,0 +1,247 @@
+[
+  {
+    "schema_version": "rc-evidence-envelope-v1",
+    "meaning": "UNVERIFIED_DOCUMENTARY_EVIDENCE_ONLY",
+    "scope": {
+      "organization_id": "fixture-org-a",
+      "project_id": "fixture-project-a"
+    },
+    "evidence_id": "evidence-manual-001",
+    "revision": 1,
+    "previous_revision_digest": null,
+    "subject": {
+      "instance_id": "unit-001",
+      "configuration_revision_id": "rev-001",
+      "configuration_digest": "sha256:bc99254b848a1dfea559fbf8da20d6ab2e7af7e4ce3d00f88ce7ebfdf0d67a71"
+    },
+    "kind": "document_reference",
+    "title": "Manual document reference — café 🤖",
+    "notes": "Synthetic metadata only; no original bytes.",
+    "source": {
+      "kind": "manual",
+      "namespace": "fixture-register",
+      "generation": null,
+      "producer_id": "fixture-producer",
+      "producer_version": null,
+      "record_id": "manual-001",
+      "record_revision": null,
+      "normalization": null,
+      "raw_commitment": null
+    },
+    "observation": {
+      "class": "assertion",
+      "method": "User-declared reference",
+      "time": {
+        "basis": "unknown",
+        "value": null,
+        "uncertainty_ms": null
+      }
+    },
+    "artifact": {
+      "reference": "Fixture document DOC-001",
+      "media_type": "application/pdf",
+      "reported_commitment": null
+    },
+    "collection_state": "to_collect"
+  },
+  {
+    "schema_version": "rc-evidence-envelope-v1",
+    "meaning": "UNVERIFIED_DOCUMENTARY_EVIDENCE_ONLY",
+    "scope": {
+      "organization_id": "fixture-org-a",
+      "project_id": "fixture-project-a"
+    },
+    "evidence_id": "evidence-native-001",
+    "revision": 1,
+    "previous_revision_digest": null,
+    "subject": {
+      "instance_id": "unit-001",
+      "configuration_revision_id": "rev-003",
+      "configuration_digest": "sha256:f6f1c468fc07af7a8204651b03a5a5281cf6cc119e8216f38147a285d0e29438"
+    },
+    "kind": "event_report",
+    "title": "Synthetic native event report",
+    "notes": null,
+    "source": {
+      "kind": "openrgd_adapter",
+      "namespace": "fixture-openrgd",
+      "generation": "fixture-generation-1",
+      "producer_id": "fixture-producer",
+      "producer_version": "0.1.0",
+      "record_id": "event-001",
+      "record_revision": "reported-rev-1",
+      "normalization": {
+        "id": "fixture-normalizer",
+        "version": "0.1.0"
+      },
+      "raw_commitment": {
+        "profile": "RC_RAW_BYTES_SHA256_V1",
+        "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "byte_length": null
+      }
+    },
+    "observation": {
+      "class": "reported_observation",
+      "method": "Synthetic runtime report, not a live adapter",
+      "time": {
+        "basis": "source_reported_utc",
+        "value": "2026-12-20T10:12:34.125Z",
+        "uncertainty_ms": null
+      }
+    },
+    "artifact": null,
+    "collection_state": "reported_collected"
+  },
+  {
+    "schema_version": "rc-evidence-envelope-v1",
+    "meaning": "UNVERIFIED_DOCUMENTARY_EVIDENCE_ONLY",
+    "scope": {
+      "organization_id": "fixture-org-a",
+      "project_id": "fixture-project-a"
+    },
+    "evidence_id": "evidence-vendor-001",
+    "revision": 1,
+    "previous_revision_digest": null,
+    "subject": {
+      "instance_id": "unit-001",
+      "configuration_revision_id": "rev-003",
+      "configuration_digest": "sha256:f6f1c468fc07af7a8204651b03a5a5281cf6cc119e8216f38147a285d0e29438"
+    },
+    "kind": "reported_test",
+    "title": "Synthetic vendor test report",
+    "notes": null,
+    "source": {
+      "kind": "external_adapter",
+      "namespace": "fixture-vendor",
+      "generation": "fixture-generation-1",
+      "producer_id": "fixture-producer",
+      "producer_version": "0.1.0",
+      "record_id": "test-001",
+      "record_revision": "reported-rev-1",
+      "normalization": {
+        "id": "fixture-normalizer",
+        "version": "0.1.0"
+      },
+      "raw_commitment": null
+    },
+    "observation": {
+      "class": "reported_observation",
+      "method": "Vendor-defined synthetic method",
+      "time": {
+        "basis": "source_reported_utc",
+        "value": "2026-12-20T10:12:34.125Z",
+        "uncertainty_ms": null
+      }
+    },
+    "artifact": {
+      "reference": "Fixture test report",
+      "media_type": null,
+      "reported_commitment": {
+        "profile": "RC_RAW_BYTES_SHA256_V1",
+        "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "byte_length": 1024
+      }
+    },
+    "collection_state": "reported_collected"
+  },
+  {
+    "schema_version": "rc-evidence-envelope-v1",
+    "meaning": "UNVERIFIED_DOCUMENTARY_EVIDENCE_ONLY",
+    "scope": {
+      "organization_id": "fixture-org-a",
+      "project_id": "fixture-project-a"
+    },
+    "evidence_id": "evidence-sim-001",
+    "revision": 1,
+    "previous_revision_digest": null,
+    "subject": {
+      "instance_id": "sim-001",
+      "configuration_revision_id": "rev-004",
+      "configuration_digest": "sha256:c55606b78586c396b4f3ed779acf1a73f697e55fe63302b5f357eda879a7ca9e"
+    },
+    "kind": "measurement_report",
+    "title": "Synthetic simulation measurement",
+    "notes": null,
+    "source": {
+      "kind": "external_adapter",
+      "namespace": "fixture-simulator",
+      "generation": "fixture-generation-1",
+      "producer_id": "fixture-producer",
+      "producer_version": "0.1.0",
+      "record_id": "measurement-001",
+      "record_revision": "reported-rev-1",
+      "normalization": {
+        "id": "fixture-normalizer",
+        "version": "0.1.0"
+      },
+      "raw_commitment": null
+    },
+    "observation": {
+      "class": "simulation",
+      "method": "Synthetic simulated measurement reference",
+      "time": {
+        "basis": "unknown",
+        "value": null,
+        "uncertainty_ms": null
+      }
+    },
+    "artifact": {
+      "reference": "Fixture simulation result",
+      "media_type": "application/json",
+      "reported_commitment": null
+    },
+    "collection_state": "unknown"
+  },
+  {
+    "schema_version": "rc-evidence-envelope-v1",
+    "meaning": "UNVERIFIED_DOCUMENTARY_EVIDENCE_ONLY",
+    "scope": {
+      "organization_id": "fixture-org-a",
+      "project_id": "fixture-project-a"
+    },
+    "evidence_id": "evidence-legacy-001",
+    "revision": 1,
+    "previous_revision_digest": null,
+    "subject": {
+      "instance_id": "unit-001",
+      "configuration_revision_id": "rev-001",
+      "configuration_digest": "sha256:bc99254b848a1dfea559fbf8da20d6ab2e7af7e4ce3d00f88ce7ebfdf0d67a71"
+    },
+    "kind": "legacy_record",
+    "title": "Legacy dossier reference",
+    "notes": null,
+    "source": {
+      "kind": "legacy_import",
+      "namespace": "fixture-legacy",
+      "generation": "fixture-generation-1",
+      "producer_id": "fixture-producer",
+      "producer_version": "0.1.0",
+      "record_id": "record-1",
+      "record_revision": "rc-evidence-dossier-v1",
+      "normalization": {
+        "id": "fixture-normalizer",
+        "version": "0.1.0"
+      },
+      "raw_commitment": {
+        "profile": "RC_RAW_BYTES_SHA256_V1",
+        "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "byte_length": null
+      }
+    },
+    "observation": {
+      "class": "assertion",
+      "method": "Synthetic archived metadata reference",
+      "time": {
+        "basis": "unknown",
+        "value": null,
+        "uncertainty_ms": null
+      }
+    },
+    "artifact": {
+      "reference": "Archived record 1 (synthetic)",
+      "media_type": null,
+      "reported_commitment": null
+    },
+    "collection_state": "reported_collected"
+  }
+]
