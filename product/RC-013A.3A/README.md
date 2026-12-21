@@ -29,3 +29,7 @@ Open http://127.0.0.1:8765/robotcompliance-workspace.html. Windows: `py -3` in p
 ## Acceptance
 
 Require exact CI PASS, artifact readback and owner demo review before extending to A.3B. Browser testing does not establish real IAM/RLS, actual robot/source identity, legal review, production readiness, browser storage durability or cross-browser compatibility. No new deployment, database, CMS, runtime, robot or production configuration changes.
+
+## Current candidate acceptance
+
+The shell now contains ten sections through A.6. See [A.7 integrated workspace acceptance](../RC-013A.7/README.md) for whole-workspace replacement safeguards, current candidate custody, operator walkthrough and remaining release gates. The historical A.3A acceptance above is not a current release decision.

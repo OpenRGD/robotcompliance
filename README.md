@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013A.7 Integrated Workspace & Portability Acceptance](product/RC-013A.7/README.md) — freeze v4, offline candidate qualification, operator and independent security gates remain HOLD.
+
 - [RC-013A.6 Technical Documentation Manager](product/RC-013A.6/README.md) — offline revision-bound document register and derived index; no artifact custody or regulatory admission.
 
 - [RC-013A.5 Risk Assessment Workspace](product/RC-013A.5/README.md) — offline hazard, estimate, measure and evidence candidates; no safety admission.

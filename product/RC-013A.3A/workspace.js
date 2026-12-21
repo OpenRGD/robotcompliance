@@ -8,7 +8,7 @@
  const classNames={declared_instance:"Declared configuration",reported_observation:"Reported observation",simulation:"Simulation"};
  const kindNames={physical:"Physical (declared)",simulated:"Simulated",unknown:"Unknown"};
  const messages={DOCUMENT_TARGET_NOT_CURRENT:"Select current records for this exact configuration.",DOCUMENT_TARGET_SCOPE:"A linked record belongs to a different configuration.",DUPLICATE_DOCUMENT_TARGET:"A document target was selected twice.",DOCUMENT_PREDECESSOR_MISMATCH:"Select the latest document version for the same configuration and archived source.",LEGACY_DOCUMENT_INVALID:"Select an existing archived document record.",DUPLICATE_DOCUMENT_ID:"Duplicate documentary record identifier.",INVALID_DOCUMENT_DATE:"Enter a valid document date.",DOCUMENTATION_LIMIT:"The offline documentation register has reached its limit.",HAZARD_REFERENCE_INVALID:"Select an existing hazard.",RISK_PREDECESSOR_MISMATCH:"Select the latest version for the same subject.",RISK_LINK_TRANSITION_INVALID:"The link is already in this state or its previous version changed.",MITIGATION_EVIDENCE_SCOPE:"Mitigation and evidence must refer to the same exact configuration.",ASSESSMENT_PHASE_MISMATCH:"A residual candidate needs at least one current mitigation; an initial estimate has none.",ASSESSMENT_MITIGATION_SCOPE:"Select measures for the same hazard version.",HISTORICAL_HAZARD_TARGET:"Select a current hazard version.",HISTORICAL_MITIGATION_TARGET:"Select current measures of this hazard.",HISTORICAL_MITIGATION_EVIDENCE_TARGET:"Select current mitigation and evidence versions.",LEGACY_RISK_RECORD_INVALID:"Select an existing archived risk record.",DUPLICATE_RISK_ID:"Duplicate documentary risk record identifier.",RISK_LIMIT:"The offline risk register has reached its limit.",CONFIGURATION_REFERENCE_INVALID:"Select an existing configuration revision.",MANAGER_PREDECESSOR_MISMATCH:"Select the latest version with the same configuration and source basis.",EVIDENCE_ASSOCIATION_SCOPE:"Requirement and evidence must refer to the same exact revision.",ASSOCIATION_TRANSITION_INVALID:"The association is already in this state or its previous version changed.",HISTORICAL_ASSOCIATION_TARGET:"Select current record versions.",LEGACY_RECORD_INVALID:"Select an existing archived evidence or technical record.",NAVIGATOR_TOPIC_MISMATCH:"Select a valid Navigator topic.",DUPLICATE_MANAGER_ID:"Duplicate documentary record identifier.",MANAGER_LIMIT:"The offline documentary registry has reached its limit.",SOURCE_CONFLICT:"This source identifier is already linked to another subject.",SOURCE_ALREADY_LINKED:"This source is already linked.",SOURCE_GENERATION_REQUIRED:"Enter the source generation.",SOURCE_SUBJECT_MISMATCH:"The source type cannot describe that subject.",TARGET_SUBJECT_MISMATCH:"The source and selected subject are incompatible.",INSTANCE_SOURCE_REQUIRED:"Select an instance-level source for this observation or simulation.",COVERAGE_STATE_MISMATCH:"Check the category status and its entries.",PREDECESSOR_MISMATCH:"The revision predecessor changed. Review the current history.",STALE_OR_CHANGED_PREVIEW:"The preview is no longer current. Preview the file again.",SCOPE_MISMATCH:"This workspace belongs to a different local organisation or project. Create an empty workspace with its exact scope first.",IMPORT_CONFLICT:"The imported history diverges. No data has been replaced.",WORKSPACE_DIGEST_MISMATCH:"The workspace integrity check failed.",SNAPSHOT_DIGEST_MISMATCH:"A configuration revision failed its integrity check.",LEGACY_RECEIPT_MISMATCH:"An archived source failed its integrity check.",DUPLICATE_KEY:"The file contains duplicate JSON keys.",FORBIDDEN_KEY:"The file contains a forbidden JSON key.",RAW_SIZE_LIMIT:"The file exceeds the offline size limit.",ENCODE_SIZE_LIMIT:"The workspace exceeds the offline size limit.",INVALID_UTF8:"The file is not valid UTF-8.",BOM_UNSUPPORTED:"Save the JSON as UTF-8 without a byte-order mark.",LOCAL_STORAGE_CONFLICT:"The saved workspace changed in another tab. Export your work and reload the saved workspace.",LOCAL_STORAGE_UNAVAILABLE:"Local storage is unavailable. Export JSON to keep your work.",LOCAL_SLOT_INVALID:"The saved slot is invalid. No local data was overwritten.",NO_SAVED_WORKSPACE:"No saved workspace was found.",INVALID_ENTRY_FORMAT:"Enter entries as key = value, one per line.",INVALID_COMMITMENT_FORMAT:"Enter commitments as kind | reference | digest.",INVALID_CAPTURE_TIME:"Enter a valid capture date and time.",INVALID_TEXT:"Check required text fields.",INVALID_FIELDS:"The record contains unsupported fields.",INVALID_ENUM:"Choose a supported value.",TEXT_LIMIT:"A text field exceeds its allowed length."};
- let state=null,db=null,savedSlot=null,baselineDigest=null,storageBlocked=false,busy=false,pending=null;
+ let state=null,db=null,savedSlot=null,baselineDigest=null,storageBlocked=false,busy=false,pending=null,ready=false,replacementPending=false;
  const need=(v,code)=>{if(!v)throw Error(code)};
  function node(tag,textValue,className){const x=document.createElement(tag);if(textValue!==undefined&&textValue!==null)x.textContent=String(textValue);if(className)x.className=className;return x}
  function button(label,fn,secondary=true){const x=node("button",label,secondary?"secondary":"");x.type="button";x.addEventListener("click",fn);return x}
@@ -18,7 +18,7 @@
  function clearMessages(){$("status").textContent="";$("error").textContent=""}
  function isDirty(){return !!state&&state.snapshot_digest!==baselineDigest}
  function tab(name,focus=true){
-  if(busy||!state)return;
+  if(busy||!ready||!state)return;
   for(const p of document.querySelectorAll("[data-panel]"))p.hidden=p.id!=="panel-"+name;
   for(const b of document.querySelectorAll("[data-tab]")){if(b.dataset.tab===name)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")}
   if(focus){$("heading-"+name).focus({preventScroll:true});$("main").scrollIntoView({block:"start"})}
@@ -26,11 +26,11 @@
  function top(){
   $("project-name").textContent=state?.scope.project_id||"Unavailable";$("org-name").textContent=state?.scope.organization_id||"";
   $("save-state").textContent=busy?"Working…":isDirty()?"Unsaved changes":savedSlot&&savedSlot.digest===state?.snapshot_digest?"Saved locally":"Not saved locally";
-  $("save").disabled=busy||!state||!db||storageBlocked;$("export").disabled=busy||!state;$("reload").disabled=busy||!db;
+  $("save").disabled=busy||!ready||!state||!db||storageBlocked;$("export").disabled=busy||!ready||!state;$("reload").disabled=busy||!ready||!db;
   $("storage-info").textContent=storageBlocked?"The saved slot could not be validated. Writes are blocked to preserve it.":db?"Local storage is available for this browser origin. Save explicitly; browser data can be cleared or evicted. Export backups.":"Local storage is unavailable. Use Export JSON. For reliable storage, serve the demo on a stable localhost origin.";
  }
  async function run(task){
-  if(busy||!state)return;
+  if(busy||!ready||!state)return;
   busy=true;clearMessages();
   const controls=Array.from(document.querySelectorAll("button,input,select,textarea"),x=>[x,x.disabled]);for(const [x] of controls)x.disabled=true;
   $("app").setAttribute("aria-busy","true");top();
@@ -131,6 +131,14 @@
   }),"No archived files."));
  }
  function resetPreview(){pending=null;$("import-preview").hidden=true;$("import-preview").replaceChildren()}
+ // Only for whole-workspace replacement, not ordinary record edits or duplicate imports.
+ function resetDrafts(){
+  for(const form of document.querySelectorAll("form"))form.reset();
+  for(const id of ["revision-sources","assessment-mitigations","technical-targets"])$(id).replaceChildren();
+  for(const id of ["revision-filter","technical-index-revision"])$(id).value="";
+  $("technical-correction-note").textContent="New document reference.";
+  resetPreview();
+ }
  function updatePreviewButtons(){const b=$("confirm-import");if(b)b.disabled=busy||!pending||pending.preview.status==="conflict";const c=$("cancel-import");if(c)c.disabled=busy}
  function renderAll(){
   renderOverview();renderModels();renderRobots();renderConfigurations();renderLegacy();manager.render();risk.render();technical.render();
@@ -167,7 +175,7 @@
   const actions=node("div",null,"actions"),confirm=button("Confirm import",()=>run(async()=>{
    const snapshot=pending;need(snapshot,"STALE_OR_CHANGED_PREVIEW");
    const result=await P.confirmImport(state,state.scope,snapshot.raw,snapshot.preview,"confirm");
-   state=result.workspace;$("import-form").reset();resetPreview();renderAll();notice(result.status==="duplicate"?"Duplicate — workspace unchanged.":"Import completed. Save locally or export to keep it.");
+   state=result.workspace;if(result.status==="duplicate"){$("import-form").reset();resetPreview()}else{resetDrafts();renderAll()}notice(result.status==="duplicate"?"Duplicate — workspace unchanged.":"Import completed. Save locally or export to keep it.");
   }),false);confirm.id="confirm-import";
   const cancel=button("Cancel import",()=>run(async()=>{const result=await P.confirmImport(state,state.scope,pending.raw,pending.preview,"cancel");state=result.workspace;$("import-form").reset();resetPreview();notice("Import cancelled — workspace unchanged.")}));cancel.id="cancel-import";
   actions.append(confirm,cancel);box.append(actions);show("import-preview",box);$("import-preview").hidden=false;updatePreviewButtons();
@@ -245,20 +253,20 @@
   $("export").addEventListener("click",()=>run(async()=>{download("robotcompliance-workspace.json",await P.exportWorkspace(state,state.scope));notice("Workspace exported as unencrypted JSON.")}));
   $("save").addEventListener("click",()=>run(async()=>{
    need(db&&!storageBlocked,"LOCAL_STORAGE_UNAVAILABLE");
-   if(savedSlot&&(savedSlot.organization_id!==state.scope.organization_id||savedSlot.project_id!==state.scope.project_id)&&!window.confirm("Replace the single saved local workspace? Export the old workspace first.")){notice("Save cancelled.");return}
+   if(savedSlot&&savedSlot.digest!==state.snapshot_digest&&(replacementPending||savedSlot.organization_id!==state.scope.organization_id||savedSlot.project_id!==state.scope.project_id)&&!window.confirm("Replace the single saved local workspace, including its previous history? Export the old workspace first.")){notice("Save cancelled.");return}
    const raw=await P.exportWorkspace(state,state.scope),next={raw,organization_id:state.scope.organization_id,project_id:state.scope.project_id,digest:state.snapshot_digest};
-   await writeSlot(savedSlot,next);savedSlot=next;baselineDigest=state.snapshot_digest;notice("Workspace saved locally.");
+   await writeSlot(savedSlot,next);savedSlot=next;baselineDigest=state.snapshot_digest;replacementPending=false;notice("Workspace saved locally.");
   }));
   $("reload").addEventListener("click",()=>run(async()=>{
-   if(isDirty()&&!window.confirm("Discard unsaved in-memory changes and reload the saved workspace?")){notice("Reload cancelled.");return}
    const slot=await readSlot();need(slot!==null,"NO_SAVED_WORKSPACE");
+   if(!window.confirm("Reload the saved workspace? Unsaved records and unfinished form entries will be discarded.")){notice("Reload cancelled.");return}
    let restored;try{restored=await decodeSlot(slot)}catch(e){storageBlocked=true;throw e}
-   state=restored;savedSlot=slot;baselineDigest=slot.digest;storageBlocked=false;resetPreview();renderAll();notice("Saved workspace loaded.");
+   state=restored;savedSlot=slot;baselineDigest=slot.digest;storageBlocked=false;replacementPending=false;resetDrafts();renderAll();notice("Saved workspace loaded.");
   }));
   submit("new-project-form",async f=>{
    need(f.elements.ack.checked,"CONFIRMATION_REQUIRED");
    const scope={organization_id:field(f,"organization_id"),project_id:field(f,"project_id")};
-   state=await P.empty(scope);resetPreview();for(const form of document.querySelectorAll("form"))form.reset();renderAll();notice("Empty workspace created in memory. Save explicitly when ready.");
+   state=await P.empty(scope);replacementPending=true;resetDrafts();renderAll();notice("Empty workspace created in memory. Save explicitly when ready.");
   });
   window.addEventListener("beforeunload",e=>{if(isDirty()){e.preventDefault();e.returnValue=""}});
  }
@@ -268,8 +276,8 @@
    need(isSecureContext&&crypto?.subtle&&typeof crypto.randomUUID==="function","SHA256_UNAVAILABLE");
    state=await P.empty(DEFAULT_SCOPE);baselineDigest=state.snapshot_digest;
    try{db=await openStorage();const slot=await readSlot();if(slot!==null){try{state=await decodeSlot(slot);savedSlot=slot;baselineDigest=slot.digest}catch(e){storageBlocked=true;error(e)}}}catch(e){db?.close();db=null;error(e)}
-   $("startup").hidden=true;$("panels").hidden=false;renderAll();
-  }catch(e){$("startup").textContent="Workspace unavailable. Open the demo from a secure localhost origin.";error(e);top()}
+   ready=true;$("startup").hidden=true;$("panels").hidden=false;renderAll();
+  }catch(e){ready=false;$("panels").hidden=true;$("startup").hidden=false;$("startup").textContent="Workspace unavailable. Open the demo from a secure localhost origin.";error(e);top()}
  }
  const manager=globalThis.RCRequirementsUI({$,P,M,D,node,button,show,table,select,submit,field,optional,fresh,notice,run,getState:()=>state,replaceState:async next=>{state=next;resetPreview();renderAll()},robotName});
  const risk=globalThis.RCRiskUI({$,P,M,D,node,button,show,table,select,submit,field,optional,fresh,notice,getState:()=>state,replaceState:async next=>{state=next;resetPreview();renderAll()},robotName});
