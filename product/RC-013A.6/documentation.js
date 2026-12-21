@@ -5,8 +5,9 @@
  else root.RCTechnicalWorkspace=Object.freeze({create:model=>factory(root.RCRiskWorkspace.create(model),root.RCPortableWorkspace.create(model),root.RCEvidenceDossier,model)});
 })(typeof globalThis!=='undefined'?globalThis:this,function documentationFactory(R,P,D,model){
  "use strict";
- const VERSION="rc-portable-workspace-v4",PROFILE="RC_PORTABLE_WORKSPACE_SHA256_V4",DOCS="rc-technical-documentation-v1",INDEX_PROFILE="RC_TECHNICAL_INDEX_SHA256_V1";
- const LIMITS=Object.freeze({...R.LIMITS,documents:200,document_targets:50});
+ const VERSION="rc-portable-workspace-v4",PROFILE="RC_PORTABLE_WORKSPACE_SHA256_V4",DOCS="rc-technical-documentation-v1",INDEX_PROFILE="RC_TECHNICAL_INDEX_SHA256_V2";
+ const LIMITS=Object.freeze({...R.LIMITS,documents:1000,document_targets:50});
+ const HEAD_LIMITS=Object.freeze({...R.HEAD_LIMITS,documents:400});
  const CATEGORIES=Object.freeze(["description_design","drawings_schematics","requirements_standards","risk_assessment","software_configuration","test_validation","instructions","declarations","other"]);
  const {parse,encode,hashText}=P.codec,copy=x=>parse(encode(x)),eq=(a,b)=>encode(a)===encode(b);
  const need=(v,code)=>{if(!v)throw Error(code)};
@@ -75,6 +76,7 @@
    if(doc.previous_id!==null){const p=byId.get(doc.previous_id);need(p&&!used.has(p.id)&&p.revision_id===doc.revision_id&&eq(p.legacy_ref,doc.legacy_ref),"DOCUMENT_PREDECESSOR_MISMATCH");used.add(p.id)}
    byId.set(doc.id,doc);out.push(doc);
   }
+  need(heads(out).length<=HEAD_LIMITS.documents,"DOCUMENTATION_HEAD_LIMIT");
   return {version:DOCS,meaning:"DOCUMENTARY_INDEX_CANDIDATES_ONLY",documents:out};
  }
  async function seal(core,rawDocs){
@@ -145,13 +147,27 @@
   for(const t of bounded(record.targets,LIMITS.document_targets)){exact(t,["kind","id"]);need(allowed.has(encode([t.kind,t.id])),"DOCUMENT_TARGET_NOT_CURRENT")}
   return seal(riskOf(s),{...s.documentation,documents:[...s.documentation.documents,record]});
  }
+ // Derived display data; not a new workspace ledger and never an authority claim.
+ function revisionStatus(s,revisionId){
+  const revision_id=id(revisionId),revision=s.configuration.revisions.find(r=>r.id===revision_id);
+  need(revision,"CONFIGURATION_REFERENCE_INVALID");
+  const stream=s.configuration.revisions.filter(r=>r.instance_id===revision.instance_id&&r.observation_class===revision.observation_class);
+  const successor=stream.find(r=>r.previous_revision_id===revision_id);
+  const selected_revision_id=s.configuration.selections.find(x=>x.instance_id===revision.instance_id)?.revision_id??null;
+  return {instance_id:revision.instance_id,observation_class:revision.observation_class,position:successor?"superseded":"head_of_stream",superseded_by_revision_id:successor?.id??null,head_revision_id:stream.at(-1).id,selected:selected_revision_id===revision_id,selected_revision_id};
+ }
+ function capacity(s){
+  const groups={...Object.fromEntries(["requirements","evidence","associations"].map(k=>[k,s.ledger[k]])),...Object.fromEntries(["hazards","assessments","mitigations","mitigation_links"].map(k=>[k,s.risk[k]])),documents:s.documentation.documents};
+  const rows=Object.entries(groups).map(([kind,records])=>({kind,heads:heads(records).length,head_limit:HEAD_LIMITS[kind],versions:records.length,version_limit:LIMITS[kind]}));
+  return {encoded_bytes:new TextEncoder().encode(encode(s)).length,byte_limit:LIMITS.bytes,rows};
+ }
  async function exportIndex(raw,scope,revisionId){
   const s=await validate(raw,scope),revision_id=id(revisionId),revision=s.configuration.revisions.find(r=>r.id===revision_id);
   need(revision,"CONFIGURATION_REFERENCE_INVALID");
   const documents=documentationCurrent(s).filter(d=>d.revision_id===revision_id);
-  const body={version:"rc-technical-index-v1",meaning:"DOCUMENTARY_INDEX_ONLY_NOT_CONFORMITY",scope:s.scope,workspace_digest:s.snapshot_digest,revision_id,configuration_digest:revision.snapshot_digest,documents,category_counts:Object.fromEntries(CATEGORIES.map(c=>[c,documents.filter(d=>d.category===c).length]))};
+  const body={version:"rc-technical-index-v2",meaning:"DOCUMENTARY_INDEX_ONLY_NOT_CONFORMITY",scope:s.scope,workspace_digest:s.snapshot_digest,revision_id,configuration_digest:revision.snapshot_digest,revision_status:revisionStatus(s,revision_id),documents,category_counts:Object.fromEntries(CATEGORIES.map(c=>[c,documents.filter(d=>d.category===c).length]))};
   const index_digest=await hashText(encode({profile:INDEX_PROFILE,index:body}));
   return encode({...body,index_digest});
  }
- return Object.freeze({VERSION,PROFILE,INDEX_PROFILE,LIMITS,CATEGORIES,targetKinds,emptyDocumentation,empty,assemble,validate,restoreSaved,previewImport,confirmImport,exportWorkspace,append,current,riskCurrent,documentationCurrent,availableTargets,exportIndex});
+ return Object.freeze({VERSION,PROFILE,INDEX_PROFILE,LIMITS,HEAD_LIMITS,CATEGORIES,targetKinds,emptyDocumentation,empty,assemble,validate,restoreSaved,previewImport,confirmImport,exportWorkspace,append,current,riskCurrent,documentationCurrent,availableTargets,revisionStatus,capacity,exportIndex});
 });

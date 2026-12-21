@@ -6,7 +6,8 @@
 })(typeof globalThis!=='undefined'?globalThis:this,function managerFactory(P,D,model){
  "use strict";
  const VERSION="rc-portable-workspace-v2",PROFILE="RC_PORTABLE_WORKSPACE_SHA256_V2",LEDGER="rc-requirements-evidence-v1";
- const LIMITS=Object.freeze({...P.LIMITS,requirements:200,evidence:200,associations:500});
+ const LIMITS=Object.freeze({...P.LIMITS,requirements:1000,evidence:1000,associations:1000});
+ const HEAD_LIMITS=Object.freeze({requirements:400,evidence:400,associations:600});
  const {parse,encode,hashText}=P.codec;
  const copy=x=>parse(encode(x)),eq=(a,b)=>encode(a)===encode(b);
  const need=(v,code)=>{if(!v)throw Error(code)};
@@ -82,7 +83,9 @@
    const row={id:id(v.id),previous_id,requirement_id:r.id,evidence_id:e.id,state,reason:text(v.reason,600)};
    pairs.set(key,row);return row;
   },(a,b)=>a.requirement_id===b.requirement_id&&a.evidence_id===b.evidence_id);
-  return {version:LEDGER,meaning:"DOCUMENTARY_CANDIDATES_ONLY",requirements:req.out,evidence:ev.out,associations:assoc.out};
+  const result={version:LEDGER,meaning:"DOCUMENTARY_CANDIDATES_ONLY",requirements:req.out,evidence:ev.out,associations:assoc.out};
+  for(const [kind,max] of Object.entries(HEAD_LIMITS))need(heads(result[kind]).length<=max,"MANAGER_HEAD_LIMIT");
+  return result;
  }
  async function seal(core,rawLedger){
   const ledger=ledgerValidate(rawLedger,core),{snapshot_digest:core_digest,...body}=core;
@@ -154,5 +157,5 @@
   const ledger={...s.ledger,[kind]:[...s.ledger[kind],record]};
   return seal(coreOf(s),ledger);
  }
- return Object.freeze({VERSION,PROFILE,LIMITS,emptyLedger,empty,assemble,validate,restoreSaved,previewImport,confirmImport,exportWorkspace,append,current});
+ return Object.freeze({VERSION,PROFILE,LIMITS,HEAD_LIMITS,emptyLedger,empty,assemble,validate,restoreSaved,previewImport,confirmImport,exportWorkspace,append,current});
 });

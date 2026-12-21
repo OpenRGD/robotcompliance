@@ -6,7 +6,8 @@
 })(typeof globalThis!=='undefined'?globalThis:this,function riskFactory(A,P,D,model){
  "use strict";
  const VERSION="rc-portable-workspace-v3",PROFILE="RC_PORTABLE_WORKSPACE_SHA256_V3",RISK="rc-risk-workspace-v1";
- const LIMITS=Object.freeze({...A.LIMITS,hazards:150,assessments:300,mitigations:300,mitigation_links:500});
+ const LIMITS=Object.freeze({...A.LIMITS,hazards:1000,assessments:1000,mitigations:1000,mitigation_links:1000});
+ const HEAD_LIMITS=Object.freeze({hazards:400,assessments:600,mitigations:600,mitigation_links:600});
  const {parse,encode,hashText}=P.codec,copy=x=>parse(encode(x)),eq=(a,b)=>encode(a)===encode(b);
  const need=(v,code)=>{if(!v)throw Error(code)};
  const enumValue=(v,values)=>{need(values.includes(v),"INVALID_ENUM");return v};
@@ -78,7 +79,9 @@
    need(prev?previous_id===prev.id&&state!==prev.state:previous_id===null&&state==="proposed","RISK_LINK_TRANSITION_INVALID");
    const row={id:id(v.id),previous_id,mitigation_id:m.id,evidence_id:e.id,state,reason:text(v.reason,600)};pairs.set(key,row);return row;
   },(a,b)=>a.mitigation_id===b.mitigation_id&&a.evidence_id===b.evidence_id);
-  return {version:RISK,meaning:"DOCUMENTARY_RISK_CANDIDATES_ONLY",hazards:hazards.out,assessments:assessments.out,mitigations:mitigations.out,mitigation_links:mitigationLinks.out};
+  const result={version:RISK,meaning:"DOCUMENTARY_RISK_CANDIDATES_ONLY",hazards:hazards.out,assessments:assessments.out,mitigations:mitigations.out,mitigation_links:mitigationLinks.out};
+  for(const [kind,max] of Object.entries(HEAD_LIMITS))need(heads(result[kind]).length<=max,"RISK_HEAD_LIMIT");
+  return result;
  }
  async function seal(core,rawRisk){
   const risk=riskValidate(rawRisk,core),{snapshot_digest:manager_digest,...body}=core,data={...body,version:VERSION,manager_digest,risk};
@@ -152,5 +155,5 @@
   }
   return seal(managerOf(s),{...s.risk,[kind]:[...s.risk[kind],record]});
  }
- return Object.freeze({VERSION,PROFILE,LIMITS,emptyRisk,empty,assemble,validate,restoreSaved,previewImport,confirmImport,exportWorkspace,append,current,riskCurrent});
+ return Object.freeze({VERSION,PROFILE,LIMITS,HEAD_LIMITS:Object.freeze({...A.HEAD_LIMITS,...HEAD_LIMITS}),emptyRisk,empty,assemble,validate,restoreSaved,previewImport,confirmImport,exportWorkspace,append,current,riskCurrent});
 });
