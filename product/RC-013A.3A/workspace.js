@@ -27,7 +27,7 @@
   if(focus){$("heading-"+name).focus({preventScroll:true});$("main").scrollIntoView({block:"start"})}
  }
  function subtab(group,key,focus=true){
-  if(focus&&(busy||!ready))return;
+  if(focus&&!ready)return;
   const panel=$("panel-"+group),controls=panel?.querySelectorAll("[data-subtab]");
   if(!controls||!Array.from(controls).some(b=>b.dataset.subtab===key))return;
   for(const b of controls)b.setAttribute("aria-pressed",String(b.dataset.subtab===key));
@@ -40,7 +40,7 @@
  }
  function scopedFilename(kind,suffix=""){
   const stamp=new Date().toISOString().replaceAll(":","").replace(/\.\d{3}Z$/,"Z");
-  return "robotcompliance-"+kind+"-"+state.scope.organization_id+"-"+state.scope.project_id+(suffix?"-"+suffix:"")+"-"+stamp+"-"+state.snapshot_digest.slice(7,19)+".json";
+  return "robotcompliance-"+kind+"-"+state.scope.organization_id.slice(0,24)+"-"+state.scope.project_id.slice(0,24)+(suffix?"-"+suffix.slice(0,24):"")+"-"+stamp+"-"+state.snapshot_digest.slice(7,19)+".json";
  }
  function backupMatches(record,subject){
   return !!record&&!!subject&&record.organization_id===subject.scope.organization_id&&record.project_id===subject.scope.project_id&&record.digest===subject.snapshot_digest;
@@ -186,7 +186,7 @@
   nextBox.append(node("p",next?next[1]:"Review your documentary records and export a backup."),button(next?"Open next area":"Open project settings",()=>tab(next?next[0]:"project")));
   show("next-action",nextBox);
   const attention=[["Requirement candidates to assess",cur.requirements.length,"requirements"],["Evidence marked needs review",cur.evidence.filter(e=>e.review_state==="needs_review").length,"evidence"],["Risk estimates needing review or historical",riskNow.assessments.filter(r=>r.review_state==="needs_review"||r.historical).length,"risk"],["Documents needing review or historical targets",docs.filter(d=>d.review_state==="needs_review"||d.needs_target_review).length,"technical"]];
-  show("review-queue",table(["Documentary attention","Records","Area"],attention.map(([name,count,target])=>[name,count,button("Open",()=>tab(target))]),"No records."));
+  show("review-queue",table(["Documentary attention","Records","Area"],attention.map(([name,count,target])=>[name,count,button(({requirements:"Requirements",evidence:"Evidence",risk:"Risk",technical:"Technical file"})[target],()=>tab(target))]),"No records."));
  }
  function renderModels(){
   $("model-count").textContent=models().length;
@@ -278,7 +278,7 @@
  async function adopt(identity,configuration,legacy=state.legacy_imports){
   need(canEdit(),"EDITING_UNAVAILABLE");
   const next=await P.assemble(state.scope,identity,configuration,legacy,state.ledger,state.risk,state.documentation);
-  state=next;resetPreview();renderAll();
+  need(canEdit(),"EDITING_UNAVAILABLE");state=next;resetPreview();renderAll();
  }
  function coverageFields(){
   for(const k of C.CATEGORIES){
@@ -305,7 +305,7 @@
   const actions=node("div",null,"actions"),confirm=button("Confirm import",()=>run(async()=>{
    const snapshot=pending;need(snapshot,"STALE_OR_CHANGED_PREVIEW");
    const result=await P.confirmImport(state,state.scope,snapshot.raw,snapshot.preview,"confirm");
-   state=result.workspace;if(result.status==="duplicate"){$("import-form").reset();resetPreview()}else{resetDrafts();renderAll()}notice(result.status==="duplicate"?"Duplicate — workspace unchanged.":"Import completed. Save locally or export to keep it.");
+   need(canEdit(),"EDITING_UNAVAILABLE");state=result.workspace;if(result.status==="duplicate"){$("import-form").reset();resetPreview()}else{resetDrafts();renderAll()}notice(result.status==="duplicate"?"Duplicate — workspace unchanged.":"Import completed. Save locally or export to keep it.");
   },true),false);confirm.id="confirm-import";confirm.dataset.write="";
   const cancel=button("Cancel import",()=>run(async()=>{const result=await P.confirmImport(state,state.scope,pending.raw,pending.preview,"cancel");state=result.workspace;$("import-form").reset();resetPreview();notice("Import cancelled — workspace unchanged.")}));cancel.id="cancel-import";
   actions.append(confirm,cancel);box.append(actions);show("import-preview",box);$("import-preview").hidden=false;updatePreviewButtons();
@@ -349,9 +349,9 @@
  function writeSlot(expected,next){
   need(canEdit(),"EDITING_UNAVAILABLE");
   return new Promise((resolve,reject)=>{
-   let tx,req,conflict=false;try{tx=db.transaction(STORE,"readwrite");req=tx.objectStore(STORE).get(SLOT)}catch{reject(Error("LOCAL_STORAGE_UNAVAILABLE"));return}
-   req.onsuccess=()=>{const actual=req.result===undefined?null:req.result;if(!sameSlot(actual,expected)){conflict=true;tx.abort();return}try{tx.objectStore(STORE).put(next,SLOT)}catch{tx.abort()}};
-   tx.oncomplete=()=>resolve();tx.onabort=()=>reject(Error(conflict?"LOCAL_STORAGE_CONFLICT":"LOCAL_STORAGE_UNAVAILABLE"));tx.onerror=()=>{};
+   let tx,req,conflict=false,lockLost=false;try{tx=db.transaction(STORE,"readwrite");req=tx.objectStore(STORE).get(SLOT)}catch{reject(Error("LOCAL_STORAGE_UNAVAILABLE"));return}
+   req.onsuccess=()=>{if(!canEdit()){lockLost=true;tx.abort();return}const actual=req.result===undefined?null:req.result;if(!sameSlot(actual,expected)){conflict=true;tx.abort();return}try{tx.objectStore(STORE).put(next,SLOT)}catch{tx.abort()}};
+   tx.oncomplete=()=>resolve();tx.onabort=()=>reject(Error(lockLost?"EDITING_UNAVAILABLE":conflict?"LOCAL_STORAGE_CONFLICT":"LOCAL_STORAGE_UNAVAILABLE"));tx.onerror=()=>{};
   });
  }
  async function decodeSlot(slot){
@@ -428,7 +428,7 @@
   submit("new-project-form",async f=>{
    need(f.elements.ack.checked,"CONFIRMATION_REQUIRED");
    const scope={organization_id:field(f,"organization_id"),project_id:field(f,"project_id")};
-   state=await P.empty(scope);replacementPending=true;resetDrafts();renderAll();notice("Empty workspace created in memory. Save explicitly when ready.");
+   const next=await P.empty(scope);need(canEdit(),"EDITING_UNAVAILABLE");state=next;replacementPending=true;resetDrafts();renderAll();notice("Empty workspace created in memory. Save explicitly when ready.");
   });
   window.addEventListener("beforeunload",e=>{if(isDirty()||draftForms.size){e.preventDefault();e.returnValue=""}});
  }
@@ -440,7 +440,7 @@
    state=await P.empty(DEFAULT_SCOPE);baselineDigest=state.snapshot_digest;
    try{db=await openStorage();const slot=await readSlot();if(slot!==null){try{state=await decodeSlot(slot);savedSlot=slot;baselineDigest=slot.digest}catch(e){storageBlocked=true;error(e)}}}catch(e){db?.close();db=null;error(e)}
    if(db)await loadBackupReceipt();await refreshPersistence();
-   ready=true;$("startup").hidden=true;$("panels").hidden=false;renderAll();
+   ready=true;$("startup").hidden=true;$("panels").hidden=false;renderAll();void checkExternal();
   }catch(e){ready=false;$("panels").hidden=true;$("startup").hidden=false;$("startup").textContent="Workspace unavailable. Open the demo from a secure localhost origin.";error(e);top()}
  }
  const manager=globalThis.RCRequirementsUI({$,P,M,D,node,button,show,table,select,submit,field,optional,fresh,notice,run,getState:()=>state,replaceState:async next=>{need(canEdit(),"EDITING_UNAVAILABLE");state=next;resetPreview();renderAll()},robotName});

@@ -78,7 +78,7 @@ globalThis.RCTechnicalUI=function documentationUI(api){
    const targets=Array.from($("technical-targets").querySelectorAll("input:checked"),x=>{const [kind,id]=x.value.split("|");return {kind,id}});
    const revision_id=field(f,"revision_id"),s=state();
    const record={id:fresh("doc"),previous_id:optional(f,"previous_id"),revision_id,title:field(f,"title"),category:field(f,"category"),reference:field(f,"reference"),document_revision:optional(f,"document_revision"),document_date:optional(f,"document_date"),collection_state:field(f,"collection_state"),review_state:field(f,"review_state"),reported_digest:optional(f,"reported_digest"),legacy_ref,targets,notes:optional(f,"notes")};
-   const next=await P.append(s,s.scope,"documents",record);f.reset();$("technical-targets").replaceChildren();await replaceState(next);$("technical-index-revision").value=revision_id;renderIndex();$("technical-correction-note").textContent="New document reference.";subtab("technical","index",false);notice("Document version saved.");
+   const next=await P.append(s,s.scope,"documents",record);f.reset();$("technical-targets").replaceChildren();await replaceState(next);$("technical-index-revision").value=revision_id;renderIndex();$("technical-correction-note").textContent="New document reference.";subtab("technical","index");notice("Document version saved.");
   });
   $("technical-export-index").addEventListener("click",()=>run(async()=>{
    const s=state(),revision_id=$("technical-index-revision").value;
