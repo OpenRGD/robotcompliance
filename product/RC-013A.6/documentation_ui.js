@@ -1,7 +1,7 @@
 /* RC-013A.6 — candidate technical documentation UI. */
 globalThis.RCTechnicalUI=function documentationUI(api){
  "use strict";
- const {$,P,M,D,node,show,table,select,submit,field,optional,fresh,notice,run,download,getState,replaceState,robotName}=api;
+ const {$,P,M,D,node,show,table,select,submit,field,optional,fresh,notice,run,download,scopedFilename,subtab,getState,replaceState,robotName}=api;
  const state=()=>getState(),current=()=>P.documentationCurrent(state()),labelState=x=>x.replaceAll("_"," ");
  const find=id=>state().documentation.documents.find(x=>x.id===id);
  const categories={description_design:"Description & design",drawings_schematics:"Drawings & schematics",requirements_standards:"Requirements & standards",risk_assessment:"Risk assessment",software_configuration:"Software & configuration",test_validation:"Test & validation",instructions:"Instructions",declarations:"Declarations",other:"Other"};
@@ -78,7 +78,7 @@ globalThis.RCTechnicalUI=function documentationUI(api){
    const targets=Array.from($("technical-targets").querySelectorAll("input:checked"),x=>{const [kind,id]=x.value.split("|");return {kind,id}});
    const revision_id=field(f,"revision_id"),s=state();
    const record={id:fresh("doc"),previous_id:optional(f,"previous_id"),revision_id,title:field(f,"title"),category:field(f,"category"),reference:field(f,"reference"),document_revision:optional(f,"document_revision"),document_date:optional(f,"document_date"),collection_state:field(f,"collection_state"),review_state:field(f,"review_state"),reported_digest:optional(f,"reported_digest"),legacy_ref,targets,notes:optional(f,"notes")};
-   const next=await P.append(s,s.scope,"documents",record);f.reset();$("technical-targets").replaceChildren();await replaceState(next);$("technical-index-revision").value=revision_id;renderIndex();$("technical-correction-note").textContent="New document reference.";notice("Document version saved.");
+   const next=await P.append(s,s.scope,"documents",record);f.reset();$("technical-targets").replaceChildren();await replaceState(next);$("technical-index-revision").value=revision_id;renderIndex();$("technical-correction-note").textContent="New document reference.";subtab("technical","index",false);notice("Document version saved.");
   });
   $("technical-export-index").addEventListener("click",()=>run(async()=>{
    const s=state(),revision_id=$("technical-index-revision").value;
@@ -86,7 +86,7 @@ globalThis.RCTechnicalUI=function documentationUI(api){
    const status=P.revisionStatus(s,revision_id);
    if(status.position==="superseded"&&!window.confirm("Export the index of a superseded documentary configuration? The index will explicitly identify the historical revision.")){notice("Index export cancelled.");return}
    const raw=await P.exportIndex(s,s.scope,revision_id);
-   download("robotcompliance-technical-index.json",raw);notice("Technical index exported. Metadata only, not a conformity assessment.");
+   download(scopedFilename("technical-index",revision_id),raw);notice("Technical index exported. Metadata only, not a conformity assessment.");
   }));
  }
  return Object.freeze({render,wire});
