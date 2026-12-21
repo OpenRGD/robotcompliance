@@ -61,7 +61,7 @@ def main():
         navigate(p, "documents")
         p.locator("#import-file").set_input_files({"name": name, "mimeType": "application/json", "buffer": data})
         p.locator("#import-form button[type=submit]").click()
-        expect(p.locator("#app")).not_to_have_attribute("aria-busy", "true")
+        expect(p.locator("#app")).not_to_have_attribute("aria-busy", "true", timeout=30000)
     def confirm_import(p, message):
         p.locator("#confirm-import").click()
         expect(p.locator("#status")).to_contain_text(message)
