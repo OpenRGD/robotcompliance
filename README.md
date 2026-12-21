@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013A.6 Technical Documentation Manager](product/RC-013A.6/README.md) — offline revision-bound document register and derived index; no artifact custody or regulatory admission.
+
 - [RC-013A.5 Risk Assessment Workspace](product/RC-013A.5/README.md) — offline hazard, estimate, measure and evidence candidates; no safety admission.
 
 - [RC-013A.4 Requirements & Evidence Manager](product/RC-013A.4/README.md) — offline documentary candidates and exact revision links, portable v2; no regulatory or production admission.

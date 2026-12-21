@@ -158,7 +158,7 @@ def main():
         answers = {f["key"]: f["options"][0][0] for f in model["fields"]}
         nav = {"version":"rc-public-preparation-v1","meaning":"SELF_REPORTED_PREPARATION_ONLY","answers":answers,"marked_task_ids":["scope"]}
         old = {"version":"rc-evidence-dossier-v1","meaning":"SELF_REPORTED_DOCUMENTARY_PREPARATION_ONLY","workspace":nav,
-               "records":[{"id":1,"register":"evidence","title":"Legacy evidence","reference":"fixture","revision":"","date":"2026-12-19","status":"collected","task_id":"scope","notes":"<img src=x onerror=alert(1)>","context":answers},{"id":2,"register":"risk","title":"Archived hazard","reference":"legacy-risk","revision":"","date":"2026-12-19","status":"review_needed","task_id":"scope","notes":"Original reported hazard","context":answers}],"next_id":3}
+               "records":[{"id":1,"register":"evidence","title":"Legacy evidence","reference":"fixture","revision":"","date":"2026-12-19","status":"collected","task_id":"scope","notes":"<img src=x onerror=alert(1)>","context":answers},{"id":2,"register":"risk","title":"Archived hazard","reference":"legacy-risk","revision":"","date":"2026-12-19","status":"review_needed","task_id":"scope","notes":"Original reported hazard","context":answers},{"id":3,"register":"technical","title":"Archived technical drawing","reference":"DRAW-001","revision":"A","date":"2026-12-19","status":"collected","task_id":"scope","notes":"Original drawing reference","context":answers}],"next_id":4}
         legacy = json.dumps(old, indent=2, ensure_ascii=False).encode("utf-8")
         import_file(p, json.dumps(nav).encode("utf-8"))
         expect(p.locator("#import-preview")).to_contain_text("Ready to import")
@@ -237,8 +237,8 @@ def main():
         navigate(p,"requirements")
         p.screenshot(path=str(args.out / "requirements.png"),full_page=True)
         combined = json.loads(export(p))
-        check("A.4 ledger preserved in portable v3",
-              combined["version"] == "rc-portable-workspace-v3" and len(combined["ledger"]["requirements"]) == 2 and
+        check("A.4 ledger preserved in portable v4",
+              combined["version"] == "rc-portable-workspace-v4" and len(combined["ledger"]["requirements"]) == 2 and
               len(combined["ledger"]["evidence"]) == 3 and len(combined["ledger"]["associations"]) == 3)
         # A.5: risk candidates, exact mitigation evidence scope and history.
         navigate(p, "risk")
@@ -300,10 +300,65 @@ def main():
         check("A.5 historical withdrawal and explicit re-link")
         p.screenshot(path=str(args.out/"risk.png"),full_page=True)
         risk_data=json.loads(export(p))
-        check("A.5 v3 exports both ledgers and exact risk history",
+        check("A.5 v4 preserves both ledgers and exact risk history",
               risk_data["ledger"]==combined["ledger"] and len(risk_data["risk"]["hazards"])==2 and
               len(risk_data["risk"]["assessments"])==2 and len(risk_data["risk"]["mitigations"])==2 and
               len(risk_data["risk"]["mitigation_links"])==3 and risk_data["risk"]["hazards"][0]["legacy_ref"]["record_id"]==2)
+        # A.6: technical document index over existing exact record versions.
+        navigate(p,"technical")
+        choose(p,"technical-document-form","revision_id",a)
+        fill(p,"technical-document-form","title","Candidate technical report")
+        choose(p,"technical-document-form","category","test_validation")
+        fill(p,"technical-document-form","reference","REPORT-001")
+        fill(p,"technical-document-form","document_revision","v1")
+        fill(p,"technical-document-form","document_date","2026-12-19")
+        choose(p,"technical-document-form","collection_state","reported_collected")
+        choose(p,"technical-document-form","review_state","needs_review")
+        for box in p.locator("#technical-targets input").all():
+            box.check()
+        expect(p.locator("#technical-targets input:checked")).to_have_count(5)
+        submitted(p,"technical-document-form","Document version saved")
+        doc_id=p.locator("#technical-previous option").nth(1).get_attribute("value")
+        expect(p.locator("#technical-document-list")).to_contain_text("Candidate technical report")
+        check("A.6 document references exactly five current record types")
+        choose(p,"technical-document-form","revision_id",b)
+        legacy_option=p.locator("#technical-legacy option").filter(has_text="Archived technical drawing").get_attribute("value")
+        p.locator("#technical-legacy").select_option(legacy_option)
+        choose(p,"technical-document-form","category","drawings_schematics")
+        submitted(p,"technical-document-form","Document version saved")
+        expect(p.locator("#technical-document-list")).to_contain_text("Archived technical drawing")
+        check("A.6 archived document reference preserves original lineage")
+        p.locator("#technical-index-revision").select_option(a)
+        idx=json.loads(download(p,p.locator("#technical-export-index")))
+        check("A.6 index scopes exact revision and metadata",
+              idx["meaning"]=="DOCUMENTARY_INDEX_ONLY_NOT_CONFORMITY" and idx["revision_id"]==a and
+              len(idx["documents"])==1 and idx["documents"][0]["id"]==doc_id and idx["category_counts"]["test_validation"]==1 and
+              idx["category_counts"]["drawings_schematics"]==0 and len(idx["index_digest"])==71)
+        docs_before=json.loads(export(p))
+        check("A.6 index export preserves existing ledgers and original document references",
+              docs_before["ledger"]==risk_data["ledger"] and docs_before["risk"]==risk_data["risk"] and
+              len(docs_before["documentation"]["documents"])==2 and docs_before["documentation"]["documents"][1]["legacy_ref"]["record_id"]==3)
+        old_evidence=next(t["id"] for t in docs_before["documentation"]["documents"][0]["targets"] if t["kind"]=="evidence")
+        navigate(p,"evidence")
+        choose(p,"evidence-form","previous_id",old_evidence)
+        fill(p,"evidence-form","title","Corrected supporting report")
+        submitted(p,"evidence-form","Evidence reference saved")
+        navigate(p,"technical")
+        expect(p.locator("#technical-document-list")).to_contain_text("Historical / review")
+        expect(p.locator("#technical-index-summary")).to_contain_text("1 with historical targets")
+        check("A.6 evidence correction flags document target for review")
+        choose(p,"technical-document-form","previous_id",doc_id)
+        fill(p,"technical-document-form","document_revision","v2")
+        for box in p.locator("#technical-targets input").all():
+            box.check()
+        submitted(p,"technical-document-form","Document version saved")
+        expect(p.locator("#technical-index-summary")).to_contain_text("0 with historical targets")
+        final_docs=json.loads(export(p))
+        check("A.6 append correction and re-link while preserving history",
+              len(final_docs["documentation"]["documents"])==3 and final_docs["documentation"]["documents"][-1]["previous_id"]==doc_id and
+              final_docs["documentation"]["documents"][0]["targets"]==docs_before["documentation"]["documents"][0]["targets"] and
+              not any(t["id"]==old_evidence for t in final_docs["documentation"]["documents"][-1]["targets"]))
+        p.screenshot(path=str(args.out/"technical-file.png"),full_page=True)
         saved = export(p)
         save(p);expect(p.locator("#save-state")).to_have_text("Saved locally")
         p.reload(wait_until="load");ready(p)
@@ -376,6 +431,26 @@ def main():
               migrated_v2["manager_digest"]==old_v2["snapshot_digest"] and migrated_v2["ledger"]==old_v2["ledger"] and migrated_v2["risk"]["hazards"]==[])
         save(v2_page)
         v2_ctx.close()
+        # A.6: migrate genuine prior v3 envelope after validating its old digest.
+        v3_ctx=browser.new_context(service_workers="block",accept_downloads=True)
+        v3_ctx.route("**/*",route)
+        v3_page=newpage(v3_ctx)
+        old_v3={k:risk_data[k] for k in ("meaning","scope","legacy_model_digest","identity","configuration","legacy_imports","core_digest","ledger","manager_digest","risk")}
+        old_v3["version"]="rc-portable-workspace-v3"
+        old_v3["snapshot_digest"]=risk_data["risk_digest"]
+        slot3={"raw":json.dumps(old_v3),"organization_id":old_v3["scope"]["organization_id"],"project_id":old_v3["scope"]["project_id"],"digest":old_v3["snapshot_digest"]}
+        v3_page.evaluate("""slot => new Promise((resolve,reject) => {
+          const r=indexedDB.open('robotcompliance-offline-a3a-v1',1);
+          r.onsuccess=()=>{const db=r.result,tx=db.transaction('workspace','readwrite');tx.objectStore('workspace').put(slot,'active');tx.oncomplete=()=>{db.close();resolve()};tx.onabort=reject};r.onerror=reject;
+        })""",slot3)
+        v3_page.reload(wait_until="load");ready(v3_page)
+        expect(v3_page.locator("#save-state")).to_have_text("Unsaved changes")
+        migrated_v3=json.loads(export(v3_page))
+        check("A.6 old v3 saved slot preserves prior risk and evidence",
+              migrated_v3["risk_digest"]==old_v3["snapshot_digest"] and migrated_v3["risk"]==old_v3["risk"] and
+              migrated_v3["ledger"]==old_v3["ledger"] and migrated_v3["documentation"]["documents"]==[])
+        save(v3_page)
+        v3_ctx.close()
         # Corrupt a separate browser slot; boot must preserve it and disable writes.
         corrupt_ctx = browser.new_context(service_workers="block",accept_downloads=True)
         corrupt_ctx.route("**/*",route)
@@ -400,7 +475,7 @@ def main():
     check("no external requests",not unexpected and all(r==PAGE for r in requests))
     public_files=sorted(p for p in args.public_output.rglob("*") if p.is_file())
     assert public_files and (args.public_output/"sitemap.xml").is_file()
-    markers=(b"data-rc-workspace",b"robotcompliance-offline-a3a-v1",b"RC-013A.3A",b"rc-portable-workspace-v1",b"rc-portable-workspace-v2",b"RCRequirementsWorkspace",b"rc-portable-workspace-v3",b"RCRiskWorkspace")
+    markers=(b"data-rc-workspace",b"robotcompliance-offline-a3a-v1",b"RC-013A.3A",b"rc-portable-workspace-v1",b"rc-portable-workspace-v2",b"RCRequirementsWorkspace",b"rc-portable-workspace-v3",b"RCRiskWorkspace",b"rc-portable-workspace-v4",b"RCTechnicalWorkspace")
     for f in public_files:
         raw=f.read_bytes()
         assert not any(m in raw for m in markers),f"offline product marker in public output: {f.name}"

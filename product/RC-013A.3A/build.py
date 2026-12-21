@@ -19,6 +19,8 @@ SCRIPTS = (
     "product/RC-013A.4/manager_ui.js",
     "product/RC-013A.5/risk.js",
     "product/RC-013A.5/risk_ui.js",
+    "product/RC-013A.6/documentation.js",
+    "product/RC-013A.6/documentation_ui.js",
 )
 
 def csp_hash(text):
