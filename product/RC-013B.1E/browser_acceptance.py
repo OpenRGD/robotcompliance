@@ -7,9 +7,9 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = (
-    "research/navigator/RC-006A/review-topics.js",
-    "portal/RC-009A/public-logic.js",
-    "portal/RC-009B/dossier.js",
+    "product/RC-013B.1D/legacy-v1/research/navigator/RC-006A/review-topics.js",
+    "product/RC-013B.1D/legacy-v1/portal/RC-009A/public-logic.js",
+    "product/RC-013B.1D/legacy-v1/portal/RC-009B/dossier.js",
     "product/RC-013B.1B/identity.js",
     "product/RC-013B.1C/configuration.js",
     "product/RC-013B.1D/portable.js",
@@ -24,7 +24,7 @@ def main():
     parser.add_argument("--public-output", type=Path, required=True)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=False)
-    model = json.loads((ROOT / "portal/RC-009A/model.json").read_text(encoding="utf-8"))
+    model = json.loads((ROOT / "product/RC-013B.1D/legacy-v1/portal/RC-009A/model.json").read_text(encoding="utf-8"))
     errors, unexpected, requests = [], [], []
     with sync_playwright() as pw:
         browser = pw.chromium.launch(headless=True)

@@ -1,7 +1,7 @@
 /* RC-013A.5 — offline hazard, assessment, mitigation and evidence metadata; no safety authority. */
 (function(root,factory){
  const node=typeof module==='object'&&module.exports;
- if(node)module.exports=factory(require('../RC-013A.4/manager.js'),require('../RC-013B.1D/portable.js'),require('../../portal/RC-009B/dossier.js'),require('../../portal/RC-009A/model.json'));
+ if(node)module.exports=factory(require('../RC-013A.4/manager.js'),require('../RC-013B.1D/portable.js'),require('../RC-013B.1D/legacy-v1/portal/RC-009B/dossier.js'),require('../RC-013B.1D/legacy-v1/portal/RC-009A/model.json'));
  else root.RCRiskWorkspace=Object.freeze({create:model=>factory(root.RCRequirementsWorkspace.create(model),root.RCPortableWorkspace.create(model),root.RCEvidenceDossier,model)});
 })(typeof globalThis!=='undefined'?globalThis:this,function riskFactory(A,P,D,model){
  "use strict";

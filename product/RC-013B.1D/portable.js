@@ -3,7 +3,7 @@
   const node=typeof module==='object'&&module.exports;
   const identity=node?require('../RC-013B.1B/identity.js'):root.RCRobotIdentity;
   const configuration=node?require('../RC-013B.1C/configuration.js'):root.RCRobotConfiguration;
-  const dossier=node?require('../../portal/RC-009B/dossier.js'):root.RCEvidenceDossier;
+  const dossier=node?require('./legacy-v1/portal/RC-009B/dossier.js'):root.RCEvidenceDossier;
   const cryptoApi=node?require('node:crypto').webcrypto:root.crypto;
   if(!identity||!configuration||!dossier)throw Error('WORKSPACE_MODEL_UNAVAILABLE');
   const create=model=>factory(identity,configuration,dossier,model,async value=>{
@@ -11,7 +11,7 @@
     const bytes=await cryptoApi.subtle.digest('SHA-256',new TextEncoder().encode(value));
     return 'sha256:'+Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');
   });
-  if(node)module.exports=create(require('../../portal/RC-009A/model.json'));else root.RCPortableWorkspace=Object.freeze({create});
+  if(node)module.exports=create(require('./legacy-v1/portal/RC-009A/model.json'));else root.RCPortableWorkspace=Object.freeze({create});
 })(typeof globalThis!=='undefined'?globalThis:this,function portableFactory(identity,configuration,dossier,model,sha256) {
  "use strict";
  const VERSION="rc-portable-workspace-v1",MEANING="OFFLINE_DOCUMENTARY_WORKSPACE_ONLY",PROFILE="RC_PORTABLE_WORKSPACE_SHA256_V1";

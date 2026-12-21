@@ -1,0 +1,10 @@
+{
+  "version": "rc-legacy-contract-v1",
+  "source_commit": "13f0cb3381e7e2e8bdcc644724ac4e0ec8f5107d",
+  "files": {
+    "portal/RC-009A/model.json": "f47a4c0a302515fc0bb2fea199bf1e198ecd89c8",
+    "portal/RC-009A/public-logic.js": "546f10c0e0aa62c1dad54a13e26fea93a2c1d44b",
+    "portal/RC-009B/dossier.js": "75414874256186038ba65c1099182b9eaed4a01e",
+    "research/navigator/RC-006A/review-topics.js": "fead63edfe1126dddaf251778b8c57f1c3ad5277"
+  }
+}

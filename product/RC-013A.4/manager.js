@@ -1,7 +1,7 @@
 /* RC-013A.4 — versioned documentary requirements/evidence; no legal or operational authority. */
 (function(root,factory){
  const node=typeof module==='object'&&module.exports;
- if(node)module.exports=factory(require('../RC-013B.1D/portable.js'),require('../../portal/RC-009B/dossier.js'),require('../../portal/RC-009A/model.json'));
+ if(node)module.exports=factory(require('../RC-013B.1D/portable.js'),require('../RC-013B.1D/legacy-v1/portal/RC-009B/dossier.js'),require('../RC-013B.1D/legacy-v1/portal/RC-009A/model.json'));
  else root.RCRequirementsWorkspace=Object.freeze({create:model=>factory(root.RCPortableWorkspace.create(model),root.RCEvidenceDossier,model)});
 })(typeof globalThis!=='undefined'?globalThis:this,function managerFactory(P,D,model){
  "use strict";

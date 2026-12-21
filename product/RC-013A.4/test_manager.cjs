@@ -2,7 +2,7 @@
 const assert=require("node:assert/strict");
 const P1=require("../RC-013B.1D/portable.js"),P=require("./manager.js");
 const I=require("../RC-013B.1B/identity.js"),C=require("../RC-013B.1C/configuration.js");
-const N=require("../../portal/RC-009A/public-logic.js"),D=require("../../portal/RC-009B/dossier.js"),M=require("../../portal/RC-009A/model.json");
+const N=require("../RC-013B.1D/legacy-v1/portal/RC-009A/public-logic.js"),D=require("../RC-013B.1D/legacy-v1/portal/RC-009B/dossier.js"),M=require("../RC-013B.1D/legacy-v1/portal/RC-009A/model.json");
 const ids=require("../RC-013B.1B/fixture.json"),cfg=require("../RC-013B.1C/fixture.json"),scope=ids.scope;
 const eq=(a,b)=>assert.equal(P1.codec.encode(a),P1.codec.encode(b));
 const clone=x=>JSON.parse(JSON.stringify(x));

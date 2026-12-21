@@ -4,9 +4,9 @@ const identityApi=require('../RC-013B.1B/identity.js');
 const configApi=require('../RC-013B.1C/configuration.js');
 const identity=require('../RC-013B.1B/fixture.json');
 const config=require('../RC-013B.1C/fixture.json');
-const prep=require('../../portal/RC-009A/public-logic.js');
-const dossier=require('../../portal/RC-009B/dossier.js');
-const model=require('../../portal/RC-009A/model.json');
+const prep=require('./legacy-v1/portal/RC-009A/public-logic.js');
+const dossier=require('./legacy-v1/portal/RC-009B/dossier.js');
+const model=require('./legacy-v1/portal/RC-009A/model.json');
 const {createHash}=require('node:crypto');
 async function testSuite(api,identity,config,legacyNavigator,legacyDossier,otherIdentity,otherConfig){
  const scope=identity.scope,copy=x=>JSON.parse(JSON.stringify(x));

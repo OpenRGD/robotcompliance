@@ -160,7 +160,7 @@ def main():
               len(native_data["configuration"]["revisions"]) == 3 and len(native_data["configuration"]["selections"]) == 1 and
               any(r["id"] == native_id and r["name_history"] == ["Physical unit A"] for r in native_data["identity"]["instances"]))
         # Use the original public Navigator/dossier format, including literal hostile-looking text.
-        model = json.loads((ROOT / "portal/RC-009A/model.json").read_text(encoding="utf-8"))
+        model = json.loads((ROOT / "product/RC-013B.1D/legacy-v1/portal/RC-009A/model.json").read_text(encoding="utf-8"))
         answers = {f["key"]: f["options"][0][0] for f in model["fields"]}
         nav = {"version":"rc-public-preparation-v1","meaning":"SELF_REPORTED_PREPARATION_ONLY","answers":answers,"marked_task_ids":["scope"]}
         old = {"version":"rc-evidence-dossier-v1","meaning":"SELF_REPORTED_DOCUMENTARY_PREPARATION_ONLY","workspace":nav,
