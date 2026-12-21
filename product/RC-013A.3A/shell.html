@@ -34,6 +34,7 @@
 </aside>
 <main id="main">
  <div class="notice"><strong>Offline documentary workspace.</strong> Use synthetic or intentionally non-sensitive local data. No account, upload, robot control or conformity assessment. Exports are unencrypted.</div>
+ <p id="backup-info" class="muted" role="status"></p><p id="capacity-warning" class="warning" hidden></p>
  <div id="status" role="status" aria-live="polite"></div><div id="error" role="alert"></div>
  <div id="startup">Opening local workspace…</div>
  <div id="panels" hidden>
@@ -122,7 +123,7 @@
  <section id="panel-technical" data-panel hidden aria-labelledby="heading-technical">
   <div class="pagehead"><div><p class="eyebrow">TECHNICAL DOCUMENTATION</p><h1 id="heading-technical" tabindex="-1">Technical file</h1><p>Organise document references, their versions and links to the existing compliance records.</p></div></div>
   <article class="card"><h2>Document register</h2><p id="technical-summary"></p><p class="muted">Metadata and references only. Original files are not uploaded or verified. The categories are organisational aids, not a legally complete technical file checklist.</p></article>
-  <article class="card"><h2>Configuration-specific index</h2><label>Configuration revision<select id="technical-index-revision"></select></label><p id="technical-index-summary"></p><div class="table-wrap" id="technical-index-list"></div><div class="actions"><button type="button" class="secondary" id="technical-export-index">Export technical index JSON</button></div><p class="muted">The export is a deterministic metadata index linked to the exact workspace and configuration digests. It is not a certificate and does not contain original document bytes. Use Export JSON in the header to back up the complete workspace.</p><div class="table-wrap" id="technical-document-list"></div><div class="details-box" id="technical-history"></div></article>
+  <article class="card"><h2>Configuration-specific index</h2><label>Configuration revision<select id="technical-index-revision"></select></label><p id="technical-index-summary"></p><p id="technical-revision-status" class="muted" role="status"></p><div class="table-wrap" id="technical-index-list"></div><div class="actions"><button type="button" class="secondary" id="technical-export-index">Export technical index JSON</button></div><p class="muted">The export is a deterministic metadata index linked to the exact workspace and configuration digests. It is not a certificate and does not contain original document bytes. Use Export JSON in the header to back up the complete workspace.</p><div class="table-wrap" id="technical-document-list"></div><div class="details-box" id="technical-history"></div></article>
   <article class="card"><h2>Add or revise a document reference</h2><p id="technical-correction-note" class="muted">New document reference.</p>
    <form id="technical-document-form" class="form-grid">
     <label>Previous version<select name="previous_id" id="technical-previous"></select></label><label>Configuration revision<select name="revision_id" id="technical-revision" required></select></label>
@@ -143,7 +144,8 @@
  </section>
  <section id="panel-project" data-panel hidden aria-labelledby="heading-project">
   <div class="pagehead"><div><p class="eyebrow">LOCAL PROJECT</p><h1 id="heading-project" tabindex="-1">Project settings</h1><p>A single saved workspace slot in this browser origin. Export before replacing it, even when reusing the same project code.</p></div></div>
-  <article class="card"><h2>Local storage</h2><p id="storage-info"></p><button type="button" class="secondary" id="reload">Reload saved workspace</button></article>
+  <article class="card"><h2>Local storage</h2><p id="storage-info"></p><p id="persistence-info" class="muted"></p><p id="backup-detail" class="muted"></p><button type="button" class="secondary" id="reload">Reload saved workspace</button></article>
+  <article class="card"><h2>Workspace capacity</h2><p id="capacity-summary"></p><p class="muted">Chain heads count the latest version of every independent record chain, including earlier configurations and withdrawn links. All versions include history. Remaining counts are not guaranteed capacity: shared limits may be reached sooner. No automatic deletion or compaction.</p><div class="table-wrap" id="capacity-table"></div></article>
   <article class="card"><h2>New empty workspace</h2><p>Use a different local scope or the exact organisation and project codes in an exported workspace. This creates a blank workspace in memory.</p><form id="new-project-form"><label>Organisation code<input name="organization_id" required maxlength="64" pattern="[a-z0-9][a-z0-9_-]{0,63}"></label><label>Project code<input name="project_id" required maxlength="64" pattern="[a-z0-9][a-z0-9_-]{0,63}"></label><label class="check"><input type="checkbox" name="ack" required> I have exported any data I want to keep. I understand the current in-memory workspace and unfinished form entries will be replaced.</label><button type="submit" class="secondary">Create empty workspace</button></form></article>
  </section>
  </div>
