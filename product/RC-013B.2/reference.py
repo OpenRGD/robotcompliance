@@ -176,7 +176,7 @@ def commitment(record_body):
 def check_text(v):
     if type(v) is str:
         # Keep exact bytes/Unicode; never normalize identifiers or historical text.
-        need(v == v.strip() and not CONTROL.search(v), "INVALID_TEXT")
+        need(v == v.strip(" ") and not CONTROL.search(v), "INVALID_TEXT")
     elif type(v) is dict:
         for x in v.values():
             check_text(x)

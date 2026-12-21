@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.2 Versioned Evidence Schema](product/RC-013B.2/README.md) — experimental architecture-neutral exchange contract, bounded reader and exact B.1 documentary context binding. No hosted ingestion or authority admission.
+
 - [RC-013A.7.2 Operator Experience & Concurrency](product/RC-013A.7.2/README.md) — coordinated local editing, documentary dashboard, compact navigation and explicit backup guidance.
 
 - [RC-013A.7.1 Compatibility & Data Custody Hardening](product/RC-013A.7.1/README.md) — frozen compatibility contract, bounded documentary capacity, local backup advisory and revision-qualified technical index.
