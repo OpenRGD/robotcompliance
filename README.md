@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013A.5 Risk Assessment Workspace](product/RC-013A.5/README.md) — offline hazard, estimate, measure and evidence candidates; no safety admission.
+
 - [RC-013A.4 Requirements & Evidence Manager](product/RC-013A.4/README.md) — offline documentary candidates and exact revision links, portable v2; no regulatory or production admission.
 
 - [RC-013A.3A Offline Compliance Workspace](product/RC-013A.3A/README.md) — standalone application candidate, local custody and controlled import; no public deployment or IAM admission.

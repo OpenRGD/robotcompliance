@@ -158,7 +158,7 @@ def main():
         answers = {f["key"]: f["options"][0][0] for f in model["fields"]}
         nav = {"version":"rc-public-preparation-v1","meaning":"SELF_REPORTED_PREPARATION_ONLY","answers":answers,"marked_task_ids":["scope"]}
         old = {"version":"rc-evidence-dossier-v1","meaning":"SELF_REPORTED_DOCUMENTARY_PREPARATION_ONLY","workspace":nav,
-               "records":[{"id":1,"register":"evidence","title":"Legacy evidence","reference":"fixture","revision":"","date":"2026-12-19","status":"collected","task_id":"scope","notes":"<img src=x onerror=alert(1)>","context":answers}],"next_id":2}
+               "records":[{"id":1,"register":"evidence","title":"Legacy evidence","reference":"fixture","revision":"","date":"2026-12-19","status":"collected","task_id":"scope","notes":"<img src=x onerror=alert(1)>","context":answers},{"id":2,"register":"risk","title":"Archived hazard","reference":"legacy-risk","revision":"","date":"2026-12-19","status":"review_needed","task_id":"scope","notes":"Original reported hazard","context":answers}],"next_id":3}
         legacy = json.dumps(old, indent=2, ensure_ascii=False).encode("utf-8")
         import_file(p, json.dumps(nav).encode("utf-8"))
         expect(p.locator("#import-preview")).to_contain_text("Ready to import")
@@ -237,9 +237,73 @@ def main():
         navigate(p,"requirements")
         p.screenshot(path=str(args.out / "requirements.png"),full_page=True)
         combined = json.loads(export(p))
-        check("A.4 portable v2 retains full documentary history",
-              combined["version"] == "rc-portable-workspace-v2" and len(combined["ledger"]["requirements"]) == 2 and
+        check("A.4 ledger preserved in portable v3",
+              combined["version"] == "rc-portable-workspace-v3" and len(combined["ledger"]["requirements"]) == 2 and
               len(combined["ledger"]["evidence"]) == 3 and len(combined["ledger"]["associations"]) == 3)
+        # A.5: risk candidates, exact mitigation evidence scope and history.
+        navigate(p, "risk")
+        choose(p,"hazard-form","revision_id",a)
+        p.locator("#hazard-legacy").select_option(index=1)
+        fill(p,"hazard-form","scenario","Synthetic reported task")
+        fill(p,"hazard-form","harm","Illustrative possible harm")
+        choose(p,"hazard-form","category","mechanical")
+        submitted(p,"hazard-form","Hazard version saved")
+        hazard_id=p.locator("#hazard-previous option").nth(1).get_attribute("value")
+        expect(p.locator("#hazard-list")).to_contain_text("Archived hazard")
+        choose(p,"hazard-form","revision_id",b)
+        fill(p,"hazard-form","title","Other hazard")
+        fill(p,"hazard-form","scenario","Second configuration")
+        fill(p,"hazard-form","harm","Unknown possible harm")
+        submitted(p,"hazard-form","Hazard version saved")
+        check("A.5 create hazards including original archived reference")
+        choose(p,"assessment-form","hazard_id",hazard_id)
+        fill(p,"assessment-form","method","Fixture method")
+        fill(p,"assessment-form","rationale","Inputs intentionally unknown")
+        submitted(p,"assessment-form","Risk estimate saved")
+        expect(p.locator("#assessment-list")).to_contain_text("Unknown")
+        check("A.5 initial estimate permits explicit unknown factors")
+        choose(p,"mitigation-form","hazard_id",hazard_id)
+        fill(p,"mitigation-form","title","Candidate measure")
+        fill(p,"mitigation-form","description","Documentary placeholder")
+        submitted(p,"mitigation-form","Mitigation version saved")
+        measure_id=p.locator("#mitigation-previous option").nth(1).get_attribute("value")
+        choose(p,"risk-link-form","mitigation_id",measure_id)
+        expect(p.locator("#risk-link-evidence option")).to_have_count(2)
+        p.locator("#risk-link-evidence").select_option(index=1)
+        fill(p,"risk-link-form","reason","Candidate evidence link")
+        submitted(p,"risk-link-form","Mitigation evidence link proposed")
+        check("A.5 mitigation link selector restricts evidence to exact configuration")
+        choose(p,"assessment-form","hazard_id",hazard_id)
+        choose(p,"assessment-form","phase","residual_candidate")
+        fill(p,"assessment-form","method","Fixture method")
+        fill(p,"assessment-form","estimate","Prospective estimate only")
+        fill(p,"assessment-form","rationale","Assumes candidate measure")
+        p.locator("#assessment-form button[type=submit]").click()
+        expect(p.locator("#error")).to_contain_text("needs at least one current mitigation")
+        p.locator("#assessment-mitigations input").check()
+        submitted(p,"assessment-form","Risk estimate saved")
+        check("A.5 residual candidate requires explicit mitigation versions")
+        choose(p,"mitigation-form","previous_id",measure_id)
+        expect(p.locator("#mitigation-previous")).to_have_value(measure_id)
+        choose(p,"mitigation-form","implementation_state","reported_implemented")
+        submitted(p,"mitigation-form","Mitigation version saved")
+        expect(p.locator("#assessment-list")).to_contain_text("Historical / reassess")
+        expect(p.locator("#risk-link-list")).to_contain_text("Historical")
+        check("A.5 measure correction leaves old estimate and links historical")
+        p.locator("#risk-withdraw-target").select_option(index=1)
+        fill(p,"risk-withdraw-form","reason","Prior measure superseded")
+        submitted(p,"risk-withdraw-form","Mitigation evidence link withdrawn")
+        p.locator("#risk-link-mitigation").select_option(index=1)
+        p.locator("#risk-link-evidence").select_option(index=1)
+        fill(p,"risk-link-form","reason","Explicit replacement link")
+        submitted(p,"risk-link-form","Mitigation evidence link proposed")
+        check("A.5 historical withdrawal and explicit re-link")
+        p.screenshot(path=str(args.out/"risk.png"),full_page=True)
+        risk_data=json.loads(export(p))
+        check("A.5 v3 exports both ledgers and exact risk history",
+              risk_data["ledger"]==combined["ledger"] and len(risk_data["risk"]["hazards"])==2 and
+              len(risk_data["risk"]["assessments"])==2 and len(risk_data["risk"]["mitigations"])==2 and
+              len(risk_data["risk"]["mitigation_links"])==3 and risk_data["risk"]["hazards"][0]["legacy_ref"]["record_id"]==2)
         saved = export(p)
         save(p);expect(p.locator("#save-state")).to_have_text("Saved locally")
         p.reload(wait_until="load");ready(p)
@@ -293,6 +357,25 @@ def main():
         old_page.reload(wait_until="load");ready(old_page)
         expect(old_page.locator("#save-state")).to_have_text("Saved locally")
         old_ctx.close()
+        # A.5: restore a genuine v2 envelope from the committed manager digest.
+        v2_ctx=browser.new_context(service_workers="block",accept_downloads=True)
+        v2_ctx.route("**/*",route)
+        v2_page=newpage(v2_ctx)
+        old_v2={k:combined[k] for k in ("meaning","scope","legacy_model_digest","identity","configuration","legacy_imports","core_digest","ledger")}
+        old_v2["version"]="rc-portable-workspace-v2"
+        old_v2["snapshot_digest"]=combined["manager_digest"]
+        slot2={"raw":json.dumps(old_v2),"organization_id":old_v2["scope"]["organization_id"],"project_id":old_v2["scope"]["project_id"],"digest":old_v2["snapshot_digest"]}
+        v2_page.evaluate("""slot => new Promise((resolve,reject) => {
+          const r=indexedDB.open('robotcompliance-offline-a3a-v1',1);
+          r.onsuccess=()=>{const db=r.result,tx=db.transaction('workspace','readwrite');tx.objectStore('workspace').put(slot,'active');tx.oncomplete=()=>{db.close();resolve()};tx.onabort=reject};r.onerror=reject;
+        })""",slot2)
+        v2_page.reload(wait_until="load");ready(v2_page)
+        expect(v2_page.locator("#save-state")).to_have_text("Unsaved changes")
+        migrated_v2=json.loads(export(v2_page))
+        check("A.5 old v2 saved slot migration preserves documentary ledger",
+              migrated_v2["manager_digest"]==old_v2["snapshot_digest"] and migrated_v2["ledger"]==old_v2["ledger"] and migrated_v2["risk"]["hazards"]==[])
+        save(v2_page)
+        v2_ctx.close()
         # Corrupt a separate browser slot; boot must preserve it and disable writes.
         corrupt_ctx = browser.new_context(service_workers="block",accept_downloads=True)
         corrupt_ctx.route("**/*",route)
@@ -317,7 +400,7 @@ def main():
     check("no external requests",not unexpected and all(r==PAGE for r in requests))
     public_files=sorted(p for p in args.public_output.rglob("*") if p.is_file())
     assert public_files and (args.public_output/"sitemap.xml").is_file()
-    markers=(b"data-rc-workspace",b"robotcompliance-offline-a3a-v1",b"RC-013A.3A",b"rc-portable-workspace-v1",b"rc-portable-workspace-v2",b"RCRequirementsWorkspace")
+    markers=(b"data-rc-workspace",b"robotcompliance-offline-a3a-v1",b"RC-013A.3A",b"rc-portable-workspace-v1",b"rc-portable-workspace-v2",b"RCRequirementsWorkspace",b"rc-portable-workspace-v3",b"RCRiskWorkspace")
     for f in public_files:
         raw=f.read_bytes()
         assert not any(m in raw for m in markers),f"offline product marker in public output: {f.name}"
