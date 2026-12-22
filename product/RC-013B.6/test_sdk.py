@@ -220,6 +220,31 @@ class SDKTest(unittest.TestCase):
         self.reject("DUPLICATE_KEY",S.decode,b'{"a":1,"\\u0061":2}',"batch")
         self.reject("RAW_SIZE_LIMIT",S.decode,b" "*(S.MAX_BYTES+1),"batch")
 
+    def test_cli_local_vendor_projection(self):
+        import tempfile
+        with tempfile.TemporaryDirectory(prefix="rc-b6-cli-") as tmp:
+            root=Path(tmp)
+            for name,value in (("descriptor.json",self.vendor),("batch.json",self.vbatch)):
+                (root/name).write_bytes(S.canonical(value))
+            (root/"workspace.json").write_bytes(self.workspace)
+            args=["python3",str(HERE/"cli.py"),"--descriptor",str(root/"descriptor.json"),
+                  "--batch",str(root/"batch.json"),"--workspace",str(root/"workspace.json"),
+                  "--out",str(root/"passport-result.json"),"--descriptor-digest",self.vpin,
+                  "--organization",SCOPE["organization_id"],"--project",SCOPE["project_id"],
+                  "--instance",self.req["instance_id"],"--revision",self.req["configuration_revision_id"],
+                  "--configuration-digest",self.req["configuration_digest"],"--workspace-digest",self.req["workspace_digest"]]
+            # Use the exact interpreter running this test, including the pinned jsonschema environment.
+            import sys
+            args[0]=sys.executable
+            for item in self.vbatch["items"]:
+                r=item["record"]
+                args.extend(["--raw-source",r["record_digest"],str(HERE/"examples"/("vendor-report-r"+str(r["revision"])+".json"))])
+            subprocess.run(args,check=True,capture_output=True,timeout=60)
+            actual=json.loads((root/"passport-result.json").read_bytes())
+            expected=S.project_passport(self.workspace,SCOPE,self.req,self.vbatch,self.vendor,self.vpin,payloads=self.vpayloads)
+            self.assertEqual(actual,expected)
+            self.assertEqual(actual["exchange_receipt"]["intake_state"],"not_admitted")
+
     def test_passport_preserves_local_inventory(self):
         baseline=P.build_passport(self.workspace,SCOPE,self.req)
         for batch,desc,pin,payloads,policy,policy_pin in (
