@@ -2,6 +2,7 @@
 """Private reference passport projection. No authority, network, trusted time or storage."""
 import importlib.util
 import json
+import re
 import subprocess
 from collections import defaultdict
 from pathlib import Path
@@ -72,7 +73,7 @@ def source_view(workspace_raw, scope, request):
     except subprocess.CalledProcessError as exc:
         # Preserve only stable uppercase rejection codes; never print source data.
         code = exc.stderr.decode("utf-8", errors="replace").strip()
-        raise E.EvidenceError(code if __import__("re").fullmatch(r"[A-Z0-9_]{1,100}", code)
+        raise E.EvidenceError(code if re.fullmatch(r"[A-Z0-9_]{1,100}", code)
                               else "PASSPORT_SOURCE_REJECTED") from exc
     except (OSError, subprocess.SubprocessError) as exc:
         raise E.EvidenceError("PASSPORT_SOURCE_BACKEND_UNAVAILABLE") from exc
@@ -146,7 +147,7 @@ def build_passport(workspace_raw, expected_scope, request, *, supplemental=(), p
     else:
         need(expected_policy_digest is None, "POLICY_PIN_WITHOUT_POLICY")
     need(len(view["evidence"]) <= MAX_EVIDENCE, "PASSPORT_EVIDENCE_LIMIT")
-    entries, reserved = [], set()
+    entries, reserved = [], set(view["reserved_evidence_ids"])
     for item in view["evidence"]:
         r = item["record"]
         E.validate(r)
@@ -206,6 +207,15 @@ def validate_manifest(passport):
         for endpoint in (e["from"], e["to"]):
             node = nodes.get(endpoint["id"])
             need(node is not None and node["kind"] == endpoint["kind"], "PASSPORT_EDGE_REFERENCE_INVALID")
+        f, t = nodes[e["from"]["id"]], nodes[e["to"]["id"]]
+        historical = any(n["record_position"] == "superseded" or n["dependency_historical"] for n in (f, t))
+        need(e["endpoints_historical"] == historical, "PASSPORT_EDGE_STATE_MISMATCH")
+        if e["kind"] == "previous_record":
+            need(f["kind"] == t["kind"], "PASSPORT_EDGE_TYPE_MISMATCH")
+        event = e["event"]
+        expected_state = ("reference" if event is None else "historical" if historical or event["record_position"] == "superseded"
+                          else "withdrawn" if event["state"] == "withdrawn" else "proposed_candidate")
+        need(e["status"] == expected_state, "PASSPORT_EDGE_STATE_MISMATCH")
     expected = []
     for n in nodes.values():
         if n["kind"] != "requirement" or n["record_position"] != "head":

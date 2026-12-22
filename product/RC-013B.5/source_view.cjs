@@ -46,7 +46,7 @@ async function projectView(workspace,expectedScope,rawRequest){
    coverage_states:Object.fromEntries(Object.entries(cfg.coverage).map(([k,v])=>[k,v.state]))},
   source:{workspace_digest:s.snapshot_digest,graph_digest:graph.graph_digest,technical_index_digest:index.index_digest},
   inventory:{nodes,edges,requirements:summary.requirements,technical_index:{document_count:index.documents.length,category_counts:index.category_counts}},
-  evidence,context:ctx};
+  evidence,reserved_evidence_ids:[...new Set(graph.evidence_envelopes.map(e=>e.evidence_id))].sort(),context:ctx};
  need(Buffer.byteLength(encode(result),"utf8")<=MAX_VIEW,"PASSPORT_VIEW_LIMIT");
  return result;
 }

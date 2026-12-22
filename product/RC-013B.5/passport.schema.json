@@ -365,7 +365,6 @@
         "kind": {
           "type": "string",
           "enum": [
-            "previous_configuration",
             "bound_to_configuration",
             "previous_record",
             "requirement_evidence",
@@ -407,7 +406,312 @@
         "edge_digest": {
           "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "requirement_evidence",
+                  "mitigation_evidence"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "event": {
+                "$ref": "#/$defs/edge_event"
+              },
+              "status": {
+                "enum": [
+                  "historical",
+                  "withdrawn",
+                  "proposed_candidate"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "event": {
+                "type": "null"
+              },
+              "status": {
+                "const": "reference"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "bound_to_configuration"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation",
+                      "document"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "configuration"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "previous_record"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation",
+                      "document"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation",
+                      "document"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "assessment_of_hazard"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "assessment"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "hazard"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "assessment_assumes_mitigation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "assessment"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "mitigation"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "mitigation_of_hazard"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "mitigation"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "hazard"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "document_references"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "document"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "requirement_evidence"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "evidence"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "mitigation_evidence"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "mitigation"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "evidence"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "requirement": {
       "type": "object",

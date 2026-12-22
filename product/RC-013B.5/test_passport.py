@@ -176,6 +176,23 @@ class PassportTest(unittest.TestCase):
         b["evidence_id"]="other-evidence";b["source"]["record_revision"]="different-source-version";c["record"]=E.seal(b);c["attestation"]=None
         self.reject("PASSPORT_SUPPLEMENTAL_SOURCE_COLLISION",self.build_adapter,supplemental=[self.cases[0],c])
 
+    def test_external_vendor_and_simulation_stay_neutral(self):
+        record = E.fixture_records()[2]
+        c = {"record":record,"attestation":None,"raw_source_bytes":None,"artifact_bytes":None}
+        m = self.build_adapter(supplemental=[c])
+        e = next(e for e in m["evidence"] if e["source_record_id"] is None)
+        self.assertEqual(e["source_kind"],"external_adapter")
+        self.assertEqual(e["verification"]["provenance_state"],"not_established")
+        self.assertEqual(m["inventory"],self.build_adapter()["inventory"])
+        record = E.fixture_records()[3]
+        c = {**c,"record":record}
+        m = P.build_passport(self.adapter,SA,request(self.adapter,"rev-004"),supplemental=[c])
+        self.assertEqual(m["identity"]["declared_kind"],"simulated")
+        self.assertEqual(m["configuration"]["observation_class"],"simulation")
+        self.assertEqual(m["inventory"]["requirements"],[])
+        self.assertEqual(m["evidence"][0]["observation_class"],"simulation")
+        self.assertEqual(m["completeness_state"],"not_evaluated")
+
     def test_supplement_bounds_and_no_receipt_injection(self):
         self.reject("PASSPORT_SUPPLEMENTAL_LIMIT",self.build_adapter,supplemental=self.cases[:1]*17)
         c={**self.cases[0],"receipt":self.signed["evidence"][0]["verification"]}
@@ -220,6 +237,13 @@ class PassportTest(unittest.TestCase):
         self.reject("PASSPORT_SELECTION_STATE_INVALID",P.validate_manifest,reseal(x))
         x=copy.deepcopy(self.old);x["inventory"]["technical_index"]["document_count"]+=1
         self.reject("PASSPORT_INDEX_COUNT_MISMATCH",P.validate_manifest,reseal(x))
+
+    def test_edge_shape_and_state(self):
+        x=copy.deepcopy(self.old);e=next(e for e in x["inventory"]["edges"] if e["event"] is not None)
+        e["status"]="reference"
+        self.reject("PASSPORT_SCHEMA_INVALID",P.validate_manifest,reseal(x))
+        x=copy.deepcopy(self.old);x["inventory"]["edges"][0]["endpoints_historical"]=not x["inventory"]["edges"][0]["endpoints_historical"]
+        self.reject("PASSPORT_EDGE_STATE_MISMATCH",P.validate_manifest,reseal(x))
 
     def test_strict_byte_reader(self):
         self.reject("DUPLICATE_KEY",P.decode_manifest,b'{"a":1,"\\u0061":2}')
