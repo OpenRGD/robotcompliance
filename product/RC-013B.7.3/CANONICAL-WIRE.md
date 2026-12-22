@@ -10,17 +10,17 @@ Raw JSON whitespace permitted only space, tab, LF, CR outside tokens. Values: ob
 
 | Character | Canonical output escape |
 | --- | --- |
-| quote | \\" |
-| backslash | \\\\ |
-| U+0008 | \\b |
-| U+0009 | \\t |
-| U+000A | \\n |
-| U+000C | \\f |
-| U+000D | \\r |
-| other U+0000..001F | \\u00hh, lowercase hex |
+| quote | backslash then quote |
+| backslash | two backslashes |
+| U+0008 | backslash + b |
+| U+0009 | backslash + t |
+| U+000A | backslash + n |
+| U+000C | backslash + f |
+| U+000D | backslash + r |
+| other U+0000..001F | backslash + u00hh, lowercase hex |
 | all other valid scalars | literal UTF-8 |
 
-(The table shows backslash notation; exactly one JSON escape introducer.) Input escapes may be equivalent spellings; canonical comparison is on decoded scalars. A UTF-16 surrogate pair encoded as two JSON escapes is one scalar; a lone surrogate is invalid. No URL/HTML interpretation. Schema/date/text/ID checks are additional to the parser.
+For an escape, use one U+005C introducer followed by the indicated character(s). Input escapes may be equivalent spellings; canonical comparison is on decoded scalars. A UTF-16 surrogate pair encoded as two JSON escapes is one scalar; a lone surrogate is invalid. No URL/HTML interpretation. Schema/date/text/ID checks are additional to the parser.
 
 B.2/B.4/B.6 text fields use scalar counts, nonempty, no leading/trailing U+0020 and no C0/C1 controls; B.1 and A-level workspace text uses ECMAScript trim semantics (Unicode WhiteSpace and LineTerminator including FEFF, excluding NEL), nonempty, scalar counts, and no C0/C1. B.2 date-time is Gregorian year 0001..9999, UTC Z, exactly milliseconds, hour 00..23, minute/second 00..59, valid day/month, no leap second. Document date starts 1900, YYYY-MM-DD. Unknown is explicit null where allowed. Display untrusted text as text, escape in UI and make direction-changing/invisible characters visible when reviewing identifiers; no implicit rewriting. Distinct NFC/NFD remain distinct.
 

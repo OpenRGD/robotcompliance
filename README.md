@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.7.3 Consumer Specification & Licensing](product/RC-013B.7.3/README.md) — candidate documentation-only consumer contract, structural schemas and separate first-party conformance material. [Scoped MIT / CC BY 4.0 licensing](LICENSE.md).
+
 - [RC-013B.7.2 Lineage & Trust Contract Reconciliation](product/RC-013B.7.2/README.md) — experimental successor candidate, compatible historical profiles and strict verification. Final specification admission remains separate.
 
 - [RC-013B.7 Interoperability Acceptance & Specification Freeze](product/RC-013B.7/README.md) — pinned experimental B.1–B.6 candidate, documentation-only independent challenge and reference consumer. Independent qualification and release admission remain HOLD.
@@ -136,4 +138,4 @@ This verifies archive and reading-view parity, source/claim lineage, schema vali
 
 ## Citation proposal
 
-Cite the project name, milestone, record ID or relative path, source locator, repository commit SHA, and access date. For scientific results, additionally identify the exact fixture and code version. Confirm attribution and distribution rights for the existing corpus and before further public disclosure. No new open-source or content licence is implied by this import.
+Cite the project name, milestone, record ID or relative path, source locator, repository commit SHA, and access date. For scientific results, additionally identify the exact fixture and code version. Confirm attribution and distribution rights for the existing corpus and before further public disclosure. The [scoped licenses](LICENSE.md) apply only to the identified original materials; no new license grant is implied for imported research or third-party sources.

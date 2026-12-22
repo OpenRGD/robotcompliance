@@ -14,7 +14,7 @@ Provide reproduction commands, environments, fixtures, raw results, assumptions,
 
 ## Rights and security
 
-Do not upload protected standards text, confidential reviewer information, personal data, credentials, private product evidence or restricted documents, including in issues, logs and Git history. Verify rights before contributing material. No repository-wide licence has been adopted; do not assume public visibility grants unrestricted reuse. Disclose concerns without publishing sensitive details.
+Do not upload protected standards text, confidential reviewer information, personal data, credentials, private product evidence or restricted documents, including in issues, logs and Git history. Verify rights before contributing material. The owner-approved [scoped licensing policy](LICENSE.md) assigns MIT to identified original software and schemas and CC BY 4.0 to identified original documentation. Verify rights, retain third-party notices and update the exact path inventory for new contributions. Public visibility alone grants no additional rights. Disclose concerns without publishing sensitive details.
 
 ## Validation
 

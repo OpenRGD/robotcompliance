@@ -1,0 +1,558 @@
+{
+  "version": "rc-file-license-inventory-v1",
+  "decision_date": "2026-12-22",
+  "scope": "ORIGINAL_MATERIAL_ONLY_SUBJECT_TO_EXISTING_RIGHTS",
+  "files": [
+    {
+      "path": "CONTRIBUTING.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.1/BENCHMARK-PROTOCOL.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.1/COMPETITIVE-BENCHMARK.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.1/EVIDENCE-ARCHITECTURE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.1/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.1/ROADMAP.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.3A/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.3A/browser_acceptance.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.3A/build.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.3A/shell.html",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.3A/workspace.css",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.3A/workspace.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.4/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.4/manager.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.4/manager_ui.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.4/test_manager.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.5/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.5/risk.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.5/risk_ui.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.5/test_risk.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.6/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.6/documentation.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.6/documentation_ui.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.6/test_documentation.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.7.1/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.7.1/historical_vectors.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.7.1/test_custody.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.7.1/verify_legacy.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.7.2/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.7/OPERATOR-ACCEPTANCE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.7/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.7/SECURITY-BOUNDARIES.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013A.7/artifact_acceptance.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013A.7/cross_runtime.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1A/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.1B/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.1B/fixture.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1B/identity.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1B/identity.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1B/test_identity.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1B/test_schema.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1C/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.1C/configuration.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1C/configuration.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1C/fixture.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1C/test_configuration.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1C/test_schema.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1D/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.1D/portable.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1D/test_portable.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1E/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.1E/browser_acceptance.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1E/integrated.js",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.1E/test_integrated.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.2/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.2/WORKSPACE-CROSSWALK.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.2/check_isolation.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.2/context.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.2/cross_runtime.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.2/evidence.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.2/fixture-bodies.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.2/reference.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.2/test_reference.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.3/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.3/carry_forward.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.3/check_isolation.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.3/graph.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.3/graph.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.3/test_graph.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.3/verify_vectors.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.4/TRUST-BOUNDARIES.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.4/check_isolation.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/cross_runtime.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/derivation.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/fixture_support.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/provenance.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/reference.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/test_derivation.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/test_keys.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/test_reference.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/test_vectors.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/verify_derivation_receipt.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.4/verify_signature.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.5/check_isolation.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/cli.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/cross_runtime.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/fixture_workspace.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/passport.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/passport.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/source_view.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.5/test_passport.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.6/adapter-v2.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/adapter.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/check_isolation.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/cli.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/cross_runtime.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/examples/vendor-report-r1.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/examples/vendor-report-r2.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/examples/vendor_adapter.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/sdk.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/sdk_v2.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.6/test_sdk.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.2/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.2/test_reconciliation.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.2/verify_candidate.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/CANONICAL-WIRE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.3/CONFORMANCE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.3/CONSUMER.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.3/DERIVATION.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.3/PRIVATE-MANIFEST.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.3/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.3/WORKSPACE-PROJECTION.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.3/build_pack.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/conformance.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/cross_runtime.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/derivation-plan-v1.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/evidence-context-v1.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/export_index.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/technical-index-v2.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.3/workspace-v4.schema.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/INDEPENDENT-ACCEPTANCE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7/challenge/CHALLENGE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7/challenge/challenge.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/challenge/encoder-artifact.txt",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/challenge/encoder-r1.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/challenge/thermal-r1.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/challenge/thermal-r2.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/check_isolation.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/consume_challenge.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/freeze.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7/selftest.py",
+      "spdx": "MIT"
+    }
+  ],
+  "excluded": [
+    "Imported research and source material",
+    "Frozen legacy snapshots",
+    "Third-party material with separate rights",
+    "Trademarks, visual identity, user evidence, private reports and credentials",
+    "Unlisted files"
+  ]
+}
