@@ -146,6 +146,17 @@ jobs:
           path: ${{ runner.temp }}/rc-b4-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate experimental robot digital passport projection
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.5/test_passport.py --b3 "$RUNNER_TEMP/rc-b3-evidence" --b4 "$RUNNER_TEMP/rc-b4-evidence" --out "$RUNNER_TEMP/rc-b5-evidence"
+          node product/RC-013B.5/cross_runtime.cjs "$RUNNER_TEMP/rc-b3-evidence" "$RUNNER_TEMP/rc-b4-evidence" "$RUNNER_TEMP/rc-b5-evidence"
+      - name: Preserve synthetic passport vectors
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013b5-synthetic-digital-passport
+          path: ${{ runner.temp }}/rc-b5-evidence/
+          retention-days: 30
+          if-no-files-found: error
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
@@ -430,6 +441,8 @@ jobs:
         run: python3 product/RC-013B.3/check_isolation.py --public-output "$RUNNER_TEMP/rc-links-release" --offline-html "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html"
       - name: Check experimental provenance isolation
         run: python3 product/RC-013B.4/check_isolation.py --public-output "$RUNNER_TEMP/rc-links-release" --offline-html "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html"
+      - name: Check experimental robot passport isolation
+        run: python3 product/RC-013B.5/check_isolation.py --public-output "$RUNNER_TEMP/rc-links-release" --offline-html "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html"
       - name: Exercise offline workspace UI, storage and public isolation
         run: '"$RUNNER_TEMP/rc-browser-venv/bin/python" product/RC-013A.3A/browser_acceptance.py --demo "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html" --out "$RUNNER_TEMP/rc-a3a-evidence" --public-output "$RUNNER_TEMP/rc-links-release"'
       - name: Cross-check actual Chromium export in Node

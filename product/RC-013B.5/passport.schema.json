@@ -1,0 +1,1005 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:openrgd:robotcompliance:robot-digital-passport:1",
+  "title": "RobotCompliance robot documentary passport v1 — experimental",
+  "description": "Private reference manifest for one explicitly pinned configuration. Structural validity and digest do not establish origin or authority.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "meaning",
+    "visibility",
+    "scope",
+    "passport_id",
+    "subject",
+    "identity",
+    "configuration",
+    "source",
+    "inventory",
+    "evidence",
+    "review_state",
+    "freshness_state",
+    "completeness_state",
+    "passport_digest"
+  ],
+  "properties": {
+    "version": {
+      "const": "rc-robot-digital-passport-v1"
+    },
+    "meaning": {
+      "const": "DOCUMENTARY_PASSPORT_NOT_CONFORMITY"
+    },
+    "visibility": {
+      "const": "PRIVATE_REFERENCE_MANIFEST_ONLY"
+    },
+    "scope": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+    },
+    "passport_id": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "subject": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/subject"
+    },
+    "identity": {
+      "$ref": "#/$defs/identity"
+    },
+    "configuration": {
+      "$ref": "#/$defs/configuration"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "inventory": {
+      "$ref": "#/$defs/inventory"
+    },
+    "evidence": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "review_state": {
+      "const": "not_evaluated"
+    },
+    "freshness_state": {
+      "const": "unknown"
+    },
+    "completeness_state": {
+      "const": "not_evaluated"
+    },
+    "passport_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    }
+  },
+  "$defs": {
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instance_id",
+        "declared_kind",
+        "model_id",
+        "instance_record_digest",
+        "model_record_digest"
+      ],
+      "properties": {
+        "instance_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "declared_kind": {
+          "type": "string",
+          "enum": [
+            "physical",
+            "simulated",
+            "unknown"
+          ]
+        },
+        "model_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "instance_record_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "model_record_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instance_id",
+        "observation_class",
+        "position",
+        "superseded_by_revision_id",
+        "head_revision_id",
+        "selected",
+        "selected_revision_id",
+        "previous_revision_id",
+        "previous_digest",
+        "coverage_states"
+      ],
+      "properties": {
+        "instance_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "observation_class": {
+          "type": "string",
+          "enum": [
+            "declared_instance",
+            "reported_observation",
+            "simulation"
+          ]
+        },
+        "position": {
+          "type": "string",
+          "enum": [
+            "superseded",
+            "head_of_stream"
+          ]
+        },
+        "superseded_by_revision_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "head_revision_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "selected": {
+          "type": "boolean"
+        },
+        "selected_revision_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "previous_revision_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "previous_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "coverage_states": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "hardware",
+            "software",
+            "firmware",
+            "parameters",
+            "bindings_calibration",
+            "context_sources"
+          ],
+          "properties": {
+            "hardware": {
+              "type": "string",
+              "enum": [
+                "known",
+                "partial",
+                "unknown",
+                "not_collected"
+              ]
+            },
+            "software": {
+              "type": "string",
+              "enum": [
+                "known",
+                "partial",
+                "unknown",
+                "not_collected"
+              ]
+            },
+            "firmware": {
+              "type": "string",
+              "enum": [
+                "known",
+                "partial",
+                "unknown",
+                "not_collected"
+              ]
+            },
+            "parameters": {
+              "type": "string",
+              "enum": [
+                "known",
+                "partial",
+                "unknown",
+                "not_collected"
+              ]
+            },
+            "bindings_calibration": {
+              "type": "string",
+              "enum": [
+                "known",
+                "partial",
+                "unknown",
+                "not_collected"
+              ]
+            },
+            "context_sources": {
+              "type": "string",
+              "enum": [
+                "known",
+                "partial",
+                "unknown",
+                "not_collected"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "workspace_digest",
+        "graph_digest",
+        "technical_index_digest",
+        "context_digest",
+        "verification_policy_digest"
+      ],
+      "properties": {
+        "workspace_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "graph_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "technical_index_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "context_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "verification_policy_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "edge_event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "state",
+        "record_position",
+        "source_record_digest"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "withdrawn"
+          ]
+        },
+        "record_position": {
+          "type": "string",
+          "enum": [
+            "head",
+            "superseded"
+          ]
+        },
+        "source_record_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "from",
+        "to",
+        "event",
+        "endpoints_historical",
+        "status",
+        "edge_digest"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "bound_to_configuration",
+            "previous_record",
+            "requirement_evidence",
+            "assessment_of_hazard",
+            "mitigation_of_hazard",
+            "assessment_assumes_mitigation",
+            "mitigation_evidence",
+            "document_references"
+          ]
+        },
+        "from": {
+          "$ref": "urn:openrgd:robotcompliance:documentary-graph:1#/$defs/endpoint"
+        },
+        "to": {
+          "$ref": "urn:openrgd:robotcompliance:documentary-graph:1#/$defs/endpoint"
+        },
+        "event": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/edge_event"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "endpoints_historical": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "reference",
+            "historical",
+            "withdrawn",
+            "proposed_candidate"
+          ]
+        },
+        "edge_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "requirement_evidence",
+                  "mitigation_evidence"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "event": {
+                "$ref": "#/$defs/edge_event"
+              },
+              "status": {
+                "enum": [
+                  "historical",
+                  "withdrawn",
+                  "proposed_candidate"
+                ]
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "event": {
+                "type": "null"
+              },
+              "status": {
+                "const": "reference"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "bound_to_configuration"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation",
+                      "document"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "configuration"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "previous_record"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation",
+                      "document"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation",
+                      "document"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "assessment_of_hazard"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "assessment"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "hazard"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "assessment_assumes_mitigation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "assessment"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "mitigation"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "mitigation_of_hazard"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "mitigation"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "hazard"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "document_references"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "document"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement",
+                      "evidence",
+                      "hazard",
+                      "assessment",
+                      "mitigation"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "requirement_evidence"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "requirement"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "evidence"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "mitigation_evidence"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "from": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "mitigation"
+                    ]
+                  }
+                }
+              },
+              "to": {
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "evidence"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirement_id",
+        "candidate_evidence_ids",
+        "inventory_state",
+        "historical_event_count",
+        "withdrawn_event_count"
+      ],
+      "properties": {
+        "requirement_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "candidate_evidence_ids": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+          }
+        },
+        "inventory_state": {
+          "type": "string",
+          "enum": [
+            "HAS_PROPOSED_LINK",
+            "NO_CURRENT_PROPOSED_LINK"
+          ]
+        },
+        "historical_event_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "withdrawn_event_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        }
+      }
+    },
+    "technical_index": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "document_count",
+        "category_counts"
+      ],
+      "properties": {
+        "document_count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+        },
+        "category_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "description_design",
+            "drawings_schematics",
+            "requirements_standards",
+            "risk_assessment",
+            "software_configuration",
+            "test_validation",
+            "instructions",
+            "declarations",
+            "other"
+          ],
+          "properties": {
+            "description_design": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "drawings_schematics": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "requirements_standards": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "risk_assessment": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "software_configuration": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "test_validation": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "instructions": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "declarations": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "other": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1000
+            }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "source_record_id",
+        "evidence_id",
+        "revision",
+        "previous_revision_digest",
+        "record_digest",
+        "record_position",
+        "source_kind",
+        "observation_class",
+        "collection_state",
+        "verification"
+      ],
+      "properties": {
+        "origin": {
+          "type": "string",
+          "enum": [
+            "workspace_projection",
+            "unassociated_exchange_candidate"
+          ]
+        },
+        "source_record_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        },
+        "previous_revision_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "record_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "record_position": {
+          "type": "string",
+          "enum": [
+            "head",
+            "superseded"
+          ]
+        },
+        "source_kind": {
+          "type": "string",
+          "enum": [
+            "manual",
+            "legacy_import",
+            "external_adapter",
+            "openrgd_adapter"
+          ]
+        },
+        "observation_class": {
+          "type": "string",
+          "enum": [
+            "assertion",
+            "reported_observation",
+            "simulation"
+          ]
+        },
+        "collection_state": {
+          "type": "string",
+          "enum": [
+            "to_collect",
+            "reported_collected",
+            "unknown",
+            "unavailable"
+          ]
+        },
+        "verification": {
+          "$ref": "urn:openrgd:robotcompliance:provenance:1#/$defs/receipt"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "origin": {
+                "const": "workspace_projection"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source_record_id": {
+                "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+              },
+              "source_kind": {
+                "type": "string",
+                "enum": [
+                  "manual",
+                  "legacy_import"
+                ]
+              },
+              "observation_class": {
+                "const": "assertion"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "source_record_id": {
+                "type": "null"
+              },
+              "source_kind": {
+                "type": "string",
+                "enum": [
+                  "external_adapter",
+                  "openrgd_adapter"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "inventory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nodes",
+        "edges",
+        "requirements",
+        "technical_index"
+      ],
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "urn:openrgd:robotcompliance:documentary-graph:1#/$defs/node"
+          }
+        },
+        "edges": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/edge"
+          }
+        },
+        "requirements": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "technical_index": {
+          "$ref": "#/$defs/technical_index"
+        }
+      }
+    }
+  }
+}
