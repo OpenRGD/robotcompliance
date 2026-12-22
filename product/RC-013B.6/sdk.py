@@ -75,8 +75,9 @@ def seal(kind,body):
 
 
 def make_descriptor(source,capabilities):
-    return seal("descriptor",{"version":VERSIONS["descriptor"],"meaning":"DECLARED_EXPORT_CAPABILITIES_ONLY",
+    descriptor=seal("descriptor",{"version":VERSIONS["descriptor"],"meaning":"DECLARED_EXPORT_CAPABILITIES_ONLY",
         "mode":"read_only_evidence_export","source":source,"capabilities":capabilities})
+    return validate_descriptor(descriptor,descriptor["descriptor_digest"])
 
 
 def validate_descriptor(descriptor,expected_descriptor_digest):
@@ -167,6 +168,30 @@ def make_record(descriptor,expected_descriptor_digest,scope,subject,context,*,re
     return detached(record)
 
 
+def signing_request(record, key_id, sequence, previous_attestation_digest):
+    """Prepare the exact existing B.4 statement for an external signer; no private key."""
+    E.validate(record)
+    need(type(key_id) is str and E.DIGEST.fullmatch(key_id),"SDK_KEY_ID_INVALID")
+    need(type(sequence) is int and 1<=sequence<=V.MAX_HISTORY,"SDK_SEQUENCE_INVALID")
+    need((sequence==1 and previous_attestation_digest is None) or
+         (sequence>1 and type(previous_attestation_digest) is str and E.DIGEST.fullmatch(previous_attestation_digest)),
+         "SDK_PREDECESSOR_INVALID")
+    body={"version":V.VERSIONS["attestation"],"meaning":"SIGNED_DOCUMENTARY_RECORD_CLAIM_ONLY",
+          "scope":record["scope"],"record_digest":record["record_digest"],"key_id":key_id,
+          "sequence":sequence,"previous_attestation_digest":previous_attestation_digest}
+    return detached(body),V.signing_bytes(body)
+
+
+def attach_signature(record,public_key_spki_hex,sequence,previous_attestation_digest,signature_hex):
+    """Validate an external signature mathematically, without granting policy authority."""
+    body,message=signing_request(record,V.key_fingerprint(public_key_spki_hex),sequence,previous_attestation_digest)
+    signed={**body,"signature_hex":signature_hex}
+    attestation={**signed,"attestation_digest":V.digest(V.ATTESTATION,"attestation",signed)}
+    V.validate_attestation(attestation,record,record["scope"])
+    need(V.verify_ed25519(public_key_spki_hex,message,signature_hex),"SDK_SIGNATURE_INVALID")
+    return detached(attestation)
+
+
 def make_batch(descriptor,expected_descriptor_digest,scope,subject,context,items):
     """Assemble metadata only. Attestations are supplied externally; no secret key input."""
     validate_descriptor(descriptor,expected_descriptor_digest)
@@ -193,7 +218,7 @@ def validate_batch(batch,descriptor,expected_descriptor_digest,expected_scope,ex
     caps=descriptor["capabilities"]
     need(len(batch["items"])<=caps["max_records"],"SDK_BATCH_RECORD_LIMIT")
     histories=defaultdict(list)
-    source_ids,source_versions,digests=set(),set(),set()
+    source_versions,digests=set(),set()
     keys=[]
     for item in batch["items"]:
         record=E.validate(item["record"])

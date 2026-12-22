@@ -1,0 +1,9 @@
+{
+  "device": "fixture-vendor-device",
+  "test_ref": "test-report-001",
+  "report_revision": "1",
+  "reported_at": "2026-12-20T10:12:34.125Z",
+  "measurement": 1800,
+  "unit": "milliunits",
+  "comment": "Synthetic reported reading; not a physical test."
+}
