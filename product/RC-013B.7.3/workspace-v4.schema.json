@@ -1,0 +1,1115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://robotcompliance.eu/specification/workspace-v4.schema.json",
+  "title": "RobotCompliance workspace v4 structural contract",
+  "description": "The existing application format. Structural validation is not full reference validation, legacy normalization or authority.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "meaning",
+    "scope",
+    "legacy_model_digest",
+    "identity",
+    "configuration",
+    "legacy_imports",
+    "core_digest",
+    "ledger",
+    "manager_digest",
+    "risk",
+    "risk_digest",
+    "documentation",
+    "snapshot_digest"
+  ],
+  "properties": {
+    "version": {
+      "const": "rc-portable-workspace-v4"
+    },
+    "meaning": {
+      "const": "OFFLINE_DOCUMENTARY_WORKSPACE_ONLY"
+    },
+    "scope": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+    },
+    "legacy_model_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "identity": {
+      "$ref": "https://robotcompliance.eu/specification/identity-v1.schema.json"
+    },
+    "configuration": {
+      "$ref": "https://robotcompliance.eu/specification/configuration-v1.schema.json"
+    },
+    "legacy_imports": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 8,
+      "items": {
+        "$ref": "#/$defs/legacy_import"
+      }
+    },
+    "core_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "ledger": {
+      "$ref": "#/$defs/ledger"
+    },
+    "manager_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "risk": {
+      "$ref": "#/$defs/risk"
+    },
+    "risk_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "documentation": {
+      "$ref": "#/$defs/documentation"
+    },
+    "snapshot_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    }
+  },
+  "$defs": {
+    "legacy_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content_digest",
+        "record_id"
+      ],
+      "properties": {
+        "content_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "record_id": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "legacy_import": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "source_digest",
+        "content_digest",
+        "source_text"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "navigator",
+            "dossier"
+          ]
+        },
+        "source_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "content_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "source_text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 524288
+        }
+      }
+    },
+    "requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "revision_id",
+        "basis",
+        "topic_id",
+        "title",
+        "reference",
+        "edition",
+        "locator",
+        "applicability",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "navigator_topic",
+            "user_reference"
+          ]
+        },
+        "topic_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "edition": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "locator": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "applicability": {
+          "type": "string",
+          "enum": [
+            "unassessed",
+            "candidate_for_review",
+            "needs_scope_review"
+          ]
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "basis": {
+                "const": "navigator_topic"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "topic_id": {
+                "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+              },
+              "edition": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "topic_id": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "revision_id",
+        "title",
+        "reference",
+        "kind",
+        "collection_state",
+        "review_state",
+        "reported_digest",
+        "legacy_ref",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "document_reference",
+            "reported_test",
+            "manual_note",
+            "legacy_record"
+          ]
+        },
+        "collection_state": {
+          "type": "string",
+          "enum": [
+            "to_collect",
+            "reported_collected",
+            "unknown",
+            "unavailable"
+          ]
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "unreviewed",
+            "needs_review"
+          ]
+        },
+        "reported_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "legacy_ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/legacy_ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "legacy_record"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "legacy_ref": {
+                "$ref": "#/$defs/legacy_ref"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "legacy_ref": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "association": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "requirement_id",
+        "evidence_id",
+        "state",
+        "reason"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "requirement_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "evidence_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "withdrawn"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        }
+      }
+    },
+    "hazard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "revision_id",
+        "title",
+        "category",
+        "scenario",
+        "persons",
+        "harm",
+        "legacy_ref",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "mechanical",
+            "electrical",
+            "thermal",
+            "noise_vibration",
+            "ergonomic",
+            "control_software",
+            "environmental",
+            "other",
+            "unknown"
+          ]
+        },
+        "scenario": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "persons": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 240,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "harm": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "legacy_ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/legacy_ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "hazard_id",
+        "phase",
+        "method",
+        "severity",
+        "likelihood",
+        "exposure",
+        "estimate",
+        "rationale",
+        "mitigation_ids",
+        "review_state"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hazard_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "initial",
+            "residual_candidate"
+          ]
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "severity": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "likelihood": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exposure": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "estimate": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 160,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "mitigation_ids": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 50,
+          "items": {
+            "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "unreviewed",
+            "needs_review"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "phase": {
+                "const": "initial"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "mitigation_ids": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "mitigation_ids": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "mitigation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "hazard_id",
+        "title",
+        "description",
+        "kind",
+        "implementation_state",
+        "review_state",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "hazard_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "design_measure",
+            "protective_measure",
+            "information_training",
+            "other"
+          ]
+        },
+        "implementation_state": {
+          "type": "string",
+          "enum": [
+            "planned",
+            "reported_implemented",
+            "unknown"
+          ]
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "unreviewed",
+            "needs_review"
+          ]
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "mitigation_link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "mitigation_id",
+        "evidence_id",
+        "state",
+        "reason"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mitigation_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "evidence_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "proposed",
+            "withdrawn"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "id"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "requirement",
+            "evidence",
+            "hazard",
+            "assessment",
+            "mitigation"
+          ]
+        },
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        }
+      }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "previous_id",
+        "revision_id",
+        "title",
+        "category",
+        "reference",
+        "document_revision",
+        "document_date",
+        "collection_state",
+        "review_state",
+        "reported_digest",
+        "legacy_ref",
+        "targets",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "previous_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "description_design",
+            "drawings_schematics",
+            "requirements_standards",
+            "risk_assessment",
+            "software_configuration",
+            "test_validation",
+            "instructions",
+            "declarations",
+            "other"
+          ]
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "document_revision": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "document_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "collection_state": {
+          "type": "string",
+          "enum": [
+            "to_collect",
+            "reported_collected",
+            "unknown",
+            "unavailable"
+          ]
+        },
+        "review_state": {
+          "type": "string",
+          "enum": [
+            "unreviewed",
+            "needs_review"
+          ]
+        },
+        "reported_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "legacy_ref": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/legacy_ref"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "targets": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 50,
+          "items": {
+            "$ref": "#/$defs/target"
+          },
+          "uniqueItems": true
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "ledger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "meaning",
+        "requirements",
+        "evidence",
+        "associations"
+      ],
+      "properties": {
+        "version": {
+          "const": "rc-requirements-evidence-v1"
+        },
+        "meaning": {
+          "const": "DOCUMENTARY_CANDIDATES_ONLY"
+        },
+        "requirements": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/requirement"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "associations": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/association"
+          }
+        }
+      }
+    },
+    "risk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "meaning",
+        "hazards",
+        "assessments",
+        "mitigations",
+        "mitigation_links"
+      ],
+      "properties": {
+        "version": {
+          "const": "rc-risk-workspace-v1"
+        },
+        "meaning": {
+          "const": "DOCUMENTARY_RISK_CANDIDATES_ONLY"
+        },
+        "hazards": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/hazard"
+          }
+        },
+        "assessments": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/assessment"
+          }
+        },
+        "mitigations": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/mitigation"
+          }
+        },
+        "mitigation_links": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/mitigation_link"
+          }
+        }
+      }
+    },
+    "documentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "meaning",
+        "documents"
+      ],
+      "properties": {
+        "version": {
+          "const": "rc-technical-documentation-v1"
+        },
+        "meaning": {
+          "const": "DOCUMENTARY_INDEX_CANDIDATES_ONLY"
+        },
+        "documents": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 1000,
+          "items": {
+            "$ref": "#/$defs/document"
+          }
+        }
+      }
+    }
+  }
+}

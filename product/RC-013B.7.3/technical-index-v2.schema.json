@@ -1,0 +1,352 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://robotcompliance.eu/specification/technical-index-v2.schema.json",
+  "title": "Configuration-specific technical index v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "meaning",
+    "scope",
+    "workspace_digest",
+    "revision_id",
+    "configuration_digest",
+    "revision_status",
+    "documents",
+    "category_counts",
+    "index_digest"
+  ],
+  "properties": {
+    "version": {
+      "const": "rc-technical-index-v2"
+    },
+    "meaning": {
+      "const": "DOCUMENTARY_INDEX_ONLY_NOT_CONFORMITY"
+    },
+    "scope": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+    },
+    "workspace_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "revision_id": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+    },
+    "configuration_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "revision_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instance_id",
+        "observation_class",
+        "position",
+        "superseded_by_revision_id",
+        "head_revision_id",
+        "selected",
+        "selected_revision_id"
+      ],
+      "properties": {
+        "instance_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "observation_class": {
+          "type": "string",
+          "enum": [
+            "declared_instance",
+            "reported_observation",
+            "simulation"
+          ]
+        },
+        "position": {
+          "type": "string",
+          "enum": [
+            "superseded",
+            "head_of_stream"
+          ]
+        },
+        "superseded_by_revision_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "head_revision_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "selected": {
+          "type": "boolean"
+        },
+        "selected_revision_id": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 400,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "previous_id",
+          "revision_id",
+          "title",
+          "category",
+          "reference",
+          "document_revision",
+          "document_date",
+          "collection_state",
+          "review_state",
+          "reported_digest",
+          "legacy_ref",
+          "targets",
+          "notes",
+          "target_status",
+          "needs_target_review"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+          },
+          "previous_id": {
+            "anyOf": [
+              {
+                "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "revision_id": {
+            "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160,
+            "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "description_design",
+              "drawings_schematics",
+              "requirements_standards",
+              "risk_assessment",
+              "software_configuration",
+              "test_validation",
+              "instructions",
+              "declarations",
+              "other"
+            ]
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240,
+            "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+          },
+          "document_revision": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120,
+                "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "document_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "collection_state": {
+            "type": "string",
+            "enum": [
+              "to_collect",
+              "reported_collected",
+              "unknown",
+              "unavailable"
+            ]
+          },
+          "review_state": {
+            "type": "string",
+            "enum": [
+              "unreviewed",
+              "needs_review"
+            ]
+          },
+          "reported_digest": {
+            "anyOf": [
+              {
+                "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "legacy_ref": {
+            "anyOf": [
+              {
+                "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/legacy_ref"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "targets": {
+            "type": "array",
+            "minItems": 0,
+            "maxItems": 50,
+            "items": {
+              "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/target"
+            },
+            "uniqueItems": true
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 600,
+                "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "target_status": {
+            "type": "array",
+            "minItems": 0,
+            "maxItems": 50,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "kind",
+                "id",
+                "historical"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "requirement",
+                    "evidence",
+                    "hazard",
+                    "assessment",
+                    "mitigation"
+                  ]
+                },
+                "id": {
+                  "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+                },
+                "historical": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "needs_target_review": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "category_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "description_design",
+        "drawings_schematics",
+        "requirements_standards",
+        "risk_assessment",
+        "software_configuration",
+        "test_validation",
+        "instructions",
+        "declarations",
+        "other"
+      ],
+      "properties": {
+        "description_design": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "drawings_schematics": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "requirements_standards": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "risk_assessment": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "software_configuration": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "test_validation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "instructions": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "declarations": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        },
+        "other": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 400
+        }
+      }
+    },
+    "index_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    }
+  }
+}
