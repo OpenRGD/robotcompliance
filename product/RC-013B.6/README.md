@@ -2,6 +2,10 @@
 
 **Experimental source-code candidate · 22 December 2026.** B.5 baseline `6c1ecf1263bb8c1192a889fa174df62a1dc7921b`. This is a local exchange/verification SDK, not a hosted ingestion service, robot operation API, official standard, or source-owner admission. It leaves the accepted v0.7 HTML, v4 workspace, B.1–B.5 and A.8 release decision unchanged.
 
+## Versioned exchange successor
+
+This document describes the original v1 exchange API. [B.7.2 reconciliation](../RC-013B.7.2/README.md) specifies the experimental v2 batch and receipt, per-record descriptor selection, v2 lineage identity and explicit v1 genesis pins. v1 retains its original single-descriptor and reported-size constraints. Both profiles preserve B.2/B.4 wire records and use coherent local verification results; no actual authority is inherited.
+
 ## 1. Architecture-neutral contract
 
 A producer can implement the wire contract independently in any language. The Python reference SDK reuses the actual B.2 envelope validation, B.4 local verification and B.5 passport projection. The standalone Node vendor example imports only standard-library modules; it does not depend on OpenRGD, the SDK, a robot runtime or proprietary services. It is an independently coded fixture producer within this repository, **not an external independent qualification or a real vendor integration**.

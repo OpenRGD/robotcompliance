@@ -28,6 +28,10 @@ Maximum raw/encoded envelope: 64 KiB, depth 16 (root depth 0), 2,048 value nodes
 
 Schema validation alone cannot prove exact context or digest. The reference validator checks both schema and commitment; context binding requires an independently supplied expected scope and B.1 context projection. The projection is local documentary data, not a verified tenant or source identity. Never accept a scope from the incoming envelope as authorization.
 
+## Successor exchange profile
+
+The B.2 envelope and digest are unchanged. The experimental B.6 v2 exchange profile supports versioned descriptors and separate lineage identities for kind and observation class; see [B.7.2 reconciliation](../RC-013B.7.2/README.md). Canonical UTC hours are explicitly 00–23 in all reference runtimes.
+
 ## Revision and compatibility policy
 
 Validate the whole bounded single-lineage history from genesis. A candidate matching an existing revision exactly is duplicate; another internally valid record at the same revision is conflict; a new contiguous revision must bind the predecessor digest and preserve scope, evidence ID, exact subject, kind, observation class and source tuple. No overwrite, automatic merge, rebind or cross-lineage source deduplication. Classification is a pure operation, not a durable acceptance receipt, global replay defense or transaction. Server-side scope and multi-lineage replay controls remain required.

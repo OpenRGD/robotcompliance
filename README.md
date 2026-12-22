@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.7.2 Lineage & Trust Contract Reconciliation](product/RC-013B.7.2/README.md) — experimental successor candidate, compatible historical profiles and strict verification. Final specification admission remains separate.
+
 - [RC-013B.7 Interoperability Acceptance & Specification Freeze](product/RC-013B.7/README.md) — pinned experimental B.1–B.6 candidate, documentation-only independent challenge and reference consumer. Independent qualification and release admission remain HOLD.
 
 - [RC-013B.6 Universal Adapter SDK](product/RC-013B.6/README.md) — experimental neutral local exchange contract, reference SDK, standalone non-native producer, B.4 verification and B.5 passport projection; no hosted or robot authority.

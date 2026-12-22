@@ -29,6 +29,10 @@ Optional API input (not a v4 migration) supports up to 16 B.2 envelopes from ext
 
 Each supplemental record is explicitly an `unassociated_exchange_candidate`. It never adds a requirement/risk/document edge or affects the local requirement inventory. B.4 independently recomputes integrity, signature and policy outcomes; invalid/missing bytes and revoked/unknown keys remain visible as separate states. Ordering is deliberately not evaluated in B.5 (B.4 sequence qualification needs a separately admitted full stream). No reviewer authority, freshness, custody or actual source-owner authentication is inferred from local policy matching. The v4 projection remains assertion-only and never upgrades unknown legacy digest scopes.
 
+## Successor exchange compatibility
+
+The supplemental source-lineage partition includes record kind and observation class; distinct classifications require distinct source-record revisions. The reference inspector also checks B.4 receipt state coherence. See [B.7.2 reconciliation](../RC-013B.7.2/README.md). Existing passport wire fields and valid commitments are unchanged.
+
 ## 4. Verification
 
 `passport.py` exposes build_passport, decode_manifest and verify_passport. The Node source-view helper calls the existing actual B.1/v4/B.3 validators and index builder; the Python projection calls the actual B.2 and B.4 reference validators. No replacement graph, schema or cryptographic algorithm. The source view is a local helper, not a trusted external ABI.
