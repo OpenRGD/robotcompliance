@@ -65,7 +65,16 @@ def consume(b5,submission,*,allow_policy=None):
         E.need(v["raw_source"]["state"]=="matched_reported_commitment" and
                v["signature_state"]=="valid" and v["provenance_state"]=="local_policy_match",
                "CHALLENGE_VERIFICATION_NOT_MATCHED")
-        E.need(v["artifact"]["state"] in ("matched_reported_commitment","not_supplied"),"CHALLENGE_ARTIFACT_MISMATCH")
+        supplied=payloads[entry["record_digest"]]
+        raw,artifact=supplied["raw_source_bytes"],supplied["artifact_bytes"]
+        E.need(v["raw_source"]["observed_digest"]==E.hash_bytes(raw) and v["raw_source"]["observed_byte_length"]==len(raw)
+               and v["raw_source"]["length_state"]=="matched","CHALLENGE_RAW_RECEIPT_MISMATCH")
+        E.need(v["artifact"]["state"]==("not_supplied" if artifact is None else "matched_reported_commitment"),
+               "CHALLENGE_ARTIFACT_MISMATCH")
+        if artifact is not None:
+            E.need(v["artifact"]["observed_digest"]==E.hash_bytes(artifact) and
+                   v["artifact"]["observed_byte_length"]==len(artifact) and v["artifact"]["length_state"]=="matched",
+                   "CHALLENGE_ARTIFACT_RECEIPT_MISMATCH")
     baseline=P.build_passport(workspace,scope,request)
     passport=result["passport"]
     E.need(passport["inventory"]==baseline["inventory"] and passport["passport_id"]==baseline["passport_id"],
