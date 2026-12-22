@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.5 Robot Digital Passport](product/RC-013B.5/README.md) — experimental private reference manifest for one explicitly pinned configuration, reproducible from B.1–B.4 and the v4 workspace; not an official certificate or public registry.
+
 - [RC-013B.4 Provenance & Integrity](product/RC-013B.4/README.md) — experimental local byte checks, Ed25519 verification, caller-pinned source policy, bounded sequence classification and derivation consistency; no live authority or durable custody.
 
 - [RC-013B.3 Requirements-to-Evidence Graph](product/RC-013B.3/README.md) — experimental exact-version documentary graph, conservative B.2 envelope projection and explicit review-required carry-forward staging; no admitted persistence or regulatory authority.
