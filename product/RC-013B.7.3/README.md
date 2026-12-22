@@ -28,3 +28,7 @@ All four use Draft 2020-12 and local registry resolution. Shape validation is ne
 ## Acceptance
 
 Local CI validates the new schemas against actual synthetic exports, validates canonical commitment preimages and tests a non-executable documentation pack separately from conformance examples. This does not constitute independent acceptance. All live authority, durable custody, trusted time, hosted use, real keys and legal/physical conformity remain outside the scope. A.8 remains separate. No runtime, web deployment, IAM or database changes. B.7.4 must use fresh inputs and phase-separated producer/consumer materials.
+
+## Licensing and candidate package
+
+Owner-approved original-material licenses are recorded in [LICENSE.md](../../LICENSE.md) with an exact file inventory. The docs-only distribution contains the specification/schema set and license notices, not reference implementations or expected challenge outputs. The separate first-party conformance package carries its MIT notice. See [CONFORMANCE.md](CONFORMANCE.md) for reproduction. Independent producer/consumer retest remains NOT EXECUTED.
