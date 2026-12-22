@@ -1,0 +1,58 @@
+{
+  "version": "rc-b7-independent-challenge-v1",
+  "meaning": "SYNTHETIC_PRODUCER_INPUT_ONLY",
+  "scope": {
+    "organization_id": "fixture-org-a",
+    "project_id": "fixture-project-a"
+  },
+  "subject": {
+    "instance_id": "unit-001",
+    "configuration_revision_id": "rev-003",
+    "configuration_digest": "sha256:f6f1c468fc07af7a8204651b03a5a5281cf6cc119e8216f38147a285d0e29438"
+  },
+  "source": {
+    "kind": "external_adapter",
+    "namespace": "fixture-independent-lab",
+    "generation": "challenge-generation-1",
+    "producer_id": "independent-report-exporter",
+    "producer_version": "1.0.0",
+    "normalization": {
+      "id": "independent-test-report",
+      "version": "1"
+    }
+  },
+  "capabilities": {
+    "envelope_version": "rc-evidence-envelope-v1",
+    "evidence_kinds": [
+      "reported_test"
+    ],
+    "observation_classes": [
+      "reported_observation"
+    ],
+    "signing": "optional_ed25519",
+    "raw_source_bytes": true,
+    "artifact_bytes": true,
+    "max_records": 4,
+    "max_payload_bytes": 65536,
+    "max_aggregate_payload_bytes": 262144
+  },
+  "events": [
+    {
+      "file": "thermal-r1.json",
+      "artifact": null
+    },
+    {
+      "file": "encoder-r1.json",
+      "artifact": "encoder-artifact.txt"
+    },
+    {
+      "file": "thermal-r2.json",
+      "artifact": null
+    }
+  ],
+  "synthetic_signer": {
+    "algorithm": "Ed25519",
+    "seed_hex": "2222222222222222222222222222222222222222222222222222222222222222",
+    "purpose": "PUBLICLY_KNOWN_TEST_ONLY_NEVER_PRODUCTION"
+  }
+}

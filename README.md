@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.7 Interoperability Acceptance & Specification Freeze](product/RC-013B.7/README.md) — pinned experimental B.1–B.6 candidate, documentation-only independent challenge and reference consumer. Independent qualification and release admission remain HOLD.
+
 - [RC-013B.6 Universal Adapter SDK](product/RC-013B.6/README.md) — experimental neutral local exchange contract, reference SDK, standalone non-native producer, B.4 verification and B.5 passport projection; no hosted or robot authority.
 
 - [RC-013B.5 Robot Digital Passport](product/RC-013B.5/README.md) — experimental private reference manifest for one explicitly pinned configuration, reproducible from B.1–B.4 and the v4 workspace; not an official certificate or public registry.

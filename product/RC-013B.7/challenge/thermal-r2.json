@@ -1,0 +1,9 @@
+{
+  "test_id": "thermal-check",
+  "record_revision": "r2",
+  "title": "Synthetic thermal check",
+  "measurement_milliunits": 1818,
+  "reported_at": "2026-12-20T12:00:01.000Z",
+  "uncertainty_ms": 0,
+  "comment": "Correction of café fixture; retain previous record."
+}
