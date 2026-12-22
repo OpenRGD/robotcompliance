@@ -3,14 +3,15 @@
 import json
 import re
 import subprocess
-import sys
+import importlib.util
 from pathlib import Path
 from jsonschema import Draft202012Validator, ValidationError
 from referencing import Registry, Resource
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "RC-013B.2"))
-import reference as E
+B2_SPEC = importlib.util.spec_from_file_location("rc_b2_reference", HERE.parent / "RC-013B.2" / "reference.py")
+E = importlib.util.module_from_spec(B2_SPEC)
+B2_SPEC.loader.exec_module(E)
 
 SCHEMA = json.loads((HERE / "provenance.schema.json").read_text(encoding="utf-8"))
 Draft202012Validator.check_schema(SCHEMA)
@@ -50,6 +51,12 @@ def shape(value, kind):
     except ValidationError as exc:
         raise E.EvidenceError("PROVENANCE_SCHEMA_INVALID") from exc
     E.check_text(value)
+
+
+def decode_document(raw, kind):
+    value = E.parse_raw(raw)
+    shape(value, kind)
+    return value
 
 
 def key_fingerprint(public_key_spki_hex):
