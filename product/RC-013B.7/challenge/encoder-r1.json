@@ -1,0 +1,9 @@
+{
+  "test_id": "encoder-check",
+  "record_revision": "r1",
+  "title": "Synthetic encoder check",
+  "measurement_milliunits": -125,
+  "reported_at": "2026-12-20T12:00:00.015Z",
+  "uncertainty_ms": 2,
+  "comment": "Synthetic signed reading; no real device."
+}

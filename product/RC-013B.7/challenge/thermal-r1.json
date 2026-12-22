@@ -1,0 +1,9 @@
+{
+  "test_id": "thermal-check",
+  "record_revision": "r1",
+  "title": "Synthetic thermal check",
+  "measurement_milliunits": 1820,
+  "reported_at": "2026-12-20T12:00:00.001Z",
+  "uncertainty_ms": null,
+  "comment": "Synthetic café report 🤖."
+}
