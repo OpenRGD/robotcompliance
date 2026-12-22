@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.4 Provenance & Integrity](product/RC-013B.4/README.md) — experimental local byte checks, Ed25519 verification, caller-pinned source policy, bounded sequence classification and derivation consistency; no live authority or durable custody.
+
 - [RC-013B.3 Requirements-to-Evidence Graph](product/RC-013B.3/README.md) — experimental exact-version documentary graph, conservative B.2 envelope projection and explicit review-required carry-forward staging; no admitted persistence or regulatory authority.
 
 - [RC-013B.2 Versioned Evidence Schema](product/RC-013B.2/README.md) — experimental architecture-neutral exchange contract, bounded reader and exact B.1 documentary context binding. No hosted ingestion or authority admission.

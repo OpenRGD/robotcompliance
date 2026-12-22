@@ -1,0 +1,16 @@
+# RC-013B.4 — Trust and custody boundaries
+
+This is a commissioning design, not an installed authorization or storage contract. The source-code prototype has no live principal or durable intake.
+
+| Future gate | Required owner decision and acceptance |
+| --- | --- |
+| Source/key admission | Existing IAM and project authority control product/organization/project/operation; exact source-owner contract version, deployment generation, source principal, subject/configuration scope, key custody and purpose; challenge/enrollment, revocation and rotation receipts; no self-admission, shared browser secret or implicit public registry authorization. |
+| Clock/sequence | Separate source-reported capture, bounded uncertainty, qualified receiver time, ordering authority and per-stream gap/terminal semantics. Historical policy validation requires admitted key status/time history; clock and sequence do not prove truth. Coordinate with Reality Ingress/Chronograf without copying their source ledgers. |
+| Atomic intake | In one owner-controlled transaction resolve active authority, validate canonical envelope and policy, verify supplied bytes and signatures, check unique scoped source tuple/revision and event/sequence, compare predecessor/head and idempotency digest, record outcome and commit exact accepted record/receipt/manifest pointers. Crash and uncertain commit recovery query the durable receipt; no retry with a changed identity or last-write-wins. Revocation checked again at commit; rejected/gap items quarantined as unadmitted, not lost or inferred absent. |
+| Original bytes | Scoped upload, verified length/media type, malware/hostile-document checks, raw digest, encryption/access/retention/deletion/hold and recovery. No fetch from asserted reference text, no public AI/CMS/GitHub storage, no broad browser credential. A match receipt is not a storage guarantee. |
+| Reviews | Separate authenticated reviewer identity, explicit authority, exact evidence/configuration/requirement/risk scope and versions, decision/reason/reviewed-at with qualified time, policy version, predecessor and receipt. Preserve history and revocation/invalidation; no inherited acceptance on derivation. No automatic approval from a signature, association or AI. |
+| Freshness | Relative to explicitly selected current configuration/source/version and admitted time policy. Missing/unavailable/late source state remains unknown or reassessment-required, not negative evidence. |
+| Derivation | Atomic source and destination commitments, manifest, new IDs, explicit authorized operator and durable receipt; re-check scope and base/head on commit. Preserve original bytes and record lineage; no carry-forward of old judgments or raw commitments. |
+| Passport | Read-only projection of selected admitted records and exact verification/review states; unknown remains unknown. No private payload in public discovery or duplicate source of authority. |
+
+All new credentials, storage schemas and server endpoints require their canonical owners' acceptance. This work does not grant live privileges or change IAM/database/CMS. Test real scope isolation, replay across workers, key loss/revocation, crash/recovery and rotation independently before any hosted or industrial use. The single-lineage and sequence checks are bounded reference algorithms, not persistent fences.
