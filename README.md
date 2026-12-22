@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.3 Requirements-to-Evidence Graph](product/RC-013B.3/README.md) — experimental exact-version documentary graph, conservative B.2 envelope projection and explicit review-required carry-forward staging; no admitted persistence or regulatory authority.
+
 - [RC-013B.2 Versioned Evidence Schema](product/RC-013B.2/README.md) — experimental architecture-neutral exchange contract, bounded reader and exact B.1 documentary context binding. No hosted ingestion or authority admission.
 
 - [RC-013A.7.2 Operator Experience & Concurrency](product/RC-013A.7.2/README.md) — coordinated local editing, documentary dashboard, compact navigation and explicit backup guidance.
