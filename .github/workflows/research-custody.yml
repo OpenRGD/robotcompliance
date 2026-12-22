@@ -218,6 +218,30 @@ jobs:
           path: ${{ runner.temp }}/rc-b73-vectors/
           retention-days: 30
           if-no-files-found: error
+      - name: Rehearse phase-separated producer and consumer retest
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.7.4/retest.py prepare --b5 "$RUNNER_TEMP/rc-b5-evidence" --spec "$RUNNER_TEMP/rc-b73-specification" --out "$RUNNER_TEMP/rc-b74"
+      - name: Preserve independent producer inputs only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013b74-producer-challenge
+          path: ${{ runner.temp }}/rc-b74/producer/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve independent consumer inputs only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013b74-consumer-challenge
+          path: ${{ runner.temp }}/rc-b74/consumer/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve separate first-party retest rehearsal
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013b74-owner-reference-rehearsal
+          path: ${{ runner.temp }}/rc-b74/owner-reference/
+          retention-days: 30
+          if-no-files-found: error
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
@@ -539,6 +563,20 @@ jobs:
           sha=hashlib.sha256(html.read_bytes()).hexdigest()
           assert sha=="d9c92afe103aef4bec753e3a9fbc29bffe2f89a1df718b6b170fd4a00fef1779"
           print("RC-013B.7.3 ISOLATION",json.dumps({"status":"PASS","offline_html_sha256":sha,"public_files_checked":len(files)}))
+          PY
+      - name: Check experimental retest input isolation
+        run: |
+          python3 - "$RUNNER_TEMP/rc-links-release" "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          public=Path(sys.argv[1]);html=Path(sys.argv[2])
+          files=[x for x in public.rglob("*") if x.is_file()]
+          assert files and (public/"sitemap.xml").is_file()
+          markers=(b"rc-b74-producer-input-v1",b"rc-b74-consumer-input-v1",b"FIRST_PARTY_RETEST_REHEARSAL_ONLY")
+          assert not any(m in f.read_bytes() for f in files+[html] for m in markers)
+          sha=hashlib.sha256(html.read_bytes()).hexdigest()
+          assert sha=="d9c92afe103aef4bec753e3a9fbc29bffe2f89a1df718b6b170fd4a00fef1779"
+          print("RC-013B.7.4 ISOLATION",json.dumps({"status":"PASS","offline_html_sha256":sha,"public_files_checked":len(files)}))
           PY
       - name: Exercise offline workspace UI, storage and public isolation
         run: '"$RUNNER_TEMP/rc-browser-venv/bin/python" product/RC-013A.3A/browser_acceptance.py --demo "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html" --out "$RUNNER_TEMP/rc-a3a-evidence" --public-output "$RUNNER_TEMP/rc-links-release"'

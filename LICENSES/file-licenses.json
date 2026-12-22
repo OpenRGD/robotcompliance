@@ -500,6 +500,26 @@
       "spdx": "MIT"
     },
     {
+      "path": "product/RC-013B.7.4/CONSUMER-CHALLENGE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.4/PRODUCER-CHALLENGE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.4/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.4/retest.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.4/workspace_fixture.cjs",
+      "spdx": "MIT"
+    },
+    {
       "path": "product/RC-013B.7/INDEPENDENT-ACCEPTANCE.md",
       "spdx": "CC-BY-4.0"
     },

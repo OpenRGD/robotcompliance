@@ -28,7 +28,7 @@ def write(root,name,raw):
 def jsonwrite(root,name,v):write(root,name,P.canonical(v))
 def load(root,name):return json.loads(E.read_bounded(root/name,4*1024*1024))
 def hashes(root):
-    return {f.relative_to(root).as_posix():sha(f.read_bytes()) for f in sorted(root.rglob("*")) if f.is_file() and f.name!="SHA256SUMS.txt"}
+    return {f.relative_to(root).as_posix():sha(f.read_bytes()) for f in sorted(root.rglob("*")) if f.is_file() and f!=root/"SHA256SUMS.txt"}
 def checksum(root):
     m=hashes(root);write(root,"SHA256SUMS.txt","".join(d+"  "+p+"\n" for p,d in sorted(m.items())).encode())
     return m
@@ -277,6 +277,20 @@ def prepare(b5,spec,out):
     check_sums(producer);check_sums(consumer)
     comparison=compare(out,owner/"producer",owner/"consumer")
     assert comparison["status"]=="PASS" and comparison["consumer_computed"]==4
+    # Exercise exact comparison rejection without exposing any owner output in input packs.
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="rc-b74-negative-comparison-") as tmp:
+        wrong=Path(tmp)/"producer";shutil.copytree(owner/"producer",wrong)
+        (wrong/"batch.json").write_bytes((wrong/"batch.json").read_bytes()+b"\n")
+        try:compare(out,wrong,owner/"consumer")
+        except E.EvidenceError as exc:assert str(exc)=="RETEST_PRODUCER_OUTPUT_MISMATCH"
+        else:raise AssertionError("altered producer output accepted")
+        wrong_consumer=Path(tmp)/"consumer";shutil.copytree(owner/"consumer",wrong_consumer)
+        changed=load(wrong_consumer,"base.json");changed["passport"]["freshness_state"]="current"
+        (wrong_consumer/"base.json").write_bytes(P.canonical(changed))
+        try:compare(out,owner/"producer",wrong_consumer)
+        except E.EvidenceError as exc:assert str(exc)=="RETEST_CONSUMER_OUTPUT_MISMATCH"
+        else:raise AssertionError("altered consumer output accepted")
     receipt={"status":"PASS","meaning":"FIRST_PARTY_RETEST_REHEARSAL_ONLY","baseline":BASE,
              "producer_records":5,"producer_lineages":3,"consumer_cases":len(cases),"consumer_computed":4,
              "consumer_inspected":1,"consumer_rejected":sum(v["status"]=="rejected" for v in results.values()),
