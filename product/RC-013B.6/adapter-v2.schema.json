@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:openrgd:robotcompliance:adapter-exchange:2",
+  "title": "RobotCompliance adapter exchange v2 — experimental candidate",
+  "description": "Per-record pinned descriptors, explicit lineage identity profile and local verification receipts. No authorization or durable intake.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/batch"
+    },
+    {
+      "$ref": "#/$defs/receipt"
+    }
+  ],
+  "$defs": {
+    "identity_profile": {
+      "enum": [
+        "RC_ADAPTER_EVIDENCE_ID_SHA256_V1",
+        "RC_ADAPTER_EVIDENCE_ID_SHA256_V2"
+      ]
+    },
+    "descriptor_digests": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": {
+        "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+      },
+      "uniqueItems": true
+    },
+    "legacy_pin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "genesis_record_digest"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "genesis_record_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "descriptor_digest",
+        "identity_profile",
+        "record",
+        "attestation"
+      ],
+      "properties": {
+        "descriptor_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "identity_profile": {
+          "$ref": "#/$defs/identity_profile"
+        },
+        "record": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1"
+        },
+        "attestation": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:provenance:1#/$defs/attestation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "descriptor_digest",
+        "identity_profile",
+        "record_digest",
+        "verification"
+      ],
+      "properties": {
+        "descriptor_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "identity_profile": {
+          "$ref": "#/$defs/identity_profile"
+        },
+        "record_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "verification": {
+          "$ref": "urn:openrgd:robotcompliance:provenance:1#/$defs/receipt"
+        }
+      }
+    },
+    "batch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "meaning",
+        "scope",
+        "subject",
+        "descriptor_digests",
+        "items",
+        "batch_digest"
+      ],
+      "properties": {
+        "version": {
+          "const": "rc-adapter-exchange-batch-v2"
+        },
+        "meaning": {
+          "const": "UNADMITTED_DOCUMENTARY_EXCHANGE_ONLY"
+        },
+        "scope": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+        },
+        "subject": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/subject"
+        },
+        "descriptor_digests": {
+          "$ref": "#/$defs/descriptor_digests"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        },
+        "batch_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      }
+    },
+    "receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "meaning",
+        "scope",
+        "subject",
+        "descriptor_digests",
+        "legacy_genesis_pins",
+        "batch_digest",
+        "context_digest",
+        "policy_digest",
+        "records",
+        "sequence_state",
+        "intake_state",
+        "custody_state",
+        "review_state",
+        "receipt_digest"
+      ],
+      "properties": {
+        "version": {
+          "const": "rc-adapter-exchange-receipt-v2"
+        },
+        "meaning": {
+          "const": "LOCAL_EXCHANGE_RECOMPUTATION_ONLY"
+        },
+        "scope": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+        },
+        "subject": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/subject"
+        },
+        "descriptor_digests": {
+          "$ref": "#/$defs/descriptor_digests"
+        },
+        "legacy_genesis_pins": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/legacy_pin"
+          }
+        },
+        "batch_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "context_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "policy_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "records": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/verification"
+          }
+        },
+        "sequence_state": {
+          "const": "not_evaluated"
+        },
+        "intake_state": {
+          "const": "not_admitted"
+        },
+        "custody_state": {
+          "const": "not_established"
+        },
+        "review_state": {
+          "const": "not_evaluated"
+        },
+        "receipt_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      }
+    }
+  }
+}

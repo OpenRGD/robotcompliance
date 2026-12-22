@@ -228,6 +228,7 @@ class ProvenanceTest(unittest.TestCase):
         self.assertEqual(V.verify_receipt(r, self.r1, SCOPE, self.context, **kwargs), r)
         forged = copy.deepcopy(r)
         forged["artifact"]["observed_digest"] = "sha256:"+"0"*64
+        forged["artifact"]["state"] = "mismatch"
         forged["receipt_digest"] = V.digest(V.RECEIPT, "receipt", V.without(forged, "receipt_digest"))
         self.reject("RECEIPT_RECOMPUTATION_MISMATCH", V.verify_receipt, forged, self.r1, SCOPE, self.context, **kwargs)
         forged = copy.deepcopy(r)

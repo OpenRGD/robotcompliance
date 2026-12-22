@@ -7,6 +7,9 @@ import importlib.util
 from pathlib import Path
 from jsonschema import Draft202012Validator, ValidationError
 from referencing import Registry, Resource
+from nacl.bindings import (crypto_core_ed25519_is_valid_point, crypto_core_ed25519_add,
+                           crypto_scalarmult_ed25519_noclamp)
+from nacl.exceptions import RuntimeError as NaClRuntimeError
 
 HERE = Path(__file__).resolve().parent
 B2_SPEC = importlib.util.spec_from_file_location("rc_b2_reference", HERE.parent / "RC-013B.2" / "reference.py")
@@ -52,13 +55,75 @@ def shape(value, kind):
     except ValidationError as exc:
         raise E.EvidenceError("PROVENANCE_SCHEMA_INVALID") from exc
     E.check_text(value)
+    if kind == "receipt":
+        validate_receipt_semantics(value)
 
 
 def decode_document(raw, kind):
-    """Structural decode only. Receipts must be recomputed against original inputs."""
+    """Inspect closed shape; receipts also check digest and state coherence. Recompute for source verification."""
     value = E.parse_raw(raw)
     shape(value, kind)
     return value
+
+
+def validate_bytes_result(result):
+    """Check internal coherence only; this cannot establish which bytes were supplied."""
+    rd, rl, od, ol = (result[k] for k in ("reported_digest", "reported_byte_length",
+                                         "observed_digest", "observed_byte_length"))
+    need((od is None) == (ol is None) and (rd is not None or rl is None),
+         "PROVENANCE_BYTES_INCONSISTENT")
+    length_state = "not_reported" if rl is None else "not_checked" if ol is None else "matched" if rl == ol else "mismatch"
+    state = ("not_supplied" if od is None else "uncommitted_bytes" if rd is None
+             else "matched_reported_commitment" if od == rd and length_state != "mismatch" else "mismatch")
+    need(result["length_state"] == length_state and result["state"] == state,
+         "PROVENANCE_BYTES_INCONSISTENT")
+
+
+def validate_receipt_semantics(receipt):
+    need(receipt["receipt_digest"] == digest(RECEIPT, "receipt", without(receipt, "receipt_digest")),
+         "PROVENANCE_RECEIPT_DIGEST_MISMATCH")
+    validate_bytes_result(receipt["raw_source"])
+    validate_bytes_result(receipt["artifact"])
+    sig, pol, prov = (receipt[k] for k in ("signature_state", "policy_state", "provenance_state"))
+    att, key, policy = (receipt[k] for k in ("attestation_digest", "key_id", "policy_digest"))
+    need((att is None) == (key is None), "PROVENANCE_ATTESTATION_REFERENCE_INCONSISTENT")
+    if att is None:
+        allowed = (sig, pol, prov) == ("not_supplied", "not_evaluated", "not_established")
+    elif policy is None:
+        allowed = (sig, pol, prov) == ("key_unavailable", "not_supplied", "not_established")
+    elif pol == "key_unknown":
+        allowed = (sig, prov) == ("key_unavailable", "rejected")
+    else:
+        allowed = (sig in ("valid", "invalid") and
+                   pol in ("matched", "key_revoked", "source_mismatch", "subject_mismatch") and
+                   prov == ("local_policy_match" if sig == "valid" and pol == "matched" else "rejected"))
+    need(allowed, "PROVENANCE_STATES_INCONSISTENT")
+    return receipt
+
+
+# RFC 8032 Pure Ed25519; this contract adds strict non-identity prime-order
+# point admission for A and R. Use library group operations, not a bespoke
+# signature algorithm. The subgroup check also follows libsodium's documented
+# (L-1)P + P workaround for older point-validation implementations.
+ED25519_L = 2**252 + 27742317777372353535851937790883648493
+ED25519_IDENTITY = b"\x01" + bytes(31)
+
+
+def strict_ed25519_point(point):
+    if type(point) is not bytes or len(point) != 32:
+        return False
+    try:
+        if not crypto_core_ed25519_is_valid_point(point):
+            return False
+        t = crypto_scalarmult_ed25519_noclamp((ED25519_L - 1).to_bytes(32, "little"), point)
+        return crypto_core_ed25519_add(t, point) == ED25519_IDENTITY
+    except (NaClRuntimeError, ValueError):
+        return False
+
+
+def public_key_bytes(public_key_spki_hex):
+    key_fingerprint(public_key_spki_hex)  # fixed DER syntax and encoding
+    return bytes.fromhex(public_key_spki_hex)[12:]
 
 
 def key_fingerprint(public_key_spki_hex):
@@ -89,6 +154,7 @@ def validate_policy(policy, expected_scope, index, expected_policy_digest):
     for key in policy["keys"]:
         kid = key["key_id"]
         need(kid == key_fingerprint(key["public_key_spki_hex"]), "KEY_FINGERPRINT_MISMATCH")
+        need(strict_ed25519_point(public_key_bytes(key["public_key_spki_hex"])), "PUBLIC_KEY_POINT_INVALID")
         need(kid not in keys, "DUPLICATE_POLICY_KEY")
         subject = key["subject"]
         rev = index.get(subject["configuration_revision_id"])
@@ -112,6 +178,11 @@ def validate_attestation(attestation, record, expected_scope):
 
 
 def verify_ed25519(key, message, signature_hex):
+    need(strict_ed25519_point(public_key_bytes(key)), "PUBLIC_KEY_POINT_INVALID")
+    need(type(signature_hex) is str and re.fullmatch(r"[0-9a-f]{128}", signature_hex), "SIGNATURE_ENCODING_INVALID")
+    signature = bytes.fromhex(signature_hex)
+    if not strict_ed25519_point(signature[:32]) or int.from_bytes(signature[32:], "little") >= ED25519_L:
+        return False
     request = E.canonical({"public_key_spki_hex": key, "message_hex": message.hex(),
                            "signature_hex": signature_hex})
     try:
@@ -217,16 +288,17 @@ def classify_sequence(history, incoming, expected_scope, context, policy, expect
         source = r["source"]
         source_id = source["record_id"]
         source_rev = (source_id, source["record_revision"])
+        classification = (source_id, r["kind"], r["observation"]["class"])
         chain = lineages.get(r["evidence_id"], [])
         return (r["record_digest"] not in seen_digests and source_rev not in seen_revisions and
-                source_lineages.get(source_id, r["evidence_id"]) == r["evidence_id"] and
+                source_lineages.get(classification, r["evidence_id"]) == r["evidence_id"] and
                 E.classify_revision(chain, r, expected_scope, context) == "append_candidate")
 
     def add(r):
         source = r["source"]
         seen_digests.add(r["record_digest"])
         seen_revisions.add((source["record_id"], source["record_revision"]))
-        source_lineages[source["record_id"]] = r["evidence_id"]
+        source_lineages[(source["record_id"], r["kind"], r["observation"]["class"])] = r["evidence_id"]
         lineages.setdefault(r["evidence_id"], []).append(r)
 
     for position, pair in enumerate(history, start=1):

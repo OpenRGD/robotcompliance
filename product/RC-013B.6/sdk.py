@@ -61,6 +61,15 @@ def shape(value,kind):
     E.check_text(value)
     field=DIGEST_FIELDS[kind]
     need(value[field]==hash_object(PROFILES[kind],kind,V.without(value,field)),"SDK_DIGEST_MISMATCH")
+    if kind == "receipt":
+        seen=set()
+        for entry in value["records"]:
+            receipt=entry["verification"]
+            V.shape(receipt,"receipt")
+            need(entry["record_digest"] not in seen and receipt["record_digest"]==entry["record_digest"] and
+                 receipt["scope"]==value["scope"] and receipt["context_digest"]==value["context_digest"] and
+                 receipt["policy_digest"]==value["policy_digest"],"SDK_RECEIPT_BINDING_MISMATCH")
+            seen.add(entry["record_digest"])
     return value
 
 
@@ -118,7 +127,7 @@ def raw_commitment(payload):
     return {"profile":"RC_RAW_BYTES_SHA256_V1","digest":E.hash_bytes(payload),"byte_length":len(payload)}
 
 
-def record_capabilities(record,descriptor):
+def record_capabilities(record,descriptor,*,legacy_reported_limit=True):
     caps=descriptor["capabilities"]
     need(V.source_descriptor(record)==descriptor["source"],"SDK_SOURCE_DESCRIPTOR_MISMATCH")
     need(record["kind"] in caps["evidence_kinds"] and record["observation"]["class"] in caps["observation_classes"],
@@ -127,7 +136,7 @@ def record_capabilities(record,descriptor):
                              (record["artifact"]["reported_commitment"] if record["artifact"] else None,"artifact_bytes")):
         if commitment is not None:
             need(caps[field],"SDK_BYTE_CAPABILITY_MISMATCH")
-            if commitment["byte_length"] is not None:
+            if legacy_reported_limit and commitment["byte_length"] is not None:
                 need(commitment["byte_length"]<=caps["max_payload_bytes"],"SDK_REPORTED_PAYLOAD_LIMIT")
 
 

@@ -38,7 +38,8 @@ CHECKER = FormatChecker()
 def utc_milliseconds(value):
     if not isinstance(value, str):
         return True
-    if not TIME.fullmatch(value):
+    # Explicit field range, independent of Python's ISO parser extensions.
+    if not TIME.fullmatch(value) or int(value[11:13]) > 23:
         return False
     try:
         datetime.fromisoformat(value[:-1] + "+00:00")
