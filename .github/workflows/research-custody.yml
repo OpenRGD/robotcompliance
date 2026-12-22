@@ -120,6 +120,17 @@ jobs:
           path: ${{ runner.temp }}/rc-b2-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Validate documentary graph and explicit carry-forward candidate
+        run: |
+          node product/RC-013B.3/test_graph.cjs "$RUNNER_TEMP/rc-b3-evidence"
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.3/verify_vectors.py "$RUNNER_TEMP/rc-b3-evidence"
+      - name: Preserve synthetic documentary graph vectors
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013b3-synthetic-documentary-graph
+          path: ${{ runner.temp }}/rc-b3-evidence/
+          retention-days: 30
+          if-no-files-found: error
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
@@ -400,6 +411,8 @@ jobs:
         run: python3 product/RC-013A.3A/build.py --out "$RUNNER_TEMP/rc-a3a-demo"
       - name: Check experimental evidence schema isolation
         run: python3 product/RC-013B.2/check_isolation.py --public-output "$RUNNER_TEMP/rc-links-release" --offline-html "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html"
+      - name: Check experimental documentary graph isolation
+        run: python3 product/RC-013B.3/check_isolation.py --public-output "$RUNNER_TEMP/rc-links-release" --offline-html "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html"
       - name: Exercise offline workspace UI, storage and public isolation
         run: '"$RUNNER_TEMP/rc-browser-venv/bin/python" product/RC-013A.3A/browser_acceptance.py --demo "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html" --out "$RUNNER_TEMP/rc-a3a-evidence" --public-output "$RUNNER_TEMP/rc-links-release"'
       - name: Cross-check actual Chromium export in Node

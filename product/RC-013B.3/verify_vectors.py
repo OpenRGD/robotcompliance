@@ -283,9 +283,11 @@ def main():
     assert not VALIDATOR.is_valid({**sg, "version": "rc-requirements-evidence-graph-v2"})
     bad_node = {**sg["nodes"][0], "verified": True}
     assert not VALIDATOR.is_valid({**sg, "nodes": [bad_node, *sg["nodes"][1:]]})
+    wrong_edge = {**sg["edges"][0], "kind": "requirement_evidence", "from": {"kind": "configuration", "id": sg["edges"][0]["from"]["id"]}}
+    assert not VALIDATOR.is_valid({**sg, "edges": [wrong_edge, *sg["edges"][1:]]})
     receipt = {"status": "PASS", "meaning": "SYNTHETIC_OFFLINE_DOCUMENTARY_ACCEPTANCE_ONLY",
                "graphs": 2, "b2_envelopes_validated": count, "derived_records": len(plan["entries"]),
-               "canonical_bytes": "identical", "structural_negative_cases": 3,
+               "canonical_bytes": "identical", "structural_negative_cases": 4,
                "source_graph_digest": sg["graph_digest"], "target_graph_digest": tg["graph_digest"],
                "plan_digest": plan["plan_digest"]}
     with (root / "python-receipt.json").open("xb") as f:

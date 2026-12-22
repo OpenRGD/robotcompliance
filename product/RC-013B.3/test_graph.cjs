@@ -204,6 +204,20 @@ async function fixture(){
   const large=await T.assemble(scope,s.identity,s.configuration,[],A.emptyLedger(),risk);
   await reject(()=>G.project(large,scope),"GRAPH_NODE_LIMIT");
  });
+ await check("bounded graph refuses excess edges independently of node limit",async()=>{
+  const risk=R.emptyRisk();
+  for(let i=0;i<501;i++)risk.hazards.push({id:"edge-h-"+i,previous_id:i?"edge-h-"+(i-1):null,
+   revision_id:"rev-1",title:"Synthetic",category:"unknown",scenario:"Synthetic",persons:null,harm:"Unknown",legacy_ref:null,notes:null});
+  const large=await T.assemble(scope,s.identity,s.configuration,[],A.emptyLedger(),risk);
+  await reject(()=>G.project(large,scope),"GRAPH_EDGE_LIMIT");
+ });
+ await check("withdrawal of a current link remains visible but not a candidate",async()=>{
+  const changed=await T.append(s,scope,"associations",{id:"assoc-4",previous_id:"assoc-3",requirement_id:"req-2",evidence_id:"ev-2",state:"withdrawn",reason:"Synthetic withdrawal"});
+  const p=await G.project(changed,scope),w=p.edges.find(e=>e.event?.id==="assoc-4");
+  assert.equal(w.status,"withdrawn");assert.equal(w.event.state,"withdrawn");
+  const sum=await G.requirementSummary(changed,scope,"rev-1"),row=sum.requirements.find(r=>r.requirement_id==="req-2");
+  eq(row.candidate_evidence_ids,[]);assert.equal(row.withdrawn_event_count,1);
+ });
  await check("B.2 per-lineage bound refuses unsupported v4 projection",async()=>{
   const ledger=A.emptyLedger();
   for(let i=0;i<129;i++)ledger.evidence.push({id:"limit-e-"+i,previous_id:i?"limit-e-"+(i-1):null,

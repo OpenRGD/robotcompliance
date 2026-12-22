@@ -39,7 +39,7 @@ function indexWorkspace(s){
  return {lists,configs,records};
 }
 function evidenceProjection(s,index){
- const result=[],byId=new Map(),chains=new Map();
+ const result=[],byId=new Map();
  for(const row of index.lists.evidence){
   const predecessor=row.previous_id===null?null:byId.get(row.previous_id);
   need(row.previous_id===null||predecessor,"GRAPH_EVIDENCE_PREDECESSOR_INVALID");
@@ -63,12 +63,10 @@ function evidenceProjection(s,index){
   // also invokes the actual Python B.2 reference reader, not a copied schema.
   need(Buffer.byteLength(encode(record),"utf8")<=65536,"GRAPH_B2_RECORD_LIMIT");
   byId.set(row.id,record);
-  if(!chains.has(root))chains.set(root,[]);
-  chains.get(root).push(record);
   result.push(record);
  }
  need(result.length<=LIMITS.evidence,"GRAPH_EVIDENCE_LIMIT");
- return {envelopes:result,byId,chains};
+ return {envelopes:result,byId};
 }
 function projectValidated(s){
  const index=indexWorkspace(s),{lists,records}=index;

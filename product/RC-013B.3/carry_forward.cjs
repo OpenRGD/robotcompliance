@@ -121,6 +121,8 @@ async function confirmCarryForward(workspace,expectedScope,request,preview,decis
  if(decision==="cancel")return {status:"cancelled",workspace:await T.validate(copy(workspace),copy(expectedScope)),derivation_manifest:null};
  need(decision==="confirm","DERIVATION_CONFIRMATION_REQUIRED");
  const presented=copy(preview),s=copy(workspace),scope=copy(expectedScope);
+ need(presented&&typeof presented==="object"&&!Array.isArray(presented)&&presented.version===VERSION,"DERIVATION_PREVIEW_MISMATCH");
+ need(s&&typeof s==="object"&&!Array.isArray(s),"DERIVATION_WORKSPACE_INVALID");
  // Explicit stale check first; no rebase or retry on changed base.
  need(presented.source_workspace_digest===s.snapshot_digest,"DERIVATION_STALE_PREVIEW");
  const {preview:expected,result}=await stage(s,scope,request);
