@@ -1,0 +1,7 @@
+# Private manifest boundary — v0.8 candidate
+
+The project owner elects to preserve reproducible identity-record and graph commitments in the experimental private reference manifest. No public passport, public registry, anonymity claim, unrestricted external disclosure or QR/public endpoint is admitted.
+
+Removing plaintext fields is data minimization, not anonymization. A deterministic unkeyed commitment to a record containing a low-entropy field (including a serial number or short association rationale) can permit inference when other fields are known or guessable. IDs and digests can be linkable across exports. Treat the full manifest, receipts, hashes, local scopes, input bundles and source references as sensitive. Do not publish, index, put into the editorial CMS, transmit to external AI or include in telemetry. Only deliberately synthetic examples are used for conformance.
+
+This limitation is accepted for the private experimental projection only; it is not acceptance of a public sharing workflow. Before such a workflow, require a separate disclosure-minimized projection and review of linkage, low-entropy commitments, access controls, retention and holder authorization. If a salt, keyed commitment or selective disclosure proof is introduced, specify a new profile and custody model; do not change existing v1 digest preimages or claim secrecy from SHA-256. No security certification or actual hosted enforcement follows from this document.
