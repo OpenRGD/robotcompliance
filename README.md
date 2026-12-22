@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.7.4 Independent Producer & Consumer Retest](product/RC-013B.7.4/README.md) — separated documentation-only synthetic challenges; independent execution and final admission pending.
+
 - [RC-013B.7.3 Consumer Specification & Licensing](product/RC-013B.7.3/README.md) — candidate documentation-only consumer contract, structural schemas and separate first-party conformance material. [Scoped MIT / CC BY 4.0 licensing](LICENSE.md).
 
 - [RC-013B.7.2 Lineage & Trust Contract Reconciliation](product/RC-013B.7.2/README.md) — experimental successor candidate, compatible historical profiles and strict verification. Final specification admission remains separate.
