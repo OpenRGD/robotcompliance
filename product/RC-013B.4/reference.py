@@ -32,6 +32,7 @@ VERSIONS = {
     "attestation": "rc-evidence-attestation-v1",
     "receipt": "rc-provenance-verification-receipt-v1",
     "result": "rc-attestation-sequence-result-v1",
+    "derivation_receipt": "rc-derivation-verification-receipt-v1",
 }
 
 
@@ -54,6 +55,7 @@ def shape(value, kind):
 
 
 def decode_document(raw, kind):
+    """Structural decode only. Receipts must be recomputed against original inputs."""
     value = E.parse_raw(raw)
     shape(value, kind)
     return value

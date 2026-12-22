@@ -31,17 +31,17 @@ Digest domains use B.2's exact canonical UTF-8 encoding, with the respective com
 - `RC_PROVENANCE_RECEIPT_SHA256_V1`: {profile,receipt} excluding receipt_digest.
 - `RC_ATTESTATION_SEQUENCE_RESULT_SHA256_V1`: {profile,result} excluding result_digest.
 
-All inputs use B.2 closed ASCII keys, strict Unicode/JSON/integer rules and bounded canonical encoding. For explicitly supplied raw source and artifact bytes the reference implementation has a separate 8 MiB maximum **per payload**, no automatic fetching, decoding or storage. Missing bytes remain not_supplied. If bytes lack a reported commitment they are uncommitted_bytes (hash calculated, no match asserted). A reported length may be null; when reported it must match as well as the digest. Source and artifact comparisons are independent. Same digest does not prove acquisition from the stated source.
+All inputs use B.2 closed ASCII keys, strict Unicode/JSON/integer rules and bounded canonical encoding. This reference supports at most 128 configuration revisions in the supplied context; larger valid B.1 contexts require a future bounded context-slicing contract. For explicitly supplied raw source and artifact bytes the reference implementation has a separate 8 MiB maximum **per payload**, no automatic fetching, decoding or storage. Missing bytes remain not_supplied. If bytes lack a reported commitment they are uncommitted_bytes (hash calculated, no match asserted). A reported length may be null; when reported it must match as well as the digest. Source and artifact comparisons are independent. Same digest does not prove acquisition from the stated source.
 
 ## 3. Local replay, ordering, rotation and review
 
 The sequence classifier validates every supplied signed record and B.2 lineage from genesis under the same current pinned policy. Exact sequence replay is duplicate; another record/signature at that position, reused record digest, reused source-record revision or a fork is conflict. Source record ID maps to one evidence lineage per admitted stream. A skipped sequence is gap, not evidence that no event occurred. A candidate at the next sequence must bind the previous signed attestation digest and an admissible B.2 revision. Reject corrupt histories and mismatched scope, key, source or subject. At most 64 records per sequence. No trusted ordering between different streams, no claims about absent events, no global deduplication.
 
-Policy is a verifier input, not a signed envelope claim. A revoked key can still have a mathematically valid signature, but current policy rejects it. A changed policy pin requires an explicit new verifier input. Historical policy evaluation is only a comparison against that supplied snapshot; without an admitted trusted clock/revocation log it cannot establish historical authority at acquisition time. Key rotation or changed exact source/subject admission requires a new separately admitted stream; no implied continuity.
+Policy is a verifier input, not a signed envelope claim. A revoked key can still have a mathematically valid signature, but current policy rejects it. A changed policy pin requires an explicit new verifier input. Historical policy evaluation is only a comparison against that supplied snapshot; without an admitted trusted clock/revocation log it cannot establish historical authority at acquisition time. Key rotation or changed exact source/subject admission requires a new separately admitted stream; no implied continuity. A new stream in this bounded prototype must also provide genesis of its B.2 evidence lineages; continuation from another stream needs a future explicitly qualified handoff. Key encoding/fingerprint and caller pin do not qualify safe real enrollment or proof of possession.
 
 ## 4. Carry-forward custody
 
-[derivation.cjs](derivation.cjs) verifies the complete B.3 bundle: exact original and staged v4 workspaces, both regenerated graphs and the derivation manifest. It recomputes the original preview/confirmation and checks exact target bytes. Return a local consistency receipt; no new graph authority, storage ledger or persistent writes. A detached target file does not establish derivation, and a forged rehash is not an authenticated transition.
+[derivation.cjs](derivation.cjs) verifies the complete B.3 bundle: exact original and staged v4 workspaces, both regenerated graphs and the derivation manifest. It recomputes the original preview/confirmation and checks exact target bytes. Return a closed rc-derivation-verification-receipt-v1 local consistency receipt; no new graph authority, storage ledger or persistent writes. A detached target file does not establish derivation, and a forged rehash is not an authenticated transition.
 
 ## 5. Production admission remains HOLD
 
@@ -56,6 +56,8 @@ python3 -m unittest discover -s product/RC-013B.4 -p 'test_*.py' -v
 node product/RC-013B.3/test_graph.cjs /tmp/rc-b3-fixture
 node product/RC-013B.4/test_derivation.cjs /tmp/rc-b3-fixture /tmp/rc-b4-derivation.json
 python3 product/RC-013B.4/test_vectors.py --out /tmp/rc-b4-vectors.json
+node product/RC-013B.4/cross_runtime.cjs /tmp/rc-b4-vectors.json
+python3 product/RC-013B.4/verify_derivation_receipt.py /tmp/rc-b4-derivation.json
 ```
 
 All signing keys in the tests are publicly known synthetic test material, never usable as production trust anchors. No real data. CI preserves synthetic receipts and verifies unchanged generated v0.7 HTML and public-output isolation. Actual independent source-owner, adapter, trust-policy and custody admission remain B.6/B.7 and hosted gates.

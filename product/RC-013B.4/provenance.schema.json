@@ -15,6 +15,9 @@
     },
     {
       "$ref": "#/$defs/sequence_result"
+    },
+    {
+      "$ref": "#/$defs/derivation_receipt"
     }
   ],
   "$defs": {
@@ -478,6 +481,72 @@
           ]
         },
         "result_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      }
+    },
+    "derivation_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "meaning",
+        "scope",
+        "source_workspace_digest",
+        "target_workspace_digest",
+        "source_graph_digest",
+        "target_graph_digest",
+        "plan_digest",
+        "derived_records",
+        "consistency_state",
+        "custody_state",
+        "operator_authority",
+        "review_state",
+        "receipt_digest"
+      ],
+      "properties": {
+        "version": {
+          "const": "rc-derivation-verification-receipt-v1"
+        },
+        "meaning": {
+          "const": "RECOMPUTED_DERIVATION_BUNDLE_ONLY"
+        },
+        "scope": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+        },
+        "source_workspace_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "target_workspace_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "source_graph_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "target_graph_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "plan_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "derived_records": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        },
+        "consistency_state": {
+          "const": "recomputed_match"
+        },
+        "custody_state": {
+          "const": "not_established"
+        },
+        "operator_authority": {
+          "const": "not_evaluated"
+        },
+        "review_state": {
+          "const": "not_evaluated"
+        },
+        "receipt_digest": {
           "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
         }
       }

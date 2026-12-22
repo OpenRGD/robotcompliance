@@ -82,7 +82,7 @@ def seal_attestation(body):
 def attest(record, sequence=1, previous=None, selector="fixture-a", change=None, domain=None):
     key = sign_fixture(b"", selector)["public_key_spki_hex"]
     body = {"version": V.VERSIONS["attestation"], "meaning": "SIGNED_DOCUMENTARY_RECORD_CLAIM_ONLY",
-            "scope": record["scope"], "record_digest": record["record_digest"], "key_id": V.key_fingerprint(key),
+            "scope": copy.deepcopy(record["scope"]), "record_digest": record["record_digest"], "key_id": V.key_fingerprint(key),
             "sequence": sequence, "previous_attestation_digest": previous}
     if change:
         change(body)
