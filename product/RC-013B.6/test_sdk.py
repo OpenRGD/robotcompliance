@@ -208,7 +208,10 @@ class SDKTest(unittest.TestCase):
         receipt,_=self.vendor_verify(payloads=self.vpayloads)
         args=(self.vbatch,self.vendor,self.vpin,SCOPE,self.subject,self.ctx)
         self.assertEqual(S.verify_receipt(receipt,*args,payloads=self.vpayloads),receipt)
-        x=copy.deepcopy(receipt);x["records"][0]["verification"]["raw_source"]["state"]="mismatch"
+        x=copy.deepcopy(receipt);v=x["records"][0]["verification"]
+        v["raw_source"]["state"]="mismatch"
+        v["raw_source"]["observed_digest"]="sha256:"+"0"*64
+        v["receipt_digest"]=V.digest(V.RECEIPT,"receipt",V.without(v,"receipt_digest"))
         self.reject("SDK_RECEIPT_RECOMPUTATION_MISMATCH",S.verify_receipt,reseal("receipt",x),*args,payloads=self.vpayloads)
 
     def test_closed_wire_and_no_approval_injection(self):

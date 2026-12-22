@@ -115,9 +115,10 @@ def supplemental_entries(cases, view, policy, pin, reserved):
         key = tuple(source[k] for k in ("kind", "namespace", "generation", "producer_id", "record_id"))
         version = (*key, source["record_revision"])
         need(version not in source_versions, "PASSPORT_SUPPLEMENTAL_SOURCE_REPLAY")
-        need(source_lineages.get(key, record["evidence_id"]) == record["evidence_id"], "PASSPORT_SUPPLEMENTAL_SOURCE_COLLISION")
+        classification = (*key, record["kind"], record["observation"]["class"])
+        need(source_lineages.get(classification, record["evidence_id"]) == record["evidence_id"], "PASSPORT_SUPPLEMENTAL_SOURCE_COLLISION")
         source_versions.add(version)
-        source_lineages[key] = record["evidence_id"]
+        source_lineages[classification] = record["evidence_id"]
         by_lineage[record["evidence_id"]].append(case)
     entries = []
     for _, chain in sorted(by_lineage.items()):
@@ -243,6 +244,7 @@ def validate_manifest(passport):
              receipt["context_digest"] == source["context_digest"], "PASSPORT_RECEIPT_BINDING_MISMATCH")
         need(receipt["receipt_digest"] == V.digest(V.RECEIPT, "receipt", V.without(receipt, "receipt_digest")),
              "PASSPORT_RECEIPT_DIGEST_MISMATCH")
+        V.shape(receipt, "receipt")
         chain_ids.setdefault((e["origin"], e["evidence_id"]), []).append(e)
         if e["origin"] == "workspace_projection":
             node = nodes.get(e["source_record_id"])
