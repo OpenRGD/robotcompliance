@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://robotcompliance.eu/specification/evidence-context-v1.schema.json",
+  "title": "B.1 documentary evidence context v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "meaning",
+    "scope",
+    "revisions"
+  ],
+  "properties": {
+    "version": {
+      "const": "rc-evidence-context-v1"
+    },
+    "meaning": {
+      "const": "LOCAL_DOCUMENTARY_CONTEXT_ONLY"
+    },
+    "scope": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+    },
+    "revisions": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 200,
+      "items": {
+        "$ref": "#/$defs/revision"
+      }
+    }
+  },
+  "$defs": {
+    "revision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "instance_id",
+        "instance_kind",
+        "observation_class",
+        "snapshot_digest"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "instance_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "instance_kind": {
+          "type": "string",
+          "enum": [
+            "physical",
+            "simulated",
+            "unknown"
+          ]
+        },
+        "observation_class": {
+          "type": "string",
+          "enum": [
+            "declared_instance",
+            "reported_observation",
+            "simulation"
+          ]
+        },
+        "snapshot_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "observation_class": {
+                "const": "reported_observation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "instance_kind": {
+                "const": "physical"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "observation_class": {
+                "const": "simulation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "instance_kind": {
+                "const": "simulated"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://robotcompliance.eu/specification/derivation-plan-v1.schema.json",
+  "title": "Documentary derivation manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "meaning",
+    "scope",
+    "source_workspace_digest",
+    "source_graph_digest",
+    "target_workspace_digest",
+    "target_graph_digest",
+    "source_configuration",
+    "target_configuration",
+    "reason",
+    "entries",
+    "inherited_association_count",
+    "inherited_assessment_count",
+    "inherited_verified_artifact_count",
+    "plan_digest"
+  ],
+  "properties": {
+    "version": {
+      "const": "rc-documentary-derivation-plan-v1"
+    },
+    "meaning": {
+      "const": "UNREVIEWED_CANDIDATE_DERIVATION_ONLY"
+    },
+    "scope": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/scope"
+    },
+    "source_workspace_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "source_graph_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "target_workspace_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "target_graph_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    },
+    "source_configuration": {
+      "$ref": "#/$defs/configuration"
+    },
+    "target_configuration": {
+      "$ref": "#/$defs/configuration"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600,
+      "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "inherited_association_count": {
+      "const": 0
+    },
+    "inherited_assessment_count": {
+      "const": 0
+    },
+    "inherited_verified_artifact_count": {
+      "const": 0
+    },
+    "plan_digest": {
+      "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+    }
+  },
+  "$defs": {
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "digest"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        }
+      }
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "id",
+        "configuration_revision_id",
+        "configuration_digest",
+        "source_record_digest",
+        "evidence_envelope_digest"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "requirement",
+            "evidence",
+            "hazard",
+            "mitigation",
+            "document"
+          ]
+        },
+        "id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "configuration_revision_id": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/id"
+        },
+        "configuration_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "source_record_digest": {
+          "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+        },
+        "evidence_envelope_digest": {
+          "anyOf": [
+            {
+              "$ref": "urn:openrgd:robotcompliance:evidence-envelope:1#/$defs/digest"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_from",
+        "candidate_kind",
+        "candidate_record",
+        "review_disposition",
+        "target"
+      ],
+      "properties": {
+        "derived_from": {
+          "$ref": "#/$defs/source_ref"
+        },
+        "candidate_kind": {
+          "type": "string",
+          "enum": [
+            "requirement",
+            "evidence",
+            "hazard",
+            "mitigation",
+            "document"
+          ]
+        },
+        "candidate_record": {
+          "oneOf": [
+            {
+              "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/requirement"
+            },
+            {
+              "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/evidence"
+            },
+            {
+              "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/hazard"
+            },
+            {
+              "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/mitigation"
+            },
+            {
+              "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/document"
+            }
+          ]
+        },
+        "review_disposition": {
+          "const": "REASSESS_REQUIRED"
+        },
+        "target": {
+          "$ref": "#/$defs/source_ref"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "candidate_kind": {
+                "const": "requirement"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "candidate_record": {
+                "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/requirement"
+              },
+              "derived_from": {
+                "properties": {
+                  "kind": {
+                    "const": "requirement"
+                  }
+                }
+              },
+              "target": {
+                "properties": {
+                  "kind": {
+                    "const": "requirement"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "candidate_kind": {
+                "const": "evidence"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "candidate_record": {
+                "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/evidence"
+              },
+              "derived_from": {
+                "properties": {
+                  "kind": {
+                    "const": "evidence"
+                  }
+                }
+              },
+              "target": {
+                "properties": {
+                  "kind": {
+                    "const": "evidence"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "candidate_kind": {
+                "const": "hazard"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "candidate_record": {
+                "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/hazard"
+              },
+              "derived_from": {
+                "properties": {
+                  "kind": {
+                    "const": "hazard"
+                  }
+                }
+              },
+              "target": {
+                "properties": {
+                  "kind": {
+                    "const": "hazard"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "candidate_kind": {
+                "const": "mitigation"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "candidate_record": {
+                "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/mitigation"
+              },
+              "derived_from": {
+                "properties": {
+                  "kind": {
+                    "const": "mitigation"
+                  }
+                }
+              },
+              "target": {
+                "properties": {
+                  "kind": {
+                    "const": "mitigation"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "candidate_kind": {
+                "const": "document"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "candidate_record": {
+                "$ref": "https://robotcompliance.eu/specification/workspace-v4.schema.json#/$defs/document"
+              },
+              "derived_from": {
+                "properties": {
+                  "kind": {
+                    "const": "document"
+                  }
+                }
+              },
+              "target": {
+                "properties": {
+                  "kind": {
+                    "const": "document"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
