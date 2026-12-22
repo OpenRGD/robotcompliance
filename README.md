@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.6 Universal Adapter SDK](product/RC-013B.6/README.md) — experimental neutral local exchange contract, reference SDK, standalone non-native producer, B.4 verification and B.5 passport projection; no hosted or robot authority.
+
 - [RC-013B.5 Robot Digital Passport](product/RC-013B.5/README.md) — experimental private reference manifest for one explicitly pinned configuration, reproducible from B.1–B.4 and the v4 workspace; not an official certificate or public registry.
 
 - [RC-013B.4 Provenance & Integrity](product/RC-013B.4/README.md) — experimental local byte checks, Ed25519 verification, caller-pinned source policy, bounded sequence classification and derivation consistency; no live authority or durable custody.
