@@ -5,6 +5,8 @@ import copy
 import hashlib
 import json
 import subprocess
+import sys
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -61,10 +63,10 @@ def synthetic_report():
             "camera_capture":"NOT_RUN","task_trials":0,"physical_measurements":None,
             "persistent_composed_layers":["synthetic/fixture.usda"],"persistent_nominal_tensors":persistent,
             "cameras":{"Overhead":cam("Overhead"),"Oblique":cam("Oblique")},"physics_steps":2,
-            "runtime_articulation":{"link_names":names,"dof_names":dofs,"fixed_base":True},
+            "runtime_articulation":{"link_names":list(names),"dof_names":list(dofs),"fixed_base":True},
             "runtime_links":runtime,"test_cube":{"mass_kg":0.01,"status":"RUNTIME_BODY_PRESENT"},
             "joint_state":{"kind":"SIMULATED_INITIALIZATION_SAMPLE_NOT_PHYSICAL","sim_step":2,
-                           "nominal_sim_time_s":0.02,"joint_names":dofs,"position_rad":[0.0]*6,"velocity_rad_s":[0.0]*6,
+                           "nominal_sim_time_s":0.02,"joint_names":list(dofs),"position_rad":[0.0]*6,"velocity_rad_s":[0.0]*6,
                            "effort_apis":{k:{"status":"AVAILABLE","values":[-0.0,0.0,0.0,0.0,0.0,0.0]} for k in A.EFFORT_APIS},
                            "note":"Synthetic fixture only; projected effort is not measured motor torque."},
             "effort_status":"AVAILABLE","stage_detached":True,"postflight_integrity":"PASS"}
@@ -208,8 +210,10 @@ class ImportTest(unittest.TestCase):
     def test_report_model_and_joint_order(self):
         self.reject(lambda:self.project(**self.changed(lambda r:r["runtime_articulation"]["link_names"].__setitem__(0,"other"))),
                     "SIM_MODEL_NAMES_MISMATCH")
-        self.reject(lambda:self.project(**self.changed(lambda r:r["joint_state"]["joint_names"].reverse())),
-                    "SIM_JOINT_ORDER_MISMATCH")
+        changed=self.changed(lambda r:r["joint_state"]["joint_names"].reverse())
+        parsed=A.read_report(changed["report_raw"])
+        self.assertNotEqual(parsed["joint_state"]["joint_names"],parsed["runtime_articulation"]["dof_names"])
+        self.reject(lambda:self.project(**changed),"SIM_JOINT_ORDER_MISMATCH")
 
     def test_comparison_coverage_and_numeric_dimensions(self):
         self.reject(lambda:self.project(**self.changed(lambda r:r["runtime_links"][0].update(relative_to_source=None))),
@@ -230,6 +234,24 @@ class ImportTest(unittest.TestCase):
                          (b'{"x":1e9999}',"SIM_NUMBER_LIMIT"),(b'\xef\xbb\xbf{}',"BOM_UNSUPPORTED"),
                          (b"x"*(A.MAX_REPORT+1),"SIM_REPORT_SIZE_INVALID"),(b'{"x":"\\ud800"}',"INVALID_UNICODE")):
             self.reject(lambda:A.read_report(raw),code)
+
+    def test_cli_writes_new_private_projection_only(self):
+        with tempfile.TemporaryDirectory(prefix="rc-c3a-cli-") as tmp:
+            d=Path(tmp)
+            (d/"workspace.json").write_bytes(self.raw)
+            (d/"report.json").write_bytes(self.report_raw)
+            (d/"binding.json").write_bytes(E.canonical(self.binding))
+            out=d/"result.json"
+            args=[sys.executable,str(HERE/"cli.py"),"--workspace",str(d/"workspace.json"),
+                  "--report",str(d/"report.json"),"--binding",str(d/"binding.json"),"--out",str(out)]
+            subprocess.run(args,check=True,capture_output=True,timeout=60)
+            self.assertEqual(out.read_bytes(),P.canonical(self.result))
+            old=out.read_bytes()
+            second=subprocess.run(args,capture_output=True,timeout=60)
+            self.assertNotEqual(second.returncode,0)
+            self.assertEqual(out.read_bytes(),old)
+            self.assertEqual((d/"workspace.json").read_bytes(),self.raw)
+            self.assertEqual((d/"report.json").read_bytes(),self.report_raw)
 
     def test_closed_report_fields_and_invalid_calendar(self):
         self.reject(lambda:self.project(**self.changed(lambda r:r.update(approved=True))),"SIM_REPORT_SHAPE_INVALID")
