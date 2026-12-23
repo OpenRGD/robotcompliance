@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013C.1B Source Owner Admission & Read-only Evidence Binding](product/RC-013C.1B/README.md) — local exact retained binding and upstream purpose-denial control; actual owner admission HOLD.
+
 - [RC-013C.1 OpenRGD Native Adapter Contract](product/RC-013C.1/README.md) — local supplied RI metadata projection over frozen v0.8; live and owner admission remain separate.
 
 - [RobotCompliance Experimental Specification v0.8.0 — Final Specification Freeze](product/RC-013B.7.5/README.md) — scoped specification admission and exact frozen inventory; no application or industrial release.

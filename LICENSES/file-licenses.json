@@ -618,6 +618,18 @@
     {
       "path": "product/RC-013C.1/test_native.py",
       "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.1B/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013C.1B/binding.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.1B/test_binding.py",
+      "spdx": "MIT"
     }
   ],
   "excluded": [
