@@ -31,5 +31,6 @@ def project_bound_reference(workspace_raw, scope, request, selection, raw_refere
         need(E.canonical(expected[field]) == E.canonical(supplied), "NATIVE_RETAINED_BINDING_MISMATCH")
     # The exact B.1 source link is compared inside the existing validated
     # workspace view. No new identity resolver, record type or digest domain.
-    return A.project_reference(workspace_raw, scope, request, selection, raw_reference, owner_schema_bytes,
+    return A.project_reference(workspace_raw, expected["scope"], expected["request"], expected["selection"],
+        raw_reference, owner_schema_bytes,
         expected_descriptor_digest=expected["descriptor_digest"], expected_source_link=expected["source_link"])
