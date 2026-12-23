@@ -598,6 +598,26 @@
     {
       "path": "product/RC-013B.7/selftest.py",
       "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.1/OWNER-HANDOFF.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013C.1/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013C.1/SOURCE-PINS.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.1/adapter.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.1/test_native.py",
+      "spdx": "MIT"
     }
   ],
   "excluded": [
