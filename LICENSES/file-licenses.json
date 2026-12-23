@@ -650,6 +650,18 @@
     {
       "path": "product/RC-013C.3A/test_import.py",
       "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3B/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013C.3B/custody.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3B/test_custody.py",
+      "spdx": "MIT"
     }
   ],
   "excluded": [
