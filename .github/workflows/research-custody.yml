@@ -306,6 +306,18 @@ jobs:
           path: ${{ runner.temp }}/rc-c3a-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Exercise original simulation custody collector on synthetic local files
+        run: |
+          python3 product/RC-013C.3B/test_custody.py
+      - name: Preserve local original-evidence collector
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013c3b-local-custody-collector
+          path: |
+            product/RC-013C.3B/custody.py
+            product/RC-013C.3B/README.md
+          retention-days: 30
+          if-no-files-found: error
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
