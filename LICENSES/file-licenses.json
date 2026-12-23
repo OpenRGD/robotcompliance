@@ -456,6 +456,10 @@
       "spdx": "CC-BY-4.0"
     },
     {
+      "path": "product/RC-013B.7.3/FINAL-CLARIFICATIONS.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
       "path": "product/RC-013B.7.3/PRIVATE-MANIFEST.md",
       "spdx": "CC-BY-4.0"
     },
@@ -517,6 +521,18 @@
     },
     {
       "path": "product/RC-013B.7.4/workspace_fixture.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.4B/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013B.7.4B/test_clarifications.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013B.7.4B/verify_candidate.py",
       "spdx": "MIT"
     },
     {

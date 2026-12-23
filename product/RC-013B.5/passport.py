@@ -180,6 +180,7 @@ def validate_manifest(passport):
         VALIDATOR.validate(passport)
     except ValidationError as exc:
         raise E.EvidenceError("PASSPORT_SCHEMA_INVALID") from exc
+    E.check_text(passport)
     body = V.without(passport, "passport_digest")
     need(passport["passport_digest"] == hash_object(PROFILE, "passport", body), "PASSPORT_DIGEST_MISMATCH")
     subject, identity, cfg, source, scope = (passport[k] for k in ("subject", "identity", "configuration", "source", "scope"))

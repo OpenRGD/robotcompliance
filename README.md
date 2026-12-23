@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013B.7.4B Residual Reconciliation](product/RC-013B.7.4B/README.md) — bounded clarification and inspection-conformance candidate; no new wire versions or release admission.
+
 - [RC-013B.7.4 Independent Producer & Consumer Retest](product/RC-013B.7.4/README.md) — separated documentation-only synthetic challenges; independent execution and final admission pending.
 
 - [RC-013B.7.3 Consumer Specification & Licensing](product/RC-013B.7.3/README.md) — candidate documentation-only consumer contract, structural schemas and separate first-party conformance material. [Scoped MIT / CC BY 4.0 licensing](LICENSE.md).
