@@ -95,7 +95,7 @@ def validate_reference(raw, schema_bytes, selection):
     return value
 
 
-def documentary_view(workspace_raw, scope, request, selection):
+def documentary_view(workspace_raw, scope, request, selection, *, expected_source_link=None):
     # Reuse the actual pinned v4/B.1/graph view. Never infer scope from RI.
     view = P.source_view(workspace_raw, scope, request)
     need(view["identity"]["declared_kind"] == "physical" and
@@ -113,13 +113,16 @@ def documentary_view(workspace_raw, scope, request, selection):
          link["target_id"] == request["instance_id"] and link["state"] == "declared_unverified" and
          link["source"]["kind"] in ("console", "openrgd") and link["source"]["subject_kind"] == "instance",
          "NATIVE_DOCUMENTARY_LINK_MISMATCH")
+    if expected_source_link is not None:
+        need(type(expected_source_link) is dict and E.canonical(link) == E.canonical(expected_source_link),
+             "NATIVE_SOURCE_LINK_PIN_MISMATCH")
     # A caller's selection relates RI source/frame to an existing documentary
     # instance link. A source_id is not an instance ID. This is not enrollment.
     return view
 
 
 def project_reference(workspace_raw, scope, request, selection, raw_reference, owner_schema_bytes,
-                      *, expected_descriptor_digest):
+                      *, expected_descriptor_digest, expected_source_link=None):
     """Pure local projection of a supplied metadata reference into existing B.6/B.5.
 
     Caller independently retains all pins; no read permission is implied.
@@ -128,7 +131,7 @@ def project_reference(workspace_raw, scope, request, selection, raw_reference, o
     ref = validate_reference(raw_reference, owner_schema_bytes, selection)
     desc = descriptor(selection["generation"])
     S.validate_descriptor(desc, expected_descriptor_digest)
-    view = documentary_view(workspace_raw, scope, request, selection)
+    view = documentary_view(workspace_raw, scope, request, selection, expected_source_link=expected_source_link)
     record = X.make_record(desc, expected_descriptor_digest, scope, view["subject"], view["context"],
         record_id=ref["observation_id"], record_revision="reference-v1", kind="document_reference",
         title="Reality Ingress IMU observation reference",

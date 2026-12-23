@@ -272,6 +272,16 @@ jobs:
           path: ${{ runner.temp }}/rc-c1-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Exercise retained native binding and actual RI purpose denial
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013C.1B/test_binding.py --owner .rc-c1-owner --b5 "$RUNNER_TEMP/rc-b5-evidence" --out "$RUNNER_TEMP/rc-c1b-evidence"
+      - name: Preserve synthetic native binding receipt
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013c1b-synthetic-binding
+          path: ${{ runner.temp }}/rc-c1b-evidence/
+          retention-days: 30
+          if-no-files-found: error
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
