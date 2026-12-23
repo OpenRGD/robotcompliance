@@ -176,7 +176,7 @@ jobs:
           "$RUNNER_TEMP/rc-venv/bin/python" "$RUNNER_TEMP/rc-b7-historical/product/RC-013B.7/selftest.py" --b5 "$RUNNER_TEMP/rc-b5-evidence" --challenge-pack "$RUNNER_TEMP/rc-b7-docs-only" --out "$RUNNER_TEMP/rc-b7-rehearsal"
       - name: Validate experimental exchange successor
         run: |
-          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.7.2/verify_candidate.py
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.7.4B/verify_candidate.py
           "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.7.2/test_reconciliation.py --b5 "$RUNNER_TEMP/rc-b5-evidence" --b6 "$RUNNER_TEMP/rc-b6-evidence" --out "$RUNNER_TEMP/rc-b72-evidence"
       - name: Preserve synthetic successor vectors
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -221,6 +221,9 @@ jobs:
       - name: Rehearse phase-separated producer and consumer retest
         run: |
           "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.7.4/retest.py prepare --b5 "$RUNNER_TEMP/rc-b5-evidence" --spec "$RUNNER_TEMP/rc-b73-specification" --out "$RUNNER_TEMP/rc-b74"
+      - name: Reconcile clarified inspection and unchanged reference outputs
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.7.4B/test_clarifications.py --prepared "$RUNNER_TEMP/rc-b74"
       - name: Preserve independent producer inputs only
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:

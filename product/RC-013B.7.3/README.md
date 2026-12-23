@@ -10,7 +10,8 @@ Experimental documentation supplement; **candidate, not final v0.8 admission**. 
 4. [DERIVATION.md](DERIVATION.md) — explicit derivation plan and bundle recomputation.
 5. [PRIVATE-MANIFEST.md](PRIVATE-MANIFEST.md) — privacy boundary.
 6. [CONFORMANCE.md](CONFORMANCE.md) — first-party conformance vectors and separate independent retest boundaries.
-7. [Repository licensing](../../LICENSE.md) — approved scoped licensing and file inventory.
+7. [FINAL-CLARIFICATIONS.md](FINAL-CLARIFICATIONS.md) — normative clarification of inspection, outcome boundaries, and qualified scope for the reconciled candidate.
+8. [Repository licensing](../../LICENSE.md) — approved scoped licensing and file inventory.
 
 The B.1–B.6 specifications and B.7.2 reconciliation remain part of the candidate. This supplement supplies missing formats and specifies consumer algorithms without requiring reference code. Where a previous example and this supplement differ, the explicit B.7.2 successor rules apply to v2 and the historical v1 profile remains available. Do not silently normalize, migrate or rehash old data.
 
