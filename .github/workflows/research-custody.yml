@@ -245,6 +245,16 @@ jobs:
           path: ${{ runner.temp }}/rc-b74/owner-reference/
           retention-days: 30
           if-no-files-found: error
+      - name: Verify experimental v0.8 specification freeze and package
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013B.7.5/verify_freeze.py --spec "$RUNNER_TEMP/rc-b73-specification" --out "$RUNNER_TEMP/rc-b75-specification"
+      - name: Preserve final experimental v0.8 specification distribution
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-v0.8.0-experimental-specification
+          path: ${{ runner.temp }}/rc-b75-specification/
+          retention-days: 30
+          if-no-files-found: error
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt

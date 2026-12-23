@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RobotCompliance Experimental Specification v0.8.0 — Final Specification Freeze](product/RC-013B.7.5/README.md) — scoped specification admission and exact frozen inventory; no application or industrial release.
+
 - [RC-013B.7.4B Residual Reconciliation](product/RC-013B.7.4B/README.md) — bounded clarification and inspection-conformance candidate; no new wire versions or release admission.
 
 - [RC-013B.7.4 Independent Producer & Consumer Retest](product/RC-013B.7.4/README.md) — separated documentation-only synthetic challenges; independent execution and final admission pending.
