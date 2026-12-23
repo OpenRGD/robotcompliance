@@ -282,6 +282,30 @@ jobs:
           path: ${{ runner.temp }}/rc-c1b-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Checkout pinned SO-101 source for documentary topology comparison
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: TheRobotStudio/SO-ARM100
+          ref: 141aea7bcac2744d92998e30268c413202a56f96
+          path: .rc-c3a-model
+          persist-credentials: false
+      - name: Checkout pinned OpenRGD foundation for documentary source comparison
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: OpenRGD/openrgd
+          ref: afe1a831b950a4e6560f0285a0103fc4eaa343b7
+          path: .rc-c3a-foundation
+          persist-credentials: false
+      - name: Exercise supplied simulation report import and pinned source reconciliation
+        run: |
+          "$RUNNER_TEMP/rc-venv/bin/python" product/RC-013C.3A/test_import.py --model .rc-c3a-model --foundation .rc-c3a-foundation --b5 "$RUNNER_TEMP/rc-b5-evidence" --out "$RUNNER_TEMP/rc-c3a-evidence"
+      - name: Preserve synthetic simulation report projection
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013c3a-synthetic-simulation-import
+          path: ${{ runner.temp }}/rc-c3a-evidence/
+          retention-days: 30
+          if-no-files-found: error
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
@@ -631,6 +655,20 @@ jobs:
           sha=hashlib.sha256(html.read_bytes()).hexdigest()
           assert sha=="d9c92afe103aef4bec753e3a9fbc29bffe2f89a1df718b6b170fd4a00fef1779"
           print("RC-013C.1 ISOLATION",json.dumps({"status":"PASS","offline_html_sha256":sha,"public_files_checked":len(files)}))
+          PY
+      - name: Check experimental simulation report import isolation
+        run: |
+          python3 - "$RUNNER_TEMP/rc-links-release" "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          public=Path(sys.argv[1]);html=Path(sys.argv[2])
+          files=[x for x in public.rglob("*") if x.is_file()]
+          assert files and (public/"sitemap.xml").is_file()
+          markers=(b"rc-s2r-workcell-adapter",b"LOCAL_UNADMITTED_SIMULATION_REPORT_PROJECTION_ONLY",b"rc-simulation-source-reconciliation-v1")
+          assert not any(m in f.read_bytes() for f in files+[html] for m in markers)
+          sha=hashlib.sha256(html.read_bytes()).hexdigest()
+          assert sha=="d9c92afe103aef4bec753e3a9fbc29bffe2f89a1df718b6b170fd4a00fef1779"
+          print("RC-013C.3A ISOLATION",json.dumps({"status":"PASS","offline_html_sha256":sha,"public_files_checked":len(files)}))
           PY
       - name: Exercise offline workspace UI, storage and public isolation
         run: '"$RUNNER_TEMP/rc-browser-venv/bin/python" product/RC-013A.3A/browser_acceptance.py --demo "$RUNNER_TEMP/rc-a3a-demo/robotcompliance-workspace.html" --out "$RUNNER_TEMP/rc-a3a-evidence" --public-output "$RUNNER_TEMP/rc-links-release"'

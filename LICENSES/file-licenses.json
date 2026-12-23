@@ -630,6 +630,26 @@
     {
       "path": "product/RC-013C.1B/test_binding.py",
       "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3A/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013C.3A/SOURCE-PINS.json",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3A/adapter.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3A/cli.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3A/test_import.py",
+      "spdx": "MIT"
     }
   ],
   "excluded": [

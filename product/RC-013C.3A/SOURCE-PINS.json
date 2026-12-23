@@ -1,0 +1,53 @@
+{
+  "version": "rc-simulation-source-reconciliation-v1",
+  "meaning": "SOURCE_PINS_NOT_SIMULATION_OR_PHYSICAL_ADMISSION",
+  "specification": {
+    "version": "0.8.0",
+    "repository": "OpenRGD/robotcompliance",
+    "commit": "2897ed99c309262004337c5edcc2d7d17ce3c45a"
+  },
+  "source_report": {
+    "schema": "s2r.workcell.acceptance.v1",
+    "milestone": "S2R-01B.5",
+    "profile": "PASS_WORKCELL_NOMINAL_READBACK",
+    "scope": "persistent composition and zero-gravity CPU readback only; two virtual steps; no motor commands or task execution",
+    "source_shape": "REVIEWED_EXTRACTED_TEXT_ONLY",
+    "original_bytes": "NOT_AVAILABLE_IN_DEVELOPMENT_SESSION",
+    "runner_manifest": "DECLARED_COMMITMENTS_NOT_VERIFIED"
+  },
+  "foundation": {
+    "repository": "OpenRGD/openrgd",
+    "commit": "afe1a831b950a4e6560f0285a0103fc4eaa343b7",
+    "tree": "79bc97732aef58c57a1184d3f9dc50ca18148cc0",
+    "file": "src/openrgd/importers/urdf/parser.py",
+    "git_blob_sha1": "0bfd9b151d1c0e9abfab48bd89aaafebcdd331cc"
+  },
+  "model": {
+    "repository": "TheRobotStudio/SO-ARM100",
+    "commit": "141aea7bcac2744d92998e30268c413202a56f96",
+    "tree": "4599b0da47bde1bfe8be7b049997872faaf3b830",
+    "file": "Simulation/SO101/so101_new_calib.urdf",
+    "git_blob_sha1": "9552a231d8b23bed68ec15779eba620c5d875ec4"
+  },
+  "links": [
+    "base_link",
+    "shoulder_link",
+    "upper_arm_link",
+    "lower_arm_link",
+    "wrist_link",
+    "gripper_link",
+    "gripper_frame_link",
+    "moving_jaw_so101_v1_link"
+  ],
+  "dofs": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll",
+    "gripper"
+  ],
+  "physical_admission": "HOLD",
+  "owner_admission": "HOLD",
+  "simulation_execution": "NOT_EXECUTED"
+}
