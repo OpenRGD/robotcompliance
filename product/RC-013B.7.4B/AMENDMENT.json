@@ -1,0 +1,16 @@
+{
+  "version": "rc-source-amendment-v1",
+  "meaning": "EXPLICIT_SINGLE_SOURCE_AMENDMENT_ONLY",
+  "baseline_commit": "085a7e17b4c003dbb85cc51f24f65ce836a44957",
+  "amended_source_commit": "8be683fcf2098ba937eb243cd01d892a451ab623",
+  "amended_source_tree": "e12c36f9aa14c1809c19064aaceea68964f4eb72",
+  "status": "RECONCILED_CANDIDATE_HOLD",
+  "amendments": [
+    {
+      "path": "product/RC-013B.5/passport.py",
+      "previous_git_blob_sha1": "67ca84c536f2fcc1f16462c2ce88525b60d87033",
+      "git_blob_sha1": "f5f2026ece05556a85948eb56a7cfc6da5c1111f",
+      "bytes": 18137
+    }
+  ]
+}
