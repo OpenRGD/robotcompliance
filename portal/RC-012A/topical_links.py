@@ -12,9 +12,12 @@ EXTERNAL={
     "lab":"https://italiarobotica.it/lab",
     "safety":"https://openrgd.org/robot-safety-architecture",
     "architecture":"https://openrgd.org/architecture",
+    "ecosystem":"https://openrgd.org/ecosystem",
+    "institutional_ecosystem":"https://italiarobotica.it/ecosistema-openrgd",
 }
 # Small presentation map, not an editable entity or backlink registry.
-# Every external destination was checked for HTTP 200 and self-canonical URL on 19 Dec 2026.
+# The original four destinations were checked on 19 Dec 2026. The two hubs
+# were subsequently released in SEO-0.5D.1A.1; no fresh HTTP claim here.
 SECTIONS={
     "/regulations":("From legislation to an application","Select the intended use before preparing a qualified review.",[
         ("Compare the five robot application profiles","/profiles"),
@@ -36,6 +39,8 @@ SECTIONS={
     ]),
     "/research":("Engineering context","Related technical research on semantic descriptions and physical system boundaries.",[
         ("OpenRGD — system architecture",EXTERNAL["architecture"]),
+        ("OpenRGD Ecosystem — technical research directory",EXTERNAL["ecosystem"]),
+        ("Italia Robotica — ecosystem and applied research (Italian)",EXTERNAL["institutional_ecosystem"]),
         ("Research robot preparation profile","/profiles/research-robots"),
     ]),
     "/profiles/research-robots":("Experimental context","Explore practical experiments and research workflows. These resources are not evidence of product conformity.",[

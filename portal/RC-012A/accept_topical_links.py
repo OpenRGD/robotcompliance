@@ -55,7 +55,7 @@ def main():
         new=set(links(docs[r]))-set(links(before[r]))
         ck(new=={(target,label) for label,target in items},"exact contextual additions "+r)
         external_new.extend((r,target) for label,target in items if target.startswith("https://"))
-    ck(len(external_new)==4 and {u for _,u in external_new}==set(EXTERNAL.values()),"four scoped ecosystem destinations")
+    ck(len(external_new)==6 and {u for _,u in external_new}==set(EXTERNAL.values()),"six scoped ecosystem destinations")
     ck(not any("sameAs" in GRAPH.findall(docs[r])[0] for r in ROUTES),"no identity equivalence")
     b=metrics(before);n=metrics(docs)
     ck(n["contextual_edges"]>b["contextual_edges"],"contextual connectivity improved")
@@ -102,7 +102,7 @@ def main():
             ck(pg.locator(".rc-profile-links").count()==14 and pg.locator(".rc-profile-links a").count()==27,"no-JS reverse links")
             ctx.close();browser.close()
     finally:server.shutdown();server.server_close()
-    report={"checks":checks,"status":"PASS","mode":"release" if a.release else "preview","before":b,"after":n,"changed_pages":len(expected_changed),"reverse_reference_links":27,"external_links":4,"seo":seo,"scope":"local output and browser acceptance; no inbound backlink, ranking or citation claim"}
+    report={"checks":checks,"status":"PASS","mode":"release" if a.release else "preview","before":b,"after":n,"changed_pages":len(expected_changed),"reverse_reference_links":27,"external_links":6,"seo":seo,"scope":"local output and browser acceptance; no inbound backlink, ranking or citation claim"}
     (a.evidence/"report.json").write_text(json.dumps(report,indent=2)+"\n")
     print("RC-012A.5A-RELEASE-ACCEPTANCE" if a.release else "RC-012A.5A-PREVIEW-ACCEPTANCE",json.dumps(report,sort_keys=True))
 if __name__=="__main__":main()
