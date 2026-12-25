@@ -1,5 +1,5 @@
 import unittest
-from topical_links import links,body_targets,link,metrics
+from topical_links import links,body_targets,link,metrics,EXTERNAL,SECTIONS
 from semantic import ROUTES
 class Model:
     class base:
@@ -13,6 +13,11 @@ class Context(unittest.TestCase):
         self.assertEqual(link(Model,"A & B","/standards"),'<a href="/standards">A &amp; B</a>')
         for target in ["https://example.invalid/","javascript:alert(1)","/private","/standards?x=1"]:
             with self.assertRaises(ValueError):link(Model,"test",target)
+    def test_ecosystem_hubs_are_scoped_to_research(self):
+        expected={"https://openrgd.org/ecosystem","https://italiarobotica.it/ecosistema-openrgd"}
+        self.assertEqual(len(EXTERNAL),6)
+        self.assertEqual({route for route,(_,_,items) in SECTIONS.items() if any(url in expected for _,url in items)},{"/research"})
+        self.assertTrue(expected <= {url for _,url in SECTIONS["/research"][2]})
     def test_metrics_distinguishes_depth(self):
         docs={r:"<main></main>" for r in ROUTES}
         docs["/"]='<main><a href="/profiles">Hub</a></main>'
