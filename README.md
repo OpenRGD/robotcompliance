@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013C.3B Original Simulation Evidence Custody](product/RC-013C.3B/README.md) — local read-only original candidate collector; historical original passport remains separate and pending.
+
 - [RC-013C.3A Simulation Evidence Import & Isaac Sim Source Reconciliation](product/RC-013C.3A/README.md) — bounded supplied nominal Workcell report projection into an explicitly pinned simulated configuration; no simulation execution, historical original or physical admission.
 
 - [RC-013C.1B Source Owner Admission & Read-only Evidence Binding](product/RC-013C.1B/README.md) — local exact retained binding and upstream purpose-denial control; actual owner admission HOLD.
