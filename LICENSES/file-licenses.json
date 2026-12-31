@@ -652,6 +652,26 @@
       "spdx": "MIT"
     },
     {
+      "path": "product/RC-013C.3B.3/README.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
+      "path": "product/RC-013C.3B.3/capture_console.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3B.3/stage_simulation.cjs",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3B.3/test_capture_console.py",
+      "spdx": "MIT"
+    },
+    {
+      "path": "product/RC-013C.3B.3/test_stage.cjs",
+      "spdx": "MIT"
+    },
+    {
       "path": "product/RC-013C.3B/README.md",
       "spdx": "CC-BY-4.0"
     },

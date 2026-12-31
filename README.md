@@ -8,6 +8,8 @@ Independent research initiative for robotcompliance.eu. Not an EU institution, n
 
 ## Start here
 
+- [RC-013C.3B.3 Existing Lab Workspace Binding](product/RC-013C.3B.3/README.md) — retain existing Console references and stage simulation in an existing documentary workspace; experimental physical passports remain separate.
+
 - [RC-013C.3B Original Simulation Evidence Custody](product/RC-013C.3B/README.md) — local read-only original candidate collector; historical original passport remains separate and pending.
 
 - [RC-013C.3A Simulation Evidence Import & Isaac Sim Source Reconciliation](product/RC-013C.3A/README.md) — bounded supplied nominal Workcell report projection into an explicitly pinned simulated configuration; no simulation execution, historical original or physical admission.
