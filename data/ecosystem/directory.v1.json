@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "scope": "Editorial navigation projection; not an authority, membership register, release manifest or CMS.",
+  "entries": [
+    {
+      "key": "openrgd",
+      "group": "foundation",
+      "name": "OpenRGD",
+      "url": "https://openrgd.org/openrgd",
+      "kind": "overview",
+      "en": "Open robot description, semantic contracts and reference tooling. Normative specifications and releases remain governed by their source repositories.",
+      "it": "Standard aperto, descrizione del robot, contratti semantici e strumenti di riferimento. Le specifiche normative restano sotto la governance dei repository sorgente."
+    },
+    {
+      "key": "italiarobotica",
+      "group": "foundation",
+      "name": "Italia Robotica",
+      "url": "https://italiarobotica.it/lab",
+      "kind": "site",
+      "en": "Institutional and applied research context: laboratory work, robot platforms, experiments and physical evidence.",
+      "it": "Contesto istituzionale e ricerca applicata: laboratorio, piattaforme robotiche, esperimenti ed evidenze fisiche."
+    },
+    {
+      "key": "paky",
+      "group": "foundation",
+      "name": "Paky.dev",
+      "url": "https://paky.dev/",
+      "kind": "site",
+      "en": "Personal research context, project vision and explicitly attributed contributions. Not a substitute for project governance or experimental records.",
+      "it": "Contesto personale di ricerca, visione dei progetti e contributi attribuiti. Non sostituisce la governance o i registri degli esperimenti."
+    },
+    {
+      "key": "wam-knowledge",
+      "group": "wam",
+      "name": "World Action Models",
+      "url": "https://worldactionmodels.org/",
+      "kind": "site",
+      "en": "Definitions, taxonomy and methods for comparing world action models.",
+      "it": "Definizioni, tassonomia e metodi per confrontare i world action model."
+    },
+    {
+      "key": "wam-research",
+      "group": "wam",
+      "name": "World Action Model",
+      "url": "https://worldactionmodel.org/",
+      "kind": "site",
+      "en": "Research questions, predictive architecture and experimental methodology; hypotheses are distinct from results.",
+      "it": "Domande di ricerca, architettura predittiva e metodologia sperimentale; le ipotesi sono distinte dai risultati."
+    },
+    {
+      "key": "wam-execution",
+      "group": "wam",
+      "name": "wam.run",
+      "url": "https://wam.run/",
+      "kind": "site",
+      "en": "Execution protocols, evidence and reproducibility boundaries, not a public robot-control service.",
+      "it": "Protocolli di esecuzione, evidenze e confini della riproducibilità, non un servizio pubblico di controllo robotico."
+    },
+    {
+      "key": "chronograf",
+      "group": "specialist",
+      "name": "Robot Chronograf",
+      "url": "https://openrgd.org/research/robot-chronograf",
+      "kind": "overview",
+      "en": "Research on clock domains, uncertainty, time anchors and the temporal context of embodied evidence.",
+      "it": "Ricerca sui domini di clock, incertezza, ancoraggio temporale e contesto temporale delle evidenze embodied."
+    },
+    {
+      "key": "physics",
+      "group": "specialist",
+      "name": "RGD Physics",
+      "url": "https://openrgd.org/research/rgd-physics",
+      "kind": "overview",
+      "en": "Candidate physical and causal semantics for embodied feasibility and world modeling; not a released core runtime.",
+      "it": "Semantica fisica e causale candidata per fattibilità embodied e world modeling; non un runtime core rilasciato."
+    },
+    {
+      "key": "ethics",
+      "group": "specialist",
+      "name": "RGD Ethics",
+      "url": "https://openrgd.org/research/ethics-decision-trace",
+      "kind": "overview",
+      "en": "Research into policy evaluation, DecisionTrace and ethical audit semantics, without claims of moral certification.",
+      "it": "Ricerca su valutazione delle politiche, DecisionTrace e semantica dell'audit etico, senza pretese di certificazione morale."
+    },
+    {
+      "key": "bodyschema",
+      "group": "specialist",
+      "name": "BodySchema",
+      "url": "https://bodyschema.org/",
+      "kind": "site",
+      "en": "Research portal on robot body knowledge, embodiment changes and adaptation. Only admitted publications appear in its public collections.",
+      "it": "Portale di ricerca sulla conoscenza del corpo robotico, cambiamenti dell'embodiment e adattamento. Le raccolte pubbliche ospitano solo pubblicazioni ammesse."
+    },
+    {
+      "key": "simtoreal",
+      "group": "specialist",
+      "name": "SimToReal",
+      "url": "https://simtoreal.org/",
+      "kind": "site",
+      "en": "Research portal covering reconstruction in simulation and transfer to physical systems; publication and experimental validation remain separate.",
+      "it": "Portale di ricerca sulla ricostruzione in simulazione e il trasferimento ai sistemi fisici; pubblicazione e validazione sperimentale restano distinte."
+    },
+    {
+      "key": "vla",
+      "group": "specialist",
+      "name": "VLA Policies",
+      "url": "https://github.com/OpenRGD/vlapolicies.org",
+      "kind": "archive",
+      "en": "Research archive on task-dependent policy selection, offline evidence and matched evaluation designs.",
+      "it": "Archivio di ricerca sulla scelta delle policy in funzione del compito, evidenze offline e disegni di valutazione comparativa."
+    },
+    {
+      "key": "compliance",
+      "group": "resources",
+      "name": "Robot Compliance",
+      "url": "https://robotcompliance.eu/research",
+      "kind": "site",
+      "en": "European robotics compliance research and evidence custody. Research reference, not reviewed legal advice or certification.",
+      "it": "Ricerca sulla conformità robotica europea e custodia delle evidenze. Riferimento di ricerca, non parere legale revisionato né certificazione."
+    },
+    {
+      "key": "glossary",
+      "group": "resources",
+      "name": "OpenRGD Glossary",
+      "url": "https://github.com/OpenRGD/rgd-glossary",
+      "kind": "source",
+      "en": "Open robotics terminology and semantic glossary project in development; source repository rather than a claim of a completed glossary.",
+      "it": "Progetto in sviluppo di terminologia robotica e glossario semantico; repository sorgente, non dichiarazione di un glossario completato."
+    }
+  ]
+}

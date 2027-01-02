@@ -1,0 +1,108 @@
+name: Ecosystem synchronization
+
+on:
+  schedule:
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/sync-ecosystem.mjs'
+      - 'data/ecosystem/**'
+      - '.github/workflows/ecosystem-sync.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ecosystem-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  source-check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - run: node scripts/sync-ecosystem.mjs --check
+
+  synchronize:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - id: acquire
+        run: |
+          set -eu
+          node scripts/sync-ecosystem.mjs --apply
+          if git diff --quiet -- data/ecosystem/directory.v1.json data/ecosystem/directory.v1.receipt.json; then
+            echo changed=false >> "$GITHUB_OUTPUT"
+          else
+            echo changed=true >> "$GITHUB_OUTPUT"
+          fi
+      - id: queue
+        if: steps.acquire.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          pending=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --base main --limit 100 --json headRefName --jq '[.[] | select(.headRefName | startswith("automation/ecosystem-sync-"))] | length')
+          if test "$pending" = 0; then echo ready=true >> "$GITHUB_OUTPUT"; else
+            echo ready=false >> "$GITHUB_OUTPUT"
+            echo 'Existing ecosystem sync PR awaits review; next run checks latest source.'
+          fi
+      - if: steps.queue.outputs.ready == 'true'
+        name: Validate changed snapshot and build
+        run: |
+          set -eu
+          node scripts/sync-ecosystem.mjs --verify
+          python3 -B -m unittest discover -s portal/RC-012A -p 'test_topical_links.py' -v
+          python3 -B portal/RC-012A/links_build.py --out "$RUNNER_TEMP/rc-ecosystem" --release
+          python3 -B portal/RC-012A/audit.py "$RUNNER_TEMP/rc-ecosystem" --out "$RUNNER_TEMP/rc-ecosystem-audit.json"
+      - if: steps.queue.outputs.ready == 'true'
+        name: Propose validated update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          test "$(git rev-parse HEAD)" = "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)"
+          # Only these two data files may be committed; no remote code, credentials or build output.
+          git add -- data/ecosystem/directory.v1.json data/ecosystem/directory.v1.receipt.json
+          test "$(git diff --cached --name-only | wc -l)" = 2
+          git diff --exit-code
+          node scripts/sync-ecosystem.mjs --verify
+          blob=$(node -p "require('./data/ecosystem/directory.v1.receipt.json').blob")
+          base=$(git rev-parse HEAD)
+          branch="automation/ecosystem-sync-${blob:0:12}-${base:0:8}"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git commit -m "Sync canonical ecosystem directory $blob"
+          gh auth setup-git
+          # Retry an interrupted PR creation without rewriting another branch.
+          remote=$(git ls-remote --heads origin "refs/heads/$branch")
+          if test -z "$remote"; then
+            git push origin "HEAD:refs/heads/$branch"
+          else
+            git fetch --no-tags origin "refs/heads/$branch"
+            test "$(git rev-parse FETCH_HEAD^)" = "$base"
+            test "$(git rev-parse FETCH_HEAD^{tree})" = "$(git rev-parse HEAD^{tree})"
+          fi
+          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+            --title "Ecosystem sync — ${blob:0:12}" \
+            --body "Validated data-only snapshot from OpenRGD/openrgd.org main, Git blob $blob. Local snapshot validation, focused regression and build passed. Review the link changes and merge through the normal deployment workflow."
