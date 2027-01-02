@@ -30,6 +30,37 @@ jobs:
             product/RC-013C.3B/README.md
           retention-days: 30
           if-no-files-found: error
+      - name: Exercise read-only existing Console documentary capture
+        run: python3 product/RC-013C.3B.3/test_capture_console.py
+      - name: Preserve existing lab capture helper
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-013c3b3-existing-lab-capture
+          path: |
+            product/RC-013C.3B.3/capture_console.py
+            product/RC-013C.3B.3/README.md
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve frozen reference implementation for private lab reproduction
+        run: |
+          git archive --format=zip --output="$RUNNER_TEMP/rc-01e-reference-source.zip" HEAD product/RC-013B.1B product/RC-013B.1C product/RC-013B.1D product/RC-013B.2 product/RC-013B.3 product/RC-013B.4 product/RC-013B.5 product/RC-013B.6 product/RC-013A.4 product/RC-013A.5 product/RC-013A.6 product/RC-013C.3A product/RC-013C.3B.3 LICENSE.md LICENSES requirements-research.txt
+      - name: Upload public reference source only for private lab reproduction
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-01e-reference-source
+          path: ${{ runner.temp }}/rc-01e-reference-source.zip
+          retention-days: 30
+          if-no-files-found: error
+      - name: Preserve pinned PyNaCl wheel for local reference reproduction
+        run: |
+          python3 -m pip download --only-binary=:all: --no-deps PyNaCl==1.6.2 --dest "$RUNNER_TEMP/rc-01e-wheels"
+      - name: Upload pinned public dependency wheel
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-01e-reference-wheel
+          path: ${{ runner.temp }}/rc-01e-wheels/
+          retention-days: 7
+          if-no-files-found: error
       - name: Preserve imported research baseline
         run: |
           git diff --exit-code b8c0a185f899aa88d165d795f78b6e4d296f44d6 HEAD -- research/archive research/milestones research/corpus/catalog.json research/review/claim-index.json
@@ -318,6 +349,8 @@ jobs:
           path: ${{ runner.temp }}/rc-c3a-evidence/
           retention-days: 30
           if-no-files-found: error
+      - name: Exercise existing workspace simulation binding without physical identity changes
+        run: node product/RC-013C.3B.3/test_stage.cjs "$RUNNER_TEMP/rc-b5-evidence/adapter-workspace.json"
       - name: Exercise integrated offline workspace in Node
         run: node product/RC-013B.1E/test_integrated.cjs "$RUNNER_TEMP/rc-b1e-node.json"
       - name: Preserve integrated Node receipt
