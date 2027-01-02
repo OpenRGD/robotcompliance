@@ -656,6 +656,10 @@
       "spdx": "CC-BY-4.0"
     },
     {
+      "path": "product/RC-013C.3B.3/SO101-REFERENCE-CASE.md",
+      "spdx": "CC-BY-4.0"
+    },
+    {
       "path": "product/RC-013C.3B.3/capture_console.py",
       "spdx": "MIT"
     },

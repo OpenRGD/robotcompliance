@@ -2,6 +2,10 @@
 
 **Local documentary reuse only.** Continue the existing C.3B custody and B.1–B.6 reference implementation; do not register a second physical robot, create a second lab project/database or install another runtime. The two experimental acceptance targets are existing SO-101 and Paky-01. Their exact local registry records and model/configuration revisions must be retained, not guessed from names or catalogue entries.
 
+## SO-101 public reference case
+
+See [SO101-REFERENCE-CASE.md](SO101-REFERENCE-CASE.md) for prior art, model/vendor distinction, regulatory scope questions and the reusable documentary review. No private instance data or product approval.
+
 ## Reuse sources
 
 - Existing Console source contract at the reviewed RC `9fddcfd5437645d09728981fbabc518bcce4c169`: GET status, robots, robot by ID and its attached model. A local Console instance ID is only scoped to its originating installation. Source SHA-256 commits the uploaded archive, not the canonical Core source tree, physical enrollment, or current runtime configuration.
