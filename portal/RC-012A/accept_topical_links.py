@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from semantic import BASE,ROUTES,path_for,load_profiles,parse
 from topical_links import links,body_targets,metrics,associations,EXTERNAL,SECTIONS,PROFILE_ROUTES
+from links_build import ecosystem_parts
 from geo import canonical_pages,llms
 from audit import run as seo_run
 from playwright.sync_api import sync_playwright
@@ -29,12 +30,20 @@ def main():
         checks+=1;print("PASS",label)
     files=lambda d:{f.relative_to(d).as_posix() for f in d.rglob("*") if f.is_file()}
     ck(files(root)==files(old),"no new routes or files")
-    docs={r:(root/path_for(r)).read_text(encoding="utf-8") for r in ROUTES}
+    raw_docs={r:(root/path_for(r)).read_text(encoding="utf-8") for r in ROUTES}
+    nav,style=ecosystem_parts()
+    for r,html in raw_docs.items():
+        ck(html.count(nav)==1 and html.count(style)==1 and html.count('data-ecosystem-revision=')==1,"canonical footer exact "+r)
+        ck(html.index(nav)>html.index("</main>") and html.index(nav)<html.rindex("</footer>"),"footer remains outside editorial content "+r)
+    # Compare the original topical stage after removing only the exact new
+    # canonical navigation/style. Preserve every historical assertion.
+    docs={r:html.replace(nav,"",1).replace(style,"",1) for r,html in raw_docs.items()}
     before={r:(old/path_for(r)).read_text(encoding="utf-8") for r in ROUTES}
     expected_changed={"/","/standards",*SECTIONS}
     ck({r for r in ROUTES if docs[r]!=before[r]}==expected_changed,"exact changed page scope")
+    normalized={path_for(r):docs[r].encode("utf-8") for r in ROUTES}
     for name in sorted(files(old)-{path_for(r) for r in expected_changed}):
-        ck((root/name).read_bytes()==(old/name).read_bytes(),"unchanged "+name)
+        ck((normalized[name] if name in normalized else (root/name).read_bytes())==(old/name).read_bytes(),"unchanged "+name)
     for r in ROUTES:
         ck(GRAPH.findall(docs[r])==GRAPH.findall(before[r]) and len(GRAPH.findall(docs[r]))==1,"semantic graph unchanged "+r)
         ck(docs[r].split("<main",1)[0]==before[r].split("<main",1)[0] and docs[r].split("</main>",1)[1]==before[r].split("</main>",1)[1],"head/navigation/footer unchanged "+r)

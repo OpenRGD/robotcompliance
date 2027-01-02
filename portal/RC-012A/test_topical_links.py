@@ -1,6 +1,7 @@
 import unittest
 from topical_links import links,body_targets,link,metrics,EXTERNAL,SECTIONS
 from semantic import ROUTES
+from links_build import add_ecosystem,ecosystem_parts
 class Model:
     class base:
         from html import escape as e
@@ -18,6 +19,14 @@ class Context(unittest.TestCase):
         self.assertEqual(len(EXTERNAL),6)
         self.assertEqual({route for route,(_,_,items) in SECTIONS.items() if any(url in expected for _,url in items)},{"/research"})
         self.assertTrue(expected <= {url for _,url in SECTIONS["/research"][2]})
+    def test_canonical_footer_is_bounded_and_idempotent(self):
+        src='<html><head><title>Fixture</title></head><body><main>Original</main><footer>Local</footer></body></html>'
+        nav,style=ecosystem_parts()
+        out=add_ecosystem(src)
+        self.assertEqual(out.count(nav),1)
+        self.assertEqual(out.count(style),1)
+        self.assertEqual(out.replace(nav,"",1).replace(style,"",1),src)
+        with self.assertRaises(ValueError):add_ecosystem(out)
     def test_metrics_distinguishes_depth(self):
         docs={r:"<main></main>" for r in ROUTES}
         docs["/"]='<main><a href="/profiles">Hub</a></main>'
