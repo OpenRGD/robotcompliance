@@ -51,6 +51,16 @@ jobs:
           path: ${{ runner.temp }}/rc-01e-reference-source.zip
           retention-days: 30
           if-no-files-found: error
+      - name: Preserve pinned PyNaCl wheel for local reference reproduction
+        run: |
+          python3 -m pip download --only-binary=:all: --no-deps PyNaCl==1.6.2 --dest "$RUNNER_TEMP/rc-01e-wheels"
+      - name: Upload pinned public dependency wheel
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-01e-reference-wheel
+          path: ${{ runner.temp }}/rc-01e-wheels/
+          retention-days: 7
+          if-no-files-found: error
       - name: Preserve imported research baseline
         run: |
           git diff --exit-code b8c0a185f899aa88d165d795f78b6e4d296f44d6 HEAD -- research/archive research/milestones research/corpus/catalog.json research/review/claim-index.json
